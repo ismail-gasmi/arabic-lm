@@ -1,0 +1,12 @@
+{
+  "corpus": "train_tashkeela.txt",
+  "tokens_read": 1000000,
+  "elapsed_seconds": 67.09,
+  "total_distinct_vowelled_patterns": 2023,
+  "patterns_cooccurring_with_weak_roots": 1495,
+  "weak_patterns_pct": 73.9,
+  "patterns_exclusively_weak": 1482,
+  "purely_weak_patterns_pct": 73.26,
+  "patterns_cooccurring_with_sound_roots": 541,
+  "patterns_exclusively_sound": 528
+}

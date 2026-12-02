@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "version": "v3",
+    "date": "2026-11-14 10:03:34",
+    "total_tokens": 58327850,
+    "unique_words": 822244,
+    "threshold": 5
+  },
+  "vocab_components": {
+    "roots_gte_thresh": 3800,
+    "patterns_gte_thresh": 2881,
+    "proclitics": 15,
+    "enclitics": 32,
+    "whole_words": 500,
+    "fallback_bpe": 2000,
+    "special_tokens": 3,
+    "total_vocab": 9231
+  },
+  "elapsed_sec": 51.05
+}

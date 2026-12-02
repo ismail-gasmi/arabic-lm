@@ -1,0 +1,93 @@
+# Rules for Syntactic Slot Filling (Task 12 Step P4)
+# Codifies Ismail's slot-filling procedure with classical Arabic citations.
+
+- id: "slot_verb"
+  name_ar: "رتبة الفعل وأحكامه"
+  source: "Sibawayh, al-Kitab vol. 1 bab al-fail; Ibn Malik, Alfiyya bab al-afal"
+  example: "كَتَبَ الطَّالِبُ الدَّرْسَ"
+  reviewed_by_ismail: false
+  description: "Locates the verb slot in the clause and extracts voice, aspect, and agreement features."
+
+- id: "slot_fail_overt"
+  name_ar: "الفاعل الظاهر المطابق للفعل"
+  source: "Ibn Malik, Alfiyya (الفاعل الذي كمرفوعي أتى زيد منيرا); Ibn Hisham, Qatr al-Nada bab al-fail; Sibawayh vol. 1"
+  example: "جَاءَ زَيْدٌ"
+  reviewed_by_ismail: false
+  description: "The first eligible noun phrase after the active verb that agrees in gender is assigned as فاعل (مرفوع)."
+
+- id: "slot_fail_mustatir"
+  name_ar: "الفاعل الضمير المستتر"
+  source: "Ibn Hisham, Qatr al-Nada bab al-fail (وإن لم يظهر فضمير مستتر); Ibn Aqil §128"
+  example: "زَيْدٌ ذَهَبَ (أي: ذَهَبَ هُوَ)"
+  reviewed_by_ismail: false
+  description: "When no overt post-verbal eligible noun phrase matches, the subject is recorded as concealed pronoun (ضمير مستتر)."
+
+- id: "slot_naib_fail"
+  name_ar: "نائب الفاعل بعد الفعل المبني للمجهول"
+  source: "Ibn Malik, Alfiyya (ينوب مفعول به عن فاعل); Ibn Hisham, Qatr al-Nada bab al-naib an al-fail; Sibawayh vol. 1"
+  example: "كُتِبَ الدَّرْسُ"
+  reviewed_by_ismail: false
+  description: "When the verb is passive (مبني للمجهول), the first eligible noun phrase after the verb is assigned as نائب فاعل (مرفوع)."
+
+- id: "slot_maful_bih"
+  name_ar: "المفعول به الصريح بعد استيفاء الفاعل"
+  source: "Sibawayh vol. 1 bab al-maful; Ibn Hisham, Qatr al-Nada bab al-mafulat; Ibn Aqil §140"
+  example: "قَرَأَ زَيْدٌ الكِتَابَ"
+  reviewed_by_ismail: false
+  description: "The next bare noun phrase after the subject in an active transitive verbal clause is assigned as مفعول به (منصوب)."
+
+- id: "slot_maful_bih_pronoun"
+  name_ar: "المفعول به الضمير المتصل بالفعل"
+  source: "Ibn Malik, Alfiyya bab al-dhamir; Ibn Aqil §30–§35"
+  example: "سَاعَدَهُ المُعَلِّمُ"
+  reviewed_by_ismail: false
+  description: "Pronominal object enclitics attached to the verb (e.g. هـ، هم، نا، ك) are assigned as مفعول به."
+
+- id: "slot_mubtada"
+  name_ar: "المبتدأ في صدر الجملة الاسمية"
+  source: "Sibawayh vol. 1 bab al-mubtada; Ibn Malik, Alfiyya (مبتدأ زيد وعاذر خبر); Ibn Aqil §53"
+  example: "الشَّمْسُ طَالِعَةٌ"
+  reviewed_by_ismail: false
+  description: "The first definite noun phrase (or pronoun/proper noun) in a nominal clause is assigned as مبتدأ (مرفوع)."
+
+- id: "slot_khabar"
+  name_ar: "الخبر المتمم للفائدة"
+  source: "Ibn Hisham, Qatr al-Nada; Ibn Aqil §54; Sibawayh vol. 1"
+  example: "القَمَرُ مُنِيرٌ"
+  reviewed_by_ismail: false
+  description: "The predicate completing the meaning of the nominal clause is assigned as خبر."
+
+- id: "slot_jar_majrur"
+  name_ar: "الجار والمجرور"
+  source: "Ibn Hisham, Mughni al-Labib bab al-jar; Ibn Aqil §150"
+  example: "فِي المَدْرَسَةِ"
+  reviewed_by_ismail: false
+  description: "Prepositions govern the immediately following noun as مجرور بحرف; assigned to dedicated slot and never فاعل or مفعول."
+
+- id: "slot_zarf"
+  name_ar: "ظرف الزمان والمكان (المفعول فيه)"
+  source: "Sibawayh vol. 1 bab al-zuruf; Ibn Hisham, Qatr al-Nada bab al-maful fihi; Ibn Aqil §155"
+  example: "أَمَامَ البَابِ / اليَوْمَ"
+  reviewed_by_ismail: false
+  description: "Adverbs of time and place assigned to the ظرف slot and never فاعل or مفعول."
+
+- id: "slot_inna_ism_khabar"
+  name_ar: "اسما وخبر إن وأخواتها"
+  source: "Ibn Malik, Alfiyya (لإن أن ليت لكن لعل كأن عكس ما لكان من عمل); Ibn Aqil §102"
+  example: "إِنَّ الحَقَّ وَاضِحٌ"
+  reviewed_by_ismail: false
+  description: "Inna and sisters govern their subject as اسم إنّ (منصوب) and predicate as خبر إنّ (مرفوع)."
+
+- id: "slot_kana_ism_khabar"
+  name_ar: "اسما وخبر كان وأخواتها"
+  source: "Ibn Malik, Alfiyya (ترفع كان المبتدا اسما والخبر تنصبه ككان سيدا عمر); Ibn Aqil §78"
+  example: "كَانَ الجَوُّ بَارِداً"
+  reviewed_by_ismail: false
+  description: "Kana and sisters govern their subject as اسم كان (مرفوع) and predicate as خبر كان (منصوب)."
+
+- id: "slot_undecided_order"
+  name_ar: "الرتبة غير المحسومة لفظا (ضرب موسى عيسى)"
+  source: "Ibn Malik, Alfiyya (ولا يجوز نحو ضرب عيسى موسى إذا خيف اللبس); Ibn Aqil §138"
+  example: "ضَرَبَ مُوسَى عِيسَى"
+  reviewed_by_ismail: false
+  description: "When both core arguments have indeclinable vowel endings obscuring case, default to فاعل first and flag undecided."

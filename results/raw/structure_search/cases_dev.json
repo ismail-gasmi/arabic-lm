@@ -1,0 +1,352 @@
+{
+  "timestamp": "2026-11-17 17:51:07",
+  "total_sentences": 909,
+  "setting_g": {
+    "setting": "G",
+    "total_case_bearing": 15082,
+    "total_decided": 12209,
+    "total_correct": 10502,
+    "coverage_x_pct": 80.95,
+    "coverage_x_ci95": [
+      80.1,
+      81.75
+    ],
+    "accuracy_y_pct": 86.02,
+    "accuracy_y_ci95": [
+      85.29,
+      86.76
+    ],
+    "case_breakdown": {
+      "nom": {
+        "gold_count": 2019,
+        "decided_count": 2510,
+        "correct_count": 1381,
+        "disagrees_count": 1129,
+        "accuracy_pct": 55.02,
+        "coverage_pct": 124.32,
+        "share_of_all_case_words_pct": 16.64
+      },
+      "acc": {
+        "gold_count": 3105,
+        "decided_count": 956,
+        "correct_count": 612,
+        "disagrees_count": 344,
+        "accuracy_pct": 64.02,
+        "coverage_pct": 30.79,
+        "share_of_all_case_words_pct": 6.34
+      },
+      "gen": {
+        "gold_count": 9958,
+        "decided_count": 8743,
+        "correct_count": 8509,
+        "disagrees_count": 234,
+        "accuracy_pct": 97.32,
+        "coverage_pct": 87.8,
+        "share_of_all_case_words_pct": 57.97
+      }
+    },
+    "rule_breakdown": {
+      "case_fail": {
+        "decided_total": 1585,
+        "case_bearing_decided": 1336,
+        "correct": 655,
+        "disagrees": 681,
+        "no_case": 249,
+        "accuracy_pct": 49.03,
+        "share_of_all_case_words_pct": 8.86
+      },
+      "case_ism_inna": {
+        "decided_total": 91,
+        "case_bearing_decided": 83,
+        "correct": 78,
+        "disagrees": 5,
+        "no_case": 8,
+        "accuracy_pct": 93.98,
+        "share_of_all_case_words_pct": 0.55
+      },
+      "case_ism_kana": {
+        "decided_total": 53,
+        "case_bearing_decided": 40,
+        "correct": 34,
+        "disagrees": 6,
+        "no_case": 13,
+        "accuracy_pct": 85.0,
+        "share_of_all_case_words_pct": 0.27
+      },
+      "case_khabar": {
+        "decided_total": 282,
+        "case_bearing_decided": 178,
+        "correct": 80,
+        "disagrees": 98,
+        "no_case": 104,
+        "accuracy_pct": 44.94,
+        "share_of_all_case_words_pct": 1.18
+      },
+      "case_khabar_inna": {
+        "decided_total": 51,
+        "case_bearing_decided": 38,
+        "correct": 22,
+        "disagrees": 16,
+        "no_case": 13,
+        "accuracy_pct": 57.89,
+        "share_of_all_case_words_pct": 0.25
+      },
+      "case_khabar_kana": {
+        "decided_total": 11,
+        "case_bearing_decided": 5,
+        "correct": 2,
+        "disagrees": 3,
+        "no_case": 6,
+        "accuracy_pct": 40.0,
+        "share_of_all_case_words_pct": 0.03
+      },
+      "case_maful_bih": {
+        "decided_total": 904,
+        "case_bearing_decided": 688,
+        "correct": 418,
+        "disagrees": 270,
+        "no_case": 216,
+        "accuracy_pct": 60.76,
+        "share_of_all_case_words_pct": 4.56
+      },
+      "case_majrur_harf": {
+        "decided_total": 3994,
+        "case_bearing_decided": 3629,
+        "correct": 3628,
+        "disagrees": 1,
+        "no_case": 365,
+        "accuracy_pct": 99.97,
+        "share_of_all_case_words_pct": 24.06
+      },
+      "case_matuf": {
+        "decided_total": 767,
+        "case_bearing_decided": 613,
+        "correct": 508,
+        "disagrees": 105,
+        "no_case": 154,
+        "accuracy_pct": 82.87,
+        "share_of_all_case_words_pct": 4.06
+      },
+      "case_mubtada": {
+        "decided_total": 373,
+        "case_bearing_decided": 290,
+        "correct": 197,
+        "disagrees": 93,
+        "no_case": 83,
+        "accuracy_pct": 67.93,
+        "share_of_all_case_words_pct": 1.92
+      },
+      "case_mudaf_ilayh": {
+        "decided_total": 3909,
+        "case_bearing_decided": 3210,
+        "correct": 3046,
+        "disagrees": 164,
+        "no_case": 699,
+        "accuracy_pct": 94.89,
+        "share_of_all_case_words_pct": 21.28
+      },
+      "case_naat": {
+        "decided_total": 2010,
+        "case_bearing_decided": 2010,
+        "correct": 1785,
+        "disagrees": 225,
+        "no_case": 0,
+        "accuracy_pct": 88.81,
+        "share_of_all_case_words_pct": 13.33
+      },
+      "case_naib_fail": {
+        "decided_total": 106,
+        "case_bearing_decided": 89,
+        "correct": 49,
+        "disagrees": 40,
+        "no_case": 17,
+        "accuracy_pct": 55.06,
+        "share_of_all_case_words_pct": 0.59
+      }
+    }
+  },
+  "setting_c": {
+    "setting": "C",
+    "total_case_bearing": 15082,
+    "total_decided": 11401,
+    "total_correct": 9351,
+    "coverage_x_pct": 75.59,
+    "coverage_x_ci95": [
+      74.7,
+      76.38
+    ],
+    "accuracy_y_pct": 82.02,
+    "accuracy_y_ci95": [
+      81.25,
+      82.82
+    ],
+    "case_breakdown": {
+      "nom": {
+        "gold_count": 2019,
+        "decided_count": 2014,
+        "correct_count": 1061,
+        "disagrees_count": 953,
+        "accuracy_pct": 52.68,
+        "coverage_pct": 99.75,
+        "share_of_all_case_words_pct": 13.35
+      },
+      "acc": {
+        "gold_count": 3105,
+        "decided_count": 1231,
+        "correct_count": 725,
+        "disagrees_count": 506,
+        "accuracy_pct": 58.9,
+        "coverage_pct": 39.65,
+        "share_of_all_case_words_pct": 8.16
+      },
+      "gen": {
+        "gold_count": 9958,
+        "decided_count": 8156,
+        "correct_count": 7565,
+        "disagrees_count": 591,
+        "accuracy_pct": 92.75,
+        "coverage_pct": 81.9,
+        "share_of_all_case_words_pct": 54.08
+      }
+    },
+    "rule_breakdown": {
+      "case_fail": {
+        "decided_total": 1340,
+        "case_bearing_decided": 1111,
+        "correct": 553,
+        "disagrees": 558,
+        "no_case": 229,
+        "accuracy_pct": 49.77,
+        "share_of_all_case_words_pct": 7.37
+      },
+      "case_ism_inna": {
+        "decided_total": 108,
+        "case_bearing_decided": 94,
+        "correct": 76,
+        "disagrees": 18,
+        "no_case": 14,
+        "accuracy_pct": 80.85,
+        "share_of_all_case_words_pct": 0.62
+      },
+      "case_ism_kana": {
+        "decided_total": 59,
+        "case_bearing_decided": 46,
+        "correct": 38,
+        "disagrees": 8,
+        "no_case": 13,
+        "accuracy_pct": 82.61,
+        "share_of_all_case_words_pct": 0.3
+      },
+      "case_khabar": {
+        "decided_total": 236,
+        "case_bearing_decided": 174,
+        "correct": 72,
+        "disagrees": 102,
+        "no_case": 62,
+        "accuracy_pct": 41.38,
+        "share_of_all_case_words_pct": 1.15
+      },
+      "case_khabar_inna": {
+        "decided_total": 64,
+        "case_bearing_decided": 58,
+        "correct": 20,
+        "disagrees": 38,
+        "no_case": 6,
+        "accuracy_pct": 34.48,
+        "share_of_all_case_words_pct": 0.38
+      },
+      "case_khabar_kana": {
+        "decided_total": 23,
+        "case_bearing_decided": 16,
+        "correct": 7,
+        "disagrees": 9,
+        "no_case": 7,
+        "accuracy_pct": 43.75,
+        "share_of_all_case_words_pct": 0.11
+      },
+      "case_maful_bih": {
+        "decided_total": 1202,
+        "case_bearing_decided": 986,
+        "correct": 564,
+        "disagrees": 422,
+        "no_case": 216,
+        "accuracy_pct": 57.2,
+        "share_of_all_case_words_pct": 6.54
+      },
+      "case_majrur_harf": {
+        "decided_total": 3624,
+        "case_bearing_decided": 3218,
+        "correct": 3143,
+        "disagrees": 75,
+        "no_case": 406,
+        "accuracy_pct": 97.67,
+        "share_of_all_case_words_pct": 21.34
+      },
+      "case_matuf": {
+        "decided_total": 276,
+        "case_bearing_decided": 269,
+        "correct": 213,
+        "disagrees": 56,
+        "no_case": 7,
+        "accuracy_pct": 79.18,
+        "share_of_all_case_words_pct": 1.78
+      },
+      "case_mubtada": {
+        "decided_total": 357,
+        "case_bearing_decided": 256,
+        "correct": 165,
+        "disagrees": 91,
+        "no_case": 101,
+        "accuracy_pct": 64.45,
+        "share_of_all_case_words_pct": 1.7
+      },
+      "case_mudaf_ilayh": {
+        "decided_total": 3760,
+        "case_bearing_decided": 3414,
+        "correct": 3051,
+        "disagrees": 363,
+        "no_case": 346,
+        "accuracy_pct": 89.37,
+        "share_of_all_case_words_pct": 22.64
+      },
+      "case_naat": {
+        "decided_total": 1720,
+        "case_bearing_decided": 1703,
+        "correct": 1427,
+        "disagrees": 276,
+        "no_case": 17,
+        "accuracy_pct": 83.79,
+        "share_of_all_case_words_pct": 11.29
+      },
+      "case_naib_fail": {
+        "decided_total": 66,
+        "case_bearing_decided": 56,
+        "correct": 22,
+        "disagrees": 34,
+        "no_case": 10,
+        "accuracy_pct": 39.29,
+        "share_of_all_case_words_pct": 0.37
+      }
+    }
+  },
+  "comparison_task11_baseline": {
+    "setting_g": {
+      "task11_cov_pct": 45.76,
+      "task11_acc_pct": 99.23,
+      "new_cov_pct": 80.95,
+      "new_acc_pct": 86.02,
+      "cov_delta_pct": 35.19,
+      "acc_delta_pct": -13.21
+    },
+    "setting_c": {
+      "task11_cov_pct": 41.91,
+      "task11_acc_pct": 96.65,
+      "new_cov_pct": 75.59,
+      "new_acc_pct": 82.02,
+      "cov_delta_pct": 33.68,
+      "acc_delta_pct": -14.63
+    }
+  },
+  "elapsed_seconds": 72.12,
+  "peak_ram_mb": 1017.02
+}

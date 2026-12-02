@@ -1,0 +1,25 @@
+{
+  "total_corpus_words": 5000000,
+  "total_tokens_evaluated": 4374630,
+  "total_unique_word_types": 254889,
+  "split_counts": {
+    "train": 229400,
+    "dev": 12744,
+    "test": 12745
+  },
+  "root_counts": {
+    "has_root": 161771,
+    "no_root": 93118
+  },
+  "category_counts": {
+    "root": 161771,
+    "ntws": 92983,
+    "particle": 135
+  },
+  "frequent_pattern_count": 1256,
+  "total_patterns": 2464,
+  "qac_gold_count": 7156,
+  "filtered_tokens_count": 625370,
+  "peak_ram_mb": 1041.2,
+  "runtime_s": 1666.81
+}

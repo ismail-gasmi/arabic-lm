@@ -1,0 +1,875 @@
+[
+  {
+    "id": "ex01",
+    "text": "كتب الطالب الدرس",
+    "type": "فعلية",
+    "opener": null,
+    "connector": null,
+    "slots": {
+      "فعل": "كتب",
+      "فاعل": "الطالب",
+      "نائب فاعل": null,
+      "مفعول به": ["الدرس"],
+      "جار ومجرور": [],
+      "ظرف": [],
+      "other": []
+    },
+    "murakkabat": [],
+    "words": [
+      {
+        "id": 1,
+        "surface": "كتب",
+        "root": "ك.ت.ب",
+        "pattern": "فَعَلَ",
+        "clitics": null,
+        "role": "فعل",
+        "case": "مبني على الفتح",
+        "certainty": 1.0,
+        "rule_ids": ["verb_past_basic"]
+      },
+      {
+        "id": 2,
+        "surface": "الطالب",
+        "root": "ط.ل.ب",
+        "pattern": "فَاعِل",
+        "clitics": {"proclitic": "ال"},
+        "role": "فاعل",
+        "case": "مرفوع",
+        "certainty": 1.0,
+        "rule_ids": ["subject_nominative"]
+      },
+      {
+        "id": 3,
+        "surface": "الدرس",
+        "root": "د.ر.س",
+        "pattern": "فَعْل",
+        "clitics": {"proclitic": "ال"},
+        "role": "مفعول به",
+        "case": "منصوب",
+        "certainty": 1.0,
+        "rule_ids": ["object_accusative"]
+      }
+    ],
+    "embedded": [],
+    "undecided": []
+  },
+  {
+    "id": "ex02",
+    "text": "المعلم حاضر",
+    "type": "اسمية",
+    "opener": null,
+    "connector": null,
+    "slots": {
+      "مبتدأ": "المعلم",
+      "خبر": "حاضر",
+      "جار ومجرور": [],
+      "ظرف": [],
+      "other": []
+    },
+    "murakkabat": [],
+    "words": [
+      {
+        "id": 1,
+        "surface": "المعلم",
+        "root": "ع.ل.م",
+        "pattern": "مُفَعِّل",
+        "clitics": {"proclitic": "ال"},
+        "role": "مبتدأ",
+        "case": "مرفوع",
+        "certainty": 1.0,
+        "rule_ids": ["mubtada_nominative"]
+      },
+      {
+        "id": 2,
+        "surface": "حاضر",
+        "root": "ح.ض.ر",
+        "pattern": "فَاعِل",
+        "clitics": null,
+        "role": "خبر",
+        "case": "مرفوع",
+        "certainty": 1.0,
+        "rule_ids": ["khabar_nominative"]
+      }
+    ],
+    "embedded": [],
+    "undecided": []
+  },
+  {
+    "id": "ex03",
+    "text": "محمد يكتب الدرس",
+    "type": "اسمية",
+    "opener": null,
+    "connector": null,
+    "slots": {
+      "مبتدأ": "محمد",
+      "خبر": {
+        "id": "ex03_sub1",
+        "text": "يكتب الدرس",
+        "type": "فعلية",
+        "opener": null,
+        "connector": null,
+        "slots": {
+          "فعل": "يكتب",
+          "فاعل": "ضمير مستتر",
+          "نائب فاعل": null,
+          "مفعول به": ["الدرس"],
+          "جار ومجرور": [],
+          "ظرف": [],
+          "other": []
+        },
+        "murakkabat": [],
+        "words": [
+          {
+            "id": 2,
+            "surface": "يكتب",
+            "root": "ك.ت.ب",
+            "pattern": "يَفْعُلُ",
+            "clitics": null,
+            "role": "فعل",
+            "case": "مرفوع",
+            "certainty": 1.0,
+            "rule_ids": ["verb_imperfect_nominative"]
+          },
+          {
+            "id": 3,
+            "surface": "الدرس",
+            "root": "د.ر.س",
+            "pattern": "فَعْل",
+            "clitics": {"proclitic": "ال"},
+            "role": "مفعول به",
+            "case": "منصوب",
+            "certainty": 1.0,
+            "rule_ids": ["object_accusative"]
+          }
+        ],
+        "embedded": [],
+        "undecided": [],
+        "embedded_relation": "خبر"
+      },
+      "جار ومجرور": [],
+      "ظرف": [],
+      "other": []
+    },
+    "murakkabat": [],
+    "words": [
+      {
+        "id": 1,
+        "surface": "محمد",
+        "root": "ح.م.د",
+        "pattern": "مُفَعَّل",
+        "clitics": null,
+        "role": "مبتدأ",
+        "case": "مرفوع",
+        "certainty": 1.0,
+        "rule_ids": ["mubtada_nominative"]
+      },
+      {
+        "id": 2,
+        "surface": "يكتب",
+        "root": "ك.ت.ب",
+        "pattern": "يَفْعُلُ",
+        "clitics": null,
+        "role": "فعل",
+        "case": "مرفوع",
+        "certainty": 1.0,
+        "rule_ids": ["verb_imperfect_nominative"]
+      },
+      {
+        "id": 3,
+        "surface": "الدرس",
+        "root": "د.ر.س",
+        "pattern": "فَعْل",
+        "clitics": {"proclitic": "ال"},
+        "role": "مفعول به",
+        "case": "منصوب",
+        "certainty": 1.0,
+        "rule_ids": ["object_accusative"]
+      }
+    ],
+    "embedded": [
+      {
+        "relation": "خبر",
+        "frame": {
+          "id": "ex03_sub1",
+          "text": "يكتب الدرس",
+          "type": "فعلية",
+          "opener": null,
+          "connector": null,
+          "slots": {
+            "فعل": "يكتب",
+            "فاعل": "ضمير مستتر",
+            "نائب فاعل": null,
+            "مفعول به": ["الدرس"],
+            "جار ومجرور": [],
+            "ظرف": [],
+            "other": []
+          },
+          "murakkabat": [],
+          "words": [
+            {
+              "id": 2,
+              "surface": "يكتب",
+              "root": "ك.ت.ب",
+              "pattern": "يَفْعُلُ",
+              "clitics": null,
+              "role": "فعل",
+              "case": "مرفوع",
+              "certainty": 1.0,
+              "rule_ids": ["verb_imperfect_nominative"]
+            },
+            {
+              "id": 3,
+              "surface": "الدرس",
+              "root": "د.ر.س",
+              "pattern": "فَعْل",
+              "clitics": {"proclitic": "ال"},
+              "role": "مفعول به",
+              "case": "منصوب",
+              "certainty": 1.0,
+              "rule_ids": ["object_accusative"]
+            }
+          ],
+          "embedded": [],
+          "undecided": [],
+          "embedded_relation": "خبر"
+        }
+      }
+    ],
+    "undecided": []
+  },
+  {
+    "id": "ex04",
+    "text": "ذهب الرجل الى المسجد الكبير",
+    "type": "فعلية",
+    "opener": null,
+    "connector": null,
+    "slots": {
+      "فعل": "ذهب",
+      "فاعل": "الرجل",
+      "نائب فاعل": null,
+      "مفعول به": [],
+      "جار ومجرور": ["الى المسجد الكبير"],
+      "ظرف": [],
+      "other": []
+    },
+    "murakkabat": [
+      {
+        "id": "m1",
+        "type": "جري",
+        "head": "المسجد",
+        "members": ["الى", "المسجد", "الكبير"],
+        "links": [
+          {"from": "الى", "to": "المسجد", "rel": "جر"},
+          {"from": "المسجد", "to": "الكبير", "rel": "نعت"}
+        ],
+        "case": "مجرور",
+        "certainty": 1.0
+      },
+      {
+        "id": "m2",
+        "type": "نعتي",
+        "head": "المسجد",
+        "members": ["المسجد", "الكبير"],
+        "links": [{"from": "الكبير", "to": "المسجد", "rel": "نعت"}],
+        "case": "مجرور",
+        "certainty": 1.0
+      }
+    ],
+    "words": [
+      {
+        "id": 1,
+        "surface": "ذهب",
+        "root": "ذ.ه.ب",
+        "pattern": "فَعَلَ",
+        "clitics": null,
+        "role": "فعل",
+        "case": "مبني على الفتح",
+        "certainty": 1.0,
+        "rule_ids": ["verb_past_intransitive"]
+      },
+      {
+        "id": 2,
+        "surface": "الرجل",
+        "root": "ر.ج.ل",
+        "pattern": "فَعَل",
+        "clitics": {"proclitic": "ال"},
+        "role": "فاعل",
+        "case": "مرفوع",
+        "certainty": 1.0,
+        "rule_ids": ["subject_nominative"]
+      },
+      {
+        "id": 3,
+        "surface": "الى",
+        "root": null,
+        "pattern": null,
+        "clitics": null,
+        "role": "حرف جر",
+        "case": "مبني",
+        "certainty": 1.0,
+        "rule_ids": ["harf_jar_ila"]
+      },
+      {
+        "id": 4,
+        "surface": "المسجد",
+        "root": "س.ج.د",
+        "pattern": "مَفْعِل",
+        "clitics": {"proclitic": "ال"},
+        "role": "مجرور",
+        "case": "مجرور",
+        "certainty": 1.0,
+        "rule_ids": ["jar_majroor"]
+      },
+      {
+        "id": 5,
+        "surface": "الكبير",
+        "root": "ك.ب.ر",
+        "pattern": "فَعِيل",
+        "clitics": {"proclitic": "ال"},
+        "role": "نعت",
+        "case": "مجرور",
+        "certainty": 1.0,
+        "rule_ids": ["naat_agreement_case"]
+      }
+    ],
+    "embedded": [],
+    "undecided": []
+  },
+  {
+    "id": "ex05",
+    "text": "الكتاب فوق الطاولة",
+    "type": "اسمية",
+    "opener": null,
+    "connector": null,
+    "slots": {
+      "مبتدأ": "الكتاب",
+      "خبر": "فوق الطاولة",
+      "جار ومجرور": [],
+      "ظرف": ["فوق الطاولة"],
+      "other": []
+    },
+    "murakkabat": [
+      {
+        "id": "m1",
+        "type": "إضافي",
+        "head": "فوق",
+        "members": ["فوق", "الطاولة"],
+        "links": [{"from": "فوق", "to": "الطاولة", "rel": "إضافة"}],
+        "case": "مجرور",
+        "certainty": 1.0
+      }
+    ],
+    "words": [
+      {
+        "id": 1,
+        "surface": "الكتاب",
+        "root": "ك.ت.ب",
+        "pattern": "فِعَال",
+        "clitics": {"proclitic": "ال"},
+        "role": "مبتدأ",
+        "case": "مرفوع",
+        "certainty": 1.0,
+        "rule_ids": ["mubtada_nominative"]
+      },
+      {
+        "id": 2,
+        "surface": "فوق",
+        "root": "ف.و.ق",
+        "pattern": "فَعْل",
+        "clitics": null,
+        "role": "ظرف مكان",
+        "case": "منصوب",
+        "certainty": 1.0,
+        "rule_ids": ["zarf_makan_mansub"]
+      },
+      {
+        "id": 3,
+        "surface": "الطاولة",
+        "root": "ط.و.ل",
+        "pattern": "فَاعِلَة",
+        "clitics": {"proclitic": "ال"},
+        "role": "مضاف إليه",
+        "case": "مجرور",
+        "certainty": 1.0,
+        "rule_ids": ["mudaf_ilayh_majroor"]
+      }
+    ],
+    "embedded": [],
+    "undecided": []
+  },
+  {
+    "id": "ex06",
+    "text": "قرا طالب العلم كتاب النحو",
+    "type": "فعلية",
+    "opener": null,
+    "connector": null,
+    "slots": {
+      "فعل": "قرا",
+      "فاعل": "طالب العلم",
+      "نائب فاعل": null,
+      "مفعول به": ["كتاب النحو"],
+      "جار ومجرور": [],
+      "ظرف": [],
+      "other": []
+    },
+    "murakkabat": [
+      {
+        "id": "m1",
+        "type": "إضافي",
+        "head": "طالب",
+        "members": ["طالب", "العلم"],
+        "links": [{"from": "طالب", "to": "العلم", "rel": "إضافة"}],
+        "case": "مرفوع",
+        "certainty": 1.0
+      },
+      {
+        "id": "m2",
+        "type": "إضافي",
+        "head": "كتاب",
+        "members": ["كتاب", "النحو"],
+        "links": [{"from": "كتاب", "to": "النحو", "rel": "إضافة"}],
+        "case": "منصوب",
+        "certainty": 1.0
+      }
+    ],
+    "words": [
+      {
+        "id": 1,
+        "surface": "قرا",
+        "root": "ق.ر.ء",
+        "pattern": "فَعَلَ",
+        "clitics": null,
+        "role": "فعل",
+        "case": "مبني على الفتح",
+        "certainty": 1.0,
+        "rule_ids": ["verb_past_transitive"]
+      },
+      {
+        "id": 2,
+        "surface": "طالب",
+        "root": "ط.ل.ب",
+        "pattern": "فَاعِل",
+        "clitics": null,
+        "role": "فاعل",
+        "case": "مرفوع",
+        "certainty": 1.0,
+        "rule_ids": ["subject_nominative"]
+      },
+      {
+        "id": 3,
+        "surface": "العلم",
+        "root": "ع.ل.م",
+        "pattern": "فِعْل",
+        "clitics": {"proclitic": "ال"},
+        "role": "مضاف إليه",
+        "case": "مجرور",
+        "certainty": 1.0,
+        "rule_ids": ["mudaf_ilayh_majroor"]
+      },
+      {
+        "id": 4,
+        "surface": "كتاب",
+        "root": "ك.ت.ب",
+        "pattern": "فِعَال",
+        "clitics": null,
+        "role": "مفعول به",
+        "case": "منصوب",
+        "certainty": 1.0,
+        "rule_ids": ["object_accusative"]
+      },
+      {
+        "id": 5,
+        "surface": "النحو",
+        "root": "ن.ح.و",
+        "pattern": "فَعْل",
+        "clitics": {"proclitic": "ال"},
+        "role": "مضاف إليه",
+        "case": "مجرور",
+        "certainty": 1.0,
+        "rule_ids": ["mudaf_ilayh_majroor"]
+      }
+    ],
+    "embedded": [],
+    "undecided": []
+  },
+  {
+    "id": "ex07",
+    "text": "ان العلم نور",
+    "type": "اسمية",
+    "opener": {
+      "word": "ان",
+      "class": "إنّ وأخواتها"
+    },
+    "connector": null,
+    "slots": {
+      "مبتدأ": "العلم",
+      "خبر": "نور",
+      "جار ومجرور": [],
+      "ظرف": [],
+      "other": []
+    },
+    "murakkabat": [],
+    "words": [
+      {
+        "id": 1,
+        "surface": "ان",
+        "root": null,
+        "pattern": null,
+        "clitics": null,
+        "role": "حرف توكيد ونصب",
+        "case": "مبني على الفتح",
+        "certainty": 1.0,
+        "rule_ids": ["opener_inna"]
+      },
+      {
+        "id": 2,
+        "surface": "العلم",
+        "root": "ع.ل.م",
+        "pattern": "فِعْل",
+        "clitics": {"proclitic": "ال"},
+        "role": "اسم إن",
+        "case": "منصوب",
+        "certainty": 1.0,
+        "rule_ids": ["ism_inna_accusative"]
+      },
+      {
+        "id": 3,
+        "surface": "نور",
+        "root": "ن.و.ر",
+        "pattern": "فُعْل",
+        "clitics": null,
+        "role": "خبر إن",
+        "case": "مرفوع",
+        "certainty": 1.0,
+        "rule_ids": ["khabar_inna_nominative"]
+      }
+    ],
+    "embedded": [],
+    "undecided": []
+  },
+  {
+    "id": "ex08",
+    "text": "كان الجو باردا",
+    "type": "اسمية",
+    "opener": {
+      "word": "كان",
+      "class": "كان وأخواتها"
+    },
+    "connector": null,
+    "slots": {
+      "مبتدأ": "الجو",
+      "خبر": "باردا",
+      "جار ومجرور": [],
+      "ظرف": [],
+      "other": []
+    },
+    "murakkabat": [],
+    "words": [
+      {
+        "id": 1,
+        "surface": "كان",
+        "root": "ك.و.ن",
+        "pattern": "فَعَلَ",
+        "clitics": null,
+        "role": "فعل ماض ناقص",
+        "case": "مبني على الفتح",
+        "certainty": 1.0,
+        "rule_ids": ["opener_kana"]
+      },
+      {
+        "id": 2,
+        "surface": "الجو",
+        "root": "ج.و.و",
+        "pattern": "فَعْل",
+        "clitics": {"proclitic": "ال"},
+        "role": "اسم كان",
+        "case": "مرفوع",
+        "certainty": 1.0,
+        "rule_ids": ["ism_kana_nominative"]
+      },
+      {
+        "id": 3,
+        "surface": "باردا",
+        "root": "ب.ر.د",
+        "pattern": "فَاعِل",
+        "clitics": null,
+        "role": "خبر كان",
+        "case": "منصوب",
+        "certainty": 1.0,
+        "rule_ids": ["khabar_kana_accusative"]
+      }
+    ],
+    "embedded": [],
+    "undecided": []
+  },
+  {
+    "id": "ex09",
+    "text": "جاء الذي فاز في المسابقة",
+    "type": "فعلية",
+    "opener": null,
+    "connector": null,
+    "slots": {
+      "فعل": "جاء",
+      "فاعل": "الذي",
+      "نائب فاعل": null,
+      "مفعول به": [],
+      "جار ومجرور": [],
+      "ظرف": [],
+      "other": []
+    },
+    "murakkabat": [],
+    "words": [
+      {
+        "id": 1,
+        "surface": "جاء",
+        "root": "ج.ي.ء",
+        "pattern": "فَعَلَ",
+        "clitics": null,
+        "role": "فعل",
+        "case": "مبني على الفتح",
+        "certainty": 1.0,
+        "rule_ids": ["verb_past_intransitive"]
+      },
+      {
+        "id": 2,
+        "surface": "الذي",
+        "root": null,
+        "pattern": null,
+        "clitics": null,
+        "role": "اسم موصول فاعل",
+        "case": "مبني في محل رفع",
+        "certainty": 1.0,
+        "rule_ids": ["ism_mawsul_subject"]
+      },
+      {
+        "id": 3,
+        "surface": "فاز",
+        "root": "ف.و.ز",
+        "pattern": "فَعَلَ",
+        "clitics": null,
+        "role": "فعل صلة",
+        "case": "مبني على الفتح",
+        "certainty": 1.0,
+        "rule_ids": ["verb_past_sila"]
+      },
+      {
+        "id": 4,
+        "surface": "في",
+        "root": null,
+        "pattern": null,
+        "clitics": null,
+        "role": "حرف جر",
+        "case": "مبني",
+        "certainty": 1.0,
+        "rule_ids": ["harf_jar_fi"]
+      },
+      {
+        "id": 5,
+        "surface": "المسابقة",
+        "root": "س.ب.ق",
+        "pattern": "مُفَاعَلَة",
+        "clitics": {"proclitic": "ال"},
+        "role": "مجرور",
+        "case": "مجرور",
+        "certainty": 1.0,
+        "rule_ids": ["jar_majroor"]
+      }
+    ],
+    "embedded": [
+      {
+        "relation": "صلة",
+        "frame": {
+          "id": "ex09_sila1",
+          "text": "فاز في المسابقة",
+          "type": "فعلية",
+          "opener": null,
+          "connector": null,
+          "slots": {
+            "فعل": "فاز",
+            "فاعل": "ضمير مستتر",
+            "نائب فاعل": null,
+            "مفعول به": [],
+            "جار ومجرور": ["في المسابقة"],
+            "ظرف": [],
+            "other": []
+          },
+          "murakkabat": [
+            {
+              "id": "m1",
+              "type": "جري",
+              "head": "المسابقة",
+              "members": ["في", "المسابقة"],
+              "links": [{"from": "في", "to": "المسابقة", "rel": "جر"}],
+              "case": "مجرور",
+              "certainty": 1.0
+            }
+          ],
+          "words": [
+            {
+              "id": 3,
+              "surface": "فاز",
+              "root": "ف.و.ز",
+              "pattern": "فَعَلَ",
+              "clitics": null,
+              "role": "فعل صلة",
+              "case": "مبني على الفتح",
+              "certainty": 1.0,
+              "rule_ids": ["verb_past_sila"]
+            },
+            {
+              "id": 4,
+              "surface": "في",
+              "root": null,
+              "pattern": null,
+              "clitics": null,
+              "role": "حرف جر",
+              "case": "مبني",
+              "certainty": 1.0,
+              "rule_ids": ["harf_jar_fi"]
+            },
+            {
+              "id": 5,
+              "surface": "المسابقة",
+              "root": "س.ب.ق",
+              "pattern": "مُفَاعَلَة",
+              "clitics": {"proclitic": "ال"},
+              "role": "مجرور",
+              "case": "مجرور",
+              "certainty": 1.0,
+              "rule_ids": ["jar_majroor"]
+            }
+          ],
+          "embedded": [],
+          "undecided": [],
+          "embedded_relation": "صلة"
+        }
+      }
+    ],
+    "undecided": []
+  },
+  {
+    "id": "ex10",
+    "text": "علمت ان الحق منتصر",
+    "type": "فعلية",
+    "opener": null,
+    "connector": null,
+    "slots": {
+      "فعل": "علمت",
+      "فاعل": "ضمير متصل (التاء)",
+      "نائب فاعل": null,
+      "مفعول به": ["ان الحق منتصر"],
+      "جار ومجرور": [],
+      "ظرف": [],
+      "other": []
+    },
+    "murakkabat": [],
+    "words": [
+      {
+        "id": 1,
+        "surface": "علمت",
+        "root": "ع.ل.م",
+        "pattern": "فَعِلْتُ",
+        "clitics": {"enclitic": "ت"},
+        "role": "فعل وفاعل",
+        "case": "مبني على السكون والتاء فاعل",
+        "certainty": 1.0,
+        "rule_ids": ["verb_past_with_subject_pronoun"]
+      },
+      {
+        "id": 2,
+        "surface": "ان",
+        "root": null,
+        "pattern": null,
+        "clitics": null,
+        "role": "حرف توكيد ونصب ومصدري",
+        "case": "مبني على الفتح",
+        "certainty": 1.0,
+        "rule_ids": ["subordinator_anna"]
+      },
+      {
+        "id": 3,
+        "surface": "الحق",
+        "root": "ح.ق.ق",
+        "pattern": "فَعْل",
+        "clitics": {"proclitic": "ال"},
+        "role": "اسم أن",
+        "case": "منصوب",
+        "certainty": 1.0,
+        "rule_ids": ["ism_anna_accusative"]
+      },
+      {
+        "id": 4,
+        "surface": "منتصر",
+        "root": "ن.ص.ر",
+        "pattern": "مُفْتَعِل",
+        "clitics": null,
+        "role": "خبر أن",
+        "case": "مرفوع",
+        "certainty": 1.0,
+        "rule_ids": ["khabar_anna_nominative"]
+      }
+    ],
+    "embedded": [
+      {
+        "relation": "أن/أنّ",
+        "frame": {
+          "id": "ex10_sub1",
+          "text": "ان الحق منتصر",
+          "type": "اسمية",
+          "opener": {
+            "word": "ان",
+            "class": "إنّ وأخواتها"
+          },
+          "connector": null,
+          "slots": {
+            "مبتدأ": "الحق",
+            "خبر": "منتصر",
+            "جار ومجرور": [],
+            "ظرف": [],
+            "other": []
+          },
+          "murakkabat": [],
+          "words": [
+            {
+              "id": 2,
+              "surface": "ان",
+              "root": null,
+              "pattern": null,
+              "clitics": null,
+              "role": "حرف توكيد ونصب ومصدري",
+              "case": "مبني على الفتح",
+              "certainty": 1.0,
+              "rule_ids": ["subordinator_anna"]
+            },
+            {
+              "id": 3,
+              "surface": "الحق",
+              "root": "ح.ق.ق",
+              "pattern": "فَعْل",
+              "clitics": {"proclitic": "ال"},
+              "role": "اسم أن",
+              "case": "منصوب",
+              "certainty": 1.0,
+              "rule_ids": ["ism_anna_accusative"]
+            },
+            {
+              "id": 4,
+              "surface": "منتصر",
+              "root": "ن.ص.ر",
+              "pattern": "مُفْتَعِل",
+              "clitics": null,
+              "role": "خبر أن",
+              "case": "مرفوع",
+              "certainty": 1.0,
+              "rule_ids": ["khabar_anna_nominative"]
+            }
+          ],
+          "embedded": [],
+          "undecided": [],
+          "embedded_relation": "أن/أنّ"
+        }
+      }
+    ],
+    "undecided": []
+  }
+]

@@ -1,0 +1,262 @@
+id	name_ar	plain_description	example	ismail_ok	ismail_note
+jar_min	مِنْ	حرف جر: min (from/of); يجر: اسم ظاهر أو ضمير متصل (مجرور)	خَرَجْتُ مِنَ المَنْزِلِ	false	
+jar_ila	إِلَى	حرف جر: ila (to/towards); يجر: اسم ظاهر أو ضمير متصل (مجرور)	ذَهَبَ التِّلْمِيذُ إِلَى المَدْرَسَةِ	false	
+jar_an	عَنْ	حرف جر: 'an (about/away from); يجر: اسم ظاهر أو ضمير متصل (مجرور)	بَحَثْتُ عَنِ الكِتَابِ	false	
+jar_ala	عَلَى	حرف جر: 'ala (on/upon); يجر: اسم ظاهر أو ضمير متصل (مجرور)	الكِتَابُ عَلَى الطَّاوِلَةِ	false	
+jar_fi	فِي	حرف جر: fi (in/at); يجر: اسم ظاهر أو ضمير متصل (مجرور)	جَلَسَ فِي الفَصْلِ	false	
+jar_bi	بِـ	حرف جر: bi- (with/by/in); يجر: اسم ظاهر أو ضمير متصل (مجرور)	كَتَبْتُ بِالقَلَمِ	false	
+jar_li	لِـ	حرف جر: li- (for/to); يجر: اسم ظاهر أو ضمير متصل (مجرور)	أَعْطَيْتُ الكِتَابَ لِلطَّالِبِ	false	
+jar_ka	كَـ	حرف جر: ka- (like/as); يجر: اسم ظاهر (مجرور)	العِلْمُ كَالنُّورِ	false	
+jar_hatta	حَتَّى	حرف جر: hatta (until/up to); يجر: اسم ظاهر (مجرور)	سَلَامٌ هِيَ حَتَّى مَطْلَعِ الفَجْرِ	false	
+jar_mundhu	مُنْذُ	حرف جر: mundhu (since/ago); يجر: اسم ظاهر للزمان (مجرور)	مَا رَأَيْتُهُ مُنْذُ يَوْمِ الجُمُعَةِ	false	
+jar_mudh	مُذْ	حرف جر: mudh (since); يجر: اسم ظاهر للزمان (مجرور)	مَا لَقِيتُهُ مُذْ شَهْرٍ	false	
+jar_rubba	رُبَّ	حرف جر: rubba (many a / few a); يجر: اسم نكرة ظاهر أو ضمير غيبة مبهم (مجرور لفظاً)	رُبَّ أَخٍ لَكَ لَمْ تَلِدْهُ أُمُّكَ	false	
+jar_waw_qasam	وَاوُ القَسَمِ	حرف جر: waw al-qasam (waw of oath); يجر: اسم ظاهر مقسم به (مجرور)	وَاللهِ لَأَجْتَهِدَنَّ	false	
+jar_ta_qasam	تَاءُ القَسَمِ	حرف جر: ta' al-qasam (ta' of oath); يجر: لفظ الجلالة خاصة (مجرور)	تَاللهِ لَقَدْ آثَرَكَ اللهُ عَلَيْنَا	false	
+jar_khala	خَلَا	حرف جر: khala (except); يجر: اسم ظاهر مستثنى (مجرور إذا اعتبرت حرف جر)	حَضَرَ الطُّلَّابُ خَلَا زَيْدٍ	false	
+jar_ada	عَدَا	حرف جر: 'ada (except); يجر: اسم ظاهر مستثنى (مجرور كحرف جر)	نَجَحَ الجَمِيعُ عَدَا وَاحِدٍ	false	
+jar_hasha	حَاشَا	حرف جر: hasha (except); يجر: اسم ظاهر مستثنى (مجرور)	أَكْرَمْتُ القَوْمَ حَاشَا خَالِدٍ	false	
+jar_kay	كَيْ	حرف جر: kay (in order to); يجر: ما الاستفهامية أو أن المصدرية المضمرة (في محل جر)	جِئْتُ كَيْ أَتَعَلَّمَ (أَيْ لِلتَّعَلُّمِ)	false	
+jar_mata	مَتَى	حرف جر: mata (in/from - dialect of Hudhail); يجر: اسم ظاهر (لغة هذيل بمعنى من)	أَخْرَجَهَا مَتَى كُمِّهِ (أَيْ مِنْ كُمِّهِ في لغة هذيل)	false	
+jar_laalla	لَعَلَّ	حرف جر: la'alla (perhaps - dialect of 'Uqayl); يجر: اسم ظاهر أو ضمير (لغة عقيل)	لَعَلَّ اللهِ يَشْفِينِي (في لغة عقيل)	false	
+al_idafa_def	المركب الإضافي المعرف (قاعدة الإضافة)	قاعدة ال: idafa construct with definite mudaf ilayh; الأثر: Word 2 is mudaf ilayh -> strictly majrur (مجرور بالإضافة). Word 1 case determined by its external governor.	كِتَابُ الطَّالِبِ / فِي كِتَابِ الطَّالِبِ	false	
+al_naat_def	المركب النعتي المعرف (تطابق النعت والمنعوت في التعريف)	قاعدة ال: definite na'at (adjective modifying definite noun); الأثر: Word 2 takes Word 1's case (يتبع المنعوت في الإعراب). If Word 1 is majrur, Word 2 is majrur.	البَيْتُ الكَبِيرُ / فِي البَيْتِ الكَبِيرِ	false	
+al_naat_indef	المركب النعتي المنكر (تطابق النعت والمنعوت في التنكير)	قاعدة ال: indefinite na'at (adjective modifying indefinite noun); الأثر: Word 2 takes Word 1's case (يتبع المنعوت في الإعراب). If Word 1 is majrur with tanwin kasr, Word 2 is majrur with tanwin kasr.	كِتَابٌ جَدِيدٌ / فِي كِتَابٍ جَدِيدٍ	false	
+al_mubtada_khabar	الجملة الاسمية (مبتدأ معرف وخبر نكرة/صفة)	قاعدة ال: equational nominal sentence (definite subject + indefinite predicate); الأثر: Both are independently marfoo' in a standalone sentence (مبتدأ مرفوع وخبر مرفوع). Outside jar segments: not decided here.	الكِتَابُ مُفِيدٌ	false	
+idafa_dual_pl_nun_drop	حذف نون المثنى وجمع المذكر السالم عند الإضافة	قاعدة ال: deletion of nunation/nun in dual and sound masculine plural in construct state; الأثر: Word 1 is recognized as a construct head (مضاف); Word 2 is majrur (مضاف إليه مجرور).	كِتَابَا الطَّالِبِ / مُعَلِّمُو المَدْرَسَةِ / بِمُعَلِّمِي المَدْرَسَةِ	false	
+idafa_chain	تتابع الإضافات (سلسلة الإضافة)	قاعدة ال: idafa chains (multiple construct annexation); الأثر: Every link after the first (Word 2 through Word N) is strictly majrur (مجرور بالإضافة).	بَابُ غُرْفَةِ مُدِيرِ المَدْرَسَةِ / مِنْ كِتَابِ أُسْتَاذِ الطَّالِبِ	false	
+naat_after_idafa	نعت ما بعد الإضافة (نعت المضاف أو نعت المضاف إليه)	قاعدة ال: adjectival modifier following an idafa construct; الأثر: If Word 1 is governed by jar (hence majrur), both Word 1 and Word 2 are majrur; therefore Word 3 is unambiguously majrur regardless of whether it modifies Word 1 or Word 2.	مِنْ كِتَابِ الطَّالِبِ الجَدِيدِ	false	
+idafa_indef	المركب الإضافي المنكر (إضافة نكرة إلى نكرة)		رَجُلُ أَعْمَالٍ / طَالِبُ عِلْمٍ	false	
+badal_demonstrative	بدل اسم الإشارة (الاسم المعرف بأل بعد اسم الإشارة)		هَذَا الكِتَابُ / فِي هَذَا الكِتَابِ	false	
+al_gate_stop_lists	أدوات وقوائم التوقف المستثناة من الإضافة والجر	قوائم التوقف المستثناة: أدوات ومركبات لغوية (كذلك، كما، لذلك...) وأسماء موصولة وأسماء إشارة ممنوعة من صدارة الإضافة أو الجر الزائف	كذلك / الذي / هذا	false	
+zarf_fawqa	فَوْقَ	ظرف إضافة: fawqa (above/over); يجر: مضاف إليه (اسم ظاهر أو ضمير متصل) مجرور	الكِتَابُ فَوْقَ الطَّاوِلَةِ	false	
+zarf_tahta	تَحْتَ	ظرف إضافة: tahta (under/below); يجر: مضاف إليه مجرور	القِطُّ تَحْتَ السَّرِيرِ	false	
+zarf_inda	عِنْدَ	ظرف إضافة: 'inda (at/with/by); يجر: مضاف إليه مجرور	اِلْتَقَيْنَا عِنْدَ بَابِ المَكْتَبَةِ	false	
+zarf_bada	بَعْدَ	ظرف إضافة: ba'da (after); يجر: مضاف إليه مجرور	نَلْتَقِي بَعْدَ صَلَاةِ العَصْرِ	false	
+zarf_qabla	قَبْلَ	ظرف إضافة: qabla (before); يجر: مضاف إليه مجرور	وَصَلْتُ قَبْلَ مَوْعِدِ القِطَارِ	false	
+zarf_bayna	بَيْنَ	ظرف إضافة: bayna (between/among); يجر: مضاف إليه مجرور (اسم جمع أو معطوف)	جَلَسَ بَيْنَ أَصْدِقَائِهِ	false	
+zarf_maa	مَعَ	ظرف إضافة: ma'a (with/along with); يجر: مضاف إليه مجرور	سَافَرْتُ مَعَ الأُسْرَةِ	false	
+zarf_duna	دُونَ	ظرف إضافة: duna (without/below/short of); يجر: مضاف إليه مجرور	تَحَقَّقَ النَّجَاحُ دُونَ صُعُوبَةٍ	false	
+zarf_hawla	حَوْلَ	ظرف إضافة: hawla (around/about); يجر: مضاف إليه مجرور	طَافَ الحُجَّاجُ حَوْلَ الكَعْبَةِ	false	
+zarf_amama	أَمَامَ	ظرف إضافة: amama (in front of); يجر: مضاف إليه مجرور	وَقَفَ الخَطِيبُ أَمَامَ الجُمْهُورِ	false	
+zarf_khalfa	خَلْفَ	ظرف إضافة: khalfa (behind/in back of); يجر: مضاف إليه مجرور	تَرَكَ الحَقِيبَةَ خَلْفَ البَابِ	false	
+zarf_laday	لَدَى	ظرف إضافة: laday (at/with/by); يجر: مضاف إليه مجرور	وَجَدْتُ الرِّسَالَةَ لَدَى المُوَظَّفِ	false	
+zarf_khilal	خِلَالَ		خِلَالَ الشَّهْرِ المَاضِي	false	
+zarf_nahwa	نَحْوَ		سَارَ نَحْوَ المَدِينَةِ	false	
+zarf_muqabila	مُقَابِلَ		مُقَابِلَ المَسْجِدِ	false	
+zarf_dakhil	دَاخِلَ		دَاخِلَ القَاعَةِ	false	
+zarf_kharij	خَارِجَ		خَارِجَ المَنْزِلِ	false	
+zarf_raghma	رَغْمَ		رَغْمَ الصُّعُوبَاتِ	false	
+zarf_wifqa	وَفْقَ		وَفْقَ الخُطَّةِ	false	
+zarf_mithla	مِثْلَ		مِثْلَ هَذَا اليَوْمِ	false	
+zarf_dimna	ضِمْنَ		ضِمْنَ المَجْمُوعَةِ	false	
+zarf_siwa	سِوَى		سِوَى زَيْدٍ	false	
+zarf_ithra	إِثْرَ		إِثْرَ الحَادِثِ	false	
+zarf_hasaba	حَسْبَ		حَسْبَ التَّقْرِيرِ	false	
+zarf_qurba	قُرْبَ		قُرْبَ المَدْرَسَةِ	false	
+zarf_abra	عَبْرَ		عَبْرَ الحُدُودِ	false	
+zarf_athnaa	أَثْنَاءَ		أَثْنَاءَ الِاجْتِمَاعِ	false	
+zarf_tijaha	تِجَاهَ		تِجَاهَ القِبْلَةِ	false	
+zarf_didda	ضِدَّ		ضِدَّ العَدُوِّ	false	
+zarf_tiwala	طِوَالَ		طِوَالَ العَامِ	false	
+zarf_jaraa	جَرَّاءَ		جَرَّاءَ السَّيْلِ	false	
+zarf_izaa	إِزَاءَ		إِزَاءَ المَوْقِفِ	false	
+zarf_hawalay	حَوَالَيْ		حَوَالَيْ عِشْرِينَ يَوْمًا	false	
+zarf_hiyala	حِيَالَ		حِيَالَ القَضِيَّةِ	false	
+zarf_qurabata	قُرَابَةَ		قُرَابَةَ سَاعَةٍ	false	
+zarf_uqba	عَقِبَ		عَقِبَ اللِّقَاءِ	false	
+zarf_qubalata	قُبَالَةَ		قُبَالَةَ المِينَاءِ	false	
+zarf_qayda	قَيْدَ		قَيْدَ التَّحْقِيقِ	false	
+zarf_wasat	وَسَطَ		وَسَطَ المَدِينَةِ	false	
+zarf_waraa	وَرَاءَ		وَقَفَ وَرَاءَ البَابِ	false	
+nasikh_kana	كَانَ	ناسخ: kana (to be / past time); المعنى: اتصاف المبتدأ بالخبر في الماضي، أو الاستمرار والدوام في صفات الله تعالى; المصدر: Ibn Hisham, قطر الندى; Ibn Aqil §112-§130; al-Ghalayini ج3 ص286	كَانَ المَطَرُ غَزِيرًا	false	
+nasikh_asbaha	أَصْبَحَ	ناسخ: asbaha (to become / morning time); المعنى: اتصاف الاسم بالخبر في وقت الصباح، أو التحول والصيرورة مطلقاً; المصدر: Ibn Aqil §113; al-Ghalayini ج3 ص287	أَصْبَحَ الجَوُّ بَارِدًا	false	
+nasikh_adhaha	أَضْحَى	ناسخ: adhaha (to become / forenoon time); المعنى: اتصاف الاسم بالخبر في وقت الضحى، أو الصيرورة والتحول; المصدر: Ibn Aqil §113; al-Nahw al-Wafi ج1 ص520	أَضْحَى الطَّالِبُ مُسْتَعِدًّا	false	
+nasikh_amsa	أَمْسَى	ناسخ: amsa (to become / evening time); المعنى: اتصاف الاسم بالخبر في وقت المساء، أو الصيرورة; المصدر: Ibn Aqil §113; al-Ghalayini ج3 ص287	أَمْسَى العَامِلُ مُتْعَبًا	false	
+nasikh_bata	بَاتَ	ناسخ: bata (to spend the night / become); المعنى: اتصاف الاسم بالخبر في وقت الليل والمبيت; المصدر: Ibn Hisham, قطر الندى; Ibn Aqil §113	بَاتَ الحَارِسُ يَقِظًا	false	
+nasikh_zalla	ظَلَّ	ناسخ: zalla (to remain / stay / daytime); المعنى: اتصاف الاسم بالخبر نهاراً، أو الدوام والاستمرار مطلقاً; المصدر: Ibn Aqil §113; al-Ghalayini ج3 ص288	ظَلَّ العِلْمُ نُورًا	false	
+nasikh_sara	صَارَ	ناسخ: sara (to become / transform); المعنى: التحول والانتقال من صفة إلى أخرى أو من حال إلى حال; المصدر: Ibn Hisham, شذور الذهب; Ibn Aqil §113	صَارَ المَاءُ ثَلْجًا	false	
+nasikh_laysa	لَيْسَ	ناسخ: laysa (not to be / negative); المعنى: فعل جامد يفيد نفي اتصاف المبتدأ بالخبر في الحال عند الإطلاق; المصدر: Ibn Malik, الألفية; Ibn Aqil §114; al-Ghalayini ج3 ص288	لَيْسَ النَّجَاحُ سَهْلًا	false	
+nasikh_ma_zala	مَا زَالَ / لَا يَزَالُ	ناسخ: ma zala / la yazalu (to continue / still); المعنى: ملازمة الخبر للمخبر عنه واستمرار اتصافه به؛ يشترط تقدم نفي أو شبه نفي; المصدر: Ibn Aqil §115; al-Nahw al-Wafi ج1 ص526	مَا زَالَ السَّلَامُ مَطْلَبَ الشُّعُوبِ	false	
+nasikh_ma_bariha	مَا بَرِحَ	ناسخ: ma bariha (to continue / still); المعنى: الاستمرار وملازمة الخبر للمخبر عنه مسبوقاً بنفي; المصدر: Ibn Aqil §115; al-Ghalayini ج3 ص289	لَنْ نَبْرَحَ عَلَيْهِ عَاكِفِينَ	false	
+nasikh_ma_infakka	مَا انْفَكَّ	ناسخ: ma infakka (to continue / remain); المعنى: ملازمة الخبر للمبتدأ مسبوقاً بنفي; المصدر: Ibn Aqil §115	مَا انْفَكَّ الصَّدِيقُ مُخْلِصًا	false	
+nasikh_ma_fatia	مَا فَتِئَ	ناسخ: ma fati'a (to continue / still); المعنى: الاستمرار وملازمة الخبر مسبوقاً بنفي أو شبه نفي; المصدر: Ibn Aqil §115; al-Nahw al-Wafi ج1 ص527	قَالُوا تَاللهِ تَفْتَأُ تَذْكُرُ يُوسُفَ	false	
+nasikh_ma_dama	مَا دَامَ	ناسخ: ma dama (as long as / while); المعنى: بيان مدة اتصاف الاسم بالخبر؛ يشترط أن تسبقها ما المصدرية الظرفية; المصدر: Ibn Hisham, قطر الندى; Ibn Aqil §116; al-Ghalayini ج3 ص289	لَا أَعْصِي اللهَ مَا دُمْتُ حَيًّا	false	
+nasikh_inna	إِنَّ	ناسخ: inna (truly / indeed - clause initial particle); المعنى: حرف توكيد ونصب ينفي الشك؛ يجب كسر همزتها في ابتداء الكلام، وبعد القول والقسم وألا الاستفتاحية وحيث وإذ; المصدر: Ibn Malik: 'لإن أن ليت لكن لعل * كأن عكس ما لكان من عمل'; Ibn Aqil §131-§148; al-Ghalayini ج3 ص303	إِنَّ العِلْمَ نَافِعٌ	false	
+nasikh_anna	أَنَّ	ناسخ: anna (that - subordinated clause particle); المعنى: حرف توكيد ومصدري ونصب؛ يجب فتح همزتها إذا صح أن تسبك مع اسمها وخبرها بمصدر صريح (في محل رفع أو نصب أو جر); المصدر: Ibn Hisham, مغني اللبيب; Ibn Aqil §133; al-Ghalayini ج3 ص304	بَلَغَنِي أَنَّ الصَّادِقَ فَائِزٌ	false	
+nasikh_kaanna	كَأَنَّ	ناسخ: ka'anna (as if / as though); المعنى: حرف تشبيه وتوكيد ونصب (وقد تفيد الشك أو الظن); المصدر: Ibn Aqil §131; al-Ghalayini ج3 ص305	كَأَنَّ الجُنْدِيَّ أَسَدٌ	false	
+nasikh_lakinna	لَكِنَّ	ناسخ: lakinna (but / however - intensifying adversative); المعنى: حرف استدراك وتوكيد ونصب؛ الاستدراك هو تعقيب الكلام برفع ما يتوهم ثبوته أو نفيه؛ لا تقع في صدر الكلام; المصدر: Ibn Hisham, قطر الندى; Ibn Aqil §131; al-Nahw al-Wafi ج1 ص628	الكِتَابُ صَغِيرٌ لَكِنَّ نَفْعَهُ كَبِيرٌ	false	
+nasikh_layta	لَيْتَ	ناسخ: layta (if only / would that - wish particle); المعنى: حرف تمنٍّ ونصب؛ التمني طلب ما لا مطمع فيه أو ما فيه عسر ومحبة وقوعه; المصدر: Ibn Aqil §131; al-Ghalayini ج3 ص306	يَا لَيْتَ الشَّبَابَ يَعُودُ يَوْمًا	false	
+nasikh_laalla	لَعَلَّ	ناسخ: la'alla (perhaps / hopefully - expectation particle); المعنى: حرف ترجٍّ وإشفاق ونصب؛ الترجي طلب الأمر المحبوب الممكن، والإشفاق الخوف من المكروه; المصدر: Ibn Malik; Ibn Aqil §131; al-Nahw al-Wafi ج1 ص633	لَعَلَّ الفَرَجَ قَرِيبٌ	false	
+nasikh_la_jins	لَا النَّافِيَةُ لِلْجِنْسِ	ناسخ: la al-nafiya li-l-jins (categorical negative particle); المعنى: نفي الخبر عن جميع أفراد جنس الاسم على سبيل التنصيص والعموم القطعي; المصدر: Ibn Hisham, قطر الندى; Ibn Aqil §149-§165; al-Ghalayini ج3 ص317	لَا سَبِيلَ إِلَى النَّجَاحِ إِلَّا بِالجِدِّ	false	
+nasikh_kada	كَادَ	ناسخ: kada (almost / on the verge of - verb of proximity); المعنى: فعل مقاربة يفيد قرب وقوع الخبر؛ خبره جملة فعلية مضارعة يقل اقترانها بأن; المصدر: Ibn Aqil §166; al-Ghalayini ج3 ص295	يَكَادُ البَرْقُ يَخْطَفُ أَبْصَارَهُمْ	false	
+nasikh_awshaka	أَوْشَكَ	ناسخ: awshaka (about to / verge of - verb of proximity); المعنى: فعل مقاربة يفيد قرب وقوع الخبر؛ يكثر اقتران خبره بأن المصدرية; المصدر: Ibn Aqil §166; al-Nahw al-Wafi ج1 ص587	أَوْشَكَ الوَقْتُ أَنْ يَنْتَهِيَ	false	
+nasikh_asa	عَسَى	ناسخ: 'asa (may / hopefully - verb of hope); المعنى: فعل رجاء جامد يفيد رجاء وقوع الخبر؛ يكثر اقتران خبره بأن; المصدر: Ibn Hisham, قطر الندى; Ibn Aqil §166	عَسَى اللهُ أَنْ يَأْتِيَ بِالفَتْحِ	false	
+nasikh_sharaa	شَرَعَ / أَنْشَأَ / بَدَأَ / طَفِقَ	ناسخ: shara'a / bad'a (began to - verbs of inception); المعنى: أفعال شروع تفيد البدء في الفعل؛ يمتنع اقتران خبرها بأن لأن الشروع للحال وأن للاستقبال; المصدر: Ibn Aqil §166-§170; al-Ghalayini ج3 ص297	شَرَعَ الخَطِيبُ يَتَكَلَّمُ	false	
+rabt_waw	الوَاوُ	أداة ربط وعطف: waw (and / coordinating and resumption connector); المعاني: مطلق الجمع والاشتراك في الحكم دون ترتيب زمني حتمي أو معية حتمية; الاستئناف والابتداء (واو الاستئناف / الابتداء لقطع ما بعدها عما قبلها إعرابياً); الحال (واو الحال الداخلة على الجملة الاسمية أو الفعلية); المصدر: Ibn Hisham, مغني اللبيب; Ibn Aqil §265-§268; al-Ghalayini ج3 ص365	جملي: انْتَهَى الِاجْتِمَاعُ وَغَادَرَ الوُفُودُ القَاعَةَ | مفردي: حَضَرَ المَسْؤُولُونَ وَالوُزَرَاءُ	false	
+rabt_fa	الفَاءُ	أداة ربط وعطف: fa' (and so / then / consequence connector); المعاني: الترتيب والتعقيب بلا مهلة زمنية; السببية والتعليل (ما بعدها مسبب عما قبلها); الربط لجواب الشرط (فاء الجزاء); الاستئناف بعد تمام الكلام; المصدر: Ibn Aqil §269; al-Ghalayini ج3 ص367; al-Nahw al-Wafi ج3 ص594	جملي: انْفَجَرَتِ المَاسُورَةُ فَامْتَلَأَتِ الغُرْفَةُ بِالمِيَاهِ | مفردي: دَخَلَ زَيْدٌ فَعَمْرٌو	false	
+rabt_thumma	ثُمَّ	أداة ربط وعطف: thumma (then / furthermore - deferred sequence); المعاني: الترتيب مع التراخي والمهلة الزمنية بين المعطوف والمعطوف عليه; التراخي في الرتبة والمنزلة والارتقاء في المعنى; المصدر: Ibn Hisham, مغني اللبيب; Ibn Aqil §270; al-Ghalayini ج3 ص368	جملي: أَنْهَى الكَاتِبُ الرِّوَايَةَ ثُمَّ نَشَرَهَا بَعْدَ عَامٍ | مفردي: مَاتَ الرَّشِيدُ ثُمَّ المَأْمُونُ	false	
+rabt_aw	أَوْ	أداة ربط وعطف: aw (or - disjunction / alternative); المعاني: الشك أو الإبهام (بعد الطلب أو الخبر); التخيير والإباحة (بعد الطلب); التقسيم والتفريق (الكلمة اسم أو فعل أو حرف); التقريب (ما أدري أسلم أو ودع); المصدر: Ibn Aqil §271-§273; al-Ghalayini ج3 ص369; al-Nahw al-Wafi ج3 ص607	جملي: يُمْكِنُكَ الِانْضِمَامُ إِلَى الفَرِيقِ أَوْ تَبْدَأُ مَشْرُوعَكَ الخَاصَّ | مفردي: جَالِسِ العُلَمَاءَ أَوْ الزُّهَّادَ	false	
+rabt_am	أَمْ	أداة ربط وعطف: am (or - alternative in interrogation); المعاني: المعادلة لهمزة الاستفهام لطلب التعيين (أم المتصلة); الإضراب والانتقال بمعنى بل وهمزة الاستفهام (أم المنقطعة); المصدر: Ibn Hisham, مغني اللبيب; Ibn Aqil §274; al-Ghalayini ج3 ص371	جملي: هَلْ تَسْتَمِعُ إِلَى الحَقِيقَةِ أَمْ تَفْرِضُ رَأْيَكَ عَلَى الجَمِيعِ؟ | مفردي: أَشَايًا شَرِبْتَ أَمْ قَهْوَةً؟	false	
+rabt_bal	بَلْ	أداة ربط وعطف: bal (rather / but / nay - retraction and digression); المعاني: الإضراب الإبطالي: إبطال الحكم السابق وإثبات ضده للمتأخر (بعد الإثبات); الإضراب الانتقالي: الانتقال من غرض إلى غرض دون إبطال السابق; التقرير: إقرار النفي السابق وإثبات ضده لما بعدها (بعد النفي أو النهي); المصدر: Ibn Aqil §276; al-Ghalayini ج3 ص373; al-Nahw al-Wafi ج3 ص624	جملي: لَمْ يَفْشَلِ المَشْرُوعُ بَلْ حَقَّقَ أَرْبَاحًا غَيْرَ مَسْبُوقَةٍ | مفردي: مَا رَأَيْتُ مُحَمَّدًا بَلْ أَحْمَدَ	false	
+rabt_lakin	لَكِنْ	أداة ربط وعطف: lakin (but / however - adversative light connector); المعاني: الاستدراك: تعقيب الكلام برفع ما يتوهم ثبوته أو نفيه; الابتداء والاستئناف إذا اقترنت بالواو (ولكن) أو دخلت على الجمل; المصدر: Ibn Hisham, مغني اللبيب; Ibn Aqil §277; al-Ghalayini ج3 ص374	جملي: اِجْتَهَدَ الفَرِيقُ وَلَكِنْ حَالَفَهُمْ سُوءُ الحَظِّ | مفردي: مَا قَرَأْتُ الدِّيوَانَ لَكِنْ الرِّوَايَةَ	false	
+rabt_hatta	حَتَّى	أداة ربط وعطف: hatta (even / until - culminating connector); المعاني: الغاية والتدرج: الدلالة على أن المعطوف بلغ الغاية في شرف أو خسة أو زيادة أو نقصان; الابتداء والاستئناف للجمل إذا وليها فعل أو مبتدأ; المصدر: Ibn Hisham, مغني اللبيب; Ibn Aqil §270; al-Ghalayini ج3 ص368; al-Nahw al-Wafi ج3 ص601	جملي: تَكَاثَفَتِ الغُيُومُ حَتَّى انْهَمَرَ المَطَرُ بِغَزَارَةٍ | مفردي: قَدِمَ الحُجَّاجُ حَتَّى المُشَاةُ	false	
+nasb_an	أَنْ المَصْدَرِيَّة		أُرِيدُ أَنْ أَقْرَأَ	false	
+nasb_lan	لَنْ		لَنْ يَنَالَ العِلْمَ كَسُولٌ	false	
+nasb_kay	كَيْ		جِئْتُ لِكَيْ أَتَعَلَّمَ	false	
+nasb_hatta	حَتَّى النَّاصِبَة		اِجْتَهِدْ حَتَّى تَنْجَحَ	false	
+nasb_li_talil	لَامُ التَّعْلِيلِ		سَافَرْتُ لِأَدْرُسَ	false	
+jazm_lam	لَمْ		لَمْ يَفْشَلِ المَشْرُوعُ	false	
+jazm_lamma	لَمَّا الجَازِمَة		لَمَّا يَعُدِ المُسَافِرُ	false	
+jazm_la_nahiyah	لَا النَّاهِيَة		لَا تَحْزَنْ إِنَّ اللهَ مَعَنَا	false	
+jazm_lam_amr	لَامُ الأَمْرِ		لِيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ	false	
+pat_001_123	فَعَلَ / فَعْل	الوزن المجرد: 123؛ الوظيفة الدلالية: several functions (verb Form I base action, verbal noun, or primary noun)	كَتَبَ (verb: wrote) / حَمْد (verbal noun: praise, root ح.م.د)	false	
+pat_002_12	فَعّ (مضعف / ناقص)	الوزن المجرد: 12؛ الوظيفة الدلالية: several functions (Form I geminate verb / primary noun / defective imperative)	مَدّ (geminate: extend, root م.د.د) / قُلْ (imperative: say, root ق.و.ل)	false	
+pat_003_1alif3	فَالَ (أجوف)	الوزن المجرد: 1ا3؛ الوظيفة الدلالية: several functions (Form I hollow verb past tense or hollow noun)	قَالَ (hollow verb: said, root ق.و.ل) / بَاب (noun: door, root ب.و.ب)	false	
+pat_004_12alif3	فِعَال / فَعَال	الوزن المجرد: 12ا3؛ الوظيفة الدلالية: several functions (Form I verbal noun, broken plural, or noun)	كِتَاب (noun/source: book, root ك.ت.ب) / كِلَاب (broken plural of كَلْب: dogs)	false	
+pat_005_1waw3	فَوْل / فُول (أجوف واوي)	الوزن المجرد: 1و3؛ الوظيفة الدلالية: several functions (Form I hollow waw verbal noun, hollow noun, or Form II hollow past)	قَوْل (verbal noun: saying, root ق.و.ل) / سُوق (noun: market, root س.و.ق)	false	
+pat_006_1ya3	فَيْل / فِيل (أجوف يائي)	الوزن المجرد: 1ي3؛ الوظيفة الدلالية: several functions (Form I hollow ya verbal noun, hollow noun, or Form II hollow past)	بَيْت (noun: house, root ب.ي.ت) / بَيْع (verbal noun: selling, root ب.ي.ع)	false	
+pat_007_1alif23	فَاعِل	الوزن المجرد: 1ا23؛ الوظيفة الدلالية: active participle (the doer)	كَاتِب (doer: writer, root ك.ت.ب) / عَالِم (doer: scholar, root ع.ل.م)	false	
+pat_008_12ya3	فَعِيل	الوزن المجرد: 12ي3؛ الوظيفة الدلالية: adjective (فعيل…)	كَبِير (adjective: big, root ك.ب.ر) / شَرِيف (adjective: noble, root ش.ر.ف)	false	
+pat_009_م123	مَفْعَل / مُفَعَّل	الوزن المجرد: م123؛ الوظيفة الدلالية: several functions (place/time noun مَفْعَل or Form II passive participle مُفَعَّل)	مَكْتَب (place: office, root ك.ت.ب) / مُدَرَّب (Form II passive: trained, root د.ر.ب)	false	
+pat_010_12waw3	فُعُول / فَعُول	الوزن المجرد: 12و3؛ الوظيفة الدلالية: several functions (Form I verbal noun, broken plural, or intensive adjective)	دُخُول (verbal noun: entering, root د.خ.ل) / قُلُوب (broken plural of قَلْب: hearts)	false	
+pat_011_hamza_a23	أَفْع (مثال / مهموز)	الوزن المجرد: أ23؛ الوظيفة الدلالية: several functions (Form I imperative or assimilated/hamzated noun)	أَمْر (noun/source: command/matter, root أ.م.ر)	false	
+pat_012_hamza_a123	أَفْعَلَ / أَفْعَل	الوزن المجرد: أ123؛ الوظيفة الدلالية: several functions (verb Form IV causative or comparative/superlative adjective)	أَرْسَلَ (Form IV verb: sent, root ر.س.ل) / أَكْبَر (comparative: bigger, root ك.ب.ر)	false	
+pat_013_waw23	وَفْع (معتل الفاء)	الوزن المجرد: و23؛ الوظيفة الدلالية: several functions (Form I assimilated verb past or assimilated verbal noun)	وَقَفَ (assimilated verb: stood, root و.ق.ف) / وَعْد (verbal noun: promise, root و.ع.د)	false	
+pat_014_123ya	فَعْلِيّ (نسبة)	الوزن المجرد: 123ي؛ الوظيفة الدلالية: adjective (نسبة)	وَطَنِيّ (nisba: national, root و.ط.ن) / شَمْسِيّ (nisba: solar, root ش.م.س)	false	
+pat_015_12ya	فَعِي (منقوص / أجوف يائي)	الوزن المجرد: 12ي؛ الوظيفة الدلالية: several functions (Form I defective noun / verbal noun)	نَبِيّ (noun: prophet, root ن.ب.أ) / رَمْي (verbal noun: throwing, root ر.م.ي)	false	
+pat_016_ت12ya3	تَفْعِيل	الوزن المجرد: ت12ي3؛ الوظيفة الدلالية: verbal noun (مصدر)	تَعْلِيم (Form II verbal noun: teaching, root ع.ل.م) / تَدْرِيب (training, root د.ر.ب)	false	
+pat_017_م1alif23	مَفَاعِل / مُفَاعِل	الوزن المجرد: م1ا23؛ الوظيفة الدلالية: several functions (broken plural مَفَاعِل or Form III active/passive participle)	مَسَاجِد (broken plural of مَسْجِد: mosques) / مُشَارِك (Form III doer: participant)	false	
+pat_018_hamza_a12alif3	أَفْعَال	الوزن المجرد: أ12ا3؛ الوظيفة الدلالية: broken plural (with its singular pattern فَعَل / فَعْل)	أَوْلَاد (broken plural of وَلَد: boys/children) / أَقْلَام (plural of قَلَم: pens)	false	
+pat_019_ت123	تَفَعَّلَ / تَفَعُّل	الوزن المجرد: ت123؛ الوظيفة الدلالية: several functions (verb Form V reflexive of II or Form V verbal noun)	تَعَلَّمَ (Form V verb: learned, root ع.ل.م) / تَقَدُّم (verbal noun: progress, root ق.د.م)	false	
+pat_020_1alif2ya	فَاعِي (منقوص)	الوزن المجرد: 1ا2ي؛ الوظيفة الدلالية: active participle (the doer)	قَاضِي (doer: judge, root ق.ض.ي) / رَاعِي (doer: shepherd/sponsor, root ر.ع.ي)	false	
+pat_021_1alifئ3	فَائِل (أجوف)	الوزن المجرد: 1ائ3؛ الوظيفة الدلالية: active participle (the doer)	قَائِل (doer: speaker/sayer, root ق.و.ل) / فَائِز (doer: winner, root ف.و.ز)	false	
+pat_022_hamza_i12alif3	إِفْعَال	الوزن المجرد: إ12ا3؛ الوظيفة الدلالية: verbal noun (مصدر)	إِنْتَاج (Form IV verbal noun: production, root ن.ت.ج) / إِرْسَال (sending, root ر.س.ل)	false	
+pat_023_hamza_i2	إِفّ / إِذ	الوزن المجرد: إ2؛ الوظيفة الدلالية: several functions (particle or reduced stem)	إِذْ (particle: since/when)	false	
+pat_024_alif2ل3	اِفْتَعَلَ (مبدل)	الوزن المجرد: ا2ل3؛ الوظيفة الدلالية: verb Form VIII (reflexive/middle)	اِتَّصَلَ (Form VIII verb: contacted, root و.ص.ل)	false	
+pat_025_alif1ت2alif3	اِفْتِعَال	الوزن المجرد: ا1ت2ا3؛ الوظيفة الدلالية: verbal noun (مصدر)	اِجْتِمَاع (Form VIII verbal noun: meeting, root ج.م.ع) / اِقْتِصَاد (economy, root ق.ص.د)	false	
+pat_026_م12waw3	مَفْعُول	الوزن المجرد: م12و3؛ الوظيفة الدلالية: passive participle (the thing done)	مَكْتُوب (patient: written thing/letter, root ك.ت.ب) / مَعْلُوم (known, root ع.ل.م)	false	
+pat_027_alif12	اِفْعّ (مضعف أمر)	الوزن المجرد: ا12؛ الوظيفة الدلالية: several functions (imperative or reduced Form VIII/Form I)	اِرْدُدْ (imperative: return, root ر.د.د)	false	
+pat_028_12alif_maq	فَعْلَى / فَعَلَى	الوزن المجرد: 12ى؛ الوظيفة الدلالية: several functions (feminine adjective or broken plural)	كُبْرَى (feminine comparative: greatest, root ك.ب.ر) / مَرْضَى (broken plural: sick)	false	
+pat_029_23	عَلَ (ناقص / مثال)	الوزن المجرد: 23؛ الوظيفة الدلالية: several functions (assimilated imperative or particle)	عِدْ (imperative of وَعَدَ: promise, root و.ع.د) / خُذْ (imperative: take, root أ.خ.ذ)	false	
+pat_030_1yaalif3	فِيَال (أجوف)	الوزن المجرد: 1يا3؛ الوظيفة الدلالية: several functions (hollow verbal noun or broken plural)	دِيَار (broken plural of دَار: homes, root د.و.ر) / رِيَاح (plural of رِيح: winds)	false	
+pat_031_wawalif23	وَاعِل (مثال فاعل)	الوزن المجرد: وا23؛ الوظيفة الدلالية: active participle (the doer)	وَاصِل (doer: arriving/connecting, root و.ص.ل) / وَاضِح (clear, root و.ض.ح)	false	
+pat_032_12alifhamza	فُعَلَاء / فَعْلَاء	الوزن المجرد: 12اء؛ الوظيفة الدلالية: several functions (broken plural فُعَلَاء or feminine color/defect adjective فَعْلَاء)	عُلَمَاء (broken plural of عَالِم: scholars) / صَحْرَاء (noun: desert)	false	
+pat_033_13	فَل (أجوف مجزوم/أمر)	الوزن المجرد: 13؛ الوظيفة الدلالية: several functions (hollow jussive/imperative or reduced stem)	قُلْ (imperative: say!, root ق.و.ل) / يَقُلْ (jussive: says)	false	
+pat_034_1alif2	فَاع (منقوص)	الوزن المجرد: 1ا2؛ الوظيفة الدلالية: active participle (the doer)	قَاضٍ (doer: judge, root ق.ض.ي) / مَاضٍ (doer: past, root م.ض.ي)	false	
+pat_035_12waw	فَعْو (معتل اللام بالواو)	الوزن المجرد: 12و؛ الوظيفة الدلالية: several functions (defective verbal noun or noun)	غَزْو (verbal noun: raiding, root غ.ز.و) / عَفْو (pardon, root ع.ف.و)	false	
+pat_036_12alif	فَعَا (معتل اللام)	الوزن المجرد: 12ا؛ الوظيفة الدلالية: verb Form I (base action)	دَعَا (Form I defective verb: called/invited, root د.ع.و)	false	
+pat_037_1ت23	اِفْتَعَلَ (ماض/أمر)	الوزن المجرد: 1ت23؛ الوظيفة الدلالية: verb Form VIII (reflexive/middle)	اِشْتَرَكَ (Form VIII verb: participated, root ش.ر.ك)	false	
+pat_038_م1alif3	مَفَال (أجوف مكان/مصدر)	الوزن المجرد: م1ا3؛ الوظيفة الدلالية: place/time noun (مَفْعَل، مَفْعَلة)	مَقَام (place: station/status, root ق.و.م) / مَجَال (domain, root ج.و.ل)	false	
+pat_039_م1ت23	مُفْتَعِل / مُفْتَعَل	الوزن المجرد: م1ت23؛ الوظيفة الدلالية: several functions (Form VIII active participle مُفْتَعِل or passive participle مُفْتَعَل)	مُشْتَرِك (Form VIII doer: participant, root ش.ر.ك) / مُجْتَمَع (society/place)	false	
+pat_040_312م	عَلِم (مقلوب / خاص)	الوزن المجرد: 312م؛ الوظيفة الدلالية: unknown	حِلْم (noun: forbearance, root ح.ل.م)	false	
+pat_041_hamza_awaw3	أَوْل (مهموز أجوف)	الوزن المجرد: أو3؛ الوظيفة الدلالية: several functions (hamzated hollow noun or verbal noun)	أَوْج (noun: peak/zenith, root أ.و.ج)	false	
+pat_042_alif1ت23	اِفْتَعَلَ	الوزن المجرد: ا1ت23؛ الوظيفة الدلالية: verb Form VIII (reflexive/middle)	اِعْتَمَدَ (Form VIII verb: relied, root ع.م.د)	false	
+pat_043_12alif3ya	فِعَالِيّ / فَعَالِيّ	الوزن المجرد: 12ا3ي؛ الوظيفة الدلالية: adjective (نسبة)	نِظَامِيّ (nisba: systematic/regular, root ن.ظ.م)	false	
+pat_044_hamza_i1alif3	إِفَالَة (أجوف مصدر رابع)	الوزن المجرد: إ1ا3؛ الوظيفة الدلالية: verbal noun (مصدر)	إِدَارَة (Form IV verbal noun: administration, root د.و.ر)	false	
+pat_045_م1ya3	مَفِيل / مُفِيل	الوزن المجرد: م1ي3؛ الوظيفة الدلالية: several functions (hollow ya place noun or Form IV active participle)	مَصِير (noun/destiny: destination, root ص.ي.ر)	false	
+pat_046_1wawalif3	فَوَال (أجوف جمع)	الوزن المجرد: 1وا3؛ الوظيفة الدلالية: broken plural (with its singular pattern فَوْل)	أَفْوَاج (broken plural: groups, root ف.و.ج)	false	
+pat_047_hamza_a12	أَفَعّ / أَقَلّ	الوزن المجرد: أ12؛ الوظيفة الدلالية: comparative (أفعل)	أَقَلّ (comparative: less/fewer, root ق.ل.ل) / أَشَدّ (more severe, root ش.د.د)	false	
+pat_048_madda23	آفَلَ (مهموز الفاء فاعل)	الوزن المجرد: آ23؛ الوظيفة الدلالية: several functions (Form III verb or active participle with hamza)	آمَنَ (Form IV verb: believed, root أ.م.ن) / آخِر (active participle: last/other)	false	
+pat_049_مwaw23	مَوْفِع (مثال مكان)	الوزن المجرد: مو23؛ الوظيفة الدلالية: place/time noun (مَفْعَل، مَفْعَلة)	مَوْقِع (place: location/site, root و.ق.ع) / مَوْعِد (appointment, root و.ع.د)	false	
+pat_050_م12	مَفَعّ (مضعف مكان)	الوزن المجرد: م12؛ الوظيفة الدلالية: place/time noun (مَفْعَل، مَفْعَلة)	مَحَلّ (place: place/shop, root ح.ل.ل) / مَمَرّ (corridor, root م.ر.ر)	false	
+pat_051_12alifya	فَعْلِيّ (نسبة)	الوزن المجرد: 12اي؛ الوظيفة الدلالية: adjective (نسبة)	عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)	false	
+pat_052_alifست12alif3	اِسْتِفْعَال	الوزن المجرد: است12ا3؛ الوظيفة الدلالية: verbal noun (مصدر)	اِسْتِخْدَام (Form X verbal noun: usage, root خ.د.م)	false	
+pat_053_1waw3ya	فَعْلِيّ (نسبة)	الوزن المجرد: 1و3ي؛ الوظيفة الدلالية: adjective (نسبة)	عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)	false	
+pat_054_12hamza_a	وزن 12أ	الوزن المجرد: 12أ؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 12أ	false	
+pat_055_hamza_a1alif3	وزن أ1ا3	الوزن المجرد: أ1ا3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن أ1ا3	false	
+pat_056_21م3	وزن 21م3	الوزن المجرد: 21م3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 21م3	false	
+pat_057_1alif23ya	فَاعِل	الوزن المجرد: 1ا23ي؛ الوظيفة الدلالية: active participle (the doer)	عَامِل (doer: worker, root ع.م.ل)	false	
+pat_058_waw2waw3	وزن و2و3	الوزن المجرد: و2و3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن و2و3	false	
+pat_059_1hamza_a3	وزن 1أ3	الوزن المجرد: 1أ3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 1أ3	false	
+pat_060_hamza_aya3	وزن أي3	الوزن المجرد: أي3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن أي3	false	
+pat_061_1alifhamza	وزن 1اء	الوزن المجرد: 1اء؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 1اء	false	
+pat_062_hamza_a2	وزن أ2	الوزن المجرد: أ2؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن أ2	false	
+pat_063_12alifئ3	وزن 12ائ3	الوزن المجرد: 12ائ3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 12ائ3	false	
+pat_064_hamza_a2waw	وزن أ2و	الوزن المجرد: أ2و؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن أ2و	false	
+pat_065_ت1alif23	تَفَاعَلَ / تَفَاعُل	الوزن المجرد: ت1ا23؛ الوظيفة الدلالية: several functions (verb Form VI reciprocal or verbal noun)	تَعَاوَنَ (Form VI verb: cooperated, root ع.و.ن) / تَعَاوُن (cooperation)	false	
+pat_066_yawaw3	وزن يو3	الوزن المجرد: يو3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن يو3	false	
+pat_067_123alifhamza	وزن 123اء	الوزن المجرد: 123اء؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 123اء	false	
+pat_068_1234	فَعْلَلَ (رباعي)	الوزن المجرد: 1234؛ الوظيفة الدلالية: several functions (quadriliteral verb or noun)	تَرْجَمَ (quadriliteral verb: translated)	false	
+pat_069_hamza_a12alifhamza	أَفْعَال	الوزن المجرد: أ12اء؛ الوظيفة الدلالية: broken plural (with its singular pattern فَعَل / فَعْل)	أَسْمَاء (broken plural: names, root س.م.و)	false	
+pat_070_hamza_a23ya4ya	فَعْلِيّ (نسبة)	الوزن المجرد: أ23ي4ي؛ الوظيفة الدلالية: adjective (نسبة)	عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)	false	
+pat_071_ت1waw3	وزن ت1و3	الوزن المجرد: ت1و3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن ت1و3	false	
+pat_072_waw2ya3	وزن و2ي3	الوزن المجرد: و2ي3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن و2ي3	false	
+pat_073_hamza_a1wawalif3	وزن أ1وا3	الوزن المجرد: أ1وا3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن أ1وا3	false	
+pat_074_م12alif_maq	مَفْعَل	الوزن المجرد: م12ى؛ الوظيفة الدلالية: place/time noun (مَفْعَل، مَفْعَلة)	مَدْخَل (place: entrance, root د.خ.ل)	false	
+pat_075_hamza_awaw2alif_maq	وزن أو2ى	الوزن المجرد: أو2ى؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن أو2ى	false	
+pat_076_1yaalif3ya	فَعْلِيّ (نسبة)	الوزن المجرد: 1يا3ي؛ الوظيفة الدلالية: adjective (نسبة)	عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)	false	
+pat_077_مؤ23	وزن مؤ23	الوزن المجرد: مؤ23؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن مؤ23	false	
+pat_078_ya2	وزن ي2	الوزن المجرد: ي2؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن ي2	false	
+pat_079_م12ya	مَفْعَل	الوزن المجرد: م12ي؛ الوظيفة الدلالية: place/time noun (مَفْعَل، مَفْعَلة)	مَدْخَل (place: entrance, root د.خ.ل)	false	
+pat_080_alif123	وزن ا123	الوزن المجرد: ا123؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن ا123	false	
+pat_081_1م23	وزن 1م23	الوزن المجرد: 1م23؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 1م23	false	
+pat_082_21مwaw3	وزن 21مو3	الوزن المجرد: 21مو3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 21مو3	false	
+pat_083_123alifن	وزن 123ان	الوزن المجرد: 123ان؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 123ان	false	
+pat_084_1yahamza	وزن 1يء	الوزن المجرد: 1يء؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 1يء	false	
+pat_085_waw2alifya	فَعْلِيّ (نسبة)	الوزن المجرد: و2اي؛ الوظيفة الدلالية: adjective (نسبة)	عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)	false	
+pat_086_alifت2alif3	وزن ات2ا3	الوزن المجرد: ات2ا3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن ات2ا3	false	
+pat_087_ت1wawya3	وزن ت1وي3	الوزن المجرد: ت1وي3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن ت1وي3	false	
+pat_088_مت123	وزن مت123	الوزن المجرد: مت123؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن مت123	false	
+pat_089_1waw	وزن 1و	الوزن المجرد: 1و؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 1و	false	
+pat_090_hamza_i12alifhamza	إِفْعَال	الوزن المجرد: إ12اء؛ الوظيفة الدلالية: verbal noun (مصدر)	إِعْلَان (Form IV verbal noun: announcement, root ع.ل.ن)	false	
+pat_091_م1waw3	وزن م1و3	الوزن المجرد: م1و3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن م1و3	false	
+pat_092_hamza_i2alif3	وزن إ2ا3	الوزن المجرد: إ2ا3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن إ2ا3	false	
+pat_093_hamza_a23alif_maq	وزن أ23ى	الوزن المجرد: أ23ى؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن أ23ى	false	
+pat_094_12waw3ya	فُعُول	الوزن المجرد: 12و3ي؛ الوظيفة الدلالية: several functions (Form I verbal noun or broken plural)	شُعُور (verbal noun: feeling, root ش.ع.ر)	false	
+pat_095_ت1alif2alif_maq	تَفَاعَلَ / تَفَاعُل	الوزن المجرد: ت1ا2ى؛ الوظيفة الدلالية: several functions (verb Form VI reciprocal or verbal noun)	تَعَاوَنَ (Form VI verb: cooperated, root ع.و.ن) / تَعَاوُن (cooperation)	false	
+pat_096_ل123	وزن ل123	الوزن المجرد: ل123؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن ل123	false	
+pat_097_1ya3ya	فَعْلِيّ (نسبة)	الوزن المجرد: 1ي3ي؛ الوظيفة الدلالية: adjective (نسبة)	عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)	false	
+pat_098_waw2ya	فَعْلِيّ (نسبة)	الوزن المجرد: و2ي؛ الوظيفة الدلالية: adjective (نسبة)	عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)	false	
+pat_099_تhamza_a2ya3	وزن تأ2ي3	الوزن المجرد: تأ2ي3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن تأ2ي3	false	
+pat_100_hamza_a2ya3	وزن أ2ي3	الوزن المجرد: أ2ي3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن أ2ي3	false	
+pat_101_1wawalif23	وزن 1وا23	الوزن المجرد: 1وا23؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 1وا23	false	
+pat_102_1ya	فَعْلِيّ (نسبة)	الوزن المجرد: 1ي؛ الوظيفة الدلالية: adjective (نسبة)	عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)	false	
+pat_103_12ya3ya	فَعِيل	الوزن المجرد: 12ي3ي؛ الوظيفة الدلالية: adjective (فعيل…)	قَرِيب (adjective: near, root ق.ر.ب)	false	
+pat_104_hamza_a2ya	فَعْلِيّ (نسبة)	الوزن المجرد: أ2ي؛ الوظيفة الدلالية: adjective (نسبة)	عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)	false	
+pat_105_1wawalifya	فَعْلِيّ (نسبة)	الوزن المجرد: 1واي؛ الوظيفة الدلالية: adjective (نسبة)	عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)	false	
+pat_106_مت23	وزن مت23	الوزن المجرد: مت23؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن مت23	false	
+pat_107_hamza_a12alif_maq	أَفْعَلَ / أَفْعَل	الوزن المجرد: أ12ى؛ الوظيفة الدلالية: several functions (verb Form IV causative or comparative adjective)	أَحْسَنَ (verb: did well, root ح.س.ن) / أَفْضَل (comparative: better)	false	
+pat_108_alifن12alif3	اِنْفِعَال	الوزن المجرد: ان12ا3؛ الوظيفة الدلالية: verbal noun (مصدر)	اِنْطِلَاق (Form VII verbal noun: launch/departure, root ط.ل.ق)	false	
+pat_109_مwaw2waw3	وزن مو2و3	الوزن المجرد: مو2و3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن مو2و3	false	
+pat_110_1yaalif	وزن 1يا	الوزن المجرد: 1يا؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 1يا	false	
+pat_111_312wawم	وزن 312وم	الوزن المجرد: 312وم؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 312وم	false	
+pat_112_1yaئ	وزن 1يئ	الوزن المجرد: 1يئ؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 1يئ	false	
+pat_113_مwawalif23	وزن موا23	الوزن المجرد: موا23؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن موا23	false	
+pat_114_م1hamza_a3	وزن م1أ3	الوزن المجرد: م1أ3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن م1أ3	false	
+pat_115_ت1yaya3	وزن ت1يي3	الوزن المجرد: ت1يي3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن ت1يي3	false	
+pat_116_ست123	اِسْتَفْعَلَ (عاشر)	الوزن المجرد: ست123؛ الوظيفة الدلالية: verb Form X (seeking/requesting)	اِسْتَقْبَلَ (Form X verb: received/welcomed, root ق.ب.ل)	false	
+pat_117_ت12ya	تَفْعِيل	الوزن المجرد: ت12ي؛ الوظيفة الدلالية: verbal noun (مصدر)	تَنْظِيم (Form II verbal noun: organizing, root ن.ظ.م)	false	
+pat_118_تwaw23	وزن تو23	الوزن المجرد: تو23؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن تو23	false	
+pat_119_تwaw2ya3	وزن تو2ي3	الوزن المجرد: تو2ي3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن تو2ي3	false	
+pat_120_12hamza	وزن 12ء	الوزن المجرد: 12ء؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 12ء	false	
+pat_121_1ئya3	وزن 1ئي3	الوزن المجرد: 1ئي3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 1ئي3	false	
+pat_122_waw2alif3	وزن و2ا3	الوزن المجرد: و2ا3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن و2ا3	false	
+pat_123_1wawalif_maq	وزن 1وى	الوزن المجرد: 1وى؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 1وى	false	
+pat_124_1wawalifhamza	وزن 1واء	الوزن المجرد: 1واء؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 1واء	false	
+pat_125_ت1ya3	وزن ت1ي3	الوزن المجرد: ت1ي3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن ت1ي3	false	
+pat_126_م123ya	مَفْعَل	الوزن المجرد: م123ي؛ الوظيفة الدلالية: place/time noun (مَفْعَل، مَفْعَلة)	مَدْخَل (place: entrance, root د.خ.ل)	false	
+pat_127_ya2ya3	وزن ي2ي3	الوزن المجرد: ي2ي3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن ي2ي3	false	
+pat_128_123alif4	فَعْلَلَ (رباعي)	الوزن المجرد: 123ا4؛ الوظيفة الدلالية: several functions (quadriliteral verb or noun)	تَرْجَمَ (quadriliteral verb: translated)	false	
+pat_129_hamza_i12alif3ya	إِفْعَال	الوزن المجرد: إ12ا3ي؛ الوظيفة الدلالية: verbal noun (مصدر)	إِعْلَان (Form IV verbal noun: announcement, root ع.ل.ن)	false	
+pat_130_1wawya34	فَعْلَلَ (رباعي)	الوزن المجرد: 1وي34؛ الوظيفة الدلالية: several functions (quadriliteral verb or noun)	تَرْجَمَ (quadriliteral verb: translated)	false	
+pat_131_1yawaw3	وزن 1يو3	الوزن المجرد: 1يو3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 1يو3	false	
+pat_132_waw23ya	فَعْلِيّ (نسبة)	الوزن المجرد: و23ي؛ الوظيفة الدلالية: adjective (نسبة)	عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)	false	
+pat_133_م1234	مَفْعَل	الوزن المجرد: م1234؛ الوظيفة الدلالية: place/time noun (مَفْعَل، مَفْعَلة)	مَدْخَل (place: entrance, root د.خ.ل)	false	
+pat_134_1ت2ya	فَعْلِيّ (نسبة)	الوزن المجرد: 1ت2ي؛ الوظيفة الدلالية: adjective (نسبة)	عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)	false	
+pat_135_1234ya	فَعْلِيّ (نسبة)	الوزن المجرد: 1234ي؛ الوظيفة الدلالية: adjective (نسبة)	عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)	false	
+pat_136_12wawya	فُعُول	الوزن المجرد: 12وي؛ الوظيفة الدلالية: several functions (Form I verbal noun or broken plural)	شُعُور (verbal noun: feeling, root ش.ع.ر)	false	
+pat_137_1alif3ya	فَعْلِيّ (نسبة)	الوزن المجرد: 1ا3ي؛ الوظيفة الدلالية: adjective (نسبة)	عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)	false	
+pat_138_alif1ت2alif3ya	اِفْتِعَال	الوزن المجرد: ا1ت2ا3ي؛ الوظيفة الدلالية: verbal noun (مصدر)	اِخْتِيَار (Form VIII verbal noun: selection, root خ.ي.ر)	false	
+pat_139_12alif34	فَعْلَلَ (رباعي)	الوزن المجرد: 12ا34؛ الوظيفة الدلالية: several functions (quadriliteral verb or noun)	تَرْجَمَ (quadriliteral verb: translated)	false	
+pat_140_hamza_i23	وزن إ23	الوزن المجرد: إ23؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن إ23	false	
+pat_141_12alifك	وزن 12اك	الوزن المجرد: 12اك؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن 12اك	false	
+pat_142_1wawya	فَعْلِيّ (نسبة)	الوزن المجرد: 1وي؛ الوظيفة الدلالية: adjective (نسبة)	عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)	false	
+pat_143_ت1alifwaw3	وزن ت1او3	الوزن المجرد: ت1او3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن ت1او3	false	
+pat_144_م1ت2ya	فَعْلِيّ (نسبة)	الوزن المجرد: م1ت2ي؛ الوظيفة الدلالية: adjective (نسبة)	عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)	false	
+pat_145_1alif2waw3	فَاعِل	الوزن المجرد: 1ا2و3؛ الوظيفة الدلالية: active participle (the doer)	عَامِل (doer: worker, root ع.م.ل)	false	
+pat_146_ؤ23	وزن ؤ23	الوزن المجرد: ؤ23؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن ؤ23	false	
+pat_147_hamza_a12ya	أَفْعَلَ / أَفْعَل	الوزن المجرد: أ12ي؛ الوظيفة الدلالية: several functions (verb Form IV causative or comparative adjective)	أَحْسَنَ (verb: did well, root ح.س.ن) / أَفْضَل (comparative: better)	false	
+pat_148_hamza_a2alif3	وزن أ2ا3	الوزن المجرد: أ2ا3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن أ2ا3	false	
+pat_149_تalif2ya3	وزن تا2ي3	الوزن المجرد: تا2ي3؛ الوظيفة الدلالية: several functions (nominal or derived pattern)	مثال من الأصل على وزن تا2ي3	false	
+pat_150_hamza_a23ya	فَعْلِيّ (نسبة)	الوزن المجرد: أ23ي؛ الوظيفة الدلالية: adjective (نسبة)	عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)	false	

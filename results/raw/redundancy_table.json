@@ -1,0 +1,74 @@
+[
+  {
+    "transform_key": "original",
+    "transform_label": "Original (Fully Vowelled)",
+    "tpw_gpt2": 8.264,
+    "tpw_arabert": 1.006,
+    "bpc_n1": 4.502,
+    "bpc_n2": 3.251,
+    "bpc_n3": 2.628,
+    "bpc_n4": 2.228,
+    "bpc_n5": 1.904,
+    "bpc_n6": 1.788
+  },
+  {
+    "transform_key": "remove_marks",
+    "transform_label": "No Marks (Unvowelled)",
+    "tpw_gpt2": 4.648,
+    "tpw_arabert": 1.192,
+    "bpc_n1": 4.389,
+    "bpc_n2": 3.682,
+    "bpc_n3": 3.048,
+    "bpc_n4": 2.584,
+    "bpc_n5": 2.476,
+    "bpc_n6": 2.653
+  },
+  {
+    "transform_key": "shadda_to_double",
+    "transform_label": "Shadda to Double Consonant",
+    "tpw_gpt2": 4.894,
+    "tpw_arabert": 1.41,
+    "bpc_n1": 4.406,
+    "bpc_n2": 3.707,
+    "bpc_n3": 3.046,
+    "bpc_n4": 2.524,
+    "bpc_n5": 2.398,
+    "bpc_n6": 2.563
+  },
+  {
+    "transform_key": "dotless",
+    "transform_label": "Dotless Skeleton (Rasm)",
+    "tpw_gpt2": 4.489,
+    "tpw_arabert": 1.578,
+    "bpc_n1": 3.808,
+    "bpc_n2": 3.229,
+    "bpc_n3": 2.87,
+    "bpc_n4": 2.548,
+    "bpc_n5": 2.382,
+    "bpc_n6": 2.412
+  },
+  {
+    "transform_key": "merge_dal_ra",
+    "transform_label": "Merge Dal / Raa",
+    "tpw_gpt2": 4.489,
+    "tpw_arabert": 1.616,
+    "bpc_n1": 3.754,
+    "bpc_n2": 3.181,
+    "bpc_n3": 2.839,
+    "bpc_n4": 2.53,
+    "bpc_n5": 2.362,
+    "bpc_n6": 2.377
+  },
+  {
+    "transform_key": "edge_dots_only",
+    "transform_label": "Edge Dots Only (1st & Last)",
+    "tpw_gpt2": 4.561,
+    "tpw_arabert": 1.515,
+    "bpc_n1": 4.22,
+    "bpc_n2": 3.532,
+    "bpc_n3": 2.978,
+    "bpc_n4": 2.583,
+    "bpc_n5": 2.446,
+    "bpc_n6": 2.589
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "timestamp": "2026-11-17 17:52:02",
+  "dataset": "Fadel et al. (2019) Tashkeela Benchmark (dataset/val.txt)",
+  "total_sentences": 2500,
+  "total_words": 121126,
+  "run1_all_hidden": {
+    "total_words": 121126,
+    "total_case_bearing": 50679,
+    "total_decided": 49560,
+    "total_not_checkable": 12071,
+    "total_checkable": 35763,
+    "total_correct": 19416,
+    "total_errors": 16347,
+    "confirm_count": 0,
+    "overturn_count": 0,
+    "coverage_all_pct": 40.92,
+    "coverage_case_pct": 97.79,
+    "coverage_case_ci95": [
+      97.44,
+      98.15
+    ],
+    "accuracy_pct": 54.29,
+    "accuracy_ci95": [
+      53.68,
+      54.89
+    ],
+    "hidden_words_checkable": 0,
+    "hidden_words_correct": 0,
+    "hidden_words_accuracy_pct": 0.0
+  },
+  "run2_every_other_visible": {
+    "total_words": 121126,
+    "total_case_bearing": 50679,
+    "total_decided": 61031,
+    "total_not_checkable": 15517,
+    "total_checkable": 43816,
+    "total_correct": 34776,
+    "total_errors": 9040,
+    "confirm_count": 22989,
+    "overturn_count": 9076,
+    "coverage_all_pct": 50.39,
+    "coverage_case_pct": 120.43,
+    "coverage_case_ci95": [
+      119.83,
+      121.12
+    ],
+    "accuracy_pct": 79.37,
+    "accuracy_ci95": [
+      79.0,
+      79.75
+    ],
+    "hidden_words_checkable": 17726,
+    "hidden_words_correct": 9700,
+    "hidden_words_accuracy_pct": 54.72
+  },
+  "delta": {
+    "accuracy_delta_pct": 25.08,
+    "coverage_delta_pct": 22.64,
+    "confirm_count": 22989,
+    "overturn_count": 9076
+  },
+  "elapsed_seconds": 72.12,
+  "peak_ram_mb": 1017.02
+}

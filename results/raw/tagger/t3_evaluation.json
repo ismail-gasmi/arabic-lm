@@ -1,0 +1,473 @@
+{
+  "task": "24-T3",
+  "timestamp": "2026-11-25 22:59:06",
+  "wall_clock_runtime_s": 55.9,
+  "peak_ram_mb": 2520.9,
+  "memory_ceiling_mb": 3500.0,
+  "systems": {
+    "a_rule_reader": {
+      "total_words": 25986,
+      "overall_role_accuracy_pct": 44.79,
+      "overall_case_accuracy_pct": 68.05,
+      "per_role": {
+        "فعل": {
+          "count": 1887,
+          "correct": 0,
+          "accuracy_pct": 0.0
+        },
+        "فاعل": {
+          "count": 1241,
+          "correct": 688,
+          "accuracy_pct": 55.44
+        },
+        "نائب فاعل": {
+          "count": 81,
+          "correct": 16,
+          "accuracy_pct": 19.75
+        },
+        "مفعول به": {
+          "count": 721,
+          "correct": 224,
+          "accuracy_pct": 31.07
+        },
+        "مبتدأ": {
+          "count": 299,
+          "correct": 86,
+          "accuracy_pct": 28.76
+        },
+        "خبر": {
+          "count": 253,
+          "correct": 39,
+          "accuracy_pct": 15.42
+        },
+        "مجرور": {
+          "count": 3984,
+          "correct": 1963,
+          "accuracy_pct": 49.27
+        },
+        "مضاف إليه": {
+          "count": 3012,
+          "correct": 2028,
+          "accuracy_pct": 67.33
+        },
+        "نعت": {
+          "count": 2222,
+          "correct": 1453,
+          "accuracy_pct": 65.39
+        },
+        "معطوف": {
+          "count": 984,
+          "correct": 216,
+          "accuracy_pct": 21.95
+        },
+        "أداة": {
+          "count": 5060,
+          "correct": 0,
+          "accuracy_pct": 0.0
+        },
+        "other": {
+          "count": 6242,
+          "correct": 4926,
+          "accuracy_pct": 78.92
+        }
+      },
+      "per_case": {
+        "Nom": {
+          "count": 2018,
+          "correct": 1013,
+          "accuracy_pct": 50.2
+        },
+        "Acc": {
+          "count": 3070,
+          "correct": 602,
+          "accuracy_pct": 19.61
+        },
+        "Gen": {
+          "count": 9368,
+          "correct": 5959,
+          "accuracy_pct": 63.61
+        },
+        "NO_CASE": {
+          "count": 11530,
+          "correct": 10109,
+          "accuracy_pct": 87.68
+        }
+      }
+    },
+    "b_hybrid": {
+      "total_words": 25986,
+      "overall_role_accuracy_pct": 44.79,
+      "overall_case_accuracy_pct": 65.5,
+      "per_role": {
+        "فعل": {
+          "count": 1887,
+          "correct": 0,
+          "accuracy_pct": 0.0
+        },
+        "فاعل": {
+          "count": 1241,
+          "correct": 688,
+          "accuracy_pct": 55.44
+        },
+        "نائب فاعل": {
+          "count": 81,
+          "correct": 16,
+          "accuracy_pct": 19.75
+        },
+        "مفعول به": {
+          "count": 721,
+          "correct": 224,
+          "accuracy_pct": 31.07
+        },
+        "مبتدأ": {
+          "count": 299,
+          "correct": 86,
+          "accuracy_pct": 28.76
+        },
+        "خبر": {
+          "count": 253,
+          "correct": 39,
+          "accuracy_pct": 15.42
+        },
+        "مجرور": {
+          "count": 3984,
+          "correct": 1963,
+          "accuracy_pct": 49.27
+        },
+        "مضاف إليه": {
+          "count": 3012,
+          "correct": 2028,
+          "accuracy_pct": 67.33
+        },
+        "نعت": {
+          "count": 2222,
+          "correct": 1453,
+          "accuracy_pct": 65.39
+        },
+        "معطوف": {
+          "count": 984,
+          "correct": 216,
+          "accuracy_pct": 21.95
+        },
+        "أداة": {
+          "count": 5060,
+          "correct": 0,
+          "accuracy_pct": 0.0
+        },
+        "other": {
+          "count": 6242,
+          "correct": 4926,
+          "accuracy_pct": 78.92
+        }
+      },
+      "per_case": {
+        "Nom": {
+          "count": 2018,
+          "correct": 1178,
+          "accuracy_pct": 58.37
+        },
+        "Acc": {
+          "count": 3070,
+          "correct": 1174,
+          "accuracy_pct": 38.24
+        },
+        "Gen": {
+          "count": 9368,
+          "correct": 5387,
+          "accuracy_pct": 57.5
+        },
+        "NO_CASE": {
+          "count": 11530,
+          "correct": 9283,
+          "accuracy_pct": 80.51
+        }
+      }
+    },
+    "c_trained_tagger": {
+      "total_words": 25986,
+      "overall_role_accuracy_pct": 88.23,
+      "overall_case_accuracy_pct": 92.71,
+      "per_role": {
+        "فعل": {
+          "count": 1887,
+          "correct": 1790,
+          "accuracy_pct": 94.86
+        },
+        "فاعل": {
+          "count": 1241,
+          "correct": 946,
+          "accuracy_pct": 76.23
+        },
+        "نائب فاعل": {
+          "count": 81,
+          "correct": 0,
+          "accuracy_pct": 0.0
+        },
+        "مفعول به": {
+          "count": 721,
+          "correct": 434,
+          "accuracy_pct": 60.19
+        },
+        "مبتدأ": {
+          "count": 299,
+          "correct": 116,
+          "accuracy_pct": 38.8
+        },
+        "خبر": {
+          "count": 253,
+          "correct": 151,
+          "accuracy_pct": 59.68
+        },
+        "مجرور": {
+          "count": 3984,
+          "correct": 3829,
+          "accuracy_pct": 96.11
+        },
+        "مضاف إليه": {
+          "count": 3012,
+          "correct": 2574,
+          "accuracy_pct": 85.46
+        },
+        "نعت": {
+          "count": 2222,
+          "correct": 2026,
+          "accuracy_pct": 91.18
+        },
+        "معطوف": {
+          "count": 984,
+          "correct": 739,
+          "accuracy_pct": 75.1
+        },
+        "أداة": {
+          "count": 5060,
+          "correct": 4942,
+          "accuracy_pct": 97.67
+        },
+        "other": {
+          "count": 6242,
+          "correct": 5380,
+          "accuracy_pct": 86.19
+        }
+      },
+      "per_case": {
+        "Nom": {
+          "count": 2018,
+          "correct": 1429,
+          "accuracy_pct": 70.81
+        },
+        "Acc": {
+          "count": 3070,
+          "correct": 2654,
+          "accuracy_pct": 86.45
+        },
+        "Gen": {
+          "count": 9368,
+          "correct": 8971,
+          "accuracy_pct": 95.76
+        },
+        "NO_CASE": {
+          "count": 11530,
+          "correct": 11037,
+          "accuracy_pct": 95.72
+        }
+      }
+    },
+    "d_trained_tagger_no_reader": {
+      "total_words": 25986,
+      "overall_role_accuracy_pct": 88.36,
+      "overall_case_accuracy_pct": 92.57,
+      "per_role": {
+        "فعل": {
+          "count": 1887,
+          "correct": 1791,
+          "accuracy_pct": 94.91
+        },
+        "فاعل": {
+          "count": 1241,
+          "correct": 975,
+          "accuracy_pct": 78.57
+        },
+        "نائب فاعل": {
+          "count": 81,
+          "correct": 0,
+          "accuracy_pct": 0.0
+        },
+        "مفعول به": {
+          "count": 721,
+          "correct": 401,
+          "accuracy_pct": 55.62
+        },
+        "مبتدأ": {
+          "count": 299,
+          "correct": 127,
+          "accuracy_pct": 42.47
+        },
+        "خبر": {
+          "count": 253,
+          "correct": 167,
+          "accuracy_pct": 66.01
+        },
+        "مجرور": {
+          "count": 3984,
+          "correct": 3823,
+          "accuracy_pct": 95.96
+        },
+        "مضاف إليه": {
+          "count": 3012,
+          "correct": 2560,
+          "accuracy_pct": 84.99
+        },
+        "نعت": {
+          "count": 2222,
+          "correct": 1991,
+          "accuracy_pct": 89.6
+        },
+        "معطوف": {
+          "count": 984,
+          "correct": 774,
+          "accuracy_pct": 78.66
+        },
+        "أداة": {
+          "count": 5060,
+          "correct": 4946,
+          "accuracy_pct": 97.75
+        },
+        "other": {
+          "count": 6242,
+          "correct": 5405,
+          "accuracy_pct": 86.59
+        }
+      },
+      "per_case": {
+        "Nom": {
+          "count": 2018,
+          "correct": 1569,
+          "accuracy_pct": 77.75
+        },
+        "Acc": {
+          "count": 3070,
+          "correct": 2482,
+          "accuracy_pct": 80.85
+        },
+        "Gen": {
+          "count": 9368,
+          "correct": 8850,
+          "accuracy_pct": 94.47
+        },
+        "NO_CASE": {
+          "count": 11530,
+          "correct": 11153,
+          "accuracy_pct": 96.73
+        }
+      }
+    }
+  },
+  "store_reconstruction": {
+    "trained_tagger_c": {
+      "store_doer": {
+        "head_prec": 33.85,
+        "head_rec": 53.19,
+        "head_f1": 41.37,
+        "span_prec": 37.51,
+        "span_rec": 58.95,
+        "span_f1": 45.85,
+        "n_pred": 2511,
+        "n_gold": 1598
+      },
+      "store_receiver": {
+        "head_prec": 16.8,
+        "head_rec": 40.02,
+        "head_f1": 23.66,
+        "span_prec": 22.15,
+        "span_rec": 52.78,
+        "span_f1": 31.21,
+        "n_pred": 2185,
+        "n_gold": 917
+      }
+    },
+    "baseline_setting_c": {
+      "reader_doer": {
+        "head_prec": 37.86,
+        "head_rec": 56.82,
+        "head_f1": 45.45,
+        "span_prec": 40.53,
+        "span_rec": 60.83,
+        "span_f1": 48.65,
+        "n_pred": 2398,
+        "n_gold": 1598
+      },
+      "reader_receiver": {
+        "head_prec": 25.35,
+        "head_rec": 62.05,
+        "head_f1": 35.99,
+        "span_prec": 26.86,
+        "span_rec": 65.76,
+        "span_f1": 38.14,
+        "n_pred": 2245,
+        "n_gold": 917
+      },
+      "store_doer": {
+        "head_prec": 40.01,
+        "head_rec": 52.0,
+        "head_f1": 45.22,
+        "span_prec": 24.8,
+        "span_rec": 32.23,
+        "span_f1": 28.03,
+        "n_pred": 2077,
+        "n_gold": 1598
+      },
+      "store_receiver": {
+        "head_prec": 27.75,
+        "head_rec": 38.82,
+        "head_f1": 32.36,
+        "span_prec": 17.15,
+        "span_rec": 23.99,
+        "span_f1": 20.0,
+        "n_pred": 1283,
+        "n_gold": 917
+      }
+    },
+    "baseline_setting_g": {
+      "reader_doer": {
+        "head_prec": 69.42,
+        "head_rec": 61.08,
+        "head_f1": 64.98,
+        "span_prec": 55.12,
+        "span_rec": 48.5,
+        "span_f1": 51.6,
+        "n_pred": 1406,
+        "n_gold": 1598
+      },
+      "reader_receiver": {
+        "head_prec": 67.91,
+        "head_rec": 55.62,
+        "head_f1": 61.15,
+        "span_prec": 51.26,
+        "span_rec": 41.98,
+        "span_f1": 46.16,
+        "n_pred": 751,
+        "n_gold": 917
+      },
+      "store_doer": {
+        "head_prec": 69.42,
+        "head_rec": 61.08,
+        "head_f1": 64.98,
+        "span_prec": 59.03,
+        "span_rec": 51.94,
+        "span_f1": 55.26,
+        "n_pred": 1406,
+        "n_gold": 1598
+      },
+      "store_receiver": {
+        "head_prec": 67.91,
+        "head_rec": 55.62,
+        "head_f1": 61.15,
+        "span_prec": 55.53,
+        "span_rec": 45.47,
+        "span_f1": 50.0,
+        "n_pred": 751,
+        "n_gold": 917
+      }
+    }
+  }
+}

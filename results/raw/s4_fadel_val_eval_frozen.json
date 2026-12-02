@@ -1,0 +1,356 @@
+{
+  "timestamp": "2026-11-14 09:17:09",
+  "dataset": "Fadel et al. (2019) Tashkeela Benchmark (dataset/val.txt)",
+  "total_sentences": 2500,
+  "total_words": 104140,
+  "total_case_bearing_words": 50864,
+  "total_decided": 23525,
+  "total_not_checkable": 8039,
+  "total_checkable": 14602,
+  "total_correct_gen": 13420,
+  "total_errors": 1182,
+  "coverage_all_words_pct": 22.59,
+  "coverage_all_words_ci95": [
+    22.29,
+    22.92
+  ],
+  "coverage_case_bearing_words_pct": 46.25,
+  "coverage_case_bearing_words_ci95": [
+    45.63,
+    46.91
+  ],
+  "accuracy_pct": 91.91,
+  "accuracy_ci95": [
+    91.36,
+    92.44
+  ],
+  "categories": {
+    "jar": {
+      "decided_total": 11773,
+      "not_checkable": 3725,
+      "checkable": 7519,
+      "correct_gen": 7213,
+      "errors": 306,
+      "accuracy_pct": 95.93,
+      "share_of_all_words_pct": 11.3
+    },
+    "idafa": {
+      "decided_total": 9151,
+      "not_checkable": 3241,
+      "checkable": 5646,
+      "correct_gen": 4877,
+      "errors": 769,
+      "accuracy_pct": 86.38,
+      "share_of_all_words_pct": 8.79
+    },
+    "naat": {
+      "decided_total": 251,
+      "not_checkable": 22,
+      "checkable": 220,
+      "correct_gen": 185,
+      "errors": 35,
+      "accuracy_pct": 84.09,
+      "share_of_all_words_pct": 0.24
+    },
+    "zarf": {
+      "decided_total": 1182,
+      "not_checkable": 362,
+      "checkable": 749,
+      "correct_gen": 712,
+      "errors": 37,
+      "accuracy_pct": 95.06,
+      "share_of_all_words_pct": 1.14
+    },
+    "inna": {
+      "decided_total": 1168,
+      "not_checkable": 689,
+      "checkable": 468,
+      "correct_gen": 433,
+      "errors": 35,
+      "accuracy_pct": 92.52,
+      "share_of_all_words_pct": 1.12
+    }
+  },
+  "certainty": {
+    "all_k_agree": {
+      "decided_total": 20231,
+      "not_checkable": 6441,
+      "checkable": 13017,
+      "correct_gen": 12168,
+      "errors": 849,
+      "accuracy_pct": 93.48
+    },
+    "top1_only": {
+      "decided_total": 3294,
+      "not_checkable": 1598,
+      "checkable": 1585,
+      "correct_gen": 1252,
+      "errors": 333,
+      "accuracy_pct": 78.99
+    }
+  },
+  "elapsed_sec": 22.31,
+  "words_per_sec": 4668.0,
+  "top_20_errors": [
+    {
+      "sent_idx": 1,
+      "sentence_snippet": "لَا يَجْلِسُ عَلَى سَرِيرٍ ظَاهِرٌ مِمَّا تَقَدَّمَ 7 119",
+      "vocalized_word": "ظَاهِرٌ",
+      "clean_word": "ظاهر",
+      "pos": "noun_prop",
+      "rules": [
+        "al_idafa_def"
+      ],
+      "certainty": "top1_only",
+      "status": "error_nom",
+      "reason": "surface_damma_'ٌ'"
+    },
+    {
+      "sent_idx": 7,
+      "sentence_snippet": "هُوَ ظَاهِرُ الْعِبَارَةِ فَتُؤَوَّلُ بِأَنَّ الْمَعْنَى أُولَاهُمَا مَجْرُورٌ فِي",
+      "vocalized_word": "بِأَنَّ",
+      "clean_word": "بأن",
+      "pos": "conj_sub",
+      "rules": [
+        "jar_bi"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_acc",
+      "reason": "surface_fatha_'َّ'"
+    },
+    {
+      "sent_idx": 10,
+      "sentence_snippet": "الْأَكْبَرُ كَمَا لَوْ أَحْدَثَ بَعْدَ غُسْلِهِ فَيَحْرُمُ عَلَيْهِ مَا",
+      "vocalized_word": "بَعْدَ",
+      "clean_word": "بعد",
+      "pos": "noun",
+      "rules": [
+        "idafa_indef"
+      ],
+      "certainty": "top1_only",
+      "status": "error_acc",
+      "reason": "surface_fatha_'َ'"
+    },
+    {
+      "sent_idx": 10,
+      "sentence_snippet": "وَصَلَّى بِهِ وَلَوْ غَسَلَ نَحْوُ جُنُبٍ جَمِيعَ بَدَنِهِ إلَّا",
+      "vocalized_word": "نَحْوُ",
+      "clean_word": "نحو",
+      "pos": "noun",
+      "rules": [
+        "idafa_indef"
+      ],
+      "certainty": "top1_only",
+      "status": "error_nom",
+      "reason": "surface_damma_'ُ'"
+    },
+    {
+      "sent_idx": 10,
+      "sentence_snippet": "بِلَا إعَادَةٍ وَلَوْ مَنَعَ شَخْصٌ تَرْتِيبَ الْوُضُوءِ وَجَبَ عَلَيْهِ",
+      "vocalized_word": "شَخْصٌ",
+      "clean_word": "شخص",
+      "pos": "noun",
+      "rules": [
+        "idafa_indef"
+      ],
+      "certainty": "top1_only",
+      "status": "error_nom",
+      "reason": "surface_damma_'ٌ'"
+    },
+    {
+      "sent_idx": 10,
+      "sentence_snippet": "لِأَنَّهُ فِي مَعْنَى مَنْ غُصِبَ مَاؤُهُ بِخِلَافِ مَا لَوْ",
+      "vocalized_word": "غُصِبَ",
+      "clean_word": "غصب",
+      "pos": "noun",
+      "rules": [
+        "jar_min"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_acc",
+      "reason": "surface_fatha_'َ'"
+    },
+    {
+      "sent_idx": 16,
+      "sentence_snippet": "كَكَذِبٍ عَلَى أَحَدٍ مَنْ كَذَبَ عَلَيَّ مُتَعَمِّدًا فَلْيَتَبَوَّأْ مَقْعَدَهُ",
+      "vocalized_word": "كَذَبَ",
+      "clean_word": "كذب",
+      "pos": "noun",
+      "rules": [
+        "jar_min"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_acc",
+      "reason": "surface_fatha_'َ'"
+    },
+    {
+      "sent_idx": 16,
+      "sentence_snippet": "حَرَامٍ أَوْ تَحْرِيمِ حَلَالٍ كُفْرٌ مَحْضٌ وَالْوَجْهُ الْجَوَازُ لِرِوَايَتِهِ",
+      "vocalized_word": "كُفْرٌ",
+      "clean_word": "كفر",
+      "pos": "noun_prop",
+      "rules": [
+        "idafa_chain"
+      ],
+      "certainty": "top1_only",
+      "status": "error_nom",
+      "reason": "surface_damma_'ٌ'"
+    },
+    {
+      "sent_idx": 16,
+      "sentence_snippet": "تَحْرِيمِ حَلَالٍ كُفْرٌ مَحْضٌ وَالْوَجْهُ الْجَوَازُ لِرِوَايَتِهِ وَشَهَادَتِهِ بَعْدَ",
+      "vocalized_word": "وَالْوَجْهُ",
+      "clean_word": "والوجه",
+      "pos": "noun",
+      "rules": [
+        "al_idafa_def"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_nom",
+      "reason": "surface_damma_'ُ'"
+    },
+    {
+      "sent_idx": 16,
+      "sentence_snippet": "الْعَدَالَةُ مَلَكَةٌ أَيْ هَيْئَةٌ رَاسِخَةٌ فِي النَّفْسِ تَحْمِلُ عَلَى",
+      "vocalized_word": "رَاسِخَةٌ",
+      "clean_word": "راسخة",
+      "pos": "noun",
+      "rules": [
+        "idafa_indef"
+      ],
+      "certainty": "top1_only",
+      "status": "error_nom",
+      "reason": "surface_damma_'ٌ'"
+    },
+    {
+      "sent_idx": 17,
+      "sentence_snippet": "قَوْلُهُ مِنْ بَلْدَةٍ الْبَلْدَةُ بُيُوتٌ كَثِيرَةٌ مُجْتَمِعَةٌ بِحَيْثُ",
+      "vocalized_word": "الْبَلْدَةُ",
+      "clean_word": "البلدة",
+      "pos": "noun",
+      "rules": [
+        "idafa_chain"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_nom",
+      "reason": "surface_damma_'ُ'"
+    },
+    {
+      "sent_idx": 17,
+      "sentence_snippet": "مِنْ بَلْدَةٍ الْبَلْدَةُ بُيُوتٌ كَثِيرَةٌ مُجْتَمِعَةٌ بِحَيْثُ تُسَمَّى بَلْدَةً",
+      "vocalized_word": "كَثِيرَةٌ",
+      "clean_word": "كثيرة",
+      "pos": "noun",
+      "rules": [
+        "idafa_indef"
+      ],
+      "certainty": "top1_only",
+      "status": "error_nom",
+      "reason": "surface_damma_'ٌ'"
+    },
+    {
+      "sent_idx": 17,
+      "sentence_snippet": "بِحَيْثُ تُسَمَّى بَلْدَةً وَاحِدَةً وَالْقَرْيَةُ بُيُوتٌ قَلِيلَةٌ كَذَلِكَ",
+      "vocalized_word": "وَالْقَرْيَةُ",
+      "clean_word": "والقرية",
+      "pos": "noun",
+      "rules": [
+        "al_idafa_def"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_nom",
+      "reason": "surface_damma_'ُ'"
+    },
+    {
+      "sent_idx": 21,
+      "sentence_snippet": "وَفِي الْمُنْتَقَى رَجُلٌ قَالَ لِآخَرَ بِعْتُك هَذِهِ السَّفِينَةَ الْآجُرَّ",
+      "vocalized_word": "لِآخَرَ",
+      "clean_word": "لآخر",
+      "pos": "adj",
+      "rules": [
+        "jar_li"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_acc",
+      "reason": "surface_fatha_'َ'"
+    },
+    {
+      "sent_idx": 21,
+      "sentence_snippet": "فَالْبَيْعُ فَاسِدٌ وَلَوْ قَالَ لِآخَرَ بِعْتُك مِنْهُ أَلْفًا بِعَشَرَةٍ",
+      "vocalized_word": "لِآخَرَ",
+      "clean_word": "لآخر",
+      "pos": "adj",
+      "rules": [
+        "jar_li"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_acc",
+      "reason": "surface_fatha_'َ'"
+    },
+    {
+      "sent_idx": 30,
+      "sentence_snippet": "يُرِيدُ الْجَمْعَ فَيَلْزَمُهُ أَحَدَ عَشَرَ لِأَنَّهُ مُقِرٌّ بِهَا وَإِنْ",
+      "vocalized_word": "عَشَرَ",
+      "clean_word": "عشر",
+      "pos": "noun",
+      "rules": [
+        "idafa_indef"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_acc",
+      "reason": "surface_fatha_'َ'"
+    },
+    {
+      "sent_idx": 30,
+      "sentence_snippet": "ثَمَّ عُرْفٌ فَفِي لُزُومِ مُقْتَضَاهُ وَجْهَانِ وَمُقْتَضَى كَلَامِ الشَّيْخِ",
+      "vocalized_word": "مُقْتَضَاهُ",
+      "clean_word": "مقتضاه",
+      "pos": "noun",
+      "rules": [
+        "idafa_indef"
+      ],
+      "certainty": "top1_only",
+      "status": "error_nom",
+      "reason": "surface_damma_'ُ'"
+    },
+    {
+      "sent_idx": 30,
+      "sentence_snippet": "الْقَيِّمِ فِي مَوَاضِعِ لُزُومِ مُقْتَضَاهُ فِي ذَلِكَ وَنَظَائِرِهِ 23",
+      "vocalized_word": "مُقْتَضَاهُ",
+      "clean_word": "مقتضاه",
+      "pos": "noun",
+      "rules": [
+        "idafa_indef"
+      ],
+      "certainty": "top1_only",
+      "status": "error_nom",
+      "reason": "surface_damma_'ُ'"
+    },
+    {
+      "sent_idx": 37,
+      "sentence_snippet": "الدَّيْنِ فَقَوْلَانِ بِالْحِنْثِ وَعَدَمِهِ وَالْمُعْتَمَدُ عَدَمُهُ وَمَحَلُّ الْخِلَافِ إنْ",
+      "vocalized_word": "وَالْمُعْتَمَدُ",
+      "clean_word": "والمعتمد",
+      "pos": "adj",
+      "rules": [
+        "al_naat_def"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_nom",
+      "reason": "surface_damma_'ُ'"
+    },
+    {
+      "sent_idx": 41,
+      "sentence_snippet": "وَفِي رِوَايَةٍ أُبَاهِي بَدَلَ مُكَاثِرٌ وَلِحَدِيثِ أَرْبَعٌ مِنْ سُنَنِ",
+      "vocalized_word": "مُكَاثِرٌ",
+      "clean_word": "مكاثر",
+      "pos": "noun_prop",
+      "rules": [
+        "al_idafa_def"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_nom",
+      "reason": "surface_damma_'ٌ'"
+    }
+  ]
+}

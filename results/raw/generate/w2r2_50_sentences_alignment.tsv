@@ -1,0 +1,1528 @@
+sent_id	token_id	surface_token	reader_case	ud_form	ud_lemma	ud_upos	gold_case	gold_vform	gold_diac	realized_unv	realized_vow	realized_diac	realized_case	case_source	case_match	diac_match	notes
+1	1	ميراث	nom	ميراث	مِيرَاث	NOUN	Nom	مِيرَاثٌ	ٌ	ميراث	ميراثٌ	ٌ	Nom	reader_word	YES	YES	
+1	2	ب	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+1	3	300	gen	300	300	NUM		٣٠٠		300	300			none	N/A	N/A	Particle / non-case-bearing
+1	4	الف	none	الف	أَلف	NUM	Gen	أَلفِ	ِ	الف	الف			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+1	5	دولار	gen	دولار	دُولَار	NOUN	Gen	دُولَارٍ	ٍ	دولار	دولارٍ	ٍ	Gen	reader_word	YES	YES	
+1	6	يقلب	none	يقلب	قَلَّب	VERB		يُقَلِّبُ	ُ	يقلب	يقلبُ	ُ		none	N/A	YES	
+1	7	حياة	acc	حياة	حَيَاة	NOUN	Acc	حَيَاةَ	َ	حياة	حياةً	ً	Acc	reader_word	YES	NO	Tanwin difference: pred 'ً' vs gold 'َ' (Case Acc identical)
+1	8	متشرد	none	متشرد	مُتَشَرِّد	ADJ	Gen	مُتَشَرِّدٍ	ٍ	متشرد	متشرد			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+1	9	اميركي	none	اميركي	أَمِيرِكِيّ	ADJ	Gen	أَمِيرِكِيٍّ	ٍ	اميركيا	اميركيَاً	ًا		none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+2	1	لونغ	nom	لونغ	لُونغ	X		لُونغ		لونغ	لونغ		Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+2	2	بيتش	nom	بيتش	بِيتش	X		بِيتش		بيتش	بيتش		Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+2	3	(	none	(	(	PUNCT		(		(	(			none	N/A	N/A	Particle / non-case-bearing
+2	4	الولايات	none	الولايات	وِلَايَة	NOUN	Nom	اَلوِلَايَاتُ	ُ	الولايات	الولاياتٍ	ٍ		none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+2	5	المتحدة	none	المتحدة	مُتَّحِد	ADJ	Nom	اَلمُتَّحِدَةُ	ُ	المتحدة	المتحدة			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+2	6	)	none	)	)	PUNCT		)		)	)			none	N/A	N/A	Particle / non-case-bearing
+2	7	15	none	15	15	NUM		١٥		15	15			none	N/A	N/A	Particle / non-case-bearing
+2	8	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+2	9	7	none	7	7	NUM		٧		7	7			none	N/A	N/A	Particle / non-case-bearing
+2	10	(	none	(	(	PUNCT		(		(	(			none	N/A	N/A	Particle / non-case-bearing
+2	11	اف	none	اف	اف	X		اف		اف	اف			none	N/A	N/A	Particle / non-case-bearing
+2	12	ب	none	ب	ب	X		ب		ب	ب			none	N/A	N/A	Particle / non-case-bearing
+2	13	)	none	)	)	PUNCT		)		)	)			none	N/A	N/A	Particle / non-case-bearing
+2	14	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+2	15	كل	nom	كل	كُلّ	NOUN	Nom	كُلُّ	ُ	كل	كلٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+2	16	شيء	gen	شيء	شَيء	NOUN	Gen	شَيءٍ	ٍ	شيء	شيءٍ	ٍ	Gen	reader_word	YES	YES	
+2	17	تغير	none	تغير	تَغَيَّر	VERB		تَغَيَّرَ	َ	تغير	تغيرُ	ُ		none	N/A	NO	
+2	18	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+2	19	حياة	gen	حياة	حَيَاة	NOUN	Gen	حَيَاةِ	ِ	حياة	حياةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+2	20	المتشرد	gen	المتشرد	مُتَشَرِّد	ADJ	Gen	اَلمُتَشَرِّدِ	ِ	المتشرد	المتشردٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+2	21	ستيفن	acc	ستيفن	ستِيفِن	X		ستِيفِن		ستيفن	ستيفن		Acc	reader_word	N/A	N/A	Particle / non-case-bearing
+2	22	كنت	none	كنت	كِنت	X		كِنت		كنت	كنتَ	َ		none	N/A	N/A	Particle / non-case-bearing
+2	23	عندما	none	عندما	عِندَمَا	CCONJ		عِندَمَا		عندما	عندماً	ًا		none	N/A	N/A	Particle / non-case-bearing
+2	24	عثرت	none	عثرت	عَثَر	VERB		عَثَرَت		عثرت	عثرت			none	N/A	N/A	Particle / non-case-bearing
+2	25	عليه	none	علي	عَلَى	ADP		عَلَي		علي	علي			none	N/A	N/A	Particle / non-case-bearing
+2	26	عليه	gen	ه	هُوَ	PRON	Gen	هِ	ِ	ه	ه		Gen	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'ِ' (Case Gen identical)
+2	27	شقيقته	none	شقيقة	شَقِيقَة	NOUN	Nom	شَقِيقَةُ	ُ	شقيقة	شقيقة			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+2	28	شقيقته	gen	ه	هُوَ	PRON	Gen	هُ	ُ	ه	هٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ُ' (Case Gen identical)
+2	29	بعد	acc	بعد	بَعدَ	ADP	Acc	بَعدَ	َ	بعدا	بعدًا	ًا	Acc	reader_word	YES	NO	Tanwin difference: pred 'ًا' vs gold 'َ' (Case Acc identical)
+2	30	عناء	gen	عناء	عَنَاء	NOUN	Gen	عَنَاءٍ	ٍ	عناء	عناءٍ	ٍ	Gen	reader_word	YES	YES	
+2	31	طويل	gen	طويل	طَوِيل	ADJ	Gen	طَوِيلٍ	ٍ	طويل	طويلٍ	ٍ	Gen	reader_word	YES	YES	
+2	32	لتبلغه	none	ل	لِ	CCONJ		لِ	ِ	تل	تَلُ	ُ		none	N/A	NO	
+2	33	لتبلغه	none	تبلغ	أَبلَغ	VERB		تُبلِغَ	َ	تبلغ	تبلغُ	ُ		none	N/A	NO	
+2	34	لتبلغه	acc	ه	هُوَ	PRON	Acc	هُ	ُ	ته	تَهُ	ُ	Acc	reader_word	YES	YES	Pronoun (mabni / enclitic)
+2	35	بانه	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+2	36	بانه	gen	أن	أَنَّ	SCONJ		أَنَّ	َ	أن	أن		Gen	reader_word	N/A	NO	
+2	37	بانه	gen	ه	هُوَ	PRON	Acc	هُ	ُ	ه	ه		Gen	reader_word	NO	NO	Pronoun (mabni / enclitic)
+2	38	ورث	none	ورث	وَرِث	VERB		وَرِثَ	َ	ورث	ورثَ	َ		none	N/A	YES	
+2	39	300	none	300	300	NUM		٣٠٠		300	300			none	N/A	N/A	Particle / non-case-bearing
+2	40	الف	nom	الف	أَلف	NUM	Gen	أَلفِ	ِ	الف	الفٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Gen
+2	41	دولار	gen	دولار	دُولَار	NOUN	Gen	دُولَارٍ	ٍ	دولار	دولارٍ	ٍ	Gen	reader_word	YES	YES	
+2	42	وبانه	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+2	43	وبانه	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+2	44	وبانه	gen	أن	أَنَّ	SCONJ		أَنَّ	َ	أن	أن		Gen	reader_word	N/A	NO	
+2	45	وبانه	gen	ه	هُوَ	PRON	Acc	هُ	ُ	ه	ه		Gen	reader_word	NO	NO	Pronoun (mabni / enclitic)
+2	46	بات	none	بات	بَات	VERB		بَاتَ	َ	بات	باتَ	َ		none	N/A	YES	
+2	47	قادرا	none	قادرا	قَادِر	ADJ	Acc	قَادِرًا	ًا	قادرا	قادراً	ًا		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+2	48	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+2	49	وضع	gen	وضع	وَضع	NOUN	Gen	وَضعِ	ِ	وضع	وضعٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+2	50	حد	gen	حد	حَدّ	NOUN	Gen	حَدٍّ	ٍ	حد	حدٍ	ٍ	Gen	reader_word	YES	YES	
+2	51	لعشرين	none	ل	لِ	ADP		لِ	ِ	لين	لَيْنِ	ِ		none	N/A	YES	
+2	52	لعشرين	gen	عشرين	عِشرُون	NUM	Gen	عِشرِينَ	َ	عشرينين	عشرينَيْنِ	ِ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ِ' vs gold 'َ' (Case Gen identical)
+2	53	سنة	nom	سنة	سَنَة	NOUN	Acc	سَنَةً	ً	سنة	سنةٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+2	54	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+2	55	حياة	gen	حياة	حَيَاة	NOUN	Gen	حَيَاةِ	ِ	حياة	حياةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+2	56	التشرد	gen	التشرد	تَشَرُّد	NOUN	Gen	اَلتَّشَرُّدِ	ِ	التشرد	التشردٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+2	57	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+2	58	شوارع	gen	شوارع	شَارِع	NOUN	Gen	شَوَارِعِ	ِ	شوارعين	شوارعِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ِ' (Case Gen identical)
+2	59	مدينة	nom	مدينة	مَدِينَة	NOUN	Gen	مَدِينَةِ	ِ	مدينة	مدينةٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Gen
+2	60	لونغ	gen	لونغ	لُونغ	X		لُونغ		لونغ	لونغ		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+2	61	بيتش	none	بيتش	بِيتش	X		بِيتش		بيتش	بيتش			none	N/A	N/A	Particle / non-case-bearing
+2	62	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+2	63	ولاية	gen	ولاية	وِلَايَة	NOUN	Gen	وِلَايَةِ	ِ	ولاية	ولايةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+2	64	كاليفورنيا	gen	كاليفورنيا	كَالِيفُورنِيَا	X		كَالِيفُورنِيَا		كاليفورنيا	كاليفورنياً	ًا	Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+2	65	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+3	1	وغادر	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+3	2	وغادر	none	غادر	غَادَر	VERB		غَادَرَ	َ	غادر	غادرَ	َ		none	N/A	YES	
+3	3	كنت	none	كنت	كِنت	X		كِنت		كنت	كنتَ	َ		none	N/A	N/A	Particle / non-case-bearing
+3	4	(	none	(	(	PUNCT		(		(	(			none	N/A	N/A	Particle / non-case-bearing
+3	5	45	none	45	45	NUM		٤٥		45	45			none	N/A	N/A	Particle / non-case-bearing
+3	6	عاما	nom	عاما	عَام	NOUN	Acc	عَامًا	ًا	عاما	عاماً	ًا	Nom	reader_word	NO	YES	Syntactic disagreement: pred Nom vs gold Acc
+3	7	)	none	)	)	PUNCT		)		)	)			none	N/A	N/A	Particle / non-case-bearing
+3	8	مساء	acc	مساء	مَسَاء	NOUN	Acc	مَسَاءَ	َ	مساء	مساءً	ً	Acc	reader_word	YES	NO	Tanwin difference: pred 'ً' vs gold 'َ' (Case Acc identical)
+3	9	الاربعاء	gen	الاربعاء	أَربِعَاء	NOUN	Gen	اَلأَربِعَاءِ	ِ	الاربعاء	الاربعاء		Gen	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'ِ' (Case Gen identical)
+3	10	المدينة	none	المدينة	مَدِينَة	NOUN	Acc	اَلمَدِينَةَ	َ	المدينة	المدينة			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+3	11	متوجها	none	متوجها	مُتَوَجِّه	ADJ	Acc	مُتَوَجِّهًا	ًا	متوجها	متوجهاً	ًا		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+3	12	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+3	13	ولاية	gen	ولاية	وِلَايَة	NOUN	Gen	وِلَايَةِ	ِ	ولاية	ولايةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+3	14	اوهايو	gen	اوهايو	أُوهَايُو	X		أُوهَايُو		اوهايو	اوهايو		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+3	15	(	none	(	(	PUNCT		(		(	(			none	N/A	N/A	Particle / non-case-bearing
+3	16	شمال	none	شمال	شَمَال	NOUN	Nom	شَمَالُ	ُ	شمال	شمال			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+3	17	شرق	gen	شرق	شَرق	NOUN	Gen	شَرقٍ	ٍ	شرق	شرق		Gen	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'ٍ' (Case Gen identical)
+3	18	)	none	)	)	PUNCT		)		)	)			none	N/A	N/A	Particle / non-case-bearing
+3	19	بعد	none	بعد	بَعدَ	ADP	Acc	بَعدَ	َ	بعد	بعد			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+3	20	ان	gen	ان	أَن	SCONJ		أَن		ان	ان		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+3	21	استقل	none	استقل	اِستَقَلّ	VERB		اِستَقَلَّ	َ	استقل	استقلَ	َ		none	N/A	YES	
+3	22	احد	nom	احد	أَحَد	NOUN	Acc	أَحَدَ	َ	احد	احدٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+3	23	باصات	gen	باصات	بَاص	NOUN	Gen	بَاصَاتِ	ِ	باصاتين	باصاتِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ِ' (Case Gen identical)
+3	24	شركة	none	شركة	شَرِكَة	NOUN	Gen	شَرِكَةِ	ِ	شركة	شركة			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+3	25	غريهاوند	gen	غريهاوند	غريهاوند	X		غريهاوند		غريهاوند	غريهاوند		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+3	26	الشهيرة	none	الشهيرة	شَهِير	ADJ	Gen	اَلشَّهِيرَةِ	ِ	الشهيرة	الشهيرة			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+3	27	التي	none	التي	اَلَّذِي	DET	Gen	اَلَّتِي		التي	التي			none	NO	N/A	Syntactic disagreement: pred  vs gold Gen
+3	28	تجوب	none	تجوب	جَاب	VERB		تَجُوبُ	ُ	تجوب	تجوبُ	ُ		none	N/A	YES	
+3	29	كل	acc	كل	كُلّ	NOUN	Acc	كُلَّ	َ	كلا	كلًا	ًا	Acc	reader_word	YES	NO	Tanwin difference: pred 'ًا' vs gold 'َ' (Case Acc identical)
+3	30	الولايات	gen	الولايات	وِلَايَة	NOUN	Gen	اَلوِلَايَاتِ	ِ	الولايات	الولاياتٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+3	31	الاميركية	gen	الاميركية	أَمِيرِكِيّ	ADJ	Gen	اَلأَمِيرِكِيَّةِ	ِ	الاميركية	الاميركيةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+3	32	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+4	1	وبدا	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+4	2	وبدا	none	بدا	بَدَا	VERB		بَدَا		بدا	بداً	ًا		none	N/A	N/A	Particle / non-case-bearing
+4	3	ستيفن	nom	ستيفن	ستِيفِن	X		ستِيفِن		ستيفن	ستيفن		Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+4	4	كنت	none	كنت	كِنت	X		كِنت		كنت	كنتَ	َ		none	N/A	N/A	Particle / non-case-bearing
+4	5	نحيلا	none	نحيلا	نَحِيل	ADJ	Acc	نَحِيلًا	ًا	نحيلاين	نحيلاَيْنِ	ِ		none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+4	6	جدا	gen	جدا	جِدّ	NOUN	Acc	جِدًّا		جدا	جداً	ًا	Gen	reader_word	NO	N/A	Syntactic disagreement: pred Gen vs gold Acc
+4	7	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+4	8	الا	none	الا	إِلَّا	PART		إِلَّا		الا	الا			none	N/A	N/A	Particle / non-case-bearing
+4	9	انه	none	أن	أَنَّ	SCONJ		أَنَّ	َ	أن	أن			none	N/A	NO	
+4	10	انه	gen	ه	هُوَ	PRON	Acc	هُ	ُ	ه	ه		Gen	reader_word	NO	NO	Pronoun (mabni / enclitic)
+4	11	اغتسل	none	اغتسل	اِغتَسَل	VERB		اِغتَسَلَ	َ	يغتسل	يَغتسلُ	ُ		none	N/A	NO	
+4	12	وحلق	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+4	13	وحلق	none	حلق	حَلَق	VERB		حَلَقَ	َ	حلق	حلقَ	َ		none	N/A	YES	
+4	14	ذقنه	none	ذقن	ذَقن	NOUN	Acc	ذَقنَ	َ	ذقنن	ذقنَنَ	َ		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+4	15	ذقنه	acc	ه	هُوَ	PRON	Gen	هُ	ُ	هن	هَنَ	َ	Acc	reader_word	NO	NO	Pronoun (mabni / enclitic)
+4	16	للمرة	none	ل	لِ	ADP		لِ	ِ	ل	ل			none	N/A	NO	
+4	17	للمرة	gen	المرة	مَرَّة	NOUN	Gen	اَلمَرَّةِ	ِ	المرة	المرةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+4	18	الاولى	nom	الاولى	أَوَّل	ADJ	Gen	اَلأُولَى		الاولى	الاولىً	ً	Nom	reader_word	NO	N/A	Syntactic disagreement: pred Nom vs gold Gen
+4	19	منذ	none	منذ	مُنذُ	ADP		مُنذُ	ُ	منذ	منذ			none	N/A	NO	
+4	20	فترة	gen	فترة	فَترَة	NOUN	Gen	فَترَةٍ	ٍ	فترة	فترةٍ	ٍ	Gen	reader_word	YES	YES	
+4	21	لا	none	لا	لَا	PART		لَا		لا	لاً	ًا		none	N/A	N/A	Particle / non-case-bearing
+4	22	بد	acc	بد	بُدّ	NOUN	Acc	بُدَّ	َ	بدا	بدًا	ًا	Acc	reader_word	YES	NO	Tanwin difference: pred 'ًا' vs gold 'َ' (Case Acc identical)
+4	23	ان	none	ان	أَن	SCONJ		أَن		ان	ان			none	N/A	N/A	Particle / non-case-bearing
+4	24	تكون	none	تكون	كَان	VERB		تَكُونَ	َ	تكون	تكونَ	َ		none	N/A	YES	
+4	25	طويلة	nom	طويلة	طَوِيل	ADJ	Acc	طَوِيلَةً	ً	طويلة	طويلةٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+4	26	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+5	1	وبما	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+5	2	وبما	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+5	3	وبما	none	ما	مَا	DET		مَا		ما	ماً	ًا		none	N/A	N/A	Particle / non-case-bearing
+5	4	ان	none	ان	أَنَّ	SCONJ		أَنَّ	َ	ان	ان			none	N/A	NO	
+5	5	المناسبة	nom	المناسبة	مُنَاسَبَة	NOUN	Acc	اَلمُنَاسَبَةَ	َ	المناسبة	المناسبةٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+5	6	تستحق	none	تستحق	اِستَحَقّ	VERB		تَستَحِقُّ	ُ	تستحق	تستحقُ	ُ		none	N/A	YES	
+5	7	العناء	acc	العناء	عَنَاء	NOUN	Acc	اَلعَنَاءَ	َ	العناء	العناءً	ً	Acc	reader_word	YES	NO	Tanwin difference: pred 'ً' vs gold 'َ' (Case Acc identical)
+5	8	اشترى	none	اشترى	اِشتَرَى	VERB		اِشتَرَى		اشترى	اشترىً	ً		none	N/A	N/A	Particle / non-case-bearing
+5	9	سروالا	none	سروالا	سِروَال	NOUN	Acc	سِروَالًا	ًا	سروالا	سروالاً	ًا		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+5	10	ازرق	gen	ازرق	أَزرَق	ADJ	Acc	أَزرَقَ	َ	ازرق	ازرقٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Acc
+5	11	وحذاء	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+5	12	وحذاء	gen	حذاء	حِذَاء	NOUN	Acc	حِذَاءً	ً	حذاء	حذاءٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Acc
+5	13	جديدين	gen	جديدين	جَدِيد	ADJ	Acc	جَدِيدَينِ	َيْنِ	جديدينين	جديدينَيْنِ	َيْنِ	Gen	reader_word	NO	YES	Syntactic disagreement: pred Gen vs gold Acc
+5	14	ومعطفا	none	و	وَ	CCONJ		وَ	َ	وين	وَيْنِ	ِ		none	N/A	NO	
+5	15	ومعطفا	gen	معطفا	مِعطَف	NOUN	Acc	مِعطَفًا	ًا	معطفاين	معطفاَيْنِ	ِ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Acc
+5	16	خفيفا	gen	خفيفا	خَفِيف	ADJ	Acc	خَفِيفًا	ًا	خفيفاين	خفيفاَيْنِ	ِ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Acc
+5	17	ليبدا	none	ل	لِ	CCONJ		لِ	ِ	يلان	يَلَانِ	ِ		none	N/A	YES	
+5	18	ليبدا	none	يبدأ	بَدَأ	VERB		يَبدَأَ	َ	يبدأان	يبدأَانِ	ِ		none	N/A	NO	
+5	19	بها	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+5	20	بها	gen	ها	هُوَ	PRON	Gen	هَا		ها	هاً	ًا	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ًا' vs gold '' (Case Gen identical)
+5	21	حياته	nom	حياة	حَيَاة	NOUN	Acc	حَيَاةَ	َ	حياة	حياةٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+5	22	حياته	gen	ه	هُوَ	PRON	Gen	هُ	ُ	ه	هٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ُ' (Case Gen identical)
+5	23	الجديدة	gen	الجديدة	جَدِيد	ADJ	Acc	اَلجَدِيدَةَ	َ	الجديدة	الجديدةٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Acc
+5	24	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+6	1	ولم	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+6	2	ولم	none	لم	لَم	PART		لَم		لم	لم			none	N/A	N/A	Particle / non-case-bearing
+6	3	يكن	none	يكن	كَان	AUX		يَكُن		يكن	يكنْ	ْ		none	N/A	N/A	Particle / non-case-bearing
+6	4	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+6	5	السهل	gen	السهل	سَهل	ADJ	Gen	اَلسَّهلِ	ِ	السهل	السهلٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+6	6	عليه	none	علي	عَلَى	ADP		عَلَي		علي	علي			none	N/A	N/A	Particle / non-case-bearing
+6	7	عليه	gen	ه	هُوَ	PRON	Gen	هِ	ِ	ه	ه		Gen	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'ِ' (Case Gen identical)
+6	8	مواجهة	gen	مواجهة	مُوَاجَهَة	NOUN	Nom	مُوَاجَهَةُ	ُ	مواجهة	مواجهةٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Nom
+6	9	كاميرات	gen	كاميرات	كَامِيرَا	NOUN	Gen	كَامِيرَاتِ	ِ	كاميرات	كاميراتٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+6	10	التلفزيون	gen	التلفزيون	تِلفِزيُون	NOUN	Gen	اَلتِّلفِزيُونِ	ِ	التلفزيون	التلفزيونٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+6	11	وعدسات	none	و	وَ	CCONJ		وَ	َ	وات	وَاتٍ	ٍ		none	N/A	NO	
+6	12	وعدسات	gen	عدسات	عَدَسَة	NOUN	Gen	عَدَسَاتِ	ِ	عدسات	عدساتٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+6	13	المصورين	gen	المصورين	مُصَوِّر	NOUN	Gen	اَلمُصَوِّرِينَ	َ	المصورين	المصورينِينَ	َ	Gen	reader_word	YES	YES	
+6	14	وهو	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+6	15	وهو	nom	هو	هُوَ	PRON	Nom	هُوَ	َ	هو	هو		Nom	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'َ' (Case Nom identical)
+6	16	يصعد	none	يصعد	صَعِد	VERB		يَصعَدُ	ُ	يصعد	يصعدُ	ُ		none	N/A	YES	
+6	17	الباص	acc	الباص	بَاص	NOUN	Acc	اَلبَاصَ	َ	الباصا	الباصًا	ًا	Acc	reader_word	YES	NO	Tanwin difference: pred 'ًا' vs gold 'َ' (Case Acc identical)
+6	18	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+7	1	وقال	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+7	2	وقال	none	قال	قَال	VERB		قَالَ	َ	قال	قالَ	َ		none	N/A	YES	
+7	3	بصوت	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+7	4	بصوت	gen	صوت	صَوت	NOUN	Gen	صَوتٍ	ٍ	صوت	صوتٍ	ٍ	Gen	reader_word	YES	YES	
+7	5	خافت	none	خافت	خَافِت	ADJ	Gen	خَافِتٍ	ٍ	خافت	خافت			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+7	6	يكاد	none	يكاد	كَاد	VERB		يَكَادُ	ُ	يكاد	يكادُ	ُ		none	N/A	YES	
+7	7	لا	none	لا	لَا	PART		لَا		لا	لاً	ًا		none	N/A	N/A	Particle / non-case-bearing
+7	8	يسمع	none	يسمع	سَمِع	VERB		يُسمَعُ	ُ	يسمع	يسمعْ	ْ		none	N/A	NO	
+7	9	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+7	10	الامر	nom	الامر	أَمر	NOUN	Nom	اَلأَمرُ	ُ	الامر	الامرٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+7	11	يخيفني	none	يخيف	أَخَاف	VERB		يُخِيفُ	ُ	يخيف	يخيفُ	ُ		none	N/A	YES	
+7	12	يخيفني	none	ني	هُوَ	PRON	Acc	نِي		ني	نيُ	ُ		none	NO	N/A	Pronoun (mabni / enclitic)
+7	13	بعض	acc	بعض	بَعض	NOUN	Acc	بَعضَ	َ	بعضا	بعضًا	ًا	Acc	reader_word	YES	NO	Tanwin difference: pred 'ًا' vs gold 'َ' (Case Acc identical)
+7	14	الشيء	gen	الشيء	شَيء	NOUN	Gen	اَلشَّيءِ	ِ	الشيء	الشيءٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+7	15	(	none	(	(	PUNCT		(		(	(			none	N/A	N/A	Particle / non-case-bearing
+7	16	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+7	17	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+7	18	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+7	19	)	none	)	)	PUNCT		)		)	)			none	N/A	N/A	Particle / non-case-bearing
+7	20	انها	none	إن	إِنَّ	PART		إِنَّ	َ	إن	إن			none	N/A	NO	
+7	21	انها	gen	ها	هُوَ	PRON	Acc	هَا		ها	هاً	ًا	Gen	reader_word	NO	N/A	Pronoun (mabni / enclitic)
+7	22	مفاجأة	none	مفاجأة	مُفَاجَأَة	NOUN	Nom	مُفَاجَأَةٌ	ٌ	مفاجأة	مفاجأة			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+7	23	بالفعل	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+7	24	بالفعل	gen	الفعل	فِعل	NOUN	Gen	اَلفِعلِ	ِ	الفعل	الفعلٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+7	25	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+8	1	لن	none	لن	لَن	PART		لَن		لن	لن			none	N/A	N/A	Particle / non-case-bearing
+8	2	اكون	none	اكون	كَان	AUX		أَكُونَ	َ	يكون	يَكونَ	َ		none	N/A	YES	
+8	3	متشردا	nom	متشردا	مُتَشَرِّد	ADJ	Acc	مُتَشَرِّدًا	ًا	متشرداان	متشرداَانِ	ِ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+8	4	بعد	gen	بعد	بَعدَ	ADP	Acc	بَعدَ	َ	بعد	بعدٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Acc
+8	5	اليوم	gen	اليوم	يَوم	NOUN	Gen	اَليَومِ	ِ	اليوم	اليومٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+8	6	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+8	7	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+9	1	وبعد	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+9	2	وبعد	nom	بعد	بَعدَ	ADP	Acc	بَعدَ	َ	بعد	بعدٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+9	3	ان	none	ان	أَن	SCONJ		أَن		ان	ان			none	N/A	N/A	Particle / non-case-bearing
+9	4	ودع	none	ودع	وَدَّع	VERB		وَدَّعَ	َ	ودع	ودعَ	َ		none	N/A	YES	
+9	5	اصحابه	none	أصحاب	صَاحِب	NOUN	Acc	أَصحَابَ	َ	أصحابين	أصحابِينَ	َ		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+9	6	اصحابه	gen	ه	هُوَ	PRON	Gen	هُ	ُ	هين	هِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ُ' (Case Gen identical)
+9	7	وعناصر	none	و	وَ	CCONJ		وَ	َ	وين	وِينَ	َ		none	N/A	YES	
+9	8	وعناصر	acc	عناصر	عُنصُر	NOUN	Acc	عَنَاصِرَ	َ	عناصرين	عناصرِينَ	َ	Acc	reader_word	YES	YES	
+9	9	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+9	10	الشرطة	gen	الشرطة	شُرطَة	NOUN	Gen	اَلشُّرطَةِ	ِ	الشرطة	الشرطةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+9	11	وابناء	none	و	وَ	CCONJ		وَ	َ	وين	وِينَ	َ		none	N/A	YES	
+9	12	وابناء	none	أبناء	اِبن	NOUN	Acc	أَبنَاءَ	َ	أبناءين	أبناءِينَ	َ		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+9	13	الحي	gen	الحي	حَيّ	NOUN	Gen	اَلحَيِّ	ِ	الح	الحٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+9	14	الذي	none	الذي	اَلَّذِي	DET	Gen	اَلَّذِي		الذي	اَلَّذِي			none	NO	N/A	Syntactic disagreement: pred  vs gold Gen
+9	15	كان	none	كان	كَان	VERB		كَانَ	َ	كان	كانَ	َ		none	N/A	YES	
+9	16	يبيت	none	يبيت	بَات	VERB		يَبِيتُ	ُ	يبيت	يبيتُ	ُ		none	N/A	YES	
+9	17	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+9	18	شوارعه	none	شوارع	شَارِع	NOUN	Gen	شَوَارِعِ	ِ	شوارعين	شوارعِينَ	َ		none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+9	19	شوارعه	gen	ه	هُوَ	PRON	Gen	هِ	ِ	هين	هِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ِ' (Case Gen identical)
+9	20	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+9	21	العراء	gen	العراء	عَرَاء	NOUN	Gen	اَلعَرَاءِ	ِ	العراء	العراءٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+9	22	صعد	none	صعد	صَعِد	VERB		صَعِدَ	َ	صعد	صعدَ	َ		none	N/A	YES	
+9	23	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+9	24	الباص	gen	الباص	بَاص	NOUN	Gen	اَلبَاصِ	ِ	الباص	الباصٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+9	25	ليترك	none	ل	لِ	CCONJ		لِ	ِ	يل	يَلُ	ُ		none	N/A	NO	
+9	26	ليترك	none	يترك	تَرَك	VERB		يَترُكَ	َ	يترك	يتركُ	ُ		none	N/A	NO	
+9	27	لونغ	nom	لونغ	لُونغ	X		لُونغ		لونغ	لونغ		Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+9	28	بيتش	acc	بيتش	بِيتش	X		بِيتش		بيتش	بيتش		Acc	reader_word	N/A	N/A	Particle / non-case-bearing
+9	29	الواقعة	none	الواقعة	وَاقِع	ADJ	Acc	اَلوَاقِعَةَ	َ	الواقعة	الواقعة			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+9	30	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+9	31	بعد	gen	بعد	بُعد	NOUN	Gen	بُعدِ	ِ	بعد	بعدٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+9	32	ثلاثين	gen	ثلاثين	ثَلَاثُون	NUM	Gen	ثَلَاثِينَ	َ	ثلاثين	ثلاثينِينَ	َ	Gen	reader_word	YES	YES	
+9	33	كلم	none	كلم	كلم	X		كلم		كلم	كلم			none	N/A	N/A	Particle / non-case-bearing
+9	34	جنوب	none	جنوب	جَنُوب	NOUN	Acc	جَنُوبَ	َ	جنوب	جنوب			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+9	35	لوس	gen	لوس	لُوس	X		لُوس		لوس	لوس		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+9	36	انجليس	none	انجليس	أَنجِلِيس	X		أَنجِلِيس		انجليس	انجليس			none	N/A	N/A	Particle / non-case-bearing
+9	37	بعد	none	بعد	بَعدَ	ADP	Acc	بَعدَ	َ	بعد	بعد			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+9	38	ان	gen	ان	أَن	SCONJ		أَن		ان	ان		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+9	39	امضى	none	امضى	أَمضَى	VERB		أَمضَى		امضى	امضىً	ً		none	N/A	N/A	Particle / non-case-bearing
+9	40	فيها	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+9	41	فيها	gen	ها	هُوَ	PRON	Gen	هَا		ها	هاً	ًا	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ًا' vs gold '' (Case Gen identical)
+9	42	نحو	gen	نحو	نَحوَ	ADP	Acc	نَحوَ	َ	نحو	نحوٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Acc
+9	43	عشرين	gen	عشرين	عِشرُون	NUM	Gen	عِشرِينَ	َ	عشرين	عشرينِينَ	َ	Gen	reader_word	YES	YES	
+9	44	عاما	nom	عاما	عَام	NOUN	Acc	عَامًا	ًا	عاما	عاماً	ًا	Nom	reader_word	NO	YES	Syntactic disagreement: pred Nom vs gold Acc
+9	45	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+10	1	وروى	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+10	2	وروى	none	روى	رَوَى	VERB		رَوَى		روى	روىً	ً		none	N/A	N/A	Particle / non-case-bearing
+10	3	الشرطي	nom	الشرطي	شُرطِيّ	NOUN	Nom	اَلشُّرطِيُّ	ُ	الشرط	الشرطٍ	ٍ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ُ' (Case Nom identical)
+10	4	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+10	5	لونغ	gen	لونغ	لُونغ	X		لُونغ		لونغ	لونغ		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+10	6	بيتش	acc	بيتش	بِيتش	X		بِيتش		بيتش	بيتش		Acc	reader_word	N/A	N/A	Particle / non-case-bearing
+10	7	ديفيد	none	ديفيد	دِيفِيد	X		دِيفِيد		ديفيد	ديفيد			none	N/A	N/A	Particle / non-case-bearing
+10	8	مارندر	none	مارندر	مارندر	X		مارندر		مارندر	مارندر			none	N/A	N/A	Particle / non-case-bearing
+10	9	انها	none	أن	أَنَّ	SCONJ		أَنَّ	َ	أن	أن			none	N/A	NO	
+10	10	انها	gen	ها	هُوَ	PRON	Acc	هَا		ها	هاً	ًا	Gen	reader_word	NO	N/A	Pronoun (mabni / enclitic)
+10	11	المرة	acc	المرة	مَرَّة	NOUN	Nom	اَلمَرَّةُ	ُ	المرة	المرةً	ً	Acc	reader_word	NO	NO	Syntactic disagreement: pred Acc vs gold Nom
+10	12	الثانية	acc	الثانية	ثَانِي	ADJ	Nom	اَلثَّانِيَةُ	ُ	الثانية	الثانيةً	ً	Acc	reader_word	NO	NO	Syntactic disagreement: pred Acc vs gold Nom
+10	13	خلال	none	خلال	خِلَالَ	ADP	Acc	خِلَالَ	َ	خلال	خلال			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+10	14	يومين	gen	يومين	يَوم	NOUN	Gen	يَومَينِ	َيْنِ	يومينين	يومينَيْنِ	َيْنِ	Gen	reader_word	YES	YES	
+10	15	التي	none	التي	اَلَّذِي	DET	Nom	اَلَّتِي		التي	التي			none	NO	N/A	Syntactic disagreement: pred  vs gold Nom
+10	16	يحاول	none	يحاول	حَاوَل	VERB		يُحَاوِلُ	ُ	يحاول	يحاولُ	ُ		none	N/A	YES	
+10	17	فيها	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+10	18	فيها	gen	ها	هُوَ	PRON	Gen	هَا		ها	هاً	ًا	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ًا' vs gold '' (Case Gen identical)
+10	19	ستيفن	gen	ستيفن	ستِيفِن	X		ستِيفِن		ستيفن	ستيفن		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+10	20	كنت	none	كنت	كِنت	X		كِنت		كنت	كنتَ	َ		none	N/A	N/A	Particle / non-case-bearing
+10	21	استقلال	nom	استقلال	اِستِقلَال	NOUN	Acc	اِستِقلَالَ	َ	استقلال	استقلالٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+10	22	الباص	gen	الباص	بَاص	NOUN	Gen	اَلبَاصِ	ِ	الباص	الباصٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+10	23	للحصول	none	ل	لِ	ADP		لِ	ِ	ل	ل			none	N/A	NO	
+10	24	للحصول	gen	الحصول	حُصُول	NOUN	Gen	اَلحُصُولِ	ِ	الحصول	الحصولٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+10	25	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+10	26	الميراث	gen	الميراث	مِيرَاث	NOUN	Gen	اَلمِيرَاثِ	ِ	الميراث	الميراثٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+10	27	الموعود	gen	الموعود	مَوعُود	ADJ	Gen	اَلمَوعُودِ	ِ	الموعود	الموعودٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+10	28	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+11	1	وقال	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+11	2	وقال	none	قال	قَال	VERB		قَالَ	َ	قال	قالَ	َ		none	N/A	YES	
+11	3	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+11	4	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+11	5	المرة	gen	المرة	مَرَّة	NOUN	Gen	اَلمَرَّةِ	ِ	المرة	المرةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+11	6	الاولى	none	الاولى	أَوَّل	ADJ	Gen	اَلأُولَى		الاولى	الاولىً	ً		none	NO	N/A	Syntactic disagreement: pred  vs gold Gen
+11	7	كانت	none	كانت	كَان	AUX		كَانَت		كانت	كانت			none	N/A	N/A	Particle / non-case-bearing
+11	8	رائحته	none	رائحة	رَائِحَة	NOUN	Nom	رَائِحَةُ	ُ	رائحة	رائحة			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+11	9	رائحته	gen	ه	هُوَ	PRON	Gen	هُ	ُ	ه	هٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ُ' (Case Gen identical)
+11	10	نتنة	none	نتنة	نَتِن	ADJ	Acc	نَتِنَةً	ً	نتنةن	نتنةَنَ	َ		none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+11	11	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+11	12	حد	gen	حد	حَدّ	NOUN	Gen	حَدٍّ	ٍ	حد	حدٍ	ٍ	Gen	reader_word	YES	YES	
+11	13	دفع	nom	دفع	دَفَع	VERB		دَفَعَ	َ	دفع	دفعٌ	ٌ	Nom	reader_word	N/A	NO	
+11	14	سائق	gen	سائق	سَائِق	NOUN	Acc	سَائِقَ	َ	سائق	سائقٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Acc
+11	15	الباص	gen	الباص	بَاص	NOUN	Gen	اَلبَاصِ	ِ	الباص	الباصٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+11	16	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+11	17	منعه	none	منع	مَنع	NOUN	Gen	مَنعِ	ِ	منع	منع			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+11	18	منعه	gen	ه	هُوَ	PRON	Gen	هِ	ِ	ه	هٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+11	19	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+11	20	الصعود	gen	الصعود	صُعُود	NOUN	Gen	اَلصُّعُودِ	ِ	الصعود	الصعودٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+11	21	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+11	22	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+11	23	اشارة	gen	اشارة	إِشَارَة	NOUN	Gen	إِشَارَةٍ	ٍ	اشارة	اشارةٍ	ٍ	Gen	reader_word	YES	YES	
+11	24	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+11	25	رفضه	none	رفض	رَفض	NOUN	Gen	رَفضِ	ِ	رفض	رفض			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+11	26	رفضه	gen	ه	هُوَ	PRON	Gen	هِ	ِ	ه	هٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+11	27	الاغتسال	nom	الاغتسال	اِغتِسَال	NOUN	Acc	اَلِاغتِسَالَ	َ	الاغتسال	الاغتسالٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+11	28	وادمانه	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+11	29	وادمانه	none	إدمان	إِدمَان	NOUN	Gen	إِدمَانِ	ِ	إدمان	إدمان			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+11	30	وادمانه	gen	ه	هُوَ	PRON	Gen	هِ	ِ	ه	هٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+11	31	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+11	32	الكحول	gen	الكحول	كُحُول	NOUN	Gen	اَلكُحُولِ	ِ	الكحول	الكحولٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+11	33	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+12	1	وطوال	none	و	وَ	CCONJ		وَ	َ	وين	وِينَ	َ		none	N/A	YES	
+12	2	وطوال	none	طوال	طِوَالَ	ADP	Acc	طِوَالَ	َ	طوالين	طوالِينَ	َ		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+12	3	عشرين	gen	عشرين	عِشرُون	NUM	Gen	عِشرِينَ	َ	عشرين	عشرينِينَ	َ	Gen	reader_word	YES	YES	
+12	4	عاما	nom	عاما	عَام	NOUN	Acc	عَامًا	ًا	عاما	عاماً	ًا	Nom	reader_word	NO	YES	Syntactic disagreement: pred Nom vs gold Acc
+12	5	اعتاش	none	اعتاش	اِعتَاش	VERB		اِعتَاشَ	َ	يعتاش	يَعتاشُ	ُ		none	N/A	NO	
+12	6	ستيفن	acc	ستيفن	ستِيفِن	X		ستِيفِن		ستيفن	ستيفن		Acc	reader_word	N/A	N/A	Particle / non-case-bearing
+12	7	كنت	none	كنت	كِنت	X		كِنت		كنت	كنتَ	َ		none	N/A	N/A	Particle / non-case-bearing
+12	8	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+12	9	جمع	gen	جمع	جَمع	NOUN	Gen	جَمعِ	ِ	جمع	جمعٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+12	10	الزجاجات	gen	الزجاجات	زُجَاجَة	NOUN	Gen	اَلزُّجَاجَاتِ	ِ	الزجاجات	الزجاجاتٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+12	11	الفارغة	gen	الفارغة	فَارِغ	ADJ	Gen	اَلفَارِغَةِ	ِ	الفارغة	الفارغةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+12	12	والمعلبات	none	و	وَ	CCONJ		وَ	َ	وين	وِينَ	َ		none	N/A	YES	
+12	13	والمعلبات	gen	المعلبات	مُعَلَّب	NOUN	Gen	اَلمُعَلَّبَاتِ	ِ	المعلباتين	المعلباتِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ِ' (Case Gen identical)
+12	14	الفارغة	gen	الفارغة	فَارِغ	ADJ	Gen	اَلفَارِغَةِ	ِ	الفارغة	الفارغةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+12	15	التي	none	التي	اَلَّذِي	DET	Gen	اَلَّتِي		التي	التي			none	NO	N/A	Syntactic disagreement: pred  vs gold Gen
+12	16	كان	none	كان	كَان	VERB		كَانَ	َ	كان	كانَ	َ		none	N/A	YES	
+12	17	يبيعها	none	يبيع	بَاع	VERB		يَبِيعُ	ُ	يبيع	يبيعُ	ُ		none	N/A	YES	
+12	18	يبيعها	acc	ها	هُوَ	PRON	Acc	هَا		يها	يَهاً	ًا	Acc	reader_word	YES	N/A	Tanwin difference: pred 'ًا' vs gold '' (Case Acc identical)
+12	19	لاحقا	nom	لاحقا	لَاحِق	ADJ	Acc	لَاحِقًا	ًا	لاحقا	لاحقاً	ًا	Nom	reader_word	NO	YES	Syntactic disagreement: pred Nom vs gold Acc
+12	20	ليحصل	none	ل	لِ	CCONJ		لِ	ِ	يل	يَلُ	ُ		none	N/A	NO	
+12	21	ليحصل	none	يحصل	حَصَل	VERB		يَحصُلَ	َ	يحصل	يحصلُ	ُ		none	N/A	NO	
+12	22	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+12	23	ما	none	ما	مَا	DET		مَا		ما	ماً	ًا		none	N/A	N/A	Particle / non-case-bearing
+12	24	يسد	none	يسد	سَدّ	VERB		يَسُدُّ	ُ	يسد	يسدُ	ُ		none	N/A	YES	
+12	25	رمقه	none	رمق	رَمَق	NOUN	Acc	رَمَقَ	َ	رمق	رمقَ	َ		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+12	26	رمقه	acc	ه	هُوَ	PRON	Gen	هُ	ُ	ه	هَ	َ	Acc	reader_word	NO	NO	Pronoun (mabni / enclitic)
+12	27	ويؤمن	none	و	وَ	CCONJ		وَ	َ	يو	يَوُ	ُ		none	N/A	NO	
+12	28	ويؤمن	none	يؤمن	أَمَّن	VERB		يُؤَمِّنُ	ُ	يؤمن	يؤمنُ	ُ		none	N/A	YES	
+12	29	له	none	ل	لِ	ADP		لَ	َ	ل	ل			none	N/A	NO	
+12	30	له	gen	ه	هُوَ	PRON	Gen	هُ	ُ	ه	ه		Gen	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'ُ' (Case Gen identical)
+12	31	زجاجات	gen	زجاجات	زُجَاجَة	NOUN	Acc	زُجَاجَاتِ	ِ	زجاجات	زجاجاتٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Acc
+12	32	النبيذ	gen	النبيذ	نَبِيذ	NOUN	Gen	اَلنَّبِيذِ	ِ	النبيذ	النبيذٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+12	33	والبيرة	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+12	34	والبيرة	gen	البيرة	بِيرَة	NOUN	Gen	اَلبِيرَةِ	ِ	البيرة	البيرةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+12	35	ليلا	nom	ليلا	لَيل	NOUN	Acc	لَيلًا	ًا	ليلا	ليلاً	ًا	Nom	reader_word	NO	YES	Syntactic disagreement: pred Nom vs gold Acc
+12	36	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+13	1	وكان	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+13	2	وكان	none	كان	كَان	VERB		كَانَ	َ	كان	كانَ	َ		none	N/A	YES	
+13	3	ينام	none	ينام	نَام	VERB		يَنَامُ	ُ	ينام	ينامُ	ُ		none	N/A	YES	
+13	4	عادة	acc	عادة	عَادَة	NOUN	Acc	عَادَةً	ً	عادة	عادةً	ً	Acc	reader_word	YES	YES	
+13	5	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+13	6	شارع	gen	شارع	شَارِع	NOUN	Gen	شَارِعٍ	ٍ	شارع	شارعٍ	ٍ	Gen	reader_word	YES	YES	
+13	7	صغير	nom	صغير	صَغِير	ADJ	Gen	صَغِيرٍ	ٍ	صغير	صغيرٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Gen
+13	8	يقع	none	يقع	وَقَع	VERB		يَقَعُ	ُ	يقع	يقعُ	ُ		none	N/A	YES	
+13	9	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+13	10	وسط	gen	وسط	وَسط	NOUN	Gen	وَسطِ	ِ	وسط	وسطٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+13	11	مدينة	acc	مدينة	مَدِينَة	NOUN	Gen	مَدِينَةِ	ِ	مدينة	مدينةً	ً	Acc	reader_word	NO	NO	Syntactic disagreement: pred Acc vs gold Gen
+13	12	لونغ	gen	لونغ	لُونغ	X		لُونغ		لونغ	لونغ		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+13	13	بيتش	nom	بيتش	بِيتش	X		بِيتش		بيتش	بيتش		Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+13	14	ولاحقته	none	و	وَ	CCONJ		وَ	َ	وة	وَة			none	N/A	NO	
+13	15	ولاحقته	none	لاحقت	لَاحَق	VERB		لَاحَقَت		لاحقتة	لاحقتَة			none	N/A	N/A	Particle / non-case-bearing
+13	16	ولاحقته	gen	ه	هُوَ	PRON	Acc	هُ	ُ	هة	هَةٍ	ٍ	Gen	reader_word	NO	NO	Pronoun (mabni / enclitic)
+13	17	الشرطة	nom	الشرطة	شُرطَة	NOUN	Nom	اَلشُّرطَةُ	ُ	الشرطة	الشرطةٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+13	18	مرارا	none	مرارا	مِرَار	NOUN	Acc	مِرَارًا	ًا	مرارا	مراراً	ًا		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+13	19	بتهم	none	ب	بِ	ADP		بِ	ِ	بات	بَاتٍ	ٍ		none	N/A	NO	
+13	20	بتهم	gen	تهم	تُهمَة	NOUN	Gen	تُهَمٍ	ٍ	تهمات	تهمَاتٍ	ٍ	Gen	reader_word	YES	YES	
+13	21	غير	none	غير	غَير	NOUN	Gen	غَيرِ	ِ	غير	غير			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+13	22	خطيرة	none	خطيرة	خَطِير	ADJ	Gen	خَطِيرَةٍ	ٍ	خطيرة	خطيرة			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+13	23	خصوصا	gen	خصوصا	خُصُوص	NOUN	Acc	خُصُوصًا	ًا	خصوصا	خصوصاً	ًا	Gen	reader_word	NO	YES	Syntactic disagreement: pred Gen vs gold Acc
+13	24	الافراط	none	الافراط	إِفرَاط	NOUN	Nom	اَلإِفرَاطُ	ُ	الافراط	الافراط			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+13	25	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+13	26	شرب	none	شرب	شُرب	NOUN	Gen	شُربِ	ِ	شرب	شربَ	َ		none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+13	27	الكحول	acc	الكحول	كُحُول	NOUN	Gen	اَلكُحُولِ	ِ	الكحولا	الكحولًا	ًا	Acc	reader_word	NO	NO	Syntactic disagreement: pred Acc vs gold Gen
+13	28	والسكر	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+13	29	والسكر	none	السكر	سُكر	NOUN	Nom	اَلسُّكرُ	ُ	السكر	السكر			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+13	30	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+14	1	ويبلغ	none	و	وَ	CCONJ		وَ	َ	يو	يَوُ	ُ		none	N/A	NO	
+14	2	ويبلغ	none	يبلغ	بَلَغ	VERB		يَبلُغُ	ُ	يبلغ	يبلغُ	ُ		none	N/A	YES	
+14	3	عدد	nom	عدد	عَدَد	NOUN	Nom	عَدَدُ	ُ	عدد	عددٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+14	4	المشردين	gen	المشردين	مُشَرَّد	ADJ	Gen	اَلمُشَرَّدِينَ	ِينَ	المشردين	المشردينِينَ	ِينَ	Gen	reader_word	YES	YES	
+14	5	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+14	6	كونتية	gen	كونتية	كُونتِيَّة	NOUN	Gen	كُونتِيَّةِ	ِ	كونتية	كونتيةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+14	7	لوس	gen	لوس	لُوس	X		لُوس		لوس	لوس		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+14	8	انجليس	none	انجليس	أَنجِلِيس	X		أَنجِلِيس		انجليس	انجليس			none	N/A	N/A	Particle / non-case-bearing
+14	9	نحو	none	نحو	نَحوَ	ADP	Acc	نَحوَ	َ	نحو	نحو			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+14	10	84	gen	84	84	NUM		٨٤		84	84			none	N/A	N/A	Particle / non-case-bearing
+14	11	الف	none	الف	أَلف	NUM	Acc	أَلفَ	َ	الف	الف			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+14	12	شخص	gen	شخص	شَخص	NOUN	Gen	شَخصٍ	ٍ	شخص	شخصٍ	ٍ	Gen	reader_word	YES	YES	
+14	13	بينهم	none	بين	بَينَ	ADP	Acc	بَينَ	َ	بين	بين			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+14	14	بينهم	gen	هم	هُوَ	PRON	Gen	هُم		هم	همٍ	ٍ	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ٍ' vs gold '' (Case Gen identical)
+14	15	تسعة	none	تسعة	تِسعَة	NUM	Nom	تِسعَةُ	ُ	تسعة	تسعة			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+14	16	الاف	gen	الاف	أَلف	NUM	Gen	آلَافِ	ِ	الافات	الافَاتٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+14	17	طفل	none	طفل	طِفل	NOUN	Gen	طِفلٍ	ٍ	طفل	طفل			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+14	18	بينما	none	بينما	بَينَمَا	CCONJ		بَينَمَا		بينما	بينماً	ًا		none	N/A	N/A	Particle / non-case-bearing
+14	19	لا	none	لا	لَا	PART		لَا		لا	لاً	ًا		none	N/A	N/A	Particle / non-case-bearing
+14	20	تتسع	none	تتسع	اِتَّسَع	VERB		تَتَّسِعُ	ُ	تتسع	تتسعُ	ُ		none	N/A	YES	
+14	21	المراكز	acc	المراكز	مَركَز	NOUN	Nom	اَلمَرَاكِزُ	ُ	المراكزين	المراكزِينَ	َ	Acc	reader_word	NO	NO	Syntactic disagreement: pred Acc vs gold Nom
+14	22	الخاصة	acc	الخاصة	خَاصّ	ADJ	Nom	اَلخَاصَّةُ	ُ	الخاصة	الخاصةً	ً	Acc	reader_word	NO	NO	Syntactic disagreement: pred Acc vs gold Nom
+14	23	لاستقبالهم	none	ل	لِ	ADP		لِ	ِ	ل	ل			none	N/A	NO	
+14	24	لاستقبالهم	gen	استقبال	اِستِقبَال	NOUN	Gen	اِستِقبَالِ	ِ	استقبال	استقبالٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+14	25	لاستقبالهم	gen	هم	هُوَ	PRON	Gen	هِم		هم	همٍ	ٍ	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ٍ' vs gold '' (Case Gen identical)
+14	26	سوى	none	سوى	سِوَى	ADP		سِوَى		سوى	سوىً	ً		none	N/A	N/A	Particle / non-case-bearing
+14	27	ل	none	ل	لِ	ADP		لِ	ِ	ل	ل			none	N/A	NO	
+14	28	13600	gen	13600	13600	NUM		١٣٦٠٠		13600	13600			none	N/A	N/A	Particle / non-case-bearing
+14	29	سرير	none	سرير	سَرِير	NOUN	Gen	سَرِيرٍ	ٍ	سرير	سرير			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+14	30	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+15	1	وقالت	none	و	وَ	CCONJ		وَ	َ	وت	وْتْ	ْ		none	N/A	NO	
+15	2	وقالت	none	قالت	قَال	VERB		قَالَت		قالت	قالت			none	N/A	N/A	Particle / non-case-bearing
+15	3	روث	acc	روث	روث	X		روث		روثا	روثًا	ًا	Acc	reader_word	N/A	N/A	Particle / non-case-bearing
+15	4	شوارتز	gen	شوارتز	شوَارتز	X		شوَارتز		شوارتز	شوارتز		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+15	5	التي	none	التي	اَلَّذِي	DET	Nom	اَلَّتِي		التي	التي			none	NO	N/A	Syntactic disagreement: pred  vs gold Nom
+15	6	تعمل	none	تعمل	عَمِل	VERB		تَعمَلُ	ُ	تعمل	تعملُ	ُ		none	N/A	YES	
+15	7	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+15	8	منظمة	gen	منظمة	مُنَظَّمَة	NOUN	Gen	مُنَظَّمَةٍ	ٍ	منظمة	منظمةٍ	ٍ	Gen	reader_word	YES	YES	
+15	9	خاصة	nom	خاصة	خَاصّ	ADJ	Gen	خَاصَّةٍ	ٍ	خاصة	خاصةٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Gen
+15	10	بمساعدة	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+15	11	بمساعدة	gen	مساعدة	مُسَاعَدَة	NOUN	Gen	مُسَاعَدَةِ	ِ	مساعدة	مساعدةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+15	12	المشردين	gen	المشردين	مُشَرَّد	ADJ	Gen	اَلمُشَرَّدِينَ	ِينَ	المشردين	المشردينِينَ	ِينَ	Gen	reader_word	YES	YES	
+15	13	لوكالة	none	ل	لِ	ADP		لِ	ِ	ل	ل			none	N/A	NO	
+15	14	لوكالة	gen	وكالة	وِكَالَة	NOUN	Gen	وِكَالَةِ	ِ	وكالة	وكالةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+15	15	فرانس	gen	فرانس	فرَانس	X		فرَانس		فرانس	فرانس		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+15	16	برس	acc	برس	برِس	X		برِس		برس	برس		Acc	reader_word	N/A	N/A	Particle / non-case-bearing
+15	17	ان	none	ان	إِنَّ	SCONJ		إِنَّ	َ	ان	ان			none	N/A	NO	
+15	18	كونتية	nom	كونتية	كُونتِيَّة	NOUN	Acc	كُونتِيَّةَ	َ	كونتية	كونتيةٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+15	19	لوس	gen	لوس	لُوس	X		لُوس		لوس	لوس		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+15	20	انجليس	none	انجليس	أَنجِلِيس	X		أَنجِلِيس		انجليس	انجليس			none	N/A	N/A	Particle / non-case-bearing
+15	21	تقدم	none	تقدم	قَدَّم	VERB		تُقَدِّمُ	ُ	تقدم	تقدمَ	َ		none	N/A	NO	
+15	22	مساعدات	acc	مساعدات	مُسَاعِدَة	NOUN	Acc	مُسَاعِدَاتٍ	ٍ	مساعدات	مساعداتٍ	ٍ	Acc	reader_word	YES	YES	
+15	23	للمشردين	none	ل	لِ	ADP		لِ	ِ	لين	لَيْنِ	ِ		none	N/A	YES	
+15	24	للمشردين	gen	المشردين	مُشَرَّد	ADJ	Gen	اَلمُشَرَّدِينَ	ِينَ	المشردينين	المشردينَيْنِ	ِ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ِ' vs gold 'ِينَ' (Case Gen identical)
+15	25	الا	none	الا	إِلَّا	PART		إِلَّا		الا	الا			none	N/A	N/A	Particle / non-case-bearing
+15	26	ان	none	ان	أَنَّ	SCONJ		أَنَّ	َ	ان	ان			none	N/A	NO	
+15	27	كنت	none	كنت	كِنت	X		كِنت		كنت	كنتَ	َ		none	N/A	N/A	Particle / non-case-bearing
+15	28	يعاني	none	يعاني	عَانَى	VERB		يُعَانِي		يعاني	يعانيُ	ُ		none	N/A	N/A	Particle / non-case-bearing
+15	29	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+15	30	اضطرابات	gen	اضطرابات	اِضطِرَاب	NOUN	Gen	اِضطِرَابَاتٍ	ٍ	اضطراباتين	اضطراباتِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ٍ' (Case Gen identical)
+15	31	عقلية	acc	عقلية	عَقلِيّ	ADJ	Gen	عَقلِيَّةٍ	ٍ	عقلية	عقليةً	ً	Acc	reader_word	NO	NO	Syntactic disagreement: pred Acc vs gold Gen
+15	32	تحول	none	تحول	حَال	VERB		تَحُولُ	ُ	تحول	تحولَ	َ		none	N/A	NO	
+15	33	دون	nom	دون	دُونَ	ADP	Acc	دُونَ	َ	دون	دونٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+15	34	تقديم	gen	تقديم	تَقدِيم	NOUN	Gen	تَقدِيمِ	ِ	تقديم	تقديمٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+15	35	مساعدات	none	مساعدات	مُسَاعِدَة	NOUN	Gen	مُسَاعِدَاتٍ	ٍ	مساعدات	مساعداتٍ	ٍ		none	NO	YES	Syntactic disagreement: pred  vs gold Gen
+15	36	جدية	none	جدية	جِدِّيّ	ADJ	Gen	جِدِّيَّةٍ	ٍ	جدية	جدية			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+15	37	له	none	ل	لِ	ADP		لَ	َ	ل	ل			none	N/A	NO	
+15	38	له	gen	ه	هُوَ	PRON	Gen	هُ	ُ	ه	ه		Gen	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'ُ' (Case Gen identical)
+15	39	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+16	1	واضافت	none	و	وَ	CCONJ		وَ	َ	وت	وْتْ	ْ		none	N/A	NO	
+16	2	واضافت	none	أضافت	أَضَاف	VERB		أَضَافَت		أضافت	أضافت			none	N/A	N/A	Particle / non-case-bearing
+16	3	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+16	4	ان	none	ان	أَنَّ	SCONJ		أَنَّ	َ	ان	ان			none	N/A	NO	
+16	5	ستيفن	none	ستيفن	ستِيفِن	X		ستِيفِن		ستيفن	ستيفن			none	N/A	N/A	Particle / non-case-bearing
+16	6	كنت	none	كنت	كِنت	X		كِنت		كنت	كنتَ	َ		none	N/A	N/A	Particle / non-case-bearing
+16	7	ينتمي	none	ينتمي	اِنتَمَى	VERB		يَنتَمِي		ينتمي	ينتميُ	ُ		none	N/A	N/A	Particle / non-case-bearing
+16	8	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+16	9	فئة	gen	فئة	فِئَة	NOUN	Gen	فِئَةٍ	ٍ	فئة	فئةٍ	ٍ	Gen	reader_word	YES	YES	
+16	10	لا	none	لا	لَا	PART		لَا		لا	لاً	ًا		none	N/A	N/A	Particle / non-case-bearing
+16	11	تستفيد	none	تستفيد	اِستَفَاد	VERB		تَستَفِيدُ	ُ	تستفيد	تستفيدْ	ْ		none	N/A	NO	
+16	12	كثيرا	none	كثيرا	كَثِير	ADJ	Acc	كَثِيرًا	ًا	كثيرا	كثيراً	ًا		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+16	13	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+16	14	خدماتنا	none	خدمات	خِدمَة	NOUN	Gen	خَدَمَاتِ	ِ	خدمات	خدماتٍ	ٍ		none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+16	15	خدماتنا	gen	نا	هُوَ	PRON	Gen	نَا		ناات	ناَاتٍ	ٍ	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ٍ' vs gold '' (Case Gen identical)
+16	16	لانها	none	لأن	لِأَنَّ	CCONJ		لِأَنَّ	َ	لأن	لأن			none	N/A	NO	
+16	17	لانها	gen	ها	هُوَ	PRON	Acc	هَا		ها	هاً	ًا	Gen	reader_word	NO	N/A	Pronoun (mabni / enclitic)
+16	18	تضم	none	تضم	ضَمّ	VERB		تَضُمُّ	ُ	تضم	تضمَ	َ		none	N/A	NO	
+16	19	اشخاصا	acc	اشخاصا	شَخص	NOUN	Acc	أَشخَاصًا	ًا	اشخاصاين	اشخاصاِينَ	َ	Acc	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ًا' (Case Acc identical)
+16	20	يواجهون	none	يواجهون	وَاجَه	VERB		يُوَاجِهُونَ	َ	يواجهونون	يواجهونُونَ	َ		none	N/A	YES	
+16	21	مشاكل	acc	مشاكل	مُشكِلَة	NOUN	Acc	مَشَاكِلَ	َ	مشاكلات	مشاكلَاتٍ	ٍ	Acc	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'َ' (Case Acc identical)
+16	22	صعبة	acc	صعبة	صَعب	ADJ	Acc	صَعبَةً	ً	صعبة	صعبةً	ً	Acc	reader_word	YES	YES	
+16	23	جدا	gen	جدا	جِدّ	NOUN	Acc	جِدًّا		جدا	جداً	ًا	Gen	reader_word	NO	N/A	Syntactic disagreement: pred Gen vs gold Acc
+16	24	لتنظيم	none	ل	لِ	ADP		لِ	ِ	ل	ل			none	N/A	NO	
+16	25	لتنظيم	gen	تنظيم	تَنظِيم	NOUN	Gen	تَنظِيمِ	ِ	تنظيم	تنظيمٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+16	26	حياتهم	none	حياة	حَيَاة	NOUN	Gen	حَيَاةِ	ِ	حياة	حياة			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+16	27	حياتهم	gen	هم	هُوَ	PRON	Gen	هِم		هم	همٍ	ٍ	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ٍ' vs gold '' (Case Gen identical)
+16	28	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+16	29	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+17	1	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+17	2	البداية	gen	البداية	بِدَايَة	NOUN	Gen	اَلبِدَايَةِ	ِ	البداية	البدايةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+17	3	اعتقد	none	اعتقد	اِعتَقَد	VERB		اِعتَقَدَ	َ	يعتقد	يَعتقدُ	ُ		none	N/A	NO	
+17	4	كنت	none	كنت	كِنت	X		كِنت		كنت	كنتَ	َ		none	N/A	N/A	Particle / non-case-bearing
+17	5	انه	none	أن	أَنَّ	SCONJ		أَنَّ	َ	أن	أن			none	N/A	NO	
+17	6	انه	gen	ه	هُوَ	PRON	Acc	هُ	ُ	ه	ه		Gen	reader_word	NO	NO	Pronoun (mabni / enclitic)
+17	7	لم	none	لم	لَم	PART		لَم		لم	لم			none	N/A	N/A	Particle / non-case-bearing
+17	8	يرث	none	يرث	وَرِث	VERB		يَرِث		يرث	يرثَ	َ		none	N/A	N/A	Particle / non-case-bearing
+17	9	سوى	nom	سوى	سِوَى	ADP		سِوَى		سوى	سوىً	ً	Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+17	10	25	gen	25	25	NUM		٢٥		25	25			none	N/A	N/A	Particle / non-case-bearing
+17	11	الف	acc	الف	أَلف	NUM	Acc	أَلفَ	َ	الفا	الفًا	ًا	Acc	reader_word	YES	NO	Tanwin difference: pred 'ًا' vs gold 'َ' (Case Acc identical)
+17	12	دولار	gen	دولار	دُولَار	NOUN	Gen	دُولَارٍ	ٍ	دولار	دولارٍ	ٍ	Gen	reader_word	YES	YES	
+17	13	ورفض	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+17	14	ورفض	none	رفض	رَفَض	VERB		رَفَضَ	َ	رفض	رفضَ	َ		none	N/A	YES	
+17	15	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+17	16	حينه	none	حين	حِين	NOUN	Gen	حِينِ	ِ	حين	حين			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+17	17	حينه	gen	ه	هُوَ	PRON	Gen	هِ	ِ	ه	هٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+17	18	التوجه	nom	التوجه	تَوَجُّه	NOUN	Acc	اَلتَّوَجُّهَ	َ	التوجه	التوجهٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+17	19	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+17	20	اوهايو	gen	اوهايو	أُوهَايُو	X		أُوهَايُو		اوهايو	اوهايو		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+17	21	للمطالبة	none	ل	لِ	ADP		لِ	ِ	ل	ل			none	N/A	NO	
+17	22	للمطالبة	gen	المطالبة	مُطَالَبَة	NOUN	Gen	اَلمُطَالَبَةِ	ِ	المطالبة	المطالبةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+17	23	بارثه	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+17	24	بارثه	gen	إرث	إِرث	NOUN	Gen	إِرثِ	ِ	إرث	إرثٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+17	25	بارثه	gen	ه	هُوَ	PRON	Gen	هِ	ِ	ه	هٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+17	26	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+18	1	اما	none	اما	أَمَّا	PART		أَمَّا		اما	اماً	ًا		none	N/A	N/A	Particle / non-case-bearing
+18	2	الان	nom	الان	آن	NOUN	Acc	اَلآنَ	َ	الان	الانٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+18	3	وبعد	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+18	4	وبعد	nom	بعد	بَعدَ	ADP	Acc	بَعدَ	َ	بعد	بعدٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+18	5	ان	none	ان	أَن	SCONJ		أَن		ان	ان			none	N/A	N/A	Particle / non-case-bearing
+18	6	علم	none	علم	عَلِم	VERB		عَلِمَ	َ	علم	علمَ	َ		none	N/A	YES	
+18	7	ان	none	ان	أَنَّ	SCONJ		أَنَّ	َ	ان	ان			none	N/A	NO	
+18	8	الميراث	acc	الميراث	مِيرَاث	NOUN	Acc	اَلمِيرَاثَ	َ	الميراثا	الميراثًا	ًا	Acc	reader_word	YES	NO	Tanwin difference: pred 'ًا' vs gold 'َ' (Case Acc identical)
+18	9	اكثر	nom	اكثر	أَكثَر	ADJ	Nom	أَكثَرُ	ُ	اكثر	اكثرٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+18	10	بكثير	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+18	11	بكثير	gen	كثير	كَثِير	ADJ	Gen	كَثِيرٍ	ٍ	كثير	كثيرٍ	ٍ	Gen	reader_word	YES	YES	
+18	12	ويبلغ	none	و	وَ	CCONJ		وَ	َ	يو	يَوُ	ُ		none	N/A	NO	
+18	13	ويبلغ	none	يبلغ	بَلَغ	VERB		يَبلُغُ	ُ	يبلغ	يبلغُ	ُ		none	N/A	YES	
+18	14	300	none	300	300	NUM		٣٠٠		300	300			none	N/A	N/A	Particle / non-case-bearing
+18	15	الف	nom	الف	أَلف	NUM	Gen	أَلفِ	ِ	الف	الفٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Gen
+18	16	دولار	gen	دولار	دُولَار	NOUN	Gen	دُولَارٍ	ٍ	دولار	دولارٍ	ٍ	Gen	reader_word	YES	YES	
+18	17	قرر	none	قرر	قَرَّر	VERB		قَرَّرَ	َ	قرر	قررَ	َ		none	N/A	YES	
+18	18	الانتقال	none	الانتقال	اِنتِقَال	NOUN	Acc	اَلِانتِقَالَ	َ	الانتقال	الانتقال			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+18	19	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+18	20	بلدة	gen	بلدة	بَلدَة	NOUN	Gen	بَلدَةِ	ِ	بلدة	بلدةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+18	21	شلبي	gen	شلبي	شلبي	X		شلبي		شلبي	شلبي		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+18	22	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+18	23	ولاية	gen	ولاية	وِلَايَة	NOUN	Gen	وِلَايَةِ	ِ	ولاية	ولايةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+18	24	اوهايو	gen	اوهايو	أُوهَايُو	X		أُوهَايُو		اوهايو	اوهايو		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+18	25	للعيش	none	ل	لِ	ADP		لِ	ِ	ل	ل			none	N/A	NO	
+18	26	للعيش	gen	العيش	عَيش	NOUN	Gen	اَلعَيشِ	ِ	العيش	العيشٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+18	27	مع	none	مع	مَعَ	ADP	Acc	مَعَ	َ	مع	مع			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+18	28	شقيقته	none	شقيقة	شَقِيقَة	NOUN	Gen	شَقِيقَةِ	ِ	شقيقة	شقيقة			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+18	29	شقيقته	gen	ه	هُوَ	PRON	Gen	هِ	ِ	ه	هٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+18	30	هناك	none	هناك	هُنَاكَ	ADV		هُنَاكَ	َ	هناك	هناك			none	N/A	NO	
+18	31	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+19	1	وهتف	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+19	2	وهتف	none	هتف	هَتَف	VERB		هَتَفَ	َ	هتف	هتفَ	َ		none	N/A	YES	
+19	3	له	none	ل	لِ	ADP		لَ	َ	ل	ل			none	N/A	NO	
+19	4	له	gen	ه	هُوَ	PRON	Gen	هُ	ُ	ه	ه		Gen	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'ُ' (Case Gen identical)
+19	5	صاحب	gen	صاحب	صَاحِب	NOUN	Nom	صَاحِبُ	ُ	صاحب	صاحبٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Nom
+19	6	محل	gen	محل	مَحَلّ	NOUN	Gen	مَحَلٍّ	ٍ	محل	محلٍ	ٍ	Gen	reader_word	YES	YES	
+19	7	مازحا	none	مازحا	مَازِح	NOUN	Acc	مَازِحًا	ًا	مازحا	مازحاً	ًا		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+19	8	وهو	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+19	9	وهو	nom	هو	هُوَ	PRON	Nom	هُوَ	َ	هو	هو		Nom	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'َ' (Case Nom identical)
+19	10	يصعد	none	يصعد	صَعِد	VERB		يَصعَدُ	ُ	يصعد	يصعدُ	ُ		none	N/A	YES	
+19	11	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+19	12	الباص	gen	الباص	بَاص	NOUN	Gen	اَلبَاصِ	ِ	الباص	الباصٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+19	13	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+19	14	عليك	none	علي	عَلَى	ADP		عَلَي		علي	علي			none	N/A	N/A	Particle / non-case-bearing
+19	15	عليك	none	ك	هُوَ	PRON	Gen	كَ	َ	ك	ك			none	NO	NO	Pronoun (mabni / enclitic)
+19	16	الا	none	أن	أَن	SCONJ		أَن		أن	أن			none	N/A	N/A	Particle / non-case-bearing
+19	17	الا	none	لا	لَا	PART		لَا		لا	لا			none	N/A	N/A	Particle / non-case-bearing
+19	18	تنسى	none	تنسى	نَسِي	VERB		تَنسَى		تنسى	تنسىً	ً		none	N/A	N/A	Particle / non-case-bearing
+19	19	انك	none	أن	أَنَّ	SCONJ		أَنَّ	َ	أن	أن			none	N/A	NO	
+19	20	انك	none	ك	هُوَ	PRON	Acc	كَ	َ	ك	ك			none	NO	NO	Pronoun (mabni / enclitic)
+19	21	مدين	none	مدين	مَدِين	ADJ	Nom	مَدِينٌ	ٌ	مدين	مدين			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+19	22	لي	none	ل	لِ	ADP		لَ	َ	ل	ل			none	N/A	NO	
+19	23	لي	gen	ي	هُوَ	PRON	Gen	ِي		ي	ي		Gen	reader_word	YES	N/A	Pronoun (mabni / enclitic)
+19	24	بمال	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+19	25	بمال	gen	مال	مَال	NOUN	Gen	مَالٍ	ٍ	مال	مالٍ	ٍ	Gen	reader_word	YES	YES	
+19	26	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+19	27	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+20	1	اصابة	nom	اصابة	إِصَابَة	NOUN	Nom	إِصَابَةُ	ُ	اصابة	اصابةٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+20	2	جنديين	gen	جنديين	جُندِيّ	NOUN	Gen	جُندِيَّينِ	َيْنِ	جنديينين	جنديينَيْنِ	َيْنِ	Gen	reader_word	YES	YES	
+20	3	روسيين	gen	روسيين	رُوسِيّ	ADJ	Gen	رُوسِيَّينِ	َيْنِ	روسيينين	روسيينَيْنِ	َيْنِ	Gen	reader_word	YES	YES	
+20	4	بجروح	none	ب	بِ	ADP		بِ	ِ	بين	بِينَ	َ		none	N/A	NO	
+20	5	بجروح	gen	جروح	جُرح	NOUN	Gen	جُرُوحٍ	ٍ	جروحين	جروحِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ٍ' (Case Gen identical)
+20	6	جراء	nom	جراء	جَرَّاء	ADP		جَرَّاء		جراء	جراءٌ	ٌ	Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+20	7	خطأ	gen	خطأ	خَطَأ	NOUN	Gen	خَطَإِ	ِ	خطأ	خطأٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+20	8	المدفعية	gen	المدفعية	مِدفَعِيَّة	NOUN	Gen	اَلمِدفَعِيَّةِ	ِ	المدفعية	المدفعيةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+20	9	الروسية	gen	الروسية	رُوسِيّ	ADJ	Gen	اَلرُّوسِيَّةِ	ِ	الروسية	الروسيةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+20	10	وليس	none	و	وَ	CCONJ		وَ	َ	وين	وِينَ	َ		none	N/A	YES	
+20	11	وليس	gen	ليس	لَيس	AUX		لَيسَ	َ	ليسين	ليسِينَ	َ	Gen	reader_word	N/A	YES	
+20	12	نتيجة	gen	نتيجة	نَتِيجَة	NOUN	Acc	نَتِيجَةَ	َ	نتيجة	نتيجةٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Acc
+20	13	هجوم	gen	هجوم	هُجُوم	NOUN	Gen	هُجُومٍ	ٍ	هجوم	هجومٍ	ٍ	Gen	reader_word	YES	YES	
+20	14	شيشاني	none	شيشاني	شِيشَانِيّ	ADJ	Gen	شِيشَانِيٍّ	ٍ	شيشانيا	شيشانيَاً	ًا		none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+21	1	موسكو	nom	موسكو	مُوسكُو	X		مُوسكُو		موسكو	موسكو		Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+21	2	15	none	15	15	NUM		١٥		15	15			none	N/A	N/A	Particle / non-case-bearing
+21	3	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+21	4	7	none	7	7	NUM		٧		7	7			none	N/A	N/A	Particle / non-case-bearing
+21	5	(	none	(	(	PUNCT		(		(	(			none	N/A	N/A	Particle / non-case-bearing
+21	6	اف	none	اف	اف	X		اف		اف	اف			none	N/A	N/A	Particle / non-case-bearing
+21	7	ب	none	ب	ب	X		ب		ب	ب			none	N/A	N/A	Particle / non-case-bearing
+21	8	)	none	)	)	PUNCT		)		)	)			none	N/A	N/A	Particle / non-case-bearing
+21	9	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+21	10	علم	none	علم	عَلِم	VERB		عُلِمَ	َ	علم	علمَ	َ		none	N/A	YES	
+21	11	ان	none	ان	أَنَّ	SCONJ		أَنَّ	َ	ان	ان			none	N/A	NO	
+21	12	القصف	acc	القصف	قَصف	NOUN	Acc	اَلقَصفَ	َ	القصفا	القصفًا	ًا	Acc	reader_word	YES	NO	Tanwin difference: pred 'ًا' vs gold 'َ' (Case Acc identical)
+21	13	المدفعي	acc	المدفعي	مِدفَعِيّ	ADJ	Acc	اَلمِدفَعِيَّ	َ	المدفعيا	المدفعيَاً	ًا	Acc	reader_word	YES	NO	Tanwin difference: pred 'ًا' vs gold 'َ' (Case Acc identical)
+21	14	الذي	none	الذي	اَلَّذِي	DET	Acc	اَلَّذِي		الذي	اَلَّذِي			none	NO	N/A	Syntactic disagreement: pred  vs gold Acc
+21	15	ادى	none	ادى	أَدَّى	VERB		أَدَّى		ادى	ادىً	ً		none	N/A	N/A	Particle / non-case-bearing
+21	16	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+21	17	اصابة	gen	اصابة	إِصَابَة	NOUN	Gen	إِصَابَةِ	ِ	اصابة	اصابةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+21	18	جنديين	nom	جنديين	جُندِيّ	NOUN	Gen	جُندِيَّينِ	َيْنِ	جنديينان	جنديينَانِ	َانِ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Gen
+21	19	روسيين	nom	روسيين	رُوسِيّ	ADJ	Gen	رُوسِيَّينِ	َيْنِ	روسيينان	روسيينَانِ	َانِ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Gen
+21	20	اثنين	gen	اثنين	اِثنَان	NUM	Gen	اِثنَينِ	ِ	اثنين	اثنين		Gen	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'ِ' (Case Gen identical)
+21	21	بجروح	none	ب	بِ	ADP		بِ	ِ	بين	بِينَ	َ		none	N/A	NO	
+21	22	بجروح	gen	جروح	جُرح	NOUN	Gen	جُرُوحٍ	ٍ	جروحين	جروحِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ٍ' (Case Gen identical)
+21	23	طفيفة	gen	طفيفة	طَفِيف	ADJ	Gen	طَفِيفَةٍ	ٍ	طفيفة	طفيفةٍ	ٍ	Gen	reader_word	YES	YES	
+21	24	مساء	gen	مساء	مَسَاء	NOUN	Acc	مَسَاءَ	َ	مساء	مساءٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Acc
+21	25	الجمعة	gen	الجمعة	جُمعَة	NOUN	Gen	اَلجُمعَةِ	ِ	الجمعة	الجمعة		Gen	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'ِ' (Case Gen identical)
+21	26	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+21	27	مطار	gen	مطار	مَطَار	NOUN	Gen	مَطَارِ	ِ	مطار	مطارٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+21	28	خان	gen	خان	خان	X		خان		خان	خانٍ	ٍ	Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+21	29	قلعة	acc	قلعة	قلعة	X		قلعة		قلعة	قلعةً	ً	Acc	reader_word	N/A	N/A	Particle / non-case-bearing
+21	30	بالقرب	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+21	31	بالقرب	gen	القرب	قُرب	NOUN	Gen	اَلقُربِ	ِ	القرب	القربٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+21	32	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+21	33	غروزني	gen	غروزني	غرُوزنِي	X		غرُوزنِي		غروزني	غروزني		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+21	34	جاء	none	جاء	جَاء	VERB		جَاءَ	َ	جاء	جاءَ	َ		none	N/A	YES	
+21	35	نتيجة	none	نتيجة	نَتِيجَة	NOUN	Acc	نَتِيجَةَ	َ	نتيجة	نتيجة			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+21	36	قذائف	gen	قذائف	قَذِيفَة	NOUN	Gen	قَذَائِفِ	ِ	قذائفات	قذائفَاتٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+21	37	المدفعية	gen	المدفعية	مِدفَعِيَّة	NOUN	Gen	اَلمِدفَعِيَّةِ	ِ	المدفعية	المدفعيةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+21	38	الروسية	gen	الروسية	رُوسِيّ	ADJ	Gen	اَلرُّوسِيَّةِ	ِ	الروسية	الروسيةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+21	39	ولم	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+21	40	ولم	none	لم	لَم	PART		لَم		لم	لم			none	N/A	N/A	Particle / non-case-bearing
+21	41	يكن	none	يكن	كَان	AUX		يَكُن		يكن	يكنُ	ُ		none	N/A	N/A	Particle / non-case-bearing
+21	42	ناتجا	none	ناتجا	نَاتِج	ADJ	Acc	نَاتِجًا	ًا	ناتجاين	ناتجاَيْنِ	ِ		none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+21	43	عن	none	عن	عَن	ADP		عَن		عن	عن			none	N/A	N/A	Particle / non-case-bearing
+21	44	هجوم	gen	هجوم	هُجُوم	NOUN	Gen	هُجُومِ	ِ	هجوم	هجومٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+21	45	الانفصاليين	gen	الانفصاليين	اِنفِصَالِيّ	ADJ	Gen	اَلِانفِصَالِيِّينَ	ِينَ	الانفصاليين	الانفصاليينِينَ	ِينَ	Gen	reader_word	YES	YES	
+21	46	الشيشان	none	الشيشان	شِيشَان	NOUN	Gen	اَلشِّيشَانِ	ِ	الشيشان	الشيشان			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+21	47	كما	none	كما	كَمَا	CCONJ		كَمَا		كما	كماً	ًا		none	N/A	N/A	Particle / non-case-bearing
+21	48	كانت	none	كانت	كَان	VERB		كَانَت		كانت	كانت			none	N/A	N/A	Particle / non-case-bearing
+21	49	اعلنت	none	اعلنت	أَعلَن	VERB		أَعلَنَت		اعلنت	اعلنت			none	N/A	N/A	Particle / non-case-bearing
+21	50	سابقا	acc	سابقا	سَابِق	ADJ	Acc	سَابِقًا	ًا	سابقا	سابقاً	ًا	Acc	reader_word	YES	YES	
+21	51	شبكة	gen	شبكة	شَبَكَة	NOUN	Nom	شَبَكَةُ	ُ	شبكة	شبكةٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Nom
+21	52	التلفزيون	gen	التلفزيون	تِلفِزيُون	NOUN	Gen	اَلتِّلفِزيُونِ	ِ	التلفزيون	التلفزيونٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+21	53	الروسية	gen	الروسية	رُوسِيّ	ADJ	Nom	اَلرُّوسِيَّةُ	ُ	الروسية	الروسيةٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Nom
+21	54	الخاصة	gen	الخاصة	خَاصّ	ADJ	Nom	اَلخَاصَّةُ	ُ	الخاصة	الخاصةٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Nom
+21	55	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+21	56	ان	none	ان	إِن	X		إِن		ان	ان			none	N/A	N/A	Particle / non-case-bearing
+21	57	تي	none	تي	تِي	X		تِي		تي	تي			none	N/A	N/A	Particle / non-case-bearing
+21	58	في	none	في	فِي	X		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+21	59	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+21	60	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+22	1	وردا	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+22	2	وردا	nom	ردا	رَدّ	NOUN	Acc	رَدًّا		ردا	رداً	ًا	Nom	reader_word	NO	N/A	Syntactic disagreement: pred Nom vs gold Acc
+22	3	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+22	4	سؤال	gen	سؤال	سُؤَال	NOUN	Gen	سُؤَالٍ	ٍ	سؤال	سؤالٍ	ٍ	Gen	reader_word	YES	YES	
+22	5	لشبكة	none	ل	لِ	ADP		لِ	ِ	ل	ل			none	N/A	NO	
+22	6	لشبكة	gen	شبكة	شَبَكَة	NOUN	Gen	شَبَكَةِ	ِ	شبكة	شبكةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+22	7	التلفزيون	gen	التلفزيون	تِلفِزيُون	NOUN	Gen	اَلتِّلفِزيُونِ	ِ	التلفزيون	التلفزيونٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+22	8	اليوم	none	اليوم	يَوم	NOUN	Acc	اَليَومَ	َ	اليوم	اليوم			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+22	9	السبت	none	السبت	سَبت	NOUN	Acc	اَلسَّبتَ	َ	السبت	السبت			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+22	10	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+22	11	روى	none	روى	رَوَى	VERB		رَوَى		روى	روىً	ً		none	N/A	N/A	Particle / non-case-bearing
+22	12	قائد	acc	قائد	قَائِد	NOUN	Nom	قَائِدُ	ُ	قائدا	قائدًا	ًا	Acc	reader_word	NO	NO	Syntactic disagreement: pred Acc vs gold Nom
+22	13	سلاح	gen	سلاح	سِلَاح	NOUN	Gen	سِلَاحِ	ِ	سلاح	سلاحٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+22	14	المدفعية	gen	المدفعية	مِدفَعِيَّة	NOUN	Gen	اَلمِدفَعِيَّةِ	ِ	المدفعية	المدفعيةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+22	15	لدى	none	لدى	لَدَى	ADP		لَدَى		لدى	لدىً	ً		none	N/A	N/A	Particle / non-case-bearing
+22	16	القوات	gen	القوات	قُوَّة	NOUN	Gen	اَلقُوَّاتِ	ِ	القوات	القواتٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+22	17	الروسية	gen	الروسية	رُوسِيّ	ADJ	Gen	اَلرُّوسِيَّةِ	ِ	الروسية	الروسيةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+22	18	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+22	19	الشيشان	gen	الشيشان	شِيشَان	NOUN	Gen	اَلشِّيشَانِ	ِ	الشيشان	الشيشان		Gen	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'ِ' (Case Gen identical)
+22	20	الكولونيل	none	الكولونيل	كُولُونِيل	NOUN	Nom	اَلكُولُونِيلُ	ُ	الكولونيل	الكولونيل			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+22	21	سيرغي	none	سيرغي	سيرغي	X		سيرغي		سيرغي	سيرغي			none	N/A	N/A	Particle / non-case-bearing
+22	22	ماتفيف	none	ماتفيف	مَاتفِيف	X		مَاتفِيف		ماتفيف	ماتفيف			none	N/A	N/A	Particle / non-case-bearing
+22	23	الذي	none	الذي	اَلَّذِي	DET	Nom	اَلَّذِي		الذي	اَلَّذِي			none	NO	N/A	Syntactic disagreement: pred  vs gold Nom
+22	24	كان	none	كان	كَان	AUX		كَانَ	َ	كان	كانَ	َ		none	N/A	YES	
+22	25	موجودا	nom	موجودا	مَوجُود	ADJ	Acc	مَوجُودًا	ًا	موجوداان	موجوداَانِ	ِ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+22	26	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+22	27	مطار	gen	مطار	مَطَار	NOUN	Gen	مَطَارِ	ِ	مطار	مطارٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+22	28	خان	gen	خان	خان	X		خان		خان	خانٍ	ٍ	Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+22	29	قلعة	nom	قلعة	قلعة	X		قلعة		قلعة	قلعةٌ	ٌ	Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+22	30	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+22	31	انه	none	أن	أَنَّ	SCONJ		أَنَّ	َ	أن	أن			none	N/A	NO	
+22	32	انه	gen	ه	هُوَ	PRON	Acc	هُ	ُ	ه	ه		Gen	reader_word	NO	NO	Pronoun (mabni / enclitic)
+22	33	تلقى	none	تلقى	تَلَقَّى	VERB		تَلَقَّى		تلقى	تلقىً	ً		none	N/A	N/A	Particle / non-case-bearing
+22	34	الامر	nom	الامر	أَمر	NOUN	Acc	اَلأَمرَ	َ	الامر	الامرٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+22	35	بالقصف	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+22	36	بالقصف	gen	القصف	قَصف	NOUN	Gen	اَلقَصفِ	ِ	القصف	القصفٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+22	37	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+22	38	مجموعة	gen	مجموعة	مَجمُوعَة	NOUN	Gen	مَجمُوعَةٍ	ٍ	مجموعة	مجموعةٍ	ٍ	Gen	reader_word	YES	YES	
+22	39	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+22	40	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+22	41	اللصوص	acc	اللصوص	لِصّ	NOUN	Gen	اَللُّصُوصِ	ِ	اللصوصين	اللصوصِينَ	َ	Acc	reader_word	NO	NO	Syntactic disagreement: pred Acc vs gold Gen
+22	42	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+22	43	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+23	1	وقال	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+23	2	وقال	none	قال	قَال	VERB		قَالَ	َ	قال	قالَ	َ		none	N/A	YES	
+23	3	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+23	4	تلقينا	none	تلقينا	تلقينا	X		تلقينا		تلقينا	تلقيناً	ًا		none	N/A	N/A	Particle / non-case-bearing
+23	5	الامر	nom	الامر	أَمر	NOUN	Acc	اَلأَمرَ	َ	الامر	الامرٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+23	6	عند	acc	عند	عِندَ	ADP	Acc	عِندَ	َ	عندا	عندًا	ًا	Acc	reader_word	YES	NO	Tanwin difference: pred 'ًا' vs gold 'َ' (Case Acc identical)
+23	7	الساعة	gen	الساعة	سَاعَة	NOUN	Gen	اَلسَّاعَةِ	ِ	الساعة	الساعةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+23	8	22،15	none	22،15	22،15	NUM		22،15		22،15	22،15			none	N/A	N/A	Particle / non-case-bearing
+23	9	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+23	10	يوم	gen	يوم	يَوم	NOUN	Gen	يَومِ	ِ	يوم	يومٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+23	11	امس	none	امس	أَمسِ	ADV		أَمسِ	ِ	امس	امس			none	N/A	NO	
+23	12	الجمعة	gen	الجمعة	جُمعَة	NOUN	Gen	اَلجُمعَةِ	ِ	الجمعة	الجمعة		Gen	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'ِ' (Case Gen identical)
+23	13	بقصف	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+23	14	بقصف	gen	قصف	قَصف	NOUN	Gen	قَصفِ	ِ	قصف	قصفٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+23	15	الغابة	gen	الغابة	غَابَة	NOUN	Gen	اَلغَابَةِ	ِ	الغابة	الغابةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+23	16	حيث	none	حيث	حَيثُ	CCONJ		حَيثُ	ُ	حيث	حيث			none	N/A	NO	
+23	17	كان	none	كان	كَان	VERB		كَانَ	َ	كان	كانَ	َ		none	N/A	YES	
+23	18	يوجد	none	يوجد	وَجَد	VERB		يُوجَدُ	ُ	يوجد	يوجدُ	ُ		none	N/A	YES	
+23	19	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+23	20	بحسب	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+23	21	بحسب	gen	حسب	حَسَبَ	ADP	Gen	حَسَبِ	ِ	حسب	حسبٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+23	22	معلوماتنا	none	معلومات	مَعلُومَة	NOUN	Gen	مَعلُومَاتِ	ِ	معلومات	معلوماتٍ	ٍ		none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+23	23	معلوماتنا	gen	نا	هُوَ	PRON	Gen	نَا		ناات	ناَاتٍ	ٍ	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ٍ' vs gold '' (Case Gen identical)
+23	24	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+23	25	لصوص	nom	لصوص	لِصّ	NOUN	Nom	لُصُوصٌ	ٌ	لصوصون	لصوصُونَ	َ	Nom	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ٌ' (Case Nom identical)
+23	26	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+23	27	(	none	(	(	PUNCT		(		(	(			none	N/A	N/A	Particle / non-case-bearing
+23	28	وهي	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+23	29	وهي	none	هي	هُوَ	PRON	Nom	هِيَ	َ	هي	هي			none	NO	NO	Pronoun (mabni / enclitic)
+23	30	التسمية	none	التسمية	تَسمِيَة	NOUN	Nom	اَلتَّسمِيَةُ	ُ	التسمية	التسمية			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+23	31	التي	none	التي	اَلَّذِي	DET	Nom	اَلَّتِي		التي	التي			none	NO	N/A	Syntactic disagreement: pred  vs gold Nom
+23	32	يطلقها	none	يطلق	أَطلَق	VERB		يُطلِقُ	ُ	يطلق	يطلقُ	ُ		none	N/A	YES	
+23	33	يطلقها	acc	ها	هُوَ	PRON	Acc	هَا		يها	يَهاً	ًا	Acc	reader_word	YES	N/A	Tanwin difference: pred 'ًا' vs gold '' (Case Acc identical)
+23	34	الروس	nom	الروس	رُوسِيّ	NOUN	Nom	اَلرُّوسُ	ُ	الروس	الروس		Nom	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'ُ' (Case Nom identical)
+23	35	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+23	36	اشارة	gen	اشارة	إِشَارَة	NOUN	Gen	إِشَارَةٍ	ٍ	اشارة	اشارةٍ	ٍ	Gen	reader_word	YES	YES	
+23	37	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+23	38	المقاتلين	gen	المقاتلين	مُقَاتِل	NOUN	Gen	اَلمُقَاتِلِينَ	َ	المقاتلين	المقاتلينِينَ	َ	Gen	reader_word	YES	YES	
+23	39	الشيشان	none	الشيشان	شِيشَان	NOUN	Gen	اَلشِّيشَانِ	ِ	الشيشان	الشيشان			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+23	40	)	none	)	)	PUNCT		)		)	)			none	N/A	N/A	Particle / non-case-bearing
+23	41	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+24	1	واكد	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+24	2	واكد	none	أكد	أَكَّد	VERB		أَكَّدَ	َ	أكد	أكدَ	َ		none	N/A	YES	
+24	3	ان	none	ان	أَنَّ	SCONJ		أَنَّ	َ	ان	ان			none	N/A	NO	
+24	4	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+24	5	بطارية	nom	بطارية	بَطَّارِيَّة	NOUN	Acc	بَطَّارِيَّةَ	َ	بطارية	بطاريةٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+24	6	المدفعية	gen	المدفعية	مِدفَعِيَّة	NOUN	Gen	اَلمِدفَعِيَّةِ	ِ	المدفعية	المدفعيةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+24	7	قصفت	none	قصفت	قَصَف	VERB		قَصَفَت		قصفت	قصفت			none	N/A	N/A	Particle / non-case-bearing
+24	8	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+24	9	الفور	gen	الفور	الفور	X		الفور		الفور	الفورٍ	ٍ	Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+24	10	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+25	1	وقد	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+25	2	وقد	none	قد	قَد	AUX		قَد		قد	قد			none	N/A	N/A	Particle / non-case-bearing
+25	3	قضينا	none	قضينا	قضينا	X		قضينا		قضينا	قضيناً	ًا		none	N/A	N/A	Particle / non-case-bearing
+25	4	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+25	5	فاعلية	gen	فاعلية	فَاعِلِيَّة	NOUN	Gen	فَاعِلِيَّةِ	ِ	فاعلية	فاعليةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+25	6	مجموعة	gen	مجموعة	مَجمُوعَة	NOUN	Gen	مَجمُوعَةِ	ِ	مجموعة	مجموعةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+25	7	اللصوص	gen	اللصوص	لِصّ	NOUN	Gen	اَللُّصُوصِ	ِ	اللصوصين	اللصوصِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ِ' (Case Gen identical)
+25	8	وتم	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+25	9	وتم	none	تم	تَمّ	VERB		تَمَّ	َ	تم	تمَ	َ		none	N/A	YES	
+25	10	تفريقهم	none	تفريق	تَفرِيق	NOUN	Nom	تَفرِيقُ	ُ	تفريق	تفريق			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+25	11	تفريقهم	gen	هم	هُوَ	PRON	Gen	هُم		هم	همٍ	ٍ	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ٍ' vs gold '' (Case Gen identical)
+25	12	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+26	1	وسقط	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+26	2	وسقط	none	سقط	سَقَط	VERB		سَقَطَ	َ	سقط	سقطَ	َ		none	N/A	YES	
+26	3	لهم	none	ل	لِ	ADP		لَ	َ	ل	ل			none	N/A	NO	
+26	4	لهم	gen	هم	هُوَ	PRON	Gen	هُم		هم	هم		Gen	reader_word	YES	N/A	Pronoun (mabni / enclitic)
+26	5	قتلى	gen	قتلى	قَتِيل	NOUN	Nom	قَتلَى		قتلىين	قتلىِينَ	َ	Gen	reader_word	NO	N/A	Syntactic disagreement: pred Gen vs gold Nom
+26	6	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+26	7	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+27	1	ولكن	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+27	2	ولكن	none	لٰكن	لٰكِنَّ	CCONJ		لٰكِنَّ	َ	لكن	لٰكن			none	N/A	NO	
+27	3	الكولونيل	nom	الكولونيل	كُولُونِيل	NOUN	Acc	اَلكُولُونِيلَ	َ	الكولونيل	الكولونيلٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+27	4	ماتفيف	none	ماتفيف	مَاتفِيف	X		مَاتفِيف		ماتفيف	ماتفيف			none	N/A	N/A	Particle / non-case-bearing
+27	5	تابع	none	تابع	تَابَع	VERB		تَابَعَ	َ	تابع	تابعَ	َ		none	N/A	YES	
+27	6	يقول	none	يقول	قَال	VERB		يَقُولُ	ُ	يقول	يقولُ	ُ		none	N/A	YES	
+27	7	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+27	8	وعلى	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+27	9	وعلى	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+27	10	اثر	gen	اثر	إِثرَ	ADP	Gen	إِثرِ	ِ	اثر	اثرٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+27	11	القصف	gen	القصف	قَصف	NOUN	Gen	اَلقَصفِ	ِ	القصف	القصفٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+27	12	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+27	13	سقطت	none	سقطت	سَقَط	VERB		سَقَطَت		سقطت	سقطت			none	N/A	N/A	Particle / non-case-bearing
+27	14	قذيفة	nom	قذيفة	قَذِيفَة	NOUN	Nom	قَذِيفَةٌ	ٌ	قذيفة	قذيفةٌ	ٌ	Nom	reader_word	YES	YES	
+27	15	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+27	16	مكان	gen	مكان	مَكَان	NOUN	Gen	مَكَانِ	ِ	مكان	مكانٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+27	17	تواجد	acc	تواجد	تَوَاجُد	NOUN	Gen	تَوَاجُدِ	ِ	تواجدا	تواجدًا	ًا	Acc	reader_word	NO	NO	Syntactic disagreement: pred Acc vs gold Gen
+27	18	قيادة	gen	قيادة	قِيَادَة	NOUN	Gen	قِيَادَةِ	ِ	قيادة	قيادةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+27	19	اركان	gen	اركان	رُكن	NOUN	Gen	أَركَانِ	ِ	اركانين	اركانِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ِ' (Case Gen identical)
+27	20	وحدات	gen	وحدات	وَحدَة	NOUN	Gen	وَحَدَاتِ	ِ	وحدات	وحداتٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+27	21	وزارة	gen	وزارة	وِزَارَة	NOUN	Gen	وِزَارَةِ	ِ	وزارة	وزارةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+27	22	الداخلية	gen	الداخلية	دَاخِلِيّ	ADJ	Gen	اَلدَّاخِلِيَّةِ	ِ	الداخلية	الداخليةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+27	23	واصابت	none	و	وَ	CCONJ		وَ	َ	وت	وْتْ	ْ		none	N/A	NO	
+27	24	واصابت	none	أصابت	أَصَاب	VERB		أَصَابَت		أصابت	أصابت			none	N/A	N/A	Particle / non-case-bearing
+27	25	دبابة	nom	دبابة	دَبَّابَة	NOUN	Acc	دَبَّابَةً	ً	دبابة	دبابةٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+27	26	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+27	27	وشب	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+27	28	وشب	none	شب	شَبّ	VERB		شَبَّ	َ	شب	شب			none	N/A	NO	
+27	29	حريق	gen	حريق	حَرِيق	NOUN	Nom	حَرِيقٌ	ٌ	حريق	حريقٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Nom
+27	30	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+27	31	الدبابة	gen	الدبابة	دَبَّابَة	NOUN	Gen	اَلدَّبَّابَةِ	ِ	الدبابة	الدبابةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+27	32	ثم	none	ثم	ثُمَّ	CCONJ		ثُمَّ	َ	ثم	ثم			none	N/A	NO	
+27	33	نقل	nom	نقل	نَقَل	VERB		نُقِلَ	َ	نقل	نقلٌ	ٌ	Nom	reader_word	N/A	NO	
+27	34	الجنود	gen	الجنود	جُندِيّ	NOUN	Nom	اَلجُنُودُ	ُ	الجنودين	الجنودِينَ	َ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Nom
+27	35	الذين	none	الذين	اَلَّذِي	DET	Nom	اَلَّذِينَ	َ	الذين	الذين			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+27	36	كانوا	none	كانوا	كَان	VERB		كَانُوا		كانوا	كانواً	ًا		none	N/A	N/A	Particle / non-case-bearing
+27	37	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+27	38	داخلها	nom	داخل	دَاخِل	NOUN	Gen	دَاخِلِ	ِ	داخل	داخلٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Gen
+27	39	داخلها	gen	ها	هُوَ	PRON	Gen	هَا		ها	هاً	ًا	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ًا' vs gold '' (Case Gen identical)
+27	40	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+27	41	المستشفى	gen	المستشفى	مُستَشفَى	NOUN	Gen	اَلمُستَشفَى		المستشفى	المستشفىً	ً	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ً' vs gold '' (Case Gen identical)
+27	42	للعلاج	none	ل	لِ	ADP		لِ	ِ	ل	ل			none	N/A	NO	
+27	43	للعلاج	gen	العلاج	عِلَاج	NOUN	Gen	اَلعِلَاجِ	ِ	العلاج	العلاجٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+27	44	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+27	45	واصيب	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+27	46	واصيب	none	أصيب	أَصَاب	VERB		أُصِيبَ	َ	أصيب	أصيبَ	َ		none	N/A	YES	
+27	47	اثنان	nom	اثنان	اِثنَان	NUM	Nom	اِثنَانِ	ِ	اثنان	اثنانٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ِ' (Case Nom identical)
+27	48	منهم	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+27	49	منهم	gen	هم	هُوَ	PRON	Gen	هُم		هم	هم		Gen	reader_word	YES	N/A	Pronoun (mabni / enclitic)
+27	50	بجروح	none	ب	بِ	ADP		بِ	ِ	بين	بِينَ	َ		none	N/A	NO	
+27	51	بجروح	gen	جروح	جُرح	NOUN	Gen	جُرُوحٍ	ٍ	جروحين	جروحِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ٍ' (Case Gen identical)
+27	52	فيما	none	فيما	فِيمَا	CCONJ		فِيمَا		فيما	فيماً	ًا		none	N/A	N/A	Particle / non-case-bearing
+27	53	لم	none	لم	لَم	PART		لَم		لم	لم			none	N/A	N/A	Particle / non-case-bearing
+27	54	يصب	none	يصب	أَصَاب	VERB		يُصَب		يصب	يصبُ	ُ		none	N/A	N/A	Particle / non-case-bearing
+27	55	الثالث	nom	الثالث	ثَالِث	ADJ	Nom	اَلثَّالِثُ	ُ	الثالث	الثالثٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+27	56	الا	none	الا	إِلَّا	PART		إِلَّا		الا	الا			none	N/A	N/A	Particle / non-case-bearing
+27	57	بكدمات	none	ب	بِ	ADP		بِ	ِ	بات	بَاتٍ	ٍ		none	N/A	NO	
+27	58	بكدمات	gen	كدمات	كَدمَة	NOUN	Gen	كَدَمَاتٍ	ٍ	كدمات	كدماتٍ	ٍ	Gen	reader_word	YES	YES	
+27	59	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+27	60	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+28	1	وردا	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+28	2	وردا	none	ردا	رَدّ	NOUN	Acc	رَدًّا		ردا	رداً	ًا		none	NO	N/A	Syntactic disagreement: pred  vs gold Acc
+28	3	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+28	4	سؤال	gen	سؤال	سُؤَال	NOUN	Gen	سُؤَالٍ	ٍ	سؤال	سؤالٍ	ٍ	Gen	reader_word	YES	YES	
+28	5	حول	gen	حول	حَولَ	ADP	Acc	حَولَ	َ	حول	حولٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Acc
+28	6	ما	none	ما	مَا	DET		مَا		ما	ماً	ًا		none	N/A	N/A	Particle / non-case-bearing
+28	7	اذا	none	اذا	إِذَا	SCONJ		إِذَا		اذا	اذاً	ًا		none	N/A	N/A	Particle / non-case-bearing
+28	8	كان	none	كان	كَان	VERB		كَانَ	َ	كان	كانَ	َ		none	N/A	YES	
+28	9	هناك	none	هناك	هُنَاكَ	ADV		هُنَاكَ	َ	هناك	هناك			none	N/A	NO	
+28	10	هجوم	none	هجوم	هُجُوم	NOUN	Nom	هُجُومٌ	ٌ	هجوم	هجوم			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+28	11	او	none	او	أَو	CCONJ		أَو		او	او			none	N/A	N/A	Particle / non-case-bearing
+28	12	لا	none	لا	لَا	PART		لَا		لا	لاً	ًا		none	N/A	N/A	Particle / non-case-bearing
+28	13	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+28	14	اعلن	none	اعلن	أَعلَن	VERB		أَعلَنَ	َ	اعلن	اعلنَ	َ		none	N/A	YES	
+28	15	العسكري	nom	العسكري	عَسكَرِيّ	NOUN	Nom	اَلعَسكَرِيُّ	ُ	العسكر	العسكرٍ	ٍ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ُ' (Case Nom identical)
+28	16	الروسي	nom	الروسي	رُوسِيّ	ADJ	Nom	اَلرُّوسِيُّ	ُ	الروس	الروسٍ	ٍ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ُ' (Case Nom identical)
+28	17	ان	none	ان	أَنَّ	SCONJ		أَنَّ	َ	ان	ان			none	N/A	NO	
+28	18	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+28	19	مجموعة	acc	مجموعة	مَجمُوعَة	NOUN	Acc	مَجمُوعَةَ	َ	مجموعة	مجموعةً	ً	Acc	reader_word	YES	NO	Tanwin difference: pred 'ً' vs gold 'َ' (Case Acc identical)
+28	20	اللصوص	gen	اللصوص	لِصّ	NOUN	Gen	اَللُّصُوصِ	ِ	اللصوصين	اللصوصِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ِ' (Case Gen identical)
+28	21	كانت	none	كانت	كَان	VERB		كَانَت		كانت	كانت			none	N/A	N/A	Particle / non-case-bearing
+28	22	موجودة	nom	موجودة	مَوجُود	ADJ	Acc	مَوجُودَةً	ً	موجودة	موجودةٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+28	23	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+28	24	مقربة	gen	مقربة	مَقرَبَة	NOUN	Gen	مَقرَبَةٍ	ٍ	مقربة	مقربةٍ	ٍ	Gen	reader_word	YES	YES	
+28	25	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+28	26	قيادة	gen	قيادة	قِيَادَة	NOUN	Gen	قِيَادَةِ	ِ	قيادة	قيادةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+28	27	الاركان	gen	الاركان	رُكن	NOUN	Gen	اَلأَركَانِ	ِ	الاركانين	الاركانِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ِ' (Case Gen identical)
+28	28	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+29	1	وكان	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+29	2	وكان	none	كان	كَان	AUX		كَانَ	َ	كان	كانَ	َ		none	N/A	YES	
+29	3	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+29	4	الممكن	gen	الممكن	مُمكِن	ADJ	Gen	اَلمُمكِنِ	ِ	الممكن	الممكنٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+29	5	جدا	nom	جدا	جِدّ	NOUN	Acc	جِدًّا		جدا	جداً	ًا	Nom	reader_word	NO	N/A	Syntactic disagreement: pred Nom vs gold Acc
+29	6	ان	none	ان	أَن	SCONJ		أَن		ان	ان			none	N/A	N/A	Particle / non-case-bearing
+29	7	يحصل	none	يحصل	حَصَل	VERB		يَحصُلَ	َ	يحصل	يحصلَ	َ		none	N/A	YES	
+29	8	هجوم	nom	هجوم	هُجُوم	NOUN	Nom	هُجُومٌ	ٌ	هجوم	هجومٌ	ٌ	Nom	reader_word	YES	YES	
+29	9	لو	none	لو	لَو	CCONJ		لَو		لو	لو			none	N/A	N/A	Particle / non-case-bearing
+29	10	لم	none	لم	لَم	PART		لَم		لم	لم			none	N/A	N/A	Particle / non-case-bearing
+29	11	نبدا	none	نبدا	بَدَأ	VERB		نَبدَأ		نبدا	نبداً	ًا		none	N/A	N/A	Particle / non-case-bearing
+29	12	بقصفهم	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+29	13	بقصفهم	gen	قصف	قَصف	NOUN	Gen	قَصفِ	ِ	قصف	قصفٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+29	14	بقصفهم	gen	هم	هُوَ	PRON	Gen	هِم		هم	همٍ	ٍ	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ٍ' vs gold '' (Case Gen identical)
+29	15	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+29	16	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+30	1	وكان	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+30	2	وكان	none	كان	كَان	VERB		كَانَ	َ	كان	كانَ	َ		none	N/A	YES	
+30	3	التلفزيون	nom	التلفزيون	تِلفِزيُون	NOUN	Nom	اَلتِّلفِزيُونُ	ُ	التلفزيون	التلفزيونٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+30	4	الروسي	nom	الروسي	رُوسِيّ	ADJ	Nom	اَلرُّوسِيُّ	ُ	الروس	الروسٍ	ٍ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ُ' (Case Nom identical)
+30	5	نقل	nom	نقل	نَقَل	VERB		نَقَلَ	َ	نقل	نقلٌ	ٌ	Nom	reader_word	N/A	NO	
+30	6	عن	none	عن	عَن	ADP		عَن		عن	عن			none	N/A	N/A	Particle / non-case-bearing
+30	7	المتحدث	gen	المتحدث	مُتَحَدِّث	NOUN	Gen	اَلمُتَحَدِّثِ	ِ	المتحدث	المتحدثٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+30	8	باسم	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+30	9	باسم	gen	اسم	اِسم	NOUN	Gen	اِسمِ	ِ	اسم	اسمٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+30	10	قوات	nom	قوات	قُوَّة	NOUN	Gen	قُوَّاتِ	ِ	قوات	قواتٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Gen
+30	11	وزارة	gen	وزارة	وِزَارَة	NOUN	Gen	وِزَارَةِ	ِ	وزارة	وزارةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+30	12	الداخلية	gen	الداخلية	دَاخِلِيّ	ADJ	Gen	اَلدَّاخِلِيَّةِ	ِ	الداخلية	الداخليةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+30	13	غينادي	none	غينادي	غِينَادِي	X		غِينَادِي		غينادي	غينادي			none	N/A	N/A	Particle / non-case-bearing
+30	14	مارتشنكو	none	مارتشنكو	مارتشنكو	X		مارتشنكو		مارتشنكو	مارتشنكو			none	N/A	N/A	Particle / non-case-bearing
+30	15	قوله	none	قول	قَول	NOUN	Acc	قَولَ	َ	قول	قول			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+30	16	قوله	gen	ه	هُوَ	PRON	Gen	هُ	ُ	ه	هٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ُ' (Case Gen identical)
+30	17	ان	none	ان	إِنَّ	SCONJ		إِنَّ	َ	ان	ان			none	N/A	NO	
+30	18	المتمردين	nom	المتمردين	مُتَمَرِّد	NOUN	Acc	اَلمُتَمَرِّدِينَ	َ	المتمردون	المتمردينُونَ	َ	Nom	reader_word	NO	YES	Syntactic disagreement: pred Nom vs gold Acc
+30	19	هاجموا	none	هاجموا	هَاجَم	VERB		هَاجَمُوا		هاجموا	هاجمواً	ًا		none	N/A	N/A	Particle / non-case-bearing
+30	20	القوات	acc	القوات	قُوَّة	NOUN	Acc	اَلقُوَّاتِ	ِ	القوات	القواتٍ	ٍ	Acc	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Acc identical)
+30	21	الروسية	acc	الروسية	رُوسِيّ	ADJ	Acc	اَلرُّوسِيَّةَ	َ	الروسية	الروسيةً	ً	Acc	reader_word	YES	NO	Tanwin difference: pred 'ً' vs gold 'َ' (Case Acc identical)
+30	22	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+30	23	مطار	gen	مطار	مَطَار	NOUN	Gen	مَطَارِ	ِ	مطار	مطارٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+30	24	خان	gen	خان	خان	X		خان		خان	خانٍ	ٍ	Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+30	25	قلعة	none	قلعة	قلعة	X		قلعة		قلعة	قلعة			none	N/A	N/A	Particle / non-case-bearing
+30	26	شرق	gen	شرق	شَرق	NOUN	Acc	شَرقَ	َ	شرق	شرق		Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Acc
+30	27	غروزني	none	غروزني	غرُوزنِي	X		غرُوزنِي		غروزني	غروزني			none	N/A	N/A	Particle / non-case-bearing
+30	28	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+31	1	ومن	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+31	2	ومن	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+31	3	جهته	none	جهة	جِهَة	NOUN	Gen	جِهَةِ	ِ	جهة	جهة			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+31	4	جهته	gen	ه	هُوَ	PRON	Gen	هِ	ِ	ه	هٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+31	5	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+31	6	نفى	none	نفى	نَفَى	VERB		نَفَى		نفى	نفىً	ً		none	N/A	N/A	Particle / non-case-bearing
+31	7	المتحدث	nom	المتحدث	مُتَحَدِّث	NOUN	Nom	اَلمُتَحَدِّثُ	ُ	المتحدث	المتحدثٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+31	8	باسم	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+31	9	باسم	gen	اسم	اِسم	NOUN	Gen	اِسمِ	ِ	اسم	اسمٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+31	10	قيادة	acc	قيادة	قِيَادَة	NOUN	Gen	قِيَادَةِ	ِ	قيادة	قيادةً	ً	Acc	reader_word	NO	NO	Syntactic disagreement: pred Acc vs gold Gen
+31	11	الاركان	gen	الاركان	رُكن	NOUN	Gen	اَلأَركَانِ	ِ	الاركانين	الاركانِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ِ' (Case Gen identical)
+31	12	الروسية	gen	الروسية	رُوسِيّ	ADJ	Gen	اَلرُّوسِيَّةِ	ِ	الروسية	الروسيةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+31	13	سيرغي	none	سيرغي	سيرغي	X		سيرغي		سيرغي	سيرغي			none	N/A	N/A	Particle / non-case-bearing
+31	14	ارتموف	none	ارتموف	أَرتِمُوف	X		أَرتِمُوف		ارتموف	ارتموف			none	N/A	N/A	Particle / non-case-bearing
+31	15	حصول	none	حصول	حُصُول	NOUN	Acc	حُصُولَ	َ	حصول	حصول			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+31	16	الهجوم	gen	الهجوم	هُجُوم	NOUN	Gen	اَلهُجُومِ	ِ	الهجوم	الهجومٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+31	17	الشيشاني	gen	الشيشاني	شِيشَانِيّ	ADJ	Gen	اَلشِّيشَانِيِّ	ِ	الشيشان	الشيشانٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+31	18	مشيرا	none	مشيرا	مُشِير	ADJ	Acc	مُشِيرًا	ًا	مشيرا	مشيراً	ًا		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+31	19	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+31	20	حصول	gen	حصول	حُصُول	NOUN	Gen	حُصُولِ	ِ	حصول	حصولٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+31	21	خطا	none	خطا	خطا	X		خطا		خطا	خطاً	ًا		none	N/A	N/A	Particle / non-case-bearing
+31	22	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+31	23	قبل	gen	قبل	قِبَل	NOUN	Gen	قِبَلِ	ِ	قبل	قبلٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+31	24	القيادة	gen	القيادة	قِيَادَة	NOUN	Gen	اَلقِيَادَةِ	ِ	القيادة	القيادةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+31	25	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+32	1	ونقلت	none	و	وَ	CCONJ		وَ	َ	وت	وْتْ	ْ		none	N/A	NO	
+32	2	ونقلت	none	نقلت	نَقَل	VERB		نَقَلَت		نقلت	نقلت			none	N/A	N/A	Particle / non-case-bearing
+32	3	وكالة	nom	وكالة	وِكَالَة	NOUN	Nom	وِكَالَةُ	ُ	وكالة	وكالةٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+32	4	ايتار	gen	ايتار	إِيتَار	X		إِيتَار		ايتار	ايتار		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+32	5	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+32	6	تاس	acc	تاس	تَاس	X		تَاس		تاس	تاس		Acc	reader_word	N/A	N/A	Particle / non-case-bearing
+32	7	عن	none	عن	عَن	ADP		عَن		عن	عن			none	N/A	N/A	Particle / non-case-bearing
+32	8	وزارة	gen	وزارة	وِزَارَة	NOUN	Gen	وِزَارَةِ	ِ	وزارة	وزارةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+32	9	الداخلية	gen	الداخلية	دَاخِلِيّ	ADJ	Gen	اَلدَّاخِلِيَّةِ	ِ	الداخلية	الداخليةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+32	10	الروسية	gen	الروسية	رُوسِيّ	ADJ	Gen	اَلرُّوسِيَّةِ	ِ	الروسية	الروسيةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+32	11	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+32	12	غروزني	gen	غروزني	غرُوزنِي	X		غرُوزنِي		غروزني	غروزني		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+32	13	ان	none	ان	أَنَّ	SCONJ		أَنَّ	َ	ان	ان			none	N/A	NO	
+32	14	الوضع	nom	الوضع	وَضع	NOUN	Acc	اَلوَضعَ	َ	الوضع	الوضعٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+32	15	هادىء	none	هادىء	هَادِئ	ADJ	Nom	هَادِئٌ	ٌ	هادىء	هادىء			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+32	16	اليوم	none	اليوم	يَوم	NOUN	Acc	اَليَومَ	َ	اليوم	اليوم			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+32	17	السبت	none	السبت	سَبت	NOUN	Acc	اَلسَّبتَ	َ	السبت	السبت			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+32	18	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+32	19	الشيشان	gen	الشيشان	شِيشَان	NOUN	Gen	اَلشِّيشَانِ	ِ	الشيشان	الشيشان		Gen	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'ِ' (Case Gen identical)
+32	20	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+32	21	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+32	22	ما	none	ما	مَا	DET		مَا		ما	ماً	ًا		none	N/A	N/A	Particle / non-case-bearing
+32	23	عدا	none	عدا	عَدَا	ADP		عَدَا		عدا	عداً	ًا		none	N/A	N/A	Particle / non-case-bearing
+32	24	هذا	none	هذا	هٰذَا	DET	Gen	هٰذَا		هذا	هٰذَا			none	NO	N/A	Syntactic disagreement: pred  vs gold Gen
+32	25	الحادث	acc	الحادث	حَادِث	NOUN	Gen	اَلحَادِثِ	ِ	الحادثا	الحادثًا	ًا	Acc	reader_word	NO	NO	Syntactic disagreement: pred Acc vs gold Gen
+32	26	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+33	1	وكانت	none	و	وَ	CCONJ		وَ	َ	وت	وْتْ	ْ		none	N/A	NO	
+33	2	وكانت	none	كانت	كَان	VERB		كَانَت		كانت	كانت			none	N/A	N/A	Particle / non-case-bearing
+33	3	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+33	4	ايتار	nom	ايتار	إِيتَار	X		إِيتَار		ايتار	ايتار		Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+33	5	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+33	6	تاس	acc	تاس	تَاس	X		تَاس		تاس	تاس		Acc	reader_word	N/A	N/A	Particle / non-case-bearing
+33	7	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+33	8	نقلت	none	نقلت	نَقَل	VERB		نَقَلَت		نقلت	نقلت			none	N/A	N/A	Particle / non-case-bearing
+33	9	الجمعة	nom	الجمعة	جُمعَة	NOUN	Acc	اَلجُمعَةَ	َ	الجمعة	الجمعة		Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+33	10	ايضا	acc	ايضا	أَيضًا	ADV		أَيضًا	ًا	ايضا	ايضاً	ًا	Acc	reader_word	N/A	YES	
+33	11	عن	none	عن	عَن	ADP		عَن		عن	عن			none	N/A	N/A	Particle / non-case-bearing
+33	12	مصدر	gen	مصدر	مَصدَر	NOUN	Gen	مَصدَرٍ	ٍ	مصدر	مصدرٍ	ٍ	Gen	reader_word	YES	YES	
+33	13	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+33	14	القيادة	gen	القيادة	قِيَادَة	NOUN	Gen	اَلقِيَادَةِ	ِ	القيادة	القيادةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+33	15	الروسية	gen	الروسية	رُوسِيّ	ADJ	Gen	اَلرُّوسِيَّةِ	ِ	الروسية	الروسيةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+33	16	قوله	none	قول	قَول	NOUN	Acc	قَولَ	َ	قول	قول			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+33	17	قوله	gen	ه	هُوَ	PRON	Gen	هُ	ُ	ه	هٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ُ' (Case Gen identical)
+33	18	انه	none	إن	إِنَّ	SCONJ		إِنَّ	َ	إن	إن			none	N/A	NO	
+33	19	انه	gen	ه	هُوَ	PRON	Acc	هُ	ُ	ه	ه		Gen	reader_word	NO	NO	Pronoun (mabni / enclitic)
+33	20	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+33	21	المرجح	gen	المرجح	مُرَجَّح	ADJ	Gen	اَلمُرَجَّحِ	ِ	المرجح	المرجحٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+33	22	جدا	none	جدا	جِدّ	NOUN	Acc	جِدًّا		جدا	جداً	ًا		none	NO	N/A	Syntactic disagreement: pred  vs gold Acc
+33	23	ان	none	ان	أَن	SCONJ		أَن		ان	ان			none	N/A	N/A	Particle / non-case-bearing
+33	24	يقوم	none	يقوم	قَام	VERB		يَقُومَ	َ	يقوم	يقومَ	َ		none	N/A	YES	
+33	25	الشيشان	nom	الشيشان	شِيشَان	NOUN	Nom	اَلشِّيشَانُ	ُ	الشيشان	الشيشان		Nom	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'ُ' (Case Nom identical)
+33	26	قريبا	acc	قريبا	قَرِيب	ADJ	Acc	قَرِيبًا	ًا	قريبا	قريباً	ًا	Acc	reader_word	YES	YES	
+33	27	بشن	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+33	28	بشن	gen	شن	شَنّ	NOUN	Gen	شَنِّ	ِ	شن	شنٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+33	29	عمليات	none	عمليات	عَمَلِيَّة	NOUN	Gen	عَمَلِيَّاتٍ	ٍ	عمليات	عملياتٍ	ٍ		none	NO	YES	Syntactic disagreement: pred  vs gold Gen
+33	30	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+33	31	غروزني	gen	غروزني	غرُوزنِي	X		غرُوزنِي		غروزني	غروزني		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+33	32	وغودرميس	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+33	33	وغودرميس	none	غودرميس	غُودِرمِيس	X		غُودِرمِيس		غودرميس	غودرميس			none	N/A	N/A	Particle / non-case-bearing
+33	34	واوروس	none	واوروس	واوروس	X		واوروس		واوروس	واوروس			none	N/A	N/A	Particle / non-case-bearing
+33	35	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+33	36	مارتان	none	مارتان	مارتان	X		مارتان		مارتانين	مارتانَيْنِ	ِ		none	N/A	N/A	Particle / non-case-bearing
+33	37	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+34	1	وكان	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+34	2	وكان	none	كان	كَان	VERB		كَانَ	َ	كان	كانَ	َ		none	N/A	YES	
+34	3	عسكريون	nom	عسكريون	عَسكَرِيّ	NOUN	Nom	عَسكَرِيُّونَ	َ	عسكريون	عسكريونُونَ	َ	Nom	reader_word	YES	YES	
+34	4	روس	gen	روس	رُوسِيّ	NOUN	Nom	رُوسُ	ُ	روس	روس		Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Nom
+34	5	اكدوا	none	اكدوا	أَكَّد	VERB		أَكَّدُوا		اكدوا	اكدواً	ًا		none	N/A	N/A	Particle / non-case-bearing
+34	6	لوكالة	none	ل	لِ	ADP		لِ	ِ	ل	ل			none	N/A	NO	
+34	7	لوكالة	gen	وكالة	وِكَالَة	NOUN	Gen	وِكَالَةِ	ِ	وكالة	وكالةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+34	8	فرانس	gen	فرانس	فرَانس	X		فرَانس		فرانس	فرانس		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+34	9	برس	acc	برس	برِس	X		برِس		برس	برس		Acc	reader_word	N/A	N/A	Particle / non-case-bearing
+34	10	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+34	11	جهة	gen	جهة	جِهَة	NOUN	Gen	جِهَةٍ	ٍ	جهة	جهةٍ	ٍ	Gen	reader_word	YES	YES	
+34	12	اخرى	gen	اخرى	آخَر	ADJ	Gen	أُخرَى		اخرى	اخرىً	ً	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ً' vs gold '' (Case Gen identical)
+34	13	انه	none	أن	أَنَّ	SCONJ		أَنَّ	َ	أن	أن			none	N/A	NO	
+34	14	انه	gen	ه	هُوَ	PRON	Acc	هُ	ُ	ه	ه		Gen	reader_word	NO	NO	Pronoun (mabni / enclitic)
+34	15	سيتم	none	س	سَ	AUX		سَ	َ	يس	يَسَ	َ		none	N/A	YES	
+34	16	سيتم	none	يتم	تَمّ	VERB		يَتِمُّ	ُ	يتم	يتمَ	َ		none	N/A	NO	
+34	17	حظر	nom	حظر	حَظر	NOUN	Nom	حَظرُ	ُ	حظر	حظرٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+34	18	اي	none	اي	أَيّ	ADJ	Gen	أَيِّ	ِ	اي	اي			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+34	19	تحرك	gen	تحرك	تَحَرُّك	NOUN	Gen	تَحَرُّكٍ	ٍ	تحرك	تحركٍ	ٍ	Gen	reader_word	YES	YES	
+34	20	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+34	21	الشيشان	gen	الشيشان	شِيشَان	NOUN	Gen	اَلشِّيشَانِ	ِ	الشيشان	الشيشان		Gen	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'ِ' (Case Gen identical)
+34	22	اعتبارا	none	اعتبارا	اِعتِبَار	NOUN	Acc	اِعتِبَارًا	ًا	اعتبارا	اعتباراً	ًا		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+34	23	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+34	24	15	gen	15	15	NUM		١٥		15	15			none	N/A	N/A	Particle / non-case-bearing
+34	25	تموز	none	تموز	تَمُّوز	NOUN	Gen	تَمُّوزَ	َ	تموز	تموز			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+34	26	/	none	/	/	PUNCT		/		/	/			none	N/A	N/A	Particle / non-case-bearing
+34	27	يوليو	none	يوليو	يُولِيُو	NOUN	Gen	يُولِيُو		يوليو	يوليو			none	NO	N/A	Syntactic disagreement: pred  vs gold Gen
+34	28	ولفترة	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+34	29	ولفترة	none	ل	لِ	ADP		لِ	ِ	ل	ل			none	N/A	NO	
+34	30	ولفترة	gen	فترة	فَترَة	NOUN	Gen	فَترَةٍ	ٍ	فترة	فترةٍ	ٍ	Gen	reader_word	YES	YES	
+34	31	غير	none	غير	غَير	NOUN	Gen	غَيرِ	ِ	غير	غير			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+34	32	محددة	none	محددة	مُحَدَّد	ADJ	Gen	مُحَدَّدَةٍ	ٍ	محددة	محددة			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+34	33	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+35	1	جائزة	nom	جائزة	جَائِزَة	NOUN	Nom	جَائِزَةُ	ُ	جائزة	جائزةٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+35	2	جائزة	none	النمسا	اَلنِّمسَا	X		اَلنِّمسَا		النمسا	النمساً	ًا		none	N/A	N/A	Particle / non-case-bearing
+35	3	جائزة	none	الكبرى	أَكبَر	ADJ	Nom	اَلكُبرَى		الكبرى	الكبرىً	ً		none	NO	N/A	Syntactic disagreement: pred  vs gold Nom
+35	4	:	none	:	:	PUNCT		:		:	:			none	N/A	N/A	Particle / non-case-bearing
+35	5	انسحاب	nom	انسحاب	اِنسِحَاب	NOUN	Nom	اِنسِحَابُ	ُ	انسحاب	انسحابٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+35	6	الايرلندي	gen	الايرلندي	إِيرلَندِيّ	NOUN	Gen	اَلإِيرلَندِيِّ	ِ	الايرلند	الايرلندٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+35	7	ايرفاين	none	ايرفاين	إِيرفَاين	X		إِيرفَاين		ايرفاين	ايرفاين			none	N/A	N/A	Particle / non-case-bearing
+36	1	سبيلبرغ	nom	سبيلبرغ	سبيلبرغ	X		سبيلبرغ		سبيلبرغ	سبيلبرغ		Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+36	2	(	none	(	(	PUNCT		(		(	(			none	N/A	N/A	Particle / non-case-bearing
+36	3	النمسا	nom	النمسا	اَلنِّمسَا	X		اَلنِّمسَا		النمسا	النمساً	ًا	Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+36	4	)	none	)	)	PUNCT		)		)	)			none	N/A	N/A	Particle / non-case-bearing
+36	5	15	none	15	15	NUM		١٥		15	15			none	N/A	N/A	Particle / non-case-bearing
+36	6	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+36	7	7	none	7	7	NUM		٧		7	7			none	N/A	N/A	Particle / non-case-bearing
+36	8	(	none	(	(	PUNCT		(		(	(			none	N/A	N/A	Particle / non-case-bearing
+36	9	أ	none	أ	أَ	X		أَ	َ	أ	أ			none	N/A	NO	
+36	10	ف	none	ف	ف	X		ف		ف	ف			none	N/A	N/A	Particle / non-case-bearing
+36	11	ب	none	ب	ب	X		ب		ب	ب			none	N/A	N/A	Particle / non-case-bearing
+36	12	)	none	)	)	PUNCT		)		)	)			none	N/A	N/A	Particle / non-case-bearing
+36	13	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+36	14	اعلن	none	اعلن	أَعلَن	VERB		أَعلَنَ	َ	اعلن	اعلنَ	َ		none	N/A	YES	
+36	15	السائق	nom	السائق	سَائِق	NOUN	Nom	اَلسَّائِقُ	ُ	السائق	السائقٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+36	16	الايرلندي	nom	الايرلندي	إِيرلَندِيّ	NOUN	Nom	اَلإِيرلَندِيُّ	ُ	الايرلند	الايرلندٍ	ٍ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ُ' (Case Nom identical)
+36	17	ايدي	acc	ايدي	إِيدِي	X		إِيدِي		ايديات	ايديَاتٍ	ٍ	Acc	reader_word	N/A	N/A	Particle / non-case-bearing
+36	18	ايرفاين	gen	ايرفاين	إِيرفَاين	X		إِيرفَاين		ايرفاين	ايرفاين		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+36	19	(	none	(	(	PUNCT		(		(	(			none	N/A	N/A	Particle / non-case-bearing
+36	20	جاغوار	none	جاغوار	جَاغُوَار	X		جَاغُوَار		جاغوار	جاغوار			none	N/A	N/A	Particle / non-case-bearing
+36	21	)	none	)	)	PUNCT		)		)	)			none	N/A	N/A	Particle / non-case-bearing
+36	22	انسحابه	none	انسحاب	اِنسِحَاب	NOUN	Acc	اِنسِحَابَ	َ	انسحاب	انسحاب			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+36	23	انسحابه	gen	ه	هُوَ	PRON	Gen	هُ	ُ	ه	هٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ُ' (Case Gen identical)
+36	24	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+36	25	سباق	gen	سباق	سِبَاق	NOUN	Gen	سِبَاقِ	ِ	سباق	سباقٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+36	26	جائزة	none	جائزة	جَائِزَة	NOUN	Gen	جَائِزَةِ	ِ	جائزة	جائزة			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+36	27	النمسا	gen	النمسا	اَلنِّمسَا	X		اَلنِّمسَا		النمسا	النمساً	ًا	Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+36	28	الكبرى	none	الكبرى	أَكبَر	ADJ	Gen	اَلكُبرَى		الكبرى	الكبرىً	ً		none	NO	N/A	Syntactic disagreement: pred  vs gold Gen
+36	29	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+36	30	المرحلة	none	المرحلة	مَرحَلَة	NOUN	Gen	اَلمَرحَلَةِ	ِ	المرحلة	المرحلة			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+36	31	العاشرة	none	العاشرة	عَاشِر	ADJ	Gen	اَلعَاشِرَةِ	ِ	العاشرة	العاشرة			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+36	32	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+36	33	بطولة	gen	بطولة	بُطُولَة	NOUN	Gen	بُطُولَةِ	ِ	بطولة	بطولةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+36	34	العالم	gen	العالم	عَالَم	NOUN	Gen	اَلعَالَمِ	ِ	العالم	العالمٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+36	35	لسباقات	none	ل	لِ	ADP		لِ	ِ	لين	لِينَ	َ		none	N/A	NO	
+36	36	لسباقات	gen	سباقات	سِبَاق	NOUN	Gen	سِبَاقَاتِ	ِ	سباقاتين	سباقاتِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ِ' (Case Gen identical)
+36	37	الفورمولا	gen	الفورمولا	الفورمولا	X		الفورمولا		الفورمولا	الفورمولاً	ًا	Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+36	38	واحد	gen	واحد	واحد	X		واحد		واحد	واحدٍ	ٍ	Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+36	39	(	none	(	(	PUNCT		(		(	(			none	N/A	N/A	Particle / non-case-bearing
+36	40	الفئة	none	الفئة	فِئَة	NOUN	Gen	اَلفِئَةِ	ِ	الفئة	الفئة			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+36	41	الاولى	none	الاولى	أَوَّل	ADJ	Gen	اَلأُولَى		الاولى	الاولىً	ً		none	NO	N/A	Syntactic disagreement: pred  vs gold Gen
+36	42	)	none	)	)	PUNCT		)		)	)			none	N/A	N/A	Particle / non-case-bearing
+36	43	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+36	44	التي	none	التي	اَلَّذِي	DET	Gen	اَلَّتِي		التي	التي			none	NO	N/A	Syntactic disagreement: pred  vs gold Gen
+36	45	تقام	none	تقام	أَقَام	VERB		تُقَامُ	ُ	تقام	تقامُ	ُ		none	N/A	YES	
+36	46	غدا	none	غدا	غَد	NOUN	Acc	غَدًا	ًا	غدا	غداً	ًا		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+36	47	الاحد	gen	الاحد	أَحَد	NOUN	Acc	اَلأَحَدَ	َ	الاحد	الاحدٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Acc
+36	48	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+36	49	حلبة	gen	حلبة	حَلبَة	NOUN	Gen	حَلبَةِ	ِ	حلبة	حلبةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+36	50	سبيلبرغ	gen	سبيلبرغ	سبيلبرغ	X		سبيلبرغ		سبيلبرغ	سبيلبرغ		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+36	51	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+37	1	وكان	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+37	2	وكان	none	كان	كَان	VERB		كَانَ	َ	كان	كانَ	َ		none	N/A	YES	
+37	3	ايرفاين	nom	ايرفاين	إِيرفَاين	X		إِيرفَاين		ايرفاين	ايرفاين		Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+37	4	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+37	5	الذي	none	الذي	اَلَّذِي	DET	Nom	اَلَّذِي		الذي	اَلَّذِي			none	NO	N/A	Syntactic disagreement: pred  vs gold Nom
+37	6	حل	nom	حل	حَلّ	VERB		حَلَّ	َ	حل	حلٌ	ٌ	Nom	reader_word	N/A	NO	
+37	7	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+37	8	المركز	gen	المركز	مَركَز	NOUN	Gen	اَلمَركَزِ	ِ	المركز	المركزٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+37	9	الاول	gen	الاول	أَوَّل	ADJ	Gen	اَلأَوَّلِ	ِ	الاول	الاولٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+37	10	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+37	11	جائزة	gen	جائزة	جَائِزَة	NOUN	Gen	جَائِزَةِ	ِ	جائزة	جائزةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+37	12	النمسا	gen	النمسا	اَلنِّمسَا	X		اَلنِّمسَا		النمسا	النمساً	ًا	Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+37	13	العام	nom	العام	عَام	NOUN	Acc	اَلعَامَ	َ	العام	العامٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+37	14	الماضي	nom	الماضي	مَاضِي	ADJ	Acc	اَلمَاضِيَ	َ	الماض	الماضٍ	ٍ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+37	15	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+37	16	سيارة	gen	سيارة	سَيَّارَة	NOUN	Gen	سَيَّارَةِ	ِ	سيارة	سيارةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+37	17	فيراري	gen	فيراري	فيراري	X		فيراري		فيراري	فيراري		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+37	18	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+37	19	شعر	none	شعر	شَعَر	VERB		شَعَرَ	َ	شعر	شعرَ	َ		none	N/A	YES	
+37	20	بآلام	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+37	21	بآلام	gen	آلام	أَلَم	NOUN	Gen	آلَامٍ	ٍ	آلام	آلامٍ	ٍ	Gen	reader_word	YES	YES	
+37	22	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+37	23	بطنه	none	بطن	بَطن	NOUN	Gen	بَطنِ	ِ	بطن	بطن			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+37	24	بطنه	gen	ه	هُوَ	PRON	Gen	هِ	ِ	ه	هٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+37	25	اضطرته	none	اضطرت	اِضطَرّ	VERB		اِضطَرَّت		اضطرت	اضطرت			none	N/A	N/A	Particle / non-case-bearing
+37	26	اضطرته	acc	ه	هُوَ	PRON	Acc	هُ	ُ	هت	هْتْ	ْ	Acc	reader_word	YES	NO	Tanwin difference: pred 'ْ' vs gold 'ُ' (Case Acc identical)
+37	27	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+37	28	الانسحاب	gen	الانسحاب	اِنسِحَاب	NOUN	Gen	اَلِانسِحَابِ	ِ	الانسحاب	الانسحابٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+37	29	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+37	30	التجارب	gen	التجارب	تَجرِبَة	NOUN	Gen	اَلتَّجَارِبِ	ِ	التجاربات	التجاربَاتٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+37	31	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+37	32	وهو	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+37	33	وهو	nom	هو	هُوَ	PRON	Nom	هُوَ	َ	هو	هو		Nom	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'َ' (Case Nom identical)
+37	34	سيعود	none	س	سَ	AUX		سَ	َ	يس	يَسُ	ُ		none	N/A	NO	
+37	35	سيعود	none	يعود	عَاد	VERB		يَعُودُ	ُ	يعود	يعودُ	ُ		none	N/A	YES	
+37	36	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+37	37	لندن	gen	لندن	لَندَن	X		لَندَن		لندن	لندن		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+37	38	لاجراء	none	ل	لِ	ADP		لِ	ِ	ل	ل			none	N/A	NO	
+37	39	لاجراء	gen	إجراء	إِجرَاء	NOUN	Gen	إِجرَاءِ	ِ	إجراء	إجراءٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+37	40	الفحوصات	gen	الفحوصات	فَحص	NOUN	Gen	اَلفُحُوصَاتِ	ِ	الفحوصاتين	الفحوصاتِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ِ' (Case Gen identical)
+37	41	الضرورية	gen	الضرورية	ضَرُورِيّ	ADJ	Gen	اَلضَّرُورِيَّةِ	ِ	الضرورية	الضروريةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+37	42	حسب	acc	حسب	حَسَبَ	ADP	Acc	حَسَبَ	َ	حسبا	حسبًا	ًا	Acc	reader_word	YES	NO	Tanwin difference: pred 'ًا' vs gold 'َ' (Case Acc identical)
+37	43	ما	none	ما	مَا	DET		مَا		ما	ماً	ًا		none	N/A	N/A	Particle / non-case-bearing
+37	44	اشار	none	اشار	أَشَار	VERB		أَشَارَ	َ	اشار	اشارَ	َ		none	N/A	YES	
+37	45	فريق	nom	فريق	فَرِيق	NOUN	Nom	فَرِيقُ	ُ	فريق	فريقٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+37	46	جاغوار	gen	جاغوار	جَاغُوَار	X		جَاغُوَار		جاغوار	جاغوار		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+37	47	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+38	1	وسيحل	none	و	وَ	CCONJ		وَ	َ	يو	يَوُ	ُ		none	N/A	NO	
+38	2	وسيحل	none	س	سَ	AUX		سَ	َ	يس	يَسُ	ُ		none	N/A	NO	
+38	3	وسيحل	none	يحل	أَحَلّ	VERB		يُحِلُّ	ُ	يحل	يحلُ	ُ		none	N/A	YES	
+38	4	سائق	nom	سائق	سَائِق	NOUN	Nom	سَائِقُ	ُ	سائق	سائقٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+38	5	التجارب	gen	التجارب	تَجرِبَة	NOUN	Gen	اَلتَّجَارِبِ	ِ	التجاربات	التجاربَاتٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+38	6	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+38	7	جاغوار	gen	جاغوار	جَاغُوَار	X		جَاغُوَار		جاغوار	جاغوار		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+38	8	البرازيلي	gen	البرازيلي	بَرَازِيلِيّ	NOUN	Nom	اَلبَرَازِيلِيُّ	ُ	البرازيل	البرازيلٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Nom
+38	9	لوسيانو	none	لوسيانو	لوسيانو	X		لوسيانو		لوسيانو	لوسيانو			none	N/A	N/A	Particle / non-case-bearing
+38	10	بورتي	none	بورتي	بورتي	X		بورتي		بورتي	بورتي			none	N/A	N/A	Particle / non-case-bearing
+38	11	مكان	none	مكان	مَكَان	NOUN	Acc	مَكَانَ	َ	مكان	مكان			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+38	12	ايرفاين	gen	ايرفاين	إِيرفَاين	X		إِيرفَاين		ايرفاين	ايرفاين		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+38	13	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+38	14	السباق	gen	السباق	سِبَاق	NOUN	Gen	اَلسِّبَاقِ	ِ	السباق	السباقٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+38	15	غدا	none	غدا	غَد	NOUN	Acc	غَدًا	ًا	غدا	غداً	ًا		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+38	16	الاحد	gen	الاحد	أَحَد	NOUN	Acc	اَلأَحَدَ	َ	الاحد	الاحدٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Acc
+38	17	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+38	18	الذي	none	الذي	اَلَّذِي	DET	Gen	اَلَّذِي		الذي	اَلَّذِي			none	NO	N/A	Syntactic disagreement: pred  vs gold Gen
+38	19	سيكون	none	س	سَ	AUX		سَ	َ	يس	يَسُ	ُ		none	N/A	NO	
+38	20	سيكون	none	يكون	كَان	VERB		يَكُونُ	ُ	يكون	يكونُ	ُ		none	N/A	YES	
+38	21	اولى	none	اولى	أَوَّل	ADJ	Acc	أُولَى		اولى	اولىً	ً		none	NO	N/A	Syntactic disagreement: pred  vs gold Acc
+38	22	خطواته	nom	خطوات	خَطوَة	NOUN	Gen	خَطَوَاتِ	ِ	خطوات	خطواتٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Gen
+38	23	خطواته	gen	ه	هُوَ	PRON	Gen	هِ	ِ	هات	هَاتٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+38	24	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+38	25	عالم	gen	عالم	عَالَم	NOUN	Gen	عَالَمِ	ِ	عالم	عالمٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+38	26	سباقات	nom	سباقات	سِبَاق	NOUN	Gen	سِبَاقَاتِ	ِ	سباقاتون	سباقاتُونَ	َ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Gen
+38	27	الفورمولا	gen	الفورمولا	الفورمولا	X		الفورمولا		الفورمولا	الفورمولاً	ًا	Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+38	28	واحد	nom	واحد	واحد	X		واحد		واحد	واحدٌ	ٌ	Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+38	29	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+39	1	طهران	nom	طهران	طَهرَان	NOUN	Nom	طَهرَانُ	ُ	طهران	طهران		Nom	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'ُ' (Case Nom identical)
+39	2	تدعو	none	تدعو	دَعَا	VERB		تَدعُو		تدعو	تدعوُ	ُ		none	N/A	N/A	Particle / non-case-bearing
+39	3	المهاجرين	acc	المهاجرين	مُهَاجِر	NOUN	Acc	اَلمُهَاجِرِينَ	َ	المهاجرين	المهاجرينِينَ	َ	Acc	reader_word	YES	YES	
+39	4	الايرانيين	none	الايرانيين	إِيرَانِيّ	ADJ	Acc	اَلإِيرَانِيِّينَ	ِينَ	الايرانيين	الايرانيينِينَ	ِينَ		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+39	5	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+39	6	العودة	gen	العودة	عَودَة	NOUN	Gen	اَلعَودَةِ	ِ	العودة	العودةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+39	7	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+39	8	البلاد	gen	البلاد	بَلَد	NOUN	Gen	اَلبِلَادِ	ِ	البلادين	البلادِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ِ' (Case Gen identical)
+40	1	طهران	nom	طهران	طَهرَان	NOUN	Nom	طَهرَانُ	ُ	طهران	طهران		Nom	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'ُ' (Case Nom identical)
+40	2	15	none	15	15	NUM		١٥		15	15			none	N/A	N/A	Particle / non-case-bearing
+40	3	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+40	4	7	none	7	7	NUM		٧		7	7			none	N/A	N/A	Particle / non-case-bearing
+40	5	(	none	(	(	PUNCT		(		(	(			none	N/A	N/A	Particle / non-case-bearing
+40	6	اف	none	اف	اف	X		اف		اف	اف			none	N/A	N/A	Particle / non-case-bearing
+40	7	ب	none	ب	ب	X		ب		ب	ب			none	N/A	N/A	Particle / non-case-bearing
+40	8	)	none	)	)	PUNCT		)		)	)			none	N/A	N/A	Particle / non-case-bearing
+40	9	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+40	10	كثفت	none	كثفت	كَثَّف	VERB		كَثَّفَت		كثفت	كثفت			none	N/A	N/A	Particle / non-case-bearing
+40	11	حكومة	nom	حكومة	حُكُومَة	NOUN	Nom	حُكُومَةُ	ُ	حكومة	حكومةٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+40	12	الرئيس	gen	الرئيس	رَئِيس	NOUN	Gen	اَلرَّئِيسِ	ِ	الرئيس	الرئيسٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+40	13	محمد	none	محمد	محمد	X		محمد		محمد	محمد			none	N/A	N/A	Particle / non-case-bearing
+40	14	خاتمي	none	خاتمي	خاتمي	X		خاتمي		خاتمي	خاتمي			none	N/A	N/A	Particle / non-case-bearing
+40	15	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+40	16	الاسابيع	gen	الاسابيع	أُسبُوع	NOUN	Gen	اَلأَسَابِيعِ	ِ	الاسابيعين	الاسابيعِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ِ' (Case Gen identical)
+40	17	الاخيرة	gen	الاخيرة	أَخِير	ADJ	Gen	اَلأَخِيرَةِ	ِ	الاخيرة	الاخيرةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+40	18	دعواتها	none	دعوات	دَعوَة	NOUN	Acc	دَعَوَاتِ	ِ	دعوات	دعواتٍ	ٍ		none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+40	19	دعواتها	gen	ها	هُوَ	PRON	Gen	هَا		هاات	هاَاتٍ	ٍ	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ٍ' vs gold '' (Case Gen identical)
+40	20	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+40	21	الايرانييين	gen	الايرانييين	الايرانييين	X		الايرانييين		الايرانييين	الايرانييين		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+40	22	المهاجرين	none	المهاجرين	مُهَاجِر	NOUN	Gen	اَلمُهَاجِرِينَ	َ	المهاجرين	المهاجرينِينَ	َ		none	NO	YES	Syntactic disagreement: pred  vs gold Gen
+40	23	للعودة	none	ل	لِ	ADP		لِ	ِ	ل	ل			none	N/A	NO	
+40	24	للعودة	gen	العودة	عَودَة	NOUN	Gen	اَلعَودَةِ	ِ	العودة	العودةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+40	25	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+40	26	ايران	gen	ايران	إِيرَان	NOUN	Gen	إِيرَانَ	َ	ايران	ايران		Gen	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'َ' (Case Gen identical)
+40	27	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+40	28	وخصوصا	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+40	29	وخصوصا	none	خصوصا	خُصُوص	NOUN	Acc	خُصُوصًا	ًا	خصوصا	خصوصاً	ًا		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+40	30	المتمولين	none	المتمولين	مُتَمَوِّل	NOUN	Gen	اَلمُتَمَوِّلِينَ	َ	المتمولين	المتمولينِينَ	َ		none	NO	YES	Syntactic disagreement: pred  vs gold Gen
+40	31	منهم	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+40	32	منهم	gen	هم	هُوَ	PRON	Gen	هُم		هم	هم		Gen	reader_word	YES	N/A	Pronoun (mabni / enclitic)
+40	33	الذين	none	الذين	اَلَّذِي	DET	Gen	اَلَّذِينَ	َ	الذين	الذين			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+40	34	يعيشون	none	يعيشون	عَاش	VERB		يَعِيشُونَ	َ	يعيشونون	يعيشونُونَ	َ		none	N/A	YES	
+40	35	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+40	36	المنفى	gen	المنفى	مَنفَى	NOUN	Gen	اَلمَنفَى		المنفى	المنفىً	ً	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ً' vs gold '' (Case Gen identical)
+40	37	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+40	38	اوروبا	gen	اوروبا	أُورُوبَا	X		أُورُوبَا		اوروبا	اوروباً	ًا	Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+40	39	والولايات	none	و	وَ	CCONJ		وَ	َ	وات	وَاتٍ	ٍ		none	N/A	NO	
+40	40	والولايات	gen	الولايات	وِلَايَة	NOUN	Gen	اَلوِلَايَاتِ	ِ	الولايات	الولاياتٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+40	41	المتحدة	gen	المتحدة	مُتَّحِد	ADJ	Gen	اَلمُتَّحِدَةِ	ِ	المتحدة	المتحدةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+40	42	منذ	none	منذ	مُنذُ	ADP		مُنذُ	ُ	منذ	منذ			none	N/A	NO	
+40	43	قيام	gen	قيام	قِيَام	NOUN	Gen	قِيَامِ	ِ	قيام	قيامٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+40	44	الثورة	gen	الثورة	ثَورَة	NOUN	Gen	اَلثَّورَةِ	ِ	الثورة	الثورةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+40	45	الاسلامية	gen	الاسلامية	إِسلَامِيّ	ADJ	Gen	اَلإِسلَامِيَّةِ	ِ	الاسلامية	الاسلاميةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+40	46	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+40	47	1979	gen	1979	1979	NUM		١٩٧٩		1979	1979			none	N/A	N/A	Particle / non-case-bearing
+40	48	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+41	1	وذكرت	none	و	وَ	CCONJ		وَ	َ	وت	وْتْ	ْ		none	N/A	NO	
+41	2	وذكرت	none	ذكرت	ذَكَر	VERB		ذَكَرَت		ذكرت	ذكرت			none	N/A	N/A	Particle / non-case-bearing
+41	3	صحيفة	nom	صحيفة	صَحِيفَة	NOUN	Nom	صَحِيفَةُ	ُ	صحيفة	صحيفةٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+41	4	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+41	5	بهار	acc	بهار	بهار	X		بهار		بهارا	بهارًا	ًا	Acc	reader_word	N/A	N/A	Particle / non-case-bearing
+41	6	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+41	7	المقربة	none	المقربة	مُقَرَّب	ADJ	Nom	اَلمُقَرَّبَةُ	ُ	المقربة	المقربة			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+41	8	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+41	9	الرئاسة	gen	الرئاسة	رِئَاسَة	NOUN	Gen	اَلرِّئَاسَةِ	ِ	الرئاسة	الرئاسةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+41	10	الايرانية	gen	الايرانية	إِيرَانِيّ	ADJ	Gen	اَلإِيرَانِيَّةِ	ِ	الايرانية	الايرانيةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+41	11	اليوم	none	اليوم	يَوم	NOUN	Acc	اَليَومَ	َ	اليوم	اليوم			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+41	12	السبت	none	السبت	سَبت	NOUN	Acc	اَلسَّبتَ	َ	السبت	السبت			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+41	13	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+41	14	بعد	none	بعد	بَعدَ	ADP	Acc	بَعدَ	َ	بعد	بعد			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+41	15	عشرين	gen	عشرين	عِشرُون	NUM	Gen	عِشرِينَ	َ	عشرين	عشرينِينَ	َ	Gen	reader_word	YES	YES	
+41	16	عاما	none	عاما	عَام	NOUN	Acc	عَامًا	ًا	عاما	عاماً	ًا		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+41	17	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+41	18	الثورة	gen	الثورة	ثَورَة	NOUN	Gen	اَلثَّورَةِ	ِ	الثورة	الثورةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+41	19	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+41	20	يتقاسم	none	يتقاسم	تَقَاسَم	VERB		يَتَقَاسَمُ	ُ	يتقاسم	يتقاسمُ	ُ		none	N/A	YES	
+41	21	المسؤولون	nom	المسؤولون	مَسؤُول	NOUN	Nom	اَلمَسؤُولُونَ	َ	المسؤولون	المسؤولونُونَ	َ	Nom	reader_word	YES	YES	
+41	22	والمواطنون	none	و	وَ	CCONJ		وَ	َ	وين	وِينَ	َ		none	N/A	YES	
+41	23	والمواطنون	acc	المواطنون	مُوَاطِن	NOUN	Nom	اَلمُوَاطِنُونَ	َ	المواطنين	المواطنونِينَ	َ	Acc	reader_word	NO	YES	Syntactic disagreement: pred Acc vs gold Nom
+41	24	الايرانيون	none	الايرانيون	إِيرَانِيّ	NOUN	Nom	اَلإِيرَانِيُّونَ	َ	الايرانيين	الايرانيونِينَ	َ		none	NO	YES	Syntactic disagreement: pred  vs gold Nom
+41	25	المقيمون	none	المقيمون	مُقِيم	ADJ	Nom	اَلمُقِيمُونَ	ُونَ	المقيمين	المقيمونِينَ	ِينَ		none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+41	26	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+41	27	الغرب	gen	الغرب	غَرب	NOUN	Gen	اَلغَربِ	ِ	الغرب	الغربٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+41	28	القلق	none	القلق	قَلَق	NOUN	Acc	اَلقَلَقَ	َ	القلق	القلق			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+41	29	بشأن	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+41	30	بشأن	gen	شأن	شَأن	NOUN	Gen	شَأنِ	ِ	شأن	شأنٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+41	31	مصير	none	مصير	مَصِير	NOUN	Gen	مَصِيرِ	ِ	مصير	مصير			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+41	32	الاطفال	gen	الاطفال	طِفل	NOUN	Gen	اَلأَطفَالِ	ِ	الاطفالين	الاطفالِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ِ' (Case Gen identical)
+41	33	الايرانيين	none	الايرانيين	إِيرَانِيّ	ADJ	Gen	اَلإِيرَانِيِّينَ	ِينَ	الايرانيين	الايرانيينِينَ	ِينَ		none	NO	YES	Syntactic disagreement: pred  vs gold Gen
+41	34	الذين	none	الذين	اَلَّذِي	DET	Gen	اَلَّذِينَ	َ	الذين	الذين			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+41	35	ولدوا	none	ولدوا	وَلَد	VERB		وُلِدُوا		ولدوا	ولدواً	ًا		none	N/A	N/A	Particle / non-case-bearing
+41	36	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+41	37	الخارج	gen	الخارج	خَارِج	NOUN	Gen	اَلخَارِجِ	ِ	الخارج	الخارجٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+41	38	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+41	39	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+42	1	وبالفعل	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+42	2	وبالفعل	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+42	3	وبالفعل	gen	الفعل	فِعل	NOUN	Gen	اَلفِعلِ	ِ	الفعل	الفعلٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+42	4	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+42	5	فان	none	ف	فَ	CCONJ		فَ	َ	ف	ف			none	N/A	NO	
+42	6	فان	none	إن	إِنَّ	PART		إِنَّ	َ	إن	إن			none	N/A	NO	
+42	7	المسؤولين	acc	المسؤولين	مَسؤُول	NOUN	Acc	اَلمَسؤُولِينَ	َ	المسؤولين	المسؤولينِينَ	َ	Acc	reader_word	YES	YES	
+42	8	الاقتصاديين	none	الاقتصاديين	اِقتِصَادِيّ	NOUN	Acc	اَلِاقتِصَادِيِّينَ	َ	الاقتصاديين	الاقتصاديينِينَ	َ		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+42	9	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+42	10	الحكومة	gen	الحكومة	حُكُومَة	NOUN	Gen	اَلحُكُومَةِ	ِ	الحكومة	الحكومةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+42	11	يطلبون	none	يطلبون	طَلَب	VERB		يَطلُبُونَ	َ	يطلبونون	يطلبونُونَ	َ		none	N/A	YES	
+42	12	منذ	none	منذ	مُنذُ	ADP		مُنذُ	ُ	منذ	منذ			none	N/A	NO	
+42	13	اسابيع	gen	اسابيع	أُسبُوع	NOUN	Gen	أَسَابِيعَ	َ	اسابيعين	اسابيعِينَ	َ	Gen	reader_word	YES	YES	
+42	14	عدة	gen	عدة	عِدَّة	NOUN	Gen	عِدَّةٍ	ٍ	عدة	عدةٍ	ٍ	Gen	reader_word	YES	YES	
+42	15	اتخاذ	gen	اتخاذ	اِتِّخَاذ	NOUN	Acc	اِتِّخَاذَ	َ	اتخاذ	اتخاذٍ	ٍ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Acc
+42	16	اجراءات	gen	اجراءات	إِجرَاء	NOUN	Gen	إِجرَاءَاتٍ	ٍ	اجراءاتين	اجراءاتِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ٍ' (Case Gen identical)
+42	17	عاجلة	none	عاجلة	عَاجِل	ADJ	Gen	عَاجِلَةٍ	ٍ	عاجلة	عاجلة			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+42	18	وملموسة	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+42	19	وملموسة	gen	ملموسة	مَلمُوس	ADJ	Gen	مَلمُوسَةٍ	ٍ	ملموسة	ملموسةٍ	ٍ	Gen	reader_word	YES	YES	
+42	20	تمكن	none	تمكن	مَكَّن	VERB		تُمَكِّنُ	ُ	تمكن	تمكنَ	َ		none	N/A	NO	
+42	21	الايرانيين	nom	الايرانيين	إِيرَانِيّ	NOUN	Acc	اَلإِيرَانِيِّينَ	َ	الايرانيون	الايرانيينُونَ	َ	Nom	reader_word	NO	YES	Syntactic disagreement: pred Nom vs gold Acc
+42	22	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+42	23	وخصوصا	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+42	24	وخصوصا	none	خصوصا	خُصُوص	NOUN	Acc	خُصُوصًا	ًا	خصوصا	خصوصاً	ًا		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+42	25	اولئك	none	اولئك	ذٰلِكَ	DET	Acc	أُولٰئِكَ	َ	اولئك	اولئك			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+42	26	الذين	none	الذين	اَلَّذِي	DET	Acc	اَلَّذِينَ	َ	الذين	الذين			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+42	27	يملكون	none	يملكون	مَلَك	VERB		يَملِكُونَ	َ	يملكونون	يملكونُونَ	َ		none	N/A	YES	
+42	28	رساميل	nom	رساميل	رَسمَال	NOUN	Acc	رَسَامِيلَ	َ	رساميلون	رساميلُونَ	َ	Nom	reader_word	NO	YES	Syntactic disagreement: pred Nom vs gold Acc
+42	29	ضخمة	nom	ضخمة	ضَخم	ADJ	Acc	ضَخمَةً	ً	ضخمة	ضخمةٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+42	30	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+42	31	الخارج	gen	الخارج	خَارِج	NOUN	Gen	اَلخَارِجِ	ِ	الخارج	الخارجٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+42	32	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+42	33	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+42	34	العودة	gen	العودة	عَودَة	NOUN	Gen	اَلعَودَةِ	ِ	العودة	العودةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+42	35	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+42	36	البلاد	gen	البلاد	بَلَد	NOUN	Gen	اَلبِلَادِ	ِ	البلادين	البلادِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ِ' (Case Gen identical)
+42	37	للمشاركة	none	ل	لِ	ADP		لِ	ِ	ل	ل			none	N/A	NO	
+42	38	للمشاركة	gen	المشاركة	مُشَارَكَة	NOUN	Gen	اَلمُشَارَكَةِ	ِ	المشاركة	المشاركةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+42	39	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+42	40	اعادة	gen	اعادة	إِعَادَة	NOUN	Gen	إِعَادَةِ	ِ	اعادة	اعادةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+42	41	اعمارها	none	إعمار	إِعمَار	NOUN	Gen	إِعمَارِ	ِ	إعمار	إعمار			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+42	42	اعمارها	gen	ها	هُوَ	PRON	Gen	هَا		ها	هاً	ًا	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ًا' vs gold '' (Case Gen identical)
+42	43	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+43	1	وقالت	none	و	وَ	CCONJ		وَ	َ	وت	وْتْ	ْ		none	N/A	NO	
+43	2	وقالت	none	قالت	قَال	VERB		قَالَت		قالت	قالت			none	N/A	N/A	Particle / non-case-bearing
+43	3	الصحيفة	nom	الصحيفة	صَحِيفَة	NOUN	Nom	اَلصَّحِيفَةُ	ُ	الصحيفة	الصحيفةٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+43	4	ان	none	ان	إِنَّ	SCONJ		إِنَّ	َ	ان	ان			none	N/A	NO	
+43	5	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+43	6	ثمانين	nom	ثمانين	ثَمَانُون	NUM	Acc	ثَمَانِينَ	َ	ثمانون	ثمانينُونَ	َ	Nom	reader_word	NO	YES	Syntactic disagreement: pred Nom vs gold Acc
+43	7	مستثمرا	gen	مستثمرا	مُستَثمِر	NOUN	Acc	مُستَثمِرًا	ًا	مستثمراين	مستثمراَيْنِ	ِ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Acc
+43	8	ايرانيا	gen	ايرانيا	إِيرَانِيّ	ADJ	Acc	إِيرَانِيًّا		ايرانيا	ايرانياً	ًا	Gen	reader_word	NO	N/A	Syntactic disagreement: pred Gen vs gold Acc
+43	9	كبيرا	gen	كبيرا	كَبِير	ADJ	Acc	كَبِيرًا	ًا	كبيرا	كبيراً	ًا	Gen	reader_word	NO	YES	Syntactic disagreement: pred Gen vs gold Acc
+43	10	يقيمون	none	يقيمون	يقيمون	X		يقيمون		يقيمونون	يقيمونُونَ	َ		none	N/A	N/A	Particle / non-case-bearing
+43	11	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+43	12	الولايات	gen	الولايات	وِلَايَة	NOUN	Gen	اَلوِلَايَاتِ	ِ	الولايات	الولاياتٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+43	13	المتحدة	gen	المتحدة	مُتَّحِد	ADJ	Gen	اَلمُتَّحِدَةِ	ِ	المتحدة	المتحدةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+43	14	""""	none	""""	""""	PUNCT		""""		""""	""""			none	N/A	N/A	Particle / non-case-bearing
+43	15	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+44	1	وقد	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+44	2	وقد	none	قد	قَد	AUX		قَد		قد	قد			none	N/A	N/A	Particle / non-case-bearing
+44	3	اقيم	none	اقيم	أَقَام	VERB		أُقِيمَ	َ	اقيم	اقيمَ	َ		none	N/A	YES	
+44	4	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+44	5	طهران	gen	طهران	طَهرَان	NOUN	Gen	طَهرَانَ	َ	طهران	طهران		Gen	reader_word	YES	NO	Tanwin difference: pred '' vs gold 'َ' (Case Gen identical)
+44	6	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+44	7	الايام	gen	الايام	يَوم	NOUN	Gen	اَلأَيَّامِ	ِ	الايامين	الايامِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ِ' (Case Gen identical)
+44	8	الاخيرة	gen	الاخيرة	أَخِير	ADJ	Gen	اَلأَخِيرَةِ	ِ	الاخيرة	الاخيرةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+44	9	عدد	nom	عدد	عَدَد	NOUN	Nom	عَدَدٌ	ٌ	عدد	عددٌ	ٌ	Nom	reader_word	YES	YES	
+44	10	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+44	11	الحلقات	gen	الحلقات	حَلقَة	NOUN	Gen	اَلحَلَقَاتِ	ِ	الحلقات	الحلقاتٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+44	12	الدراسية	gen	الدراسية	دِرَاسِيّ	ADJ	Gen	اَلدِّرَاسِيَّةِ	ِ	الدراسية	الدراسيةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+44	13	والمؤتمرات	none	و	وَ	CCONJ		وَ	َ	وين	وِينَ	َ		none	N/A	YES	
+44	14	والمؤتمرات	gen	المؤتمرات	مُؤتَمَر	NOUN	Gen	اَلمُؤتَمَرَاتِ	ِ	المؤتمراتين	المؤتمراتِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ِ' (Case Gen identical)
+44	15	جمعت	none	جمعت	جَمَع	VERB		جَمَعَت		جمعت	جمعت			none	N/A	N/A	Particle / non-case-bearing
+44	16	خبراء	acc	خبراء	خَبِير	NOUN	Acc	خُبَرَاءَ	َ	خبراءين	خبراءِينَ	َ	Acc	reader_word	YES	YES	
+44	17	وجامعيين	none	و	وَ	CCONJ		وَ	َ	وين	وَيْنِ	ِ		none	N/A	NO	
+44	18	وجامعيين	acc	جامعيين	جَامِعِيّ	ADJ	Acc	جَامِعِيِّينَ	ِينَ	جامعيينين	جامعيينَيْنِ	ِ	Acc	reader_word	YES	NO	Tanwin difference: pred 'ِ' vs gold 'ِينَ' (Case Acc identical)
+44	19	وباحثين	none	و	وَ	CCONJ		وَ	َ	وين	وِينَ	َ		none	N/A	YES	
+44	20	وباحثين	gen	باحثين	بَاحِث	NOUN	Acc	بَاحِثِينَ	َ	باحثين	باحثينِينَ	َ	Gen	reader_word	NO	YES	Syntactic disagreement: pred Gen vs gold Acc
+44	21	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+44	22	اجل	gen	اجل	أَجل	NOUN	Gen	أَجلِ	ِ	اجل	اجلٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+44	23	دراسة	nom	دراسة	دِرَاسَة	NOUN	Gen	دِرَاسَةِ	ِ	دراسة	دراسةٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Gen
+44	24	الاجراءات	gen	الاجراءات	إِجرَاء	NOUN	Gen	اَلإِجرَاءَاتِ	ِ	الاجراءاتين	الاجراءاتِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ِ' (Case Gen identical)
+44	25	المفترض	gen	المفترض	مُفتَرَض	ADJ	Gen	اَلمُفتَرَضِ	ِ	المفترض	المفترضٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+44	26	اتخاذها	none	اتخاذ	اِتِّخَاذ	NOUN	Nom	اِتِّخَاذُ	ُ	اتخاذ	اتخاذ			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+44	27	اتخاذها	gen	ها	هُوَ	PRON	Gen	هَا		ها	هاً	ًا	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ًا' vs gold '' (Case Gen identical)
+44	28	تمهيدا	none	تمهيدا	تَمهِيد	NOUN	Acc	تَمهِيدًا	ًا	تمهيدا	تمهيداً	ًا		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+44	29	لعودة	none	ل	لِ	ADP		لِ	ِ	ل	ل			none	N/A	NO	
+44	30	لعودة	gen	عودة	عَودَة	NOUN	Gen	عَودَةِ	ِ	عودة	عودةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+44	31	العائلات	gen	العائلات	عَائِلَة	NOUN	Gen	اَلعَائِلَاتِ	ِ	العائلات	العائلاتٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+44	32	الايرانية	gen	الايرانية	إِيرَانِيّ	ADJ	Gen	اَلإِيرَانِيَّةِ	ِ	الايرانية	الايرانيةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+44	33	المقيمة	none	المقيمة	مُقِيم	ADJ	Gen	اَلمُقِيمَةِ	ِ	المقيمة	المقيمة			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+44	34	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+44	35	اوروبا	gen	اوروبا	أُورُوبَا	X		أُورُوبَا		اوروبا	اوروباً	ًا	Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+44	36	والولايات	none	و	وَ	CCONJ		وَ	َ	وات	وَاتٍ	ٍ		none	N/A	NO	
+44	37	والولايات	gen	الولايات	وِلَايَة	NOUN	Gen	اَلوِلَايَاتِ	ِ	الولايات	الولاياتٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+44	38	المتحدة	gen	المتحدة	مُتَّحِد	ADJ	Gen	اَلمُتَّحِدَةِ	ِ	المتحدة	المتحدةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+44	39	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+45	1	وكان	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+45	2	وكان	none	كان	كَان	VERB		كَانَ	َ	كان	كانَ	َ		none	N/A	YES	
+45	3	اكثر	none	اكثر	أَكثَر	ADJ	Nom	أَكثَرُ	ُ	اكثر	اكثر			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+45	4	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+45	5	مليوني	gen	مليوني	مِليُون	NUM	Gen	مِليُونَي		مليونيات	مليونيَاتٍ	ٍ	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ٍ' vs gold '' (Case Gen identical)
+45	6	ايراني	acc	ايراني	إِيرَانِيّ	NOUN	Gen	إِيرَانِيٍّ	ٍ	ايرانيا	ايرانيَاً	ًا	Acc	reader_word	NO	NO	Syntactic disagreement: pred Acc vs gold Gen
+45	7	غالبيتهم	nom	غالبية	غَالِبِيَّة	NOUN	Nom	غَالِبِيَّةُ	ُ	غالبية	غالبيةٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+45	8	غالبيتهم	gen	هم	هُوَ	PRON	Gen	هُم		هم	همٍ	ٍ	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ٍ' vs gold '' (Case Gen identical)
+45	9	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+45	10	الكوادر	gen	الكوادر	كَادِر	NOUN	Gen	اَلكَوَادِرِ	ِ	الكوادرين	الكوادرِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'ِ' (Case Gen identical)
+45	11	المتخصصة	gen	المتخصصة	مُتَخَصِّص	ADJ	Gen	اَلمُتَخَصِّصَةِ	ِ	المتخصصة	المتخصصةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+45	12	وخريجي	none	و	وَ	CCONJ		وَ	َ	وين	وِينَ	َ		none	N/A	YES	
+45	13	وخريجي	none	خريجي	خِرِّيج	NOUN	Gen	خِرِّيجِي		خريجيين	خريجيِينَ	َ		none	NO	N/A	Syntactic disagreement: pred  vs gold Gen
+45	14	جامعات	gen	جامعات	جَامِعَة	NOUN	Gen	جَامِعَاتٍ	ٍ	جامعات	جامعاتٍ	ٍ	Gen	reader_word	YES	YES	
+45	15	اوروبية	gen	اوروبية	أُورُوبِيّ	ADJ	Gen	أُورُوبِيَّةٍ	ٍ	اوروبية	اوروبيةٍ	ٍ	Gen	reader_word	YES	YES	
+45	16	واميركية	none	و	وَ	CCONJ		وَ	َ	وة	وَة			none	N/A	NO	
+45	17	واميركية	gen	أميركية	أَمِيرِكِيّ	ADJ	Gen	أَمِيرِكِيَّةٍ	ٍ	أميركية	أميركيةٍ	ٍ	Gen	reader_word	YES	YES	
+45	18	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+45	19	غادروا	none	غادروا	غَادَر	VERB		غَادَرُوا		غادروا	غادرواً	ًا		none	N/A	N/A	Particle / non-case-bearing
+45	20	ايران	nom	ايران	إِيرَان	NOUN	Acc	إِيرَانَ	َ	ايران	ايران		Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+45	21	اثناء	acc	اثناء	أَثنَاءَ	ADP	Acc	أَثنَاءَ	َ	اثناءين	اثناءِينَ	َ	Acc	reader_word	YES	YES	
+45	22	الثورة	gen	الثورة	ثَورَة	NOUN	Gen	اَلثَّورَةِ	ِ	الثورة	الثورةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+45	23	الاسلامية	gen	الاسلامية	إِسلَامِيّ	ADJ	Gen	اَلإِسلَامِيَّةِ	ِ	الاسلامية	الاسلاميةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+45	24	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+46	1	كأس	nom	كأس	كَأس	NOUN	Nom	كَأسُ	ُ	كأس	كأسٌ	ٌ	Nom	reader_word	YES	NO	Tanwin difference: pred 'ٌ' vs gold 'ُ' (Case Nom identical)
+46	2	ديفيس	gen	ديفيس	دِيفِيس	X		دِيفِيس		ديفيس	ديفيس		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+46	3	:	none	:	:	PUNCT		:		:	:			none	N/A	N/A	Particle / non-case-bearing
+46	4	استراليا	nom	استراليا	أُستُرَالِيَا	X		أُستُرَالِيَا		استراليا	استرالياً	ًا	Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+46	5	الى	none	الى	إِلَى	ADP		إِلَى		الى	الىً	ً		none	N/A	N/A	Particle / non-case-bearing
+46	6	النهائي	gen	النهائي	نِهَائِيّ	NOUN	Gen	اَلنِّهَائِيِّ	ِ	النهائ	النهائٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+47	1	بريزبان	nom	بريزبان	برِيزبَان	X		برِيزبَان		بريزبان	بريزبان		Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+47	2	(	none	(	(	PUNCT		(		(	(			none	N/A	N/A	Particle / non-case-bearing
+47	3	استراليا	nom	استراليا	أُستُرَالِيَا	X		أُستُرَالِيَا		استراليا	استرالياً	ًا	Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+47	4	)	none	)	)	PUNCT		)		)	)			none	N/A	N/A	Particle / non-case-bearing
+47	5	15	none	15	15	NUM		١٥		15	15			none	N/A	N/A	Particle / non-case-bearing
+47	6	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+47	7	7	none	7	7	NUM		٧		7	7			none	N/A	N/A	Particle / non-case-bearing
+47	8	(	none	(	(	PUNCT		(		(	(			none	N/A	N/A	Particle / non-case-bearing
+47	9	أ	none	أ	أَ	X		أَ	َ	أ	أ			none	N/A	NO	
+47	10	ف	none	ف	ف	X		ف		ف	ف			none	N/A	N/A	Particle / non-case-bearing
+47	11	ب	none	ب	ب	X		ب		ب	ب			none	N/A	N/A	Particle / non-case-bearing
+47	12	)	none	)	)	PUNCT		)		)	)			none	N/A	N/A	Particle / non-case-bearing
+47	13	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+47	14	بلغت	none	بلغت	بَلَغ	VERB		بَلَغَت		بلغت	بلغت			none	N/A	N/A	Particle / non-case-bearing
+47	15	استراليا	nom	استراليا	أُستُرَالِيَا	X		أُستُرَالِيَا		استراليا	استرالياً	ًا	Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+47	16	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+47	17	حاملة	none	حاملة	حَامِلَة	NOUN	Nom	حَامِلَةُ	ُ	حاملة	حاملة			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+47	18	اللقب	gen	اللقب	لَقَب	NOUN	Gen	اَللَّقَبِ	ِ	اللقب	اللقبٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+47	19	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+47	20	الدور	none	الدور	دَور	NOUN	Acc	اَلدَّورَ	َ	الدور	الدور			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+47	21	النهائي	none	النهائي	نِهَائِيّ	NOUN	Acc	اَلنِّهَائِيَّ	َ	النهائيا	النهائيَاً	ًا		none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+47	22	لمسابقة	none	ل	لِ	ADP		لِ	ِ	ل	ل			none	N/A	NO	
+47	23	لمسابقة	gen	مسابقة	مُسَابَقَة	NOUN	Gen	مُسَابَقَةِ	ِ	مسابقة	مسابقةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+47	24	كأس	none	كأس	كَأس	NOUN	Gen	كَأسِ	ِ	كأس	كأس			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+47	25	ديفيس	gen	ديفيس	دِيفِيس	X		دِيفِيس		ديفيس	ديفيس		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+47	26	لكرة	none	ل	لِ	ADP		لِ	ِ	ل	ل			none	N/A	NO	
+47	27	لكرة	gen	كرة	كُرَة	NOUN	Gen	كُرَةِ	ِ	كرة	كرةٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+47	28	المضرب	gen	المضرب	مِضرَب	NOUN	Gen	اَلمِضرَبِ	ِ	المضرب	المضربٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+47	29	بتقدمها	none	ب	بِ	ADP		بِ	ِ	ب	ب			none	N/A	NO	
+47	30	بتقدمها	gen	تقدم	تَقَدُّم	NOUN	Gen	تَقَدُّمِ	ِ	تقدم	تقدمٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+47	31	بتقدمها	gen	ها	هُوَ	PRON	Gen	هَا		ها	هاً	ًا	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ًا' vs gold '' (Case Gen identical)
+47	32	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+47	33	البرازيل	gen	البرازيل	اَلبَرَازِيل	X		اَلبَرَازِيل		البرازيل	البرازيل		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+47	34	3	none	3	3	NUM		٣		3	3			none	N/A	N/A	Particle / non-case-bearing
+47	35	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+47	36	صفر	none	صفر	صِفر	NOUN	Nom	صِفرٌ	ٌ	صفر	صفر			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+47	37	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+47	38	اليوم	gen	اليوم	يَوم	NOUN	Gen	اَليَومِ	ِ	اليوم	اليومٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+47	39	الثاني	gen	الثاني	ثَانِي	ADJ	Gen	اَلثَّانِي		الثان	الثانٍ	ٍ	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ٍ' vs gold '' (Case Gen identical)
+47	40	من	none	من	مِن	ADP		مِن		من	من			none	N/A	N/A	Particle / non-case-bearing
+47	41	منافسات	gen	منافسات	مُنَافَسَة	NOUN	Gen	مُنَافَسَاتِ	ِ	منافسات	منافساتٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+47	42	الدور	gen	الدور	دَور	NOUN	Gen	اَلدَّورِ	ِ	الدور	الدورٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+47	43	نصف	none	نصف	نِصف	NOUN	Gen	نِصفِ	ِ	نصف	نصف			none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+47	44	النهائي	gen	النهائي	نِهَائِيّ	ADJ	Gen	اَلنِّهَائِيِّ	ِ	النهائ	النهائٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+47	45	التي	none	التي	اَلَّذِي	DET	Gen	اَلَّتِي		التي	التي			none	NO	N/A	Syntactic disagreement: pred  vs gold Gen
+47	46	تقام	none	تقام	أَقَام	VERB		تُقَامُ	ُ	تقام	تقامُ	ُ		none	N/A	YES	
+47	47	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+47	48	بريزبان	gen	بريزبان	برِيزبَان	X		برِيزبَان		بريزبان	بريزبان		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+47	49	(	none	(	(	PUNCT		(		(	(			none	N/A	N/A	Particle / non-case-bearing
+47	50	استراليا	nom	استراليا	أُستُرَالِيَا	X		أُستُرَالِيَا		استراليا	استرالياً	ًا	Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+47	51	)	none	)	)	PUNCT		)		)	)			none	N/A	N/A	Particle / non-case-bearing
+47	52	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+48	1	وجاء	none	و	وَ	CCONJ		وَ	َ	و	وَ	َ		none	N/A	YES	
+48	2	وجاء	none	جاء	جَاء	VERB		جَاءَ	َ	جاء	جاءَ	َ		none	N/A	YES	
+48	3	تأهل	none	تأهل	تَأَهُّل	NOUN	Nom	تَأَهُّلُ	ُ	تأهل	تأهلَ	َ		none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+48	4	استراليا	acc	استراليا	أُستُرَالِيَا	X		أُستُرَالِيَا		استراليا	استرالياً	ًا	Acc	reader_word	N/A	N/A	Particle / non-case-bearing
+48	5	بعد	nom	بعد	بَعدَ	ADP	Acc	بَعدَ	َ	بعد	بعدٌ	ٌ	Nom	reader_word	NO	NO	Syntactic disagreement: pred Nom vs gold Acc
+48	6	فوز	gen	فوز	فَوز	NOUN	Gen	فَوزِ	ِ	فوز	فوزٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+48	7	الثنائي	gen	الثنائي	ثُنَائِيّ	ADJ	Gen	اَلثُّنَائِيِّ	ِ	الثنائ	الثنائٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+48	8	مارك	none	مارك	مَارك	X		مَارك		مارك	مارك			none	N/A	N/A	Particle / non-case-bearing
+48	9	وودروف	none	وودروف	وُودرُوف	X		وُودرُوف		وودروف	وودروف			none	N/A	N/A	Particle / non-case-bearing
+48	10	وساندون	none	وساندون	وساندون	X		وساندون		وساندون	وساندون			none	N/A	N/A	Particle / non-case-bearing
+48	11	ستول	none	ستول	ستول	X		ستول		يستول	يَستولُ	ُ		none	N/A	N/A	Particle / non-case-bearing
+48	12	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+48	13	البرازيليين	gen	البرازيليين	بَرَازِيلِيّ	NOUN	Gen	اَلبَرَازِيلِيَّينِ	َيْنِ	البرازيليين	البرازيليينِينَ	َ	Gen	reader_word	YES	NO	Tanwin difference: pred 'َ' vs gold 'َيْنِ' (Case Gen identical)
+48	14	غوستافو	none	غوستافو	غوستافو	X		غوستافو		غوستافو	غوستافو			none	N/A	N/A	Particle / non-case-bearing
+48	15	كويرتن	none	كويرتن	كُوِيرتِن	X		كُوِيرتِن		كويرتن	كويرتن			none	N/A	N/A	Particle / non-case-bearing
+48	16	وخايمي	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+48	17	وخايمي	none	خايمي	خَايمِي	X		خَايمِي		خايمي	خايمي			none	N/A	N/A	Particle / non-case-bearing
+48	18	اونسينس	none	اونسينس	أُونسِينس	X		أُونسِينس		اونسينس	اونسينس			none	N/A	N/A	Particle / non-case-bearing
+48	19	6	none	6	6	NUM		٦		6	6			none	N/A	N/A	Particle / non-case-bearing
+48	20	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+48	21	7	none	7	7	NUM		٧		7	7			none	N/A	N/A	Particle / non-case-bearing
+48	22	(	none	(	(	PUNCT		(		(	(			none	N/A	N/A	Particle / non-case-bearing
+48	23	3	none	3	3	NUM		٣		3	3			none	N/A	N/A	Particle / non-case-bearing
+48	24	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+48	25	7	none	7	7	NUM		٧		7	7			none	N/A	N/A	Particle / non-case-bearing
+48	26	)	none	)	)	PUNCT		)		)	)			none	N/A	N/A	Particle / non-case-bearing
+48	27	و	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+48	28	6	none	6	6	NUM		٦		6	6			none	N/A	N/A	Particle / non-case-bearing
+48	29	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+48	30	4	none	4	4	NUM		٤		4	4			none	N/A	N/A	Particle / non-case-bearing
+48	31	و	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+48	32	3	none	3	3	NUM		٣		3	3			none	N/A	N/A	Particle / non-case-bearing
+48	33	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+48	34	6	none	6	6	NUM		٦		6	6			none	N/A	N/A	Particle / non-case-bearing
+48	35	و	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+48	36	6	none	6	6	NUM		٦		6	6			none	N/A	N/A	Particle / non-case-bearing
+48	37	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+48	38	3	none	3	3	NUM		٣		3	3			none	N/A	N/A	Particle / non-case-bearing
+48	39	و	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+48	40	6	none	6	6	NUM		٦		6	6			none	N/A	N/A	Particle / non-case-bearing
+48	41	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+48	42	4	none	4	4	NUM		٤		4	4			none	N/A	N/A	Particle / non-case-bearing
+48	43	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+49	1	وكانت	none	و	وَ	CCONJ		وَ	َ	وت	وْتْ	ْ		none	N/A	NO	
+49	2	وكانت	none	كانت	كَان	VERB		كَانَت		كانت	كانت			none	N/A	N/A	Particle / non-case-bearing
+49	3	استراليا	nom	استراليا	أُستُرَالِيَا	X		أُستُرَالِيَا		استراليا	استرالياً	ًا	Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+49	4	تقدمت	none	تقدمت	تَقَدَّم	VERB		تَقَدَّمَت		تقدمت	تقدمت			none	N/A	N/A	Particle / non-case-bearing
+49	5	2	none	2	2	NUM		٢		2	2			none	N/A	N/A	Particle / non-case-bearing
+49	6	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+49	7	صفر	acc	صفر	صفر	X		صفر		صفرا	صفرًا	ًا	Acc	reader_word	N/A	N/A	Particle / non-case-bearing
+49	8	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+49	9	اليوم	gen	اليوم	يَوم	NOUN	Gen	اَليَومِ	ِ	اليوم	اليومٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+49	10	الاول	gen	الاول	أَوَّل	ADJ	Gen	اَلأَوَّلِ	ِ	الاول	الاولٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+49	11	الذي	none	الذي	اَلَّذِي	DET	Gen	اَلَّذِي		الذي	اَلَّذِي			none	NO	N/A	Syntactic disagreement: pred  vs gold Gen
+49	12	خصص	none	خصص	خَصَّص	VERB		خُصِّصَ	َ	خصص	خصصَ	َ		none	N/A	YES	
+49	13	لمنافسات	none	ل	لِ	ADP		لِ	ِ	لات	لَاتٍ	ٍ		none	N/A	NO	
+49	14	لمنافسات	gen	منافسات	مُنَافَسَة	NOUN	Gen	مُنَافَسَاتِ	ِ	منافسات	منافساتٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+49	15	الفردي	gen	الفردي	فَردِيّ	ADJ	Gen	اَلفَردِيِّ	ِ	الفرد	الفردٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+49	16	حيث	none	حيث	حَيثُ	CCONJ		حَيثُ	ُ	حيث	حيث			none	N/A	NO	
+49	17	فاز	none	فاز	فَاز	VERB		فَازَ	َ	فاز	فازَ	َ		none	N/A	YES	
+49	18	باتريك	nom	باتريك	بَاترِيك	X		بَاترِيك		باتريك	باتريك		Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+49	19	رافتر	acc	رافتر	رَافتِر	X		رَافتِر		رافتر	رافتر		Acc	reader_word	N/A	N/A	Particle / non-case-bearing
+49	20	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+49	21	كويرتن	gen	كويرتن	كُوِيرتِن	X		كُوِيرتِن		كويرتن	كويرتن		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+49	22	6	none	6	6	NUM		٦		6	6			none	N/A	N/A	Particle / non-case-bearing
+49	23	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+49	24	3	none	3	3	NUM		٣		3	3			none	N/A	N/A	Particle / non-case-bearing
+49	25	و	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+49	26	6	none	6	6	NUM		٦		6	6			none	N/A	N/A	Particle / non-case-bearing
+49	27	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+49	28	2	none	2	2	NUM		٢		2	2			none	N/A	N/A	Particle / non-case-bearing
+49	29	و	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+49	30	6	none	6	6	NUM		٦		6	6			none	N/A	N/A	Particle / non-case-bearing
+49	31	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+49	32	3	none	3	3	NUM		٣		3	3			none	N/A	N/A	Particle / non-case-bearing
+49	33	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+49	34	وليتون	none	وليتون	وليتون	X		وليتون		وليتون	وليتون			none	N/A	N/A	Particle / non-case-bearing
+49	35	هويت	none	هويت	هويت	X		هويت		هويت	هويتَ	َ		none	N/A	N/A	Particle / non-case-bearing
+49	36	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+49	37	فرناندو	gen	فرناندو	فِرنَاندُو	X		فِرنَاندُو		فرناندو	فرناندو		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+49	38	ميليغيني	none	ميليغيني	مِيلِيغِينِي	X		مِيلِيغِينِي		ميليغيني	ميليغيني			none	N/A	N/A	Particle / non-case-bearing
+49	39	6	none	6	6	NUM		٦		6	6			none	N/A	N/A	Particle / non-case-bearing
+49	40	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+49	41	4	none	4	4	NUM		٤		4	4			none	N/A	N/A	Particle / non-case-bearing
+49	42	و	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+49	43	6	none	6	6	NUM		٦		6	6			none	N/A	N/A	Particle / non-case-bearing
+49	44	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+49	45	2	none	2	2	NUM		٢		2	2			none	N/A	N/A	Particle / non-case-bearing
+49	46	و	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+49	47	6	none	6	6	NUM		٦		6	6			none	N/A	N/A	Particle / non-case-bearing
+49	48	-	none	-	-	PUNCT		-		-	-			none	N/A	N/A	Particle / non-case-bearing
+49	49	3	none	3	3	NUM		٣		3	3			none	N/A	N/A	Particle / non-case-bearing
+49	50	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing
+50	1	وتقام	none	و	وَ	CCONJ		وَ	َ	تو	تَوُ	ُ		none	N/A	NO	
+50	2	وتقام	none	تقام	أَقَام	VERB		تُقَامُ	ُ	تقام	تقامُ	ُ		none	N/A	YES	
+50	3	غدا	none	غدا	غَد	NOUN	Acc	غَدًا	ًا	غدا	غداً	ًا		none	NO	YES	Syntactic disagreement: pred  vs gold Acc
+50	4	مباراتان	gen	مباراتان	مُبَارَاة	NOUN	Nom	مُبَارَاتَانِ	َانِ	مباراتانين	مباراتانَيْنِ	َيْنِ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Nom
+50	5	هامشيتان	gen	هامشيتان	هَامِشِيّ	ADJ	Nom	هَامِشِيَّتَانِ	َانِ	هامشيتانين	هامشيتانَيْنِ	َيْنِ	Gen	reader_word	NO	NO	Syntactic disagreement: pred Gen vs gold Nom
+50	6	في	none	في	فِي	ADP		فِي		في	في			none	N/A	N/A	Particle / non-case-bearing
+50	7	الفردي	gen	الفردي	فَردِيّ	ADJ	Gen	اَلفَردِيِّ	ِ	الفرد	الفردٍ	ٍ	Gen	reader_word	YES	NO	Tanwin difference: pred 'ٍ' vs gold 'ِ' (Case Gen identical)
+50	8	لن	none	لن	لَن	PART		لَن		لن	لن			none	N/A	N/A	Particle / non-case-bearing
+50	9	تؤثر	none	تؤثر	أَثَّر	VERB		تُؤَثِّرَ	َ	تؤثر	تؤثرَ	َ		none	N/A	YES	
+50	10	نتيجتهما	none	نتيجة	نَتِيجَة	NOUN	Nom	نَتِيجَةُ	ُ	نتيجة	نتيجة			none	NO	NO	Syntactic disagreement: pred  vs gold Nom
+50	11	نتيجتهما	gen	هما	هُوَ	PRON	Gen	هُمَا		هما	هماً	ًا	Gen	reader_word	YES	N/A	Tanwin difference: pred 'ًا' vs gold '' (Case Gen identical)
+50	12	على	none	على	عَلَى	ADP		عَلَى		على	علىً	ً		none	N/A	N/A	Particle / non-case-bearing
+50	13	تأهل	none	تأهل	تَأَهُّل	NOUN	Gen	تَأَهُّلِ	ِ	تأهل	تأهلَ	َ		none	NO	NO	Syntactic disagreement: pred  vs gold Gen
+50	14	استراليا	nom	استراليا	أُستُرَالِيَا	X		أُستُرَالِيَا		استراليا	استرالياً	ًا	Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+50	15	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+50	16	فيلعب	none	ف	فَ	CCONJ		فَ	َ	يف	يَفُ	ُ		none	N/A	NO	
+50	17	فيلعب	none	يلعب	لَعِب	VERB		يَلعَبُ	ُ	يلعب	يلعبُ	ُ		none	N/A	YES	
+50	18	هويت	none	هويت	هويت	X		هويت		هويت	هويتَ	َ		none	N/A	N/A	Particle / non-case-bearing
+50	19	مع	none	مع	مَعَ	ADP	Acc	مَعَ	َ	مع	مع			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+50	20	كويرتن	gen	كويرتن	كُوِيرتِن	X		كُوِيرتِن		كويرتن	كويرتن		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+50	21	،	none	،	،	PUNCT		،		،	،			none	N/A	N/A	Particle / non-case-bearing
+50	22	ورافتر	none	و	وَ	CCONJ		وَ	َ	و	و			none	N/A	NO	
+50	23	ورافتر	nom	رافتر	رَافتِر	X		رَافتِر		رافتر	رافتر		Nom	reader_word	N/A	N/A	Particle / non-case-bearing
+50	24	مع	none	مع	مَعَ	ADP	Acc	مَعَ	َ	مع	مع			none	NO	NO	Syntactic disagreement: pred  vs gold Acc
+50	25	ميليغيني	gen	ميليغيني	مِيلِيغِينِي	X		مِيلِيغِينِي		ميليغيني	ميليغيني		Gen	reader_word	N/A	N/A	Particle / non-case-bearing
+50	26	.	none	.	.	PUNCT		.		.	.			none	N/A	N/A	Particle / non-case-bearing

@@ -1,0 +1,14 @@
+{
+  "arm": "rp_flat_state_aux_s101",
+  "total_params": 2046870,
+  "non_embedding_params": 855958,
+  "words_seen": 5000000,
+  "wall_time_sec": 9981.71,
+  "peak_ram_mb": 3959.9,
+  "words_per_sec": 500.9,
+  "initial_dev_bpc": 8.1098,
+  "final_dev_bpc": 2.0112,
+  "bpc_decreased": "YES",
+  "unseen_bpw_monitor": 31.4439,
+  "seed": 101
+}

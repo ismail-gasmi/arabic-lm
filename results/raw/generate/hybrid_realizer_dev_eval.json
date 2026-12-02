@@ -1,0 +1,156 @@
+{
+  "timestamp": "2026-11-22 11:34:13",
+  "task": "Task 15 Step V2: Hybrid Reader into Writer and Diacritizer",
+  "git_commit_hash": "4d5b7b4296109f61f7c364cb3ae5ed6002a9eb44",
+  "round_trip_b_padt_dev": {
+    "rules_only": {
+      "mode": "rules_only",
+      "num_sentences": 909,
+      "total_tokens": 30239,
+      "case_ending_coverage_pct": 61.17,
+      "case_ending_coverage_ci95": [
+        60.44,
+        61.85
+      ],
+      "case_ending_accuracy_decided_pct": 56.99,
+      "case_ending_accuracy_decided_ci95": [
+        56.1,
+        57.9
+      ],
+      "grammatical_case_coverage_pct": 74.85,
+      "grammatical_case_coverage_ci95": [
+        74.05,
+        75.64
+      ],
+      "grammatical_case_accuracy_decided_pct": 82.59,
+      "grammatical_case_accuracy_decided_ci95": [
+        81.75,
+        83.37
+      ],
+      "grammatical_case_accuracy_all_pct": 61.82,
+      "grammatical_case_accuracy_all_ci95": [
+        60.92,
+        62.62
+      ],
+      "unvowelled_exact_match_pct": 75.14,
+      "vowelled_exact_match_normalized_pct": 18.32,
+      "der_with_case_pct": 66.94,
+      "der_without_case_pct": 70.41,
+      "wer_with_case_pct": 92.34,
+      "wer_without_case_pct": 79.56
+    },
+    "hybrid_all": {
+      "mode": "hybrid_all",
+      "num_sentences": 909,
+      "total_tokens": 30239,
+      "case_ending_coverage_pct": 69.82,
+      "case_ending_coverage_ci95": [
+        69.25,
+        70.43
+      ],
+      "case_ending_accuracy_decided_pct": 54.57,
+      "case_ending_accuracy_decided_ci95": [
+        53.74,
+        55.47
+      ],
+      "grammatical_case_coverage_pct": 94.44,
+      "grammatical_case_coverage_ci95": [
+        94.06,
+        94.76
+      ],
+      "grammatical_case_accuracy_decided_pct": 82.54,
+      "grammatical_case_accuracy_decided_ci95": [
+        81.75,
+        83.28
+      ],
+      "grammatical_case_accuracy_all_pct": 77.95,
+      "grammatical_case_accuracy_all_ci95": [
+        77.14,
+        78.71
+      ],
+      "unvowelled_exact_match_pct": 73.81,
+      "vowelled_exact_match_normalized_pct": 18.24,
+      "der_with_case_pct": 67.23,
+      "der_without_case_pct": 70.61,
+      "wer_with_case_pct": 92.43,
+      "wer_without_case_pct": 79.6
+    },
+    "hybrid_conf_0.7": {
+      "mode": "hybrid_conf_0.7",
+      "num_sentences": 909,
+      "total_tokens": 30239,
+      "case_ending_coverage_pct": 65.55,
+      "case_ending_coverage_ci95": [
+        64.91,
+        66.19
+      ],
+      "case_ending_accuracy_decided_pct": 54.28,
+      "case_ending_accuracy_decided_ci95": [
+        53.4,
+        55.17
+      ],
+      "grammatical_case_coverage_pct": 85.21,
+      "grammatical_case_coverage_ci95": [
+        84.56,
+        85.74
+      ],
+      "grammatical_case_accuracy_decided_pct": 81.12,
+      "grammatical_case_accuracy_decided_ci95": [
+        80.35,
+        81.9
+      ],
+      "grammatical_case_accuracy_all_pct": 69.12,
+      "grammatical_case_accuracy_all_ci95": [
+        68.24,
+        69.93
+      ],
+      "unvowelled_exact_match_pct": 74.58,
+      "vowelled_exact_match_normalized_pct": 18.27,
+      "der_with_case_pct": 67.15,
+      "der_without_case_pct": 70.47,
+      "wer_with_case_pct": 92.4,
+      "wer_without_case_pct": 79.58
+    }
+  },
+  "diacritizer_fadel_val": {
+    "rules_only": {
+      "mode": "rules_only",
+      "num_sentences": 2500,
+      "total_words": 102336,
+      "words_vowelled": 43946,
+      "word_coverage_pct": 42.94,
+      "der_with_case_pct": 77.76,
+      "der_without_case_pct": 62.43,
+      "wer_with_case_pct": 99.88,
+      "wer_without_case_pct": 99.38
+    },
+    "hybrid_all": {
+      "mode": "hybrid_all",
+      "num_sentences": 2500,
+      "total_words": 102336,
+      "words_vowelled": 46551,
+      "word_coverage_pct": 45.49,
+      "der_with_case_pct": 76.79,
+      "der_without_case_pct": 62.43,
+      "wer_with_case_pct": 99.88,
+      "wer_without_case_pct": 99.38
+    },
+    "hybrid_conf_0.7": {
+      "mode": "hybrid_conf_0.7",
+      "num_sentences": 2500,
+      "total_words": 102336,
+      "words_vowelled": 45552,
+      "word_coverage_pct": 44.51,
+      "der_with_case_pct": 77.09,
+      "der_without_case_pct": 62.43,
+      "wer_with_case_pct": 99.88,
+      "wer_without_case_pct": 99.38
+    }
+  },
+  "resources": {
+    "elapsed_seconds": 196.33,
+    "peak_rss_mb": 1460.32,
+    "memory_ceiling_mb": 3500.0,
+    "compliant": true
+  }
+}

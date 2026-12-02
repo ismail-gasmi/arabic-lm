@@ -1,0 +1,98 @@
+- id: nasb_an
+  name_ar: "أَنْ المَصْدَرِيَّة"
+  name_en: "an (subjunctive subordinator)"
+  forms: ["أن", "أنْ", "أَنْ", "ان"]
+  pos: "part_verb"
+  governs: "فعل مضارع منصوب"
+  marking: "fatha / hadhf al-nun"
+  source: "Ibn Aqil §287; al-Ghalayini, جامع الدروس العربية, باب نواصب المضارع; Ryding 2005 §6.4"
+  example: "أُرِيدُ أَنْ أَقْرَأَ"
+  reviewed_by_ismail: false
+
+- id: nasb_lan
+  name_ar: "لَنْ"
+  name_en: "lan (future negative subjunctive)"
+  forms: ["لن", "لَنْ"]
+  pos: "part_verb"
+  governs: "فعل مضارع منصوب"
+  marking: "fatha / hadhf al-nun"
+  source: "Ibn Aqil §288; al-Ghalayini, جامع الدروس العربية, باب نواصب المضارع; Ryding 2005 §6.4"
+  example: "لَنْ يَنَالَ العِلْمَ كَسُولٌ"
+  reviewed_by_ismail: false
+
+- id: nasb_kay
+  name_ar: "كَيْ"
+  name_en: "kay (purpose subjunctive particle)"
+  forms: ["كي", "كَيْ", "لكي", "لِكَيْ"]
+  pos: "part_verb"
+  governs: "فعل مضارع منصوب"
+  marking: "fatha / hadhf al-nun"
+  source: "Ibn Aqil §289; al-Ghalayini, جامع الدروس العربية, باب نواصب المضارع; Ryding 2005 §6.4"
+  example: "جِئْتُ لِكَيْ أَتَعَلَّمَ"
+  reviewed_by_ismail: false
+
+- id: nasb_hatta
+  name_ar: "حَتَّى النَّاصِبَة"
+  name_en: "hatta (culminating/purpose subjunctive particle)"
+  forms: ["حتى", "حَتَّى"]
+  pos: "part_verb"
+  governs: "فعل مضارع منصوب"
+  marking: "fatha / hadhf al-nun"
+  source: "Ibn Aqil §292; al-Ghalayini, جامع الدروس العربية, باب نواصب المضارع; Ryding 2005 §6.4"
+  example: "اِجْتَهِدْ حَتَّى تَنْجَحَ"
+  reviewed_by_ismail: false
+
+- id: nasb_li_talil
+  name_ar: "لَامُ التَّعْلِيلِ"
+  name_en: "li (purpose/reason subjunctive prefix)"
+  forms: ["لـ", "لِـ", "ل"]
+  pos: "part_verb"
+  governs: "فعل مضارع منصوب"
+  marking: "fatha / hadhf al-nun"
+  source: "Ibn Aqil §290; al-Ghalayini, جامع الدروس العربية, باب نواصب المضارع; Ryding 2005 §6.4"
+  example: "سَافَرْتُ لِأَدْرُسَ"
+  reviewed_by_ismail: false
+
+- id: jazm_lam
+  name_ar: "لَمْ"
+  name_en: "lam (past negative jussive particle)"
+  forms: ["لم", "لَمْ"]
+  pos: "part_verb"
+  governs: "فعل مضارع مجزوم"
+  marking: "sukun / hadhf harf al-illa / hadhf al-nun"
+  source: "Ibn Aqil §300; al-Ghalayini, جامع الدروس العربية, باب جوازم المضارع; Ryding 2005 §6.5"
+  example: "لَمْ يَفْشَلِ المَشْرُوعُ"
+  reviewed_by_ismail: false
+
+- id: jazm_lamma
+  name_ar: "لَمَّا الجَازِمَة"
+  name_en: "lamma (culminating negative jussive particle)"
+  forms: ["لما", "لَمَّا"]
+  pos: "part_verb"
+  governs: "فعل مضارع مجزوم"
+  marking: "sukun / hadhf harf al-illa / hadhf al-nun"
+  source: "Ibn Aqil §300; al-Ghalayini, جامع الدروس العربية, باب جوازم المضارع; Ryding 2005 §6.5"
+  example: "لَمَّا يَعُدِ المُسَافِرُ"
+  reviewed_by_ismail: false
+
+- id: jazm_la_nahiyah
+  name_ar: "لَا النَّاهِيَة"
+  name_en: "la (prohibitive jussive particle)"
+  forms: ["لا", "لَا"]
+  pos: "part_verb"
+  governs: "فعل مضارع مجزوم"
+  marking: "sukun / hadhf harf al-illa / hadhf al-nun"
+  source: "Ibn Aqil §301; al-Ghalayini, جامع الدروس العربية, باب جوازم المضارع; Ryding 2005 §6.5"
+  example: "لَا تَحْزَنْ إِنَّ اللهَ مَعَنَا"
+  reviewed_by_ismail: false
+
+- id: jazm_lam_amr
+  name_ar: "لَامُ الأَمْرِ"
+  name_en: "li (imperative jussive prefix)"
+  forms: ["لـ", "لِـ", "ل"]
+  pos: "part_verb"
+  governs: "فعل مضارع مجزوم"
+  marking: "sukun / hadhf harf al-illa / hadhf al-nun"
+  source: "Ibn Aqil §301; al-Ghalayini, جامع الدروس العربية, باب جوازم المضارع; Ryding 2005 §6.5"
+  example: "لِيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ"
+  reviewed_by_ismail: false

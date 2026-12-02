@@ -1,0 +1,32 @@
+[
+  {
+    "arm": "bpe8k_flat",
+    "checkpoint": "projects/arabic-lm/results/checkpoints/smoke5m/bpe8k_flat/checkpoint_latest.pt",
+    "total_items": 1000,
+    "acc_a_same_root": 80.7,
+    "acc_b_same_pattern": 78.2,
+    "acc_c_fake_root": 99.7,
+    "acc_overall": 86.2,
+    "status": "not checked by Ismail yet"
+  },
+  {
+    "arm": "rp_pooled",
+    "checkpoint": "projects/arabic-lm/results/checkpoints/smoke5m/rp_pooled/checkpoint_latest.pt",
+    "total_items": 1000,
+    "acc_a_same_root": 91.6,
+    "acc_b_same_pattern": 86.8,
+    "acc_c_fake_root": 100.0,
+    "acc_overall": 92.8,
+    "status": "not checked by Ismail yet"
+  },
+  {
+    "arm": "bpe8k_pooled",
+    "checkpoint": "projects/arabic-lm/results/checkpoints/smoke5m/bpe8k_pooled/checkpoint_latest.pt",
+    "total_items": 1000,
+    "acc_a_same_root": 81.6,
+    "acc_b_same_pattern": 78.7,
+    "acc_c_fake_root": 100.0,
+    "acc_overall": 86.77,
+    "status": "not checked by Ismail yet"
+  }
+]

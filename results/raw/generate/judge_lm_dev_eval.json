@@ -1,0 +1,204 @@
+{
+  "timestamp": "2026-11-20 22:18:52",
+  "task": "Task 13 Step W5: The reader as a judge of what the language models write",
+  "git_commit_hash": "47459a0cb585c008eb707d660ef45eb8c10b8584",
+  "human_baseline_ceiling": {
+    "total_continuations": 1000,
+    "total_words": 13698,
+    "complete_frame_share_pct": 98.2,
+    "complete_frame_count": 982,
+    "hard_violations_count": 589,
+    "hard_violations_per_1000_words": 43.0,
+    "real_words_share_pct": 100.0,
+    "real_words_count": 13698
+  },
+  "models": {
+    "bpe8k_flat_v2": {
+      "seeds": {
+        "101": {
+          "total_continuations": 1000,
+          "total_words": 9899,
+          "complete_frame_share_pct": 94.8,
+          "complete_frame_count": 948,
+          "hard_violations_count": 334,
+          "hard_violations_per_1000_words": 33.74,
+          "real_words_share_pct": 100.0,
+          "real_words_count": 9899,
+          "generation_time_sec": 67.46
+        },
+        "102": {
+          "total_continuations": 1000,
+          "total_words": 9580,
+          "complete_frame_share_pct": 94.3,
+          "complete_frame_count": 943,
+          "hard_violations_count": 319,
+          "hard_violations_per_1000_words": 33.3,
+          "real_words_share_pct": 100.0,
+          "real_words_count": 9580,
+          "generation_time_sec": 69.91
+        },
+        "103": {
+          "total_continuations": 1000,
+          "total_words": 10022,
+          "complete_frame_share_pct": 95.0,
+          "complete_frame_count": 950,
+          "hard_violations_count": 308,
+          "hard_violations_per_1000_words": 30.73,
+          "real_words_share_pct": 100.0,
+          "real_words_count": 10022,
+          "generation_time_sec": 72.13
+        }
+      },
+      "summary": {
+        "complete_frame_share_mean": 94.7,
+        "complete_frame_share_sd": 0.36,
+        "hard_violations_per_1000_mean": 32.59,
+        "hard_violations_per_1000_sd": 1.63,
+        "real_words_share_mean": 100.0,
+        "real_words_share_sd": 0.0
+      }
+    },
+    "rp_flat_v2": {
+      "seeds": {
+        "101": {
+          "total_continuations": 1000,
+          "total_words": 5501,
+          "complete_frame_share_pct": 94.9,
+          "complete_frame_count": 949,
+          "hard_violations_count": 195,
+          "hard_violations_per_1000_words": 35.45,
+          "real_words_share_pct": 100.0,
+          "real_words_count": 5501,
+          "generation_time_sec": 110.15
+        },
+        "102": {
+          "total_continuations": 1000,
+          "total_words": 5594,
+          "complete_frame_share_pct": 95.4,
+          "complete_frame_count": 954,
+          "hard_violations_count": 215,
+          "hard_violations_per_1000_words": 38.43,
+          "real_words_share_pct": 100.0,
+          "real_words_count": 5594,
+          "generation_time_sec": 108.68
+        },
+        "103": {
+          "total_continuations": 1000,
+          "total_words": 5453,
+          "complete_frame_share_pct": 93.8,
+          "complete_frame_count": 938,
+          "hard_violations_count": 166,
+          "hard_violations_per_1000_words": 30.44,
+          "real_words_share_pct": 100.0,
+          "real_words_count": 5453,
+          "generation_time_sec": 103.45
+        }
+      },
+      "summary": {
+        "complete_frame_share_mean": 94.7,
+        "complete_frame_share_sd": 0.82,
+        "hard_violations_per_1000_mean": 34.77,
+        "hard_violations_per_1000_sd": 4.04,
+        "real_words_share_mean": 100.0,
+        "real_words_share_sd": 0.0
+      }
+    },
+    "rp_flat_state_aux": {
+      "seeds": {
+        "101": {
+          "total_continuations": 1000,
+          "total_words": 5573,
+          "complete_frame_share_pct": 93.7,
+          "complete_frame_count": 937,
+          "hard_violations_count": 222,
+          "hard_violations_per_1000_words": 39.83,
+          "real_words_share_pct": 100.0,
+          "real_words_count": 5573,
+          "generation_time_sec": 105.86
+        },
+        "102": {
+          "total_continuations": 1000,
+          "total_words": 5382,
+          "complete_frame_share_pct": 92.9,
+          "complete_frame_count": 929,
+          "hard_violations_count": 183,
+          "hard_violations_per_1000_words": 34.0,
+          "real_words_share_pct": 100.0,
+          "real_words_count": 5382,
+          "generation_time_sec": 103.98
+        },
+        "103": {
+          "total_continuations": 1000,
+          "total_words": 5325,
+          "complete_frame_share_pct": 91.8,
+          "complete_frame_count": 918,
+          "hard_violations_count": 195,
+          "hard_violations_per_1000_words": 36.62,
+          "real_words_share_pct": 100.0,
+          "real_words_count": 5325,
+          "generation_time_sec": 102.65
+        }
+      },
+      "summary": {
+        "complete_frame_share_mean": 92.8,
+        "complete_frame_share_sd": 0.95,
+        "hard_violations_per_1000_mean": 36.82,
+        "hard_violations_per_1000_sd": 2.92,
+        "real_words_share_mean": 100.0,
+        "real_words_share_sd": 0.0
+      }
+    }
+  },
+  "preregistered_rule_verdict": {
+    "hard_violations_reduction": {
+      "bpe_means": [
+        33.74,
+        33.3,
+        30.73
+      ],
+      "rp_means": [
+        35.45,
+        38.43,
+        30.44
+      ],
+      "seed_differences_bpe_minus_rp": [
+        -1.7100000000000009,
+        -5.130000000000003,
+        0.28999999999999915
+      ],
+      "mean_difference": -2.18,
+      "sd_difference": 2.74,
+      "diff_greater_than_2_sd": false,
+      "same_sign_every_seed": false,
+      "rule_passed": false
+    },
+    "complete_frame_share_lift": {
+      "bpe_means": [
+        94.8,
+        94.3,
+        95.0
+      ],
+      "rp_means": [
+        94.9,
+        95.4,
+        93.8
+      ],
+      "seed_differences_rp_minus_bpe": [
+        0.10000000000000853,
+        1.1000000000000085,
+        -1.2000000000000028
+      ],
+      "mean_difference": 0.0,
+      "sd_difference": 1.15,
+      "diff_greater_than_2_sd": false,
+      "same_sign_every_seed": false,
+      "rule_passed": false
+    }
+  },
+  "resources": {
+    "elapsed_sec": 937.22,
+    "peak_rss_mb": 1971.67,
+    "memory_ceiling_mb": 3500.0,
+    "compliant": true
+  }
+}

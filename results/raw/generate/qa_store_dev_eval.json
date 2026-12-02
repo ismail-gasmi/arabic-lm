@@ -1,0 +1,58 @@
+{
+  "timestamp": "2026-11-20 21:52:17",
+  "task": "Task 13 Step W4: Answering questions from stored frames",
+  "git_commit_hash": "cd4925675ce1e86be738b60a4f0de51da7d3ab35",
+  "store_summary": {
+    "total_frames_indexed": 909,
+    "distractor_frames_count": 609,
+    "verb_roots_indexed": 211,
+    "all_roots_indexed": 1222,
+    "surface_words_indexed": 6834
+  },
+  "questions_summary": {
+    "total_questions": 1000,
+    "sentences_queried": 300
+  },
+  "results_by_method": {
+    "frame": {
+      "method": "frame",
+      "total_questions": 1000,
+      "retrieval_accuracy_pct": 89.7,
+      "retrieval_correct_count": 897,
+      "slot_match_accuracy_pct": 64.8,
+      "head_match_accuracy_pct": 89.7,
+      "answer_reparse_fidelity_pct": 100.0,
+      "elapsed_sec": 9.03,
+      "latency_ms_per_question": 9.03
+    },
+    "surface": {
+      "method": "surface",
+      "total_questions": 1000,
+      "retrieval_accuracy_pct": 96.9,
+      "retrieval_correct_count": 969,
+      "slot_match_accuracy_pct": 69.8,
+      "head_match_accuracy_pct": 96.9,
+      "answer_reparse_fidelity_pct": 99.0,
+      "elapsed_sec": 4.88,
+      "latency_ms_per_question": 4.88
+    },
+    "root": {
+      "method": "root",
+      "total_questions": 1000,
+      "retrieval_accuracy_pct": 87.5,
+      "retrieval_correct_count": 875,
+      "slot_match_accuracy_pct": 61.1,
+      "head_match_accuracy_pct": 87.5,
+      "answer_reparse_fidelity_pct": 99.5,
+      "elapsed_sec": 5.21,
+      "latency_ms_per_question": 5.21
+    }
+  },
+  "resources": {
+    "elapsed_sec": 51.01,
+    "peak_rss_mb": 1313.17,
+    "memory_ceiling_mb": 3500.0,
+    "compliant": true
+  },
+  "scope_boundary_statement": "This system answers single-sentence questions whose factual answer is contained within one stored frame. It performs zero multi-sentence or cross-document reasoning."
+}

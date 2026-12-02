@@ -1,0 +1,23 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "global_step": 2216,
+      "train_loss": 0.1622,
+      "val_loss": 0.1319,
+      "lr": 0.001,
+      "epoch_seconds": 7441.74,
+      "cum_elapsed_hours": 4.687
+    },
+    {
+      "epoch": 2,
+      "global_step": 4432,
+      "train_loss": 0.1185,
+      "val_loss": 0.1083,
+      "lr": 0.001,
+      "epoch_seconds": 4834.14,
+      "cum_elapsed_hours": 9.367
+    }
+  ],
+  "best_val_loss": 0.10833944990958713
+}

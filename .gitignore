@@ -1,0 +1,41 @@
+# Python / environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+*credentials*
+
+# Large data and model files (corpora and checkpoints are not distributed)
+data/raw/
+data/clean/
+data/splits/
+data/tokenizers/
+data/external/
+data/precomputed/
+data/textbooks/
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.pkl
+*.gz
+logs/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

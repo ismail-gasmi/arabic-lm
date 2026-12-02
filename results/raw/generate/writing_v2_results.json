@@ -1,0 +1,773 @@
+{
+  "metadata": {
+    "task": "Task 23 Step W1",
+    "date": "2026-11-25",
+    "n_prompts": 1000,
+    "runtime_s": 2265.72,
+    "peak_ram_mb": 2013.4,
+    "decision_rule": "difference > 2 * larger sd, same sign on every seed"
+  },
+  "human_baseline": {
+    "n_continuations": 1000,
+    "total_words": 13698,
+    "total_violations": 589,
+    "violations_per_1000_words": 43.0,
+    "complete_frame_share_pct": 98.1
+  },
+  "models": {
+    "bpe8k_flat_v2_10m": {
+      "seeds": {
+        "101": {
+          "first_sample": {
+            "n_continuations": 1000,
+            "total_words": 10027,
+            "total_violations": 357,
+            "violations_per_1000_words": 35.6,
+            "complete_frame_share_pct": 95.3,
+            "mean_bpc": 3.4082
+          },
+          "reader_pick": {
+            "n_continuations": 1000,
+            "total_words": 9102,
+            "total_violations": 12,
+            "violations_per_1000_words": 1.32,
+            "complete_frame_share_pct": 99.0,
+            "mean_bpc": 3.4983
+          },
+          "model_pick": {
+            "n_continuations": 1000,
+            "total_words": 9629,
+            "total_violations": 326,
+            "violations_per_1000_words": 33.86,
+            "complete_frame_share_pct": 94.4,
+            "mean_bpc": 3.1724
+          },
+          "human_continuation": {
+            "n_continuations": 1000,
+            "total_words": 13698,
+            "total_violations": 589,
+            "violations_per_1000_words": 43.0,
+            "complete_frame_share_pct": 98.1,
+            "mean_bpc": 2.4203
+          },
+          "deltas": {
+            "violations_reader_vs_first": -34.28,
+            "violations_reader_vs_model": -32.54,
+            "frames_reader_vs_first": 3.7,
+            "frames_reader_vs_model": 4.6,
+            "bpc_reader_vs_first": 0.0901,
+            "bpc_reader_vs_model": 0.3259
+          },
+          "gen_time_s": 301.8
+        },
+        "102": {
+          "first_sample": {
+            "n_continuations": 1000,
+            "total_words": 9583,
+            "total_violations": 343,
+            "violations_per_1000_words": 35.79,
+            "complete_frame_share_pct": 93.9,
+            "mean_bpc": 3.6652
+          },
+          "reader_pick": {
+            "n_continuations": 1000,
+            "total_words": 8869,
+            "total_violations": 5,
+            "violations_per_1000_words": 0.56,
+            "complete_frame_share_pct": 98.8,
+            "mean_bpc": 3.7226
+          },
+          "model_pick": {
+            "n_continuations": 1000,
+            "total_words": 9165,
+            "total_violations": 301,
+            "violations_per_1000_words": 32.84,
+            "complete_frame_share_pct": 94.4,
+            "mean_bpc": 3.4336
+          },
+          "human_continuation": {
+            "n_continuations": 1000,
+            "total_words": 13698,
+            "total_violations": 589,
+            "violations_per_1000_words": 43.0,
+            "complete_frame_share_pct": 98.1,
+            "mean_bpc": 2.4293
+          },
+          "deltas": {
+            "violations_reader_vs_first": -35.23,
+            "violations_reader_vs_model": -32.28,
+            "frames_reader_vs_first": 4.9,
+            "frames_reader_vs_model": 4.4,
+            "bpc_reader_vs_first": 0.0574,
+            "bpc_reader_vs_model": 0.289
+          },
+          "gen_time_s": 300.59
+        },
+        "103": {
+          "first_sample": {
+            "n_continuations": 1000,
+            "total_words": 9833,
+            "total_violations": 320,
+            "violations_per_1000_words": 32.54,
+            "complete_frame_share_pct": 93.8,
+            "mean_bpc": 3.6404
+          },
+          "reader_pick": {
+            "n_continuations": 1000,
+            "total_words": 8991,
+            "total_violations": 9,
+            "violations_per_1000_words": 1.0,
+            "complete_frame_share_pct": 98.4,
+            "mean_bpc": 3.716
+          },
+          "model_pick": {
+            "n_continuations": 1000,
+            "total_words": 9463,
+            "total_violations": 305,
+            "violations_per_1000_words": 32.23,
+            "complete_frame_share_pct": 93.7,
+            "mean_bpc": 3.3982
+          },
+          "human_continuation": {
+            "n_continuations": 1000,
+            "total_words": 13698,
+            "total_violations": 589,
+            "violations_per_1000_words": 43.0,
+            "complete_frame_share_pct": 98.1,
+            "mean_bpc": 2.4223
+          },
+          "deltas": {
+            "violations_reader_vs_first": -31.54,
+            "violations_reader_vs_model": -31.23,
+            "frames_reader_vs_first": 4.6,
+            "frames_reader_vs_model": 4.7,
+            "bpc_reader_vs_first": 0.0756,
+            "bpc_reader_vs_model": 0.3178
+          },
+          "gen_time_s": 299.24
+        }
+      },
+      "summary": {
+        "first_sample": {
+          "violations_mean": 34.64,
+          "violations_sd": 1.82,
+          "frames_mean": 94.33,
+          "frames_sd": 0.84,
+          "bpc_mean": 3.5713,
+          "bpc_sd": 0.1418
+        },
+        "reader_pick": {
+          "violations_mean": 0.96,
+          "violations_sd": 0.38,
+          "frames_mean": 98.73,
+          "frames_sd": 0.31,
+          "bpc_mean": 3.6456,
+          "bpc_sd": 0.1276
+        },
+        "model_pick": {
+          "violations_mean": 32.98,
+          "violations_sd": 0.82,
+          "frames_mean": 94.17,
+          "frames_sd": 0.4,
+          "bpc_mean": 3.3347,
+          "bpc_sd": 0.1417
+        },
+        "human_continuation": {
+          "violations_mean": 43.0,
+          "violations_sd": 0.0,
+          "frames_mean": 98.1,
+          "frames_sd": 0.0,
+          "bpc_mean": 2.424,
+          "bpc_sd": 0.0047
+        },
+        "deltas_reader_vs_model": {
+          "violations_diff_mean": -32.02,
+          "violations_diff_sd": 0.69,
+          "frames_diff_mean": 4.57,
+          "frames_diff_sd": 0.15,
+          "bpc_diff_mean": 0.3109,
+          "bpc_diff_sd": 0.0194,
+          "consistent_sign": true
+        }
+      }
+    },
+    "rp_flat_v2_10m": {
+      "seeds": {
+        "101": {
+          "first_sample": {
+            "n_continuations": 1000,
+            "total_words": 5656,
+            "total_violations": 214,
+            "violations_per_1000_words": 37.84,
+            "complete_frame_share_pct": 93.5,
+            "mean_bpc": 2.0992
+          },
+          "reader_pick": {
+            "n_continuations": 1000,
+            "total_words": 5584,
+            "total_violations": 2,
+            "violations_per_1000_words": 0.36,
+            "complete_frame_share_pct": 99.2,
+            "mean_bpc": 1.8093
+          },
+          "model_pick": {
+            "n_continuations": 1000,
+            "total_words": 4918,
+            "total_violations": 187,
+            "violations_per_1000_words": 38.02,
+            "complete_frame_share_pct": 86.0,
+            "mean_bpc": 1.704
+          },
+          "human_continuation": {
+            "n_continuations": 1000,
+            "total_words": 13698,
+            "total_violations": 589,
+            "violations_per_1000_words": 43.0,
+            "complete_frame_share_pct": 98.1,
+            "mean_bpc": 2.3455
+          },
+          "deltas": {
+            "violations_reader_vs_first": -37.48,
+            "violations_reader_vs_model": -37.66,
+            "frames_reader_vs_first": 5.7,
+            "frames_reader_vs_model": 13.2,
+            "bpc_reader_vs_first": -0.2899,
+            "bpc_reader_vs_model": 0.1053
+          },
+          "gen_time_s": 432.23
+        },
+        "102": {
+          "first_sample": {
+            "n_continuations": 1000,
+            "total_words": 5770,
+            "total_violations": 194,
+            "violations_per_1000_words": 33.62,
+            "complete_frame_share_pct": 94.3,
+            "mean_bpc": 2.1052
+          },
+          "reader_pick": {
+            "n_continuations": 1000,
+            "total_words": 5573,
+            "total_violations": 3,
+            "violations_per_1000_words": 0.54,
+            "complete_frame_share_pct": 99.8,
+            "mean_bpc": 1.7721
+          },
+          "model_pick": {
+            "n_continuations": 1000,
+            "total_words": 4981,
+            "total_violations": 166,
+            "violations_per_1000_words": 33.33,
+            "complete_frame_share_pct": 88.3,
+            "mean_bpc": 1.6938
+          },
+          "human_continuation": {
+            "n_continuations": 1000,
+            "total_words": 13698,
+            "total_violations": 589,
+            "violations_per_1000_words": 43.0,
+            "complete_frame_share_pct": 98.1,
+            "mean_bpc": 2.3372
+          },
+          "deltas": {
+            "violations_reader_vs_first": -33.08,
+            "violations_reader_vs_model": -32.79,
+            "frames_reader_vs_first": 5.5,
+            "frames_reader_vs_model": 11.5,
+            "bpc_reader_vs_first": -0.3331,
+            "bpc_reader_vs_model": 0.0783
+          },
+          "gen_time_s": 425.05
+        },
+        "103": {
+          "first_sample": {
+            "n_continuations": 1000,
+            "total_words": 5451,
+            "total_violations": 193,
+            "violations_per_1000_words": 35.41,
+            "complete_frame_share_pct": 92.4,
+            "mean_bpc": 2.1367
+          },
+          "reader_pick": {
+            "n_continuations": 1000,
+            "total_words": 5525,
+            "total_violations": 3,
+            "violations_per_1000_words": 0.54,
+            "complete_frame_share_pct": 99.7,
+            "mean_bpc": 1.7836
+          },
+          "model_pick": {
+            "n_continuations": 1000,
+            "total_words": 4826,
+            "total_violations": 173,
+            "violations_per_1000_words": 35.85,
+            "complete_frame_share_pct": 86.4,
+            "mean_bpc": 1.6887
+          },
+          "human_continuation": {
+            "n_continuations": 1000,
+            "total_words": 13698,
+            "total_violations": 589,
+            "violations_per_1000_words": 43.0,
+            "complete_frame_share_pct": 98.1,
+            "mean_bpc": 2.3334
+          },
+          "deltas": {
+            "violations_reader_vs_first": -34.87,
+            "violations_reader_vs_model": -35.31,
+            "frames_reader_vs_first": 7.3,
+            "frames_reader_vs_model": 13.3,
+            "bpc_reader_vs_first": -0.3531,
+            "bpc_reader_vs_model": 0.0949
+          },
+          "gen_time_s": 424.98
+        }
+      },
+      "summary": {
+        "first_sample": {
+          "violations_mean": 35.62,
+          "violations_sd": 2.12,
+          "frames_mean": 93.4,
+          "frames_sd": 0.95,
+          "bpc_mean": 2.1137,
+          "bpc_sd": 0.0201
+        },
+        "reader_pick": {
+          "violations_mean": 0.48,
+          "violations_sd": 0.1,
+          "frames_mean": 99.57,
+          "frames_sd": 0.32,
+          "bpc_mean": 1.7883,
+          "bpc_sd": 0.019
+        },
+        "model_pick": {
+          "violations_mean": 35.73,
+          "violations_sd": 2.35,
+          "frames_mean": 86.9,
+          "frames_sd": 1.23,
+          "bpc_mean": 1.6955,
+          "bpc_sd": 0.0078
+        },
+        "human_continuation": {
+          "violations_mean": 43.0,
+          "violations_sd": 0.0,
+          "frames_mean": 98.1,
+          "frames_sd": 0.0,
+          "bpc_mean": 2.3387,
+          "bpc_sd": 0.0062
+        },
+        "deltas_reader_vs_model": {
+          "violations_diff_mean": -35.25,
+          "violations_diff_sd": 2.44,
+          "frames_diff_mean": 12.67,
+          "frames_diff_sd": 1.01,
+          "bpc_diff_mean": 0.0928,
+          "bpc_diff_sd": 0.0136,
+          "consistent_sign": true
+        }
+      }
+    }
+  },
+  "differing_examples_sample_20": [
+    {
+      "prompt_idx": 11,
+      "prompt": "محفوظ نحناح . سياسي جزائري شارك في الثورة الجزائرية وبعد",
+      "seed": 101,
+      "reader_pick": {
+        "text": "هذة آخر أبطاره تأسيس القوات الإيرانية في مارس .",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -4.1935,
+        "bpc": 3.8782
+      },
+      "model_pick": {
+        "text": "اندلاع الحرب على محو دول الدائرة الأولى في زياديات صغيرة في جنوب أفريقيا .",
+        "violations": 1,
+        "complete_frame": true,
+        "avg_log_prob": -4.1836,
+        "bpc": 2.4736
+      },
+      "model_arm": "bpe8k_flat_v2_10m"
+    },
+    {
+      "prompt_idx": 12,
+      "prompt": "ولد محفوظ بن محمد نحناح يوم يناير في البليدة ،",
+      "seed": 101,
+      "reader_pick": {
+        "text": "وردوا من الفوايا مع مسئيل المرونة ، وأحريد يوسف ، وسعى مدتها إلى الكويت ،",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -4.8863,
+        "bpc": 2.9871
+      },
+      "model_pick": {
+        "text": "وأطلق على أنه ابنة سعيد الفادي عمليتان ، ومن قال له : له ، وفي ليلة ( أية ) .",
+        "violations": 2,
+        "complete_frame": true,
+        "avg_log_prob": -4.8709,
+        "bpc": 3.029
+      },
+      "model_arm": "bpe8k_flat_v2_10m"
+    },
+    {
+      "prompt_idx": 14,
+      "prompt": "بدأ محفوظ نحناح نشاطه الدعوي عام بمساجد العاصمة والبليدة ،",
+      "seed": 101,
+      "reader_pick": {
+        "text": "وأقد جاءت المصابكونات ومن بين الوالتين ، والأكسي والنيرات وذلك بطليموس مزار",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -5.4675,
+        "bpc": 3.0812
+      },
+      "model_pick": {
+        "text": "بعد الاحتلال الأمريكي ، الذي أصبح للإمبراطور الكومنولث في مايو ، خلال حرب عام لم تميقت في نزاع عام على المحيط",
+        "violations": 1,
+        "complete_frame": true,
+        "avg_log_prob": -4.5464,
+        "bpc": 1.8424
+      },
+      "model_arm": "bpe8k_flat_v2_10m"
+    },
+    {
+      "prompt_idx": 15,
+      "prompt": "التحق بالجامعة في الموسم الجامعي م م بعدما تحصل على",
+      "seed": 101,
+      "reader_pick": {
+        "text": "زغوته ، ولديه مكتب الحقل المبدعي عبر طوليه ، ويسكن التراث العثماني .",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -4.7997,
+        "bpc": 3.0913
+      },
+      "model_pick": {
+        "text": "قلة ميهانية الانضمام لتخزين استهداف الخليج للمحافظة والحارب إلى الولايات المتحدة الأمريكية ، وعانت",
+        "violations": 1,
+        "complete_frame": true,
+        "avg_log_prob": -4.5488,
+        "bpc": 1.9302
+      },
+      "model_arm": "bpe8k_flat_v2_10m"
+    },
+    {
+      "prompt_idx": 18,
+      "prompt": "حكم على نحناح عام م بالسجن لمدة عاما بتهمة تدبير",
+      "seed": 101,
+      "reader_pick": {
+        "text": "الأطفال في مبادئ الدواجن على السلطة في ألمانيا .",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -4.5068,
+        "bpc": 4.0637
+      },
+      "model_pick": {
+        "text": "المملكة ، مما يجعل أصل العصاب المالكة ، ويتحدثون عن الصواريخ الأول من القرن السادس عشر ، ويستمر",
+        "violations": 1,
+        "complete_frame": true,
+        "avg_log_prob": -4.0373,
+        "bpc": 1.8668
+      },
+      "model_arm": "bpe8k_flat_v2_10m"
+    },
+    {
+      "prompt_idx": 19,
+      "prompt": "وجهت للشيخ عدة تهم فتنقل بين سجون عديدة وقام بنشاط",
+      "seed": 101,
+      "reader_pick": {
+        "text": "وا على شؤونهم في المصلاش وحياتهم والتردد الطويل .",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -5.1096,
+        "bpc": 4.4949
+      },
+      "model_pick": {
+        "text": "و اليوسانيين وغطاء الإمام الدالة بن عبد الحميد المدعوم ابن عبد الملك الحسن أبو بكر المنقلب",
+        "violations": 1,
+        "complete_frame": true,
+        "avg_log_prob": -4.7085,
+        "bpc": 2.2643
+      },
+      "model_arm": "bpe8k_flat_v2_10m"
+    },
+    {
+      "prompt_idx": 20,
+      "prompt": "تمكنت الحركة التي يترأسها نحناح من تحقيق مكاسب سياسية كبيرة",
+      "seed": 101,
+      "reader_pick": {
+        "text": "لكل منهما ، مناسبة لكل مشاكل ، والبحرة عن أهمية ، والأصليات الرئيسية ، والأهمية الميكانيكية",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -4.5959,
+        "bpc": 2.1811
+      },
+      "model_pick": {
+        "text": " .",
+        "violations": 0,
+        "complete_frame": false,
+        "avg_log_prob": -4.4275,
+        "bpc": 159.687
+      },
+      "model_arm": "bpe8k_flat_v2_10m"
+    },
+    {
+      "prompt_idx": 25,
+      "prompt": "أصدر نحناح كتابه الأول تحت عنوان « الجزائر المنشودة .",
+      "seed": 101,
+      "reader_pick": {
+        "text": "تلك الأحزاب أن هناك في الأناضول - هاشمو بعد ذلك ) ، ولكن قد أنشئت أوراسيا تت",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -4.4076,
+        "bpc": 2.6495
+      },
+      "model_pick": {
+        "text": "» ( و .",
+        "violations": 0,
+        "complete_frame": false,
+        "avg_log_prob": -4.2738,
+        "bpc": 38.5359
+      },
+      "model_arm": "bpe8k_flat_v2_10m"
+    },
+    {
+      "prompt_idx": 28,
+      "prompt": "كان قد عاد من آخر رحلة استشفائية له ، بعد",
+      "seed": 101,
+      "reader_pick": {
+        "text": "ثلاثة روايات تجارية لهاية مثل سالب في نصوصه بطور رعيش .",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -5.0392,
+        "bpc": 4.0389
+      },
+      "model_pick": {
+        "text": "تلك الفترة ( أي ما بين المتعلقات ) ، وخدمت هذه العهود للناشط .",
+        "violations": 1,
+        "complete_frame": true,
+        "avg_log_prob": -3.9794,
+        "bpc": 2.9291
+      },
+      "model_arm": "bpe8k_flat_v2_10m"
+    },
+    {
+      "prompt_idx": 30,
+      "prompt": "أنتوني وست هو متسابق دراجات نارية أسترالي . نافس في",
+      "seed": 101,
+      "reader_pick": {
+        "text": "سباقات بطولة العالم للسوبربايك سلام .",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -1.5826,
+        "bpc": 1.7837
+      },
+      "model_pick": {
+        "text": "سباقات كرة القدم الأوروبية في تونغ كونغولا .",
+        "violations": 1,
+        "complete_frame": true,
+        "avg_log_prob": -1.3821,
+        "bpc": 1.3473
+      },
+      "model_arm": "bpe8k_flat_v2_10m"
+    },
+    {
+      "prompt_idx": 1,
+      "prompt": "أنشأ المركز في ، ليقدم الاستشارة والخبرة لمؤسسات القطاع والمؤسسات",
+      "seed": 101,
+      "reader_pick": {
+        "text": "الاجتماعية والممثلة والثقافية والمهرجانات وال",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -1.2998,
+        "bpc": 1.1434
+      },
+      "model_pick": {
+        "text": "، حيث يمكن الحصول على المنتجات الصناعية",
+        "violations": 1,
+        "complete_frame": true,
+        "avg_log_prob": -1.0322,
+        "bpc": 1.1282
+      },
+      "model_arm": "rp_flat_v2_10m"
+    },
+    {
+      "prompt_idx": 3,
+      "prompt": "احتياط وزارة الدفاع هو تشكيل عسكري تابع لوزارة الدفاع اليمنية",
+      "seed": 101,
+      "reader_pick": {
+        "text": "ووزارة الخارجية - الاتحادية بين عامي -",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -1.0941,
+        "bpc": 1.2332
+      },
+      "model_pick": {
+        "text": "في الحرب العالمية الثانية التي من وزارة",
+        "violations": 1,
+        "complete_frame": true,
+        "avg_log_prob": -1.0399,
+        "bpc": 1.1366
+      },
+      "model_arm": "rp_flat_v2_10m"
+    },
+    {
+      "prompt_idx": 4,
+      "prompt": "حمر هي إحدى قرى الجمهورية اليمنية . تتبع جغرافيا لمحافظة",
+      "seed": 101,
+      "reader_pick": {
+        "text": "إبيلية بمسافة تقارب ( ) وتمر مساحت",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -1.2539,
+        "bpc": 1.6152
+      },
+      "model_pick": {
+        "text": "تعز .",
+        "violations": 0,
+        "complete_frame": false,
+        "avg_log_prob": -0.683,
+        "bpc": 1.4779
+      },
+      "model_arm": "rp_flat_v2_10m"
+    },
+    {
+      "prompt_idx": 13,
+      "prompt": "شارك محفوظ نحناح في ثورة التحرير وكان أحد فتيتها في",
+      "seed": 101,
+      "reader_pick": {
+        "text": "فبراير .",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -1.5837,
+        "bpc": 1.3056
+      },
+      "model_pick": {
+        "text": "الحرب العالمية الأولى من الصينيين العمل",
+        "violations": 1,
+        "complete_frame": true,
+        "avg_log_prob": -1.0913,
+        "bpc": 1.1577
+      },
+      "model_arm": "rp_flat_v2_10m"
+    },
+    {
+      "prompt_idx": 14,
+      "prompt": "بدأ محفوظ نحناح نشاطه الدعوي عام بمساجد العاصمة والبليدة ،",
+      "seed": 101,
+      "reader_pick": {
+        "text": "بعد أن أعلن كل من .",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -1.7158,
+        "bpc": 2.6522
+      },
+      "model_pick": {
+        "text": "واتصلت العديد من المسارح والشخصيات المنشور",
+        "violations": 1,
+        "complete_frame": true,
+        "avg_log_prob": -1.6827,
+        "bpc": 1.6403
+      },
+      "model_arm": "rp_flat_v2_10m"
+    },
+    {
+      "prompt_idx": 17,
+      "prompt": "كان في مقدمة المسيرات التي تطالب بالمحافظة على الشخصية الإسلامية",
+      "seed": 101,
+      "reader_pick": {
+        "text": "لتقدير تقديرات الطلب وعدم نشر وقوف ال",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -2.1998,
+        "bpc": 2.5593
+      },
+      "model_pick": {
+        "text": " .",
+        "violations": 0,
+        "complete_frame": false,
+        "avg_log_prob": -0.9615,
+        "bpc": 2.7742
+      },
+      "model_arm": "rp_flat_v2_10m"
+    },
+    {
+      "prompt_idx": 20,
+      "prompt": "تمكنت الحركة التي يترأسها نحناح من تحقيق مكاسب سياسية كبيرة",
+      "seed": 101,
+      "reader_pick": {
+        "text": "ورسمية قبل أن تشمل كذلك على الرغم من",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -1.5565,
+        "bpc": 1.9358
+      },
+      "model_pick": {
+        "text": " .",
+        "violations": 0,
+        "complete_frame": false,
+        "avg_log_prob": -0.9188,
+        "bpc": 2.6511
+      },
+      "model_arm": "rp_flat_v2_10m"
+    },
+    {
+      "prompt_idx": 23,
+      "prompt": "أدان رئيس حزب « حركة مجتمع السلم » العنف والإرهاب",
+      "seed": 101,
+      "reader_pick": {
+        "text": "السوري و « تحمل اليهود » .",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -1.5204,
+        "bpc": 2.1935
+      },
+      "model_pick": {
+        "text": "والمحافظة بين الأسر والوزارة والأعمال",
+        "violations": 1,
+        "complete_frame": true,
+        "avg_log_prob": -1.465,
+        "bpc": 1.6012
+      },
+      "model_arm": "rp_flat_v2_10m"
+    },
+    {
+      "prompt_idx": 24,
+      "prompt": "دفعت حركته ضريبة غالية وهي اغتيال أكثر من من إطاراتها",
+      "seed": 101,
+      "reader_pick": {
+        "text": "التي تنازلت عن الإبلاغ أن يحافظ البلاد على",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -1.99,
+        "bpc": 2.0506
+      },
+      "model_pick": {
+        "text": " .",
+        "violations": 0,
+        "complete_frame": false,
+        "avg_log_prob": -1.0531,
+        "bpc": 3.0387
+      },
+      "model_arm": "rp_flat_v2_10m"
+    },
+    {
+      "prompt_idx": 34,
+      "prompt": "رايني يانغ ( إسمها باللغة الصينية ) هي مغنية وممثلة",
+      "seed": 101,
+      "reader_pick": {
+        "text": "سينمائية ، ويذكر اسمها عن المجموعات ال",
+        "violations": 0,
+        "complete_frame": true,
+        "avg_log_prob": -1.6897,
+        "bpc": 1.9045
+      },
+      "model_pick": {
+        "text": "وغير التاريخية من حيث النسخة الحكومية التي",
+        "violations": 1,
+        "complete_frame": true,
+        "avg_log_prob": -1.6497,
+        "bpc": 1.6528
+      },
+      "model_arm": "rp_flat_v2_10m"
+    }
+  ]
+}

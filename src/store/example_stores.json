@@ -1,0 +1,1360 @@
+[
+  {
+    "id": "store_ex_01",
+    "text": "كتبَ الكاتبُ الرسالةَ بالقلمِ. وأرسلَ الرسالةَ إلى الوزيرِ في الصباحِ.",
+    "events": [
+      {
+        "id": "ev_1_1",
+        "sent_id": 1,
+        "clause_span": "كتب الكاتب الرسالة بالقلم",
+        "verb": {
+          "surface": "كتبَ",
+          "tense": "past",
+          "negation": false,
+          "voice": "active",
+          "root": "ك.ت.ب",
+          "pattern": "فَعَلَ",
+          "meaning": null
+        },
+        "doer": {
+          "surface": "الكاتبُ",
+          "grammar_role": "فاعل",
+          "meaning_role": "doer",
+          "entity_id": "ent_1_1",
+          "case": "nom",
+          "meaning": null
+        },
+        "receiver": {
+          "surface": "الرسالةَ",
+          "grammar_role": "مفعول به",
+          "meaning_role": "receiver",
+          "entity_id": "ent_1_2",
+          "case": "acc",
+          "meaning": null
+        },
+        "other_slots": [
+          {
+            "surface": "بالقلمِ",
+            "grammar_role": "مجرور بحرف",
+            "meaning_role": "instrument",
+            "entity_id": "ent_1_3",
+            "case": "gen",
+            "meaning": null
+          }
+        ],
+        "confidence": 1.0
+      },
+      {
+        "id": "ev_1_2",
+        "sent_id": 2,
+        "clause_span": "أرسل الرسالة إلى الوزير في الصباح",
+        "verb": {
+          "surface": "أرسلَ",
+          "tense": "past",
+          "negation": false,
+          "voice": "active",
+          "root": "ر.س.ل",
+          "pattern": "أَفْعَلَ",
+          "meaning": null
+        },
+        "doer": {
+          "surface": "الكاتبُ",
+          "grammar_role": "فاعل",
+          "meaning_role": "doer",
+          "entity_id": "ent_1_1",
+          "case": "nom",
+          "meaning": null
+        },
+        "receiver": {
+          "surface": "الرسالةَ",
+          "grammar_role": "مفعول به",
+          "meaning_role": "receiver",
+          "entity_id": "ent_1_2",
+          "case": "acc",
+          "meaning": null
+        },
+        "other_slots": [
+          {
+            "surface": "إلى الوزيرِ",
+            "grammar_role": "مجرور بحرف",
+            "meaning_role": "destination",
+            "entity_id": "ent_1_4",
+            "case": "gen",
+            "meaning": null
+          },
+          {
+            "surface": "في الصباحِ",
+            "grammar_role": "مجرور بحرف",
+            "meaning_role": "time",
+            "entity_id": null,
+            "case": "gen",
+            "meaning": null
+          }
+        ],
+        "confidence": 1.0
+      }
+    ],
+    "descriptions": [],
+    "entities": [
+      {
+        "id": "ent_1_1",
+        "head_word": "الكاتب",
+        "clean_word": "الكاتب",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "s",
+        "root": "ك.ت.ب",
+        "lemma": "كاتب",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "ev_1_1",
+            "grammar_role": "فاعل",
+            "meaning_role": "doer",
+            "surface": "الكاتبُ"
+          },
+          {
+            "sent_id": 2,
+            "record_id": "ev_1_2",
+            "grammar_role": "فاعل",
+            "meaning_role": "doer",
+            "surface": "الكاتبُ"
+          }
+        ]
+      },
+      {
+        "id": "ent_1_2",
+        "head_word": "الرسالة",
+        "clean_word": "الرسالة",
+        "definiteness": "definite",
+        "gender": "f",
+        "number": "s",
+        "root": "ر.س.ل",
+        "lemma": "رسالة",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "ev_1_1",
+            "grammar_role": "مفعول به",
+            "meaning_role": "receiver",
+            "surface": "الرسالةَ"
+          },
+          {
+            "sent_id": 2,
+            "record_id": "ev_1_2",
+            "grammar_role": "مفعول به",
+            "meaning_role": "receiver",
+            "surface": "الرسالةَ"
+          }
+        ]
+      },
+      {
+        "id": "ent_1_3",
+        "head_word": "القلم",
+        "clean_word": "القلم",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "s",
+        "root": "ق.ل.م",
+        "lemma": "قلم",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "ev_1_1",
+            "grammar_role": "مجرور بحرف",
+            "meaning_role": "instrument",
+            "surface": "بالقلمِ"
+          }
+        ]
+      },
+      {
+        "id": "ent_1_4",
+        "head_word": "الوزير",
+        "clean_word": "الوزير",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "s",
+        "root": "و.ز.ر",
+        "lemma": "وزير",
+        "mentions": [
+          {
+            "sent_id": 2,
+            "record_id": "ev_1_2",
+            "grammar_role": "مجرور بحرف",
+            "meaning_role": "destination",
+            "surface": "إلى الوزيرِ"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "id": "link_1_1",
+        "from_id": "ev_1_2",
+        "to_id": "ev_1_1",
+        "type": "and",
+        "confidence": 1.0
+      }
+    ],
+    "undecided": [],
+    "metadata": {}
+  },
+  {
+    "id": "store_ex_02",
+    "text": "الجامعةُ قديمةٌ. ومكتبتُها واسعةٌ.",
+    "events": [],
+    "descriptions": [
+      {
+        "id": "desc_2_1",
+        "sent_id": 1,
+        "clause_span": "الجامعة قديمة",
+        "mubtada": {
+          "surface": "الجامعةُ",
+          "grammar_role": "مبتدأ",
+          "meaning_role": "topic",
+          "entity_id": "ent_2_1",
+          "case": "nom",
+          "meaning": null
+        },
+        "khabar": {
+          "type": "slot",
+          "surface": "قديمةٌ",
+          "grammar_role": "خبر",
+          "meaning_role": "attribute",
+          "case": "nom"
+        },
+        "opener": null,
+        "confidence": 1.0
+      },
+      {
+        "id": "desc_2_2",
+        "sent_id": 2,
+        "clause_span": "ومكتبتها واسعة",
+        "mubtada": {
+          "surface": "مكتبتُها",
+          "grammar_role": "مبتدأ",
+          "meaning_role": "topic",
+          "entity_id": "ent_2_2",
+          "case": "nom",
+          "meaning": null
+        },
+        "khabar": {
+          "type": "slot",
+          "surface": "واسعةٌ",
+          "grammar_role": "خبر",
+          "meaning_role": "attribute",
+          "case": "nom"
+        },
+        "opener": null,
+        "confidence": 1.0
+      }
+    ],
+    "entities": [
+      {
+        "id": "ent_2_1",
+        "head_word": "الجامعة",
+        "clean_word": "الجامعة",
+        "definiteness": "definite",
+        "gender": "f",
+        "number": "s",
+        "root": "ج.م.ع",
+        "lemma": "جامعة",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "desc_2_1",
+            "grammar_role": "مبتدأ",
+            "meaning_role": "topic",
+            "surface": "الجامعةُ"
+          }
+        ]
+      },
+      {
+        "id": "ent_2_2",
+        "head_word": "المكتبة",
+        "clean_word": "المكتبة",
+        "definiteness": "construct",
+        "gender": "f",
+        "number": "s",
+        "root": "ك.ت.ب",
+        "lemma": "مكتبة",
+        "mentions": [
+          {
+            "sent_id": 2,
+            "record_id": "desc_2_2",
+            "grammar_role": "مبتدأ",
+            "meaning_role": "topic",
+            "surface": "مكتبتُها"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "id": "link_2_1",
+        "from_id": "desc_2_2",
+        "to_id": "desc_2_1",
+        "type": "and",
+        "confidence": 1.0
+      }
+    ],
+    "undecided": [],
+    "metadata": {}
+  },
+  {
+    "id": "store_ex_03",
+    "text": "كُتِبَ الدرسُ بعنايةٍ. وشُرِحَتِ المسألةُ للطلابِ.",
+    "events": [
+      {
+        "id": "ev_3_1",
+        "sent_id": 1,
+        "clause_span": "كتب الدرس بعناية",
+        "verb": {
+          "surface": "كُتِبَ",
+          "tense": "past",
+          "negation": false,
+          "voice": "passive",
+          "root": "ك.ت.ب",
+          "pattern": "فُعِلَ",
+          "meaning": null
+        },
+        "doer": null,
+        "receiver": {
+          "surface": "الدرسُ",
+          "grammar_role": "نائب فاعل",
+          "meaning_role": "receiver",
+          "entity_id": "ent_3_1",
+          "case": "nom",
+          "meaning": null
+        },
+        "other_slots": [
+          {
+            "surface": "بعنايةٍ",
+            "grammar_role": "مجرور بحرف",
+            "meaning_role": "manner",
+            "entity_id": null,
+            "case": "gen",
+            "meaning": null
+          }
+        ],
+        "confidence": 1.0
+      },
+      {
+        "id": "ev_3_2",
+        "sent_id": 2,
+        "clause_span": "شرحت المسألة للطلاب",
+        "verb": {
+          "surface": "شُرِحَتِ",
+          "tense": "past",
+          "negation": false,
+          "voice": "passive",
+          "root": "ش.ر.ح",
+          "pattern": "فُعِلَتْ",
+          "meaning": null
+        },
+        "doer": null,
+        "receiver": {
+          "surface": "المسألةُ",
+          "grammar_role": "نائب فاعل",
+          "meaning_role": "receiver",
+          "entity_id": "ent_3_2",
+          "case": "nom",
+          "meaning": null
+        },
+        "other_slots": [
+          {
+            "surface": "للطلابِ",
+            "grammar_role": "مجرور بحرف",
+            "meaning_role": "recipient",
+            "entity_id": "ent_3_3",
+            "case": "gen",
+            "meaning": null
+          }
+        ],
+        "confidence": 1.0
+      }
+    ],
+    "descriptions": [],
+    "entities": [
+      {
+        "id": "ent_3_1",
+        "head_word": "الدرس",
+        "clean_word": "الدرس",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "s",
+        "root": "د.ر.س",
+        "lemma": "درس",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "ev_3_1",
+            "grammar_role": "نائب فاعل",
+            "meaning_role": "receiver",
+            "surface": "الدرسُ"
+          }
+        ]
+      },
+      {
+        "id": "ent_3_2",
+        "head_word": "المسألة",
+        "clean_word": "المسألة",
+        "definiteness": "definite",
+        "gender": "f",
+        "number": "s",
+        "root": "س.#.ل",
+        "lemma": "مسألة",
+        "mentions": [
+          {
+            "sent_id": 2,
+            "record_id": "ev_3_2",
+            "grammar_role": "نائب فاعل",
+            "meaning_role": "receiver",
+            "surface": "المسألةُ"
+          }
+        ]
+      },
+      {
+        "id": "ent_3_3",
+        "head_word": "الطلاب",
+        "clean_word": "الطلاب",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "p",
+        "root": "ط.ل.ب",
+        "lemma": "طالب",
+        "mentions": [
+          {
+            "sent_id": 2,
+            "record_id": "ev_3_2",
+            "grammar_role": "مجرور بحرف",
+            "meaning_role": "recipient",
+            "surface": "للطلابِ"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "id": "link_3_1",
+        "from_id": "ev_3_2",
+        "to_id": "ev_3_1",
+        "type": "and",
+        "confidence": 1.0
+      }
+    ],
+    "undecided": [],
+    "metadata": {}
+  },
+  {
+    "id": "store_ex_04",
+    "text": "كان الجوُّ جميلاً في الربيعِ. وأصبحَ الهواءُ منعشاً.",
+    "events": [],
+    "descriptions": [
+      {
+        "id": "desc_4_1",
+        "sent_id": 1,
+        "clause_span": "كان الجو جميلا في الربيع",
+        "mubtada": {
+          "surface": "الجوُّ",
+          "grammar_role": "اسم كان",
+          "meaning_role": "topic",
+          "entity_id": "ent_4_1",
+          "case": "nom",
+          "meaning": null
+        },
+        "khabar": {
+          "type": "slot",
+          "surface": "جميلاً",
+          "grammar_role": "خبر كان",
+          "meaning_role": "attribute",
+          "case": "acc"
+        },
+        "opener": {
+          "lemma": "كان",
+          "type": "copula_kana"
+        },
+        "confidence": 1.0
+      },
+      {
+        "id": "desc_4_2",
+        "sent_id": 2,
+        "clause_span": "أصبح الهواء منعشا",
+        "mubtada": {
+          "surface": "الهواءُ",
+          "grammar_role": "اسم أصبح",
+          "meaning_role": "topic",
+          "entity_id": "ent_4_2",
+          "case": "nom",
+          "meaning": null
+        },
+        "khabar": {
+          "type": "slot",
+          "surface": "منعشاً",
+          "grammar_role": "خبر أصبح",
+          "meaning_role": "attribute",
+          "case": "acc"
+        },
+        "opener": {
+          "lemma": "أصبح",
+          "type": "copula_kana"
+        },
+        "confidence": 1.0
+      }
+    ],
+    "entities": [
+      {
+        "id": "ent_4_1",
+        "head_word": "الجو",
+        "clean_word": "الجو",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "s",
+        "root": "ج.#.#",
+        "lemma": "جو",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "desc_4_1",
+            "grammar_role": "اسم كان",
+            "meaning_role": "topic",
+            "surface": "الجوُّ"
+          }
+        ]
+      },
+      {
+        "id": "ent_4_2",
+        "head_word": "الهواء",
+        "clean_word": "الهواء",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "s",
+        "root": "ه.#.#",
+        "lemma": "هواء",
+        "mentions": [
+          {
+            "sent_id": 2,
+            "record_id": "desc_4_2",
+            "grammar_role": "اسم أصبح",
+            "meaning_role": "topic",
+            "surface": "الهواءُ"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "id": "link_4_1",
+        "from_id": "desc_4_2",
+        "to_id": "desc_4_1",
+        "type": "and",
+        "confidence": 1.0
+      }
+    ],
+    "undecided": [],
+    "metadata": {}
+  },
+  {
+    "id": "store_ex_05",
+    "text": "إنَّ الحقَّ منتصرٌ. ولكنَّ الصبرَ مطلوبٌ.",
+    "events": [],
+    "descriptions": [
+      {
+        "id": "desc_5_1",
+        "sent_id": 1,
+        "clause_span": "إن الحق منتصر",
+        "mubtada": {
+          "surface": "الحقَّ",
+          "grammar_role": "اسم إنّ",
+          "meaning_role": "topic",
+          "entity_id": "ent_5_1",
+          "case": "acc",
+          "meaning": null
+        },
+        "khabar": {
+          "type": "slot",
+          "surface": "منتصرٌ",
+          "grammar_role": "خبر إنّ",
+          "meaning_role": "attribute",
+          "case": "nom"
+        },
+        "opener": {
+          "surface": "إنَّ",
+          "type": "inna_particle"
+        },
+        "confidence": 1.0
+      },
+      {
+        "id": "desc_5_2",
+        "sent_id": 2,
+        "clause_span": "ولكن الصبر مطلوب",
+        "mubtada": {
+          "surface": "الصبرَ",
+          "grammar_role": "اسم لكنّ",
+          "meaning_role": "topic",
+          "entity_id": "ent_5_2",
+          "case": "acc",
+          "meaning": null
+        },
+        "khabar": {
+          "type": "slot",
+          "surface": "مطلوبٌ",
+          "grammar_role": "خبر لكنّ",
+          "meaning_role": "attribute",
+          "case": "nom"
+        },
+        "opener": {
+          "surface": "لكنَّ",
+          "type": "inna_particle"
+        },
+        "confidence": 1.0
+      }
+    ],
+    "entities": [
+      {
+        "id": "ent_5_1",
+        "head_word": "الحق",
+        "clean_word": "الحق",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "s",
+        "root": "ح.ق.ق",
+        "lemma": "حق",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "desc_5_1",
+            "grammar_role": "اسم إنّ",
+            "meaning_role": "topic",
+            "surface": "الحقَّ"
+          }
+        ]
+      },
+      {
+        "id": "ent_5_2",
+        "head_word": "الصبر",
+        "clean_word": "الصبر",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "s",
+        "root": "ص.ب.ر",
+        "lemma": "صبر",
+        "mentions": [
+          {
+            "sent_id": 2,
+            "record_id": "desc_5_2",
+            "grammar_role": "اسم لكنّ",
+            "meaning_role": "topic",
+            "surface": "الصبرَ"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "id": "link_5_1",
+        "from_id": "desc_5_2",
+        "to_id": "desc_5_1",
+        "type": "and",
+        "confidence": 1.0
+      }
+    ],
+    "undecided": [],
+    "metadata": {}
+  },
+  {
+    "id": "store_ex_06",
+    "text": "محمدٌ يقرأُ الكتابَ كلَّ يومٍ.",
+    "events": [
+      {
+        "id": "ev_6_1",
+        "sent_id": 1,
+        "clause_span": "يقرأ الكتاب كل يوم",
+        "verb": {
+          "surface": "يقرأُ",
+          "tense": "present",
+          "negation": false,
+          "voice": "active",
+          "root": "ق.ر.#",
+          "pattern": "يَفْعَلُ",
+          "meaning": null
+        },
+        "doer": {
+          "surface": "محمدٌ",
+          "grammar_role": "فاعل_مستتر",
+          "meaning_role": "doer",
+          "entity_id": "ent_6_1",
+          "case": "nom",
+          "meaning": null
+        },
+        "receiver": {
+          "surface": "الكتابَ",
+          "grammar_role": "مفعول به",
+          "meaning_role": "receiver",
+          "entity_id": "ent_6_2",
+          "case": "acc",
+          "meaning": null
+        },
+        "other_slots": [
+          {
+            "surface": "كلَّ يومٍ",
+            "grammar_role": "ظرف",
+            "meaning_role": "time",
+            "entity_id": null,
+            "case": "acc",
+            "meaning": null
+          }
+        ],
+        "confidence": 1.0
+      }
+    ],
+    "descriptions": [
+      {
+        "id": "desc_6_1",
+        "sent_id": 1,
+        "clause_span": "محمد يقرأ الكتاب كل يوم",
+        "mubtada": {
+          "surface": "محمدٌ",
+          "grammar_role": "مبتدأ",
+          "meaning_role": "topic",
+          "entity_id": "ent_6_1",
+          "case": "nom",
+          "meaning": null
+        },
+        "khabar": {
+          "type": "event_ref",
+          "event_id": "ev_6_1",
+          "role": "جملة فعلية في محل رفع خبر"
+        },
+        "opener": null,
+        "confidence": 1.0
+      }
+    ],
+    "entities": [
+      {
+        "id": "ent_6_1",
+        "head_word": "محمد",
+        "clean_word": "محمد",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "s",
+        "root": "ح.م.د",
+        "lemma": "محمد",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "desc_6_1",
+            "grammar_role": "مبتدأ",
+            "meaning_role": "topic",
+            "surface": "محمدٌ"
+          },
+          {
+            "sent_id": 1,
+            "record_id": "ev_6_1",
+            "grammar_role": "فاعل",
+            "meaning_role": "doer",
+            "surface": "محمدٌ"
+          }
+        ]
+      },
+      {
+        "id": "ent_6_2",
+        "head_word": "الكتاب",
+        "clean_word": "الكتاب",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "s",
+        "root": "ك.ت.ب",
+        "lemma": "كتاب",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "ev_6_1",
+            "grammar_role": "مفعول به",
+            "meaning_role": "receiver",
+            "surface": "الكتابَ"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "id": "link_6_1",
+        "from_id": "ev_6_1",
+        "to_id": "desc_6_1",
+        "type": "khabar_of",
+        "confidence": 1.0
+      }
+    ],
+    "undecided": [],
+    "metadata": {}
+  },
+  {
+    "id": "store_ex_07",
+    "text": "دخلَ المعلمُ الفصلَ، فسلّمَ على الطلابِ، ثم بدأَ الدرسَ.",
+    "events": [
+      {
+        "id": "ev_7_1",
+        "sent_id": 1,
+        "clause_span": "دخل المعلم الفصل",
+        "verb": {
+          "surface": "دخلَ",
+          "tense": "past",
+          "negation": false,
+          "voice": "active",
+          "root": "د.خ.ل",
+          "pattern": "فَعَلَ",
+          "meaning": null
+        },
+        "doer": {
+          "surface": "المعلمُ",
+          "grammar_role": "فاعل",
+          "meaning_role": "doer",
+          "entity_id": "ent_7_1",
+          "case": "nom",
+          "meaning": null
+        },
+        "receiver": {
+          "surface": "الفصلَ",
+          "grammar_role": "مفعول به",
+          "meaning_role": "location",
+          "entity_id": "ent_7_2",
+          "case": "acc",
+          "meaning": null
+        },
+        "other_slots": [],
+        "confidence": 1.0
+      },
+      {
+        "id": "ev_7_2",
+        "sent_id": 1,
+        "clause_span": "فسلم على الطلاب",
+        "verb": {
+          "surface": "سلّمَ",
+          "tense": "past",
+          "negation": false,
+          "voice": "active",
+          "root": "س.ل.م",
+          "pattern": "فَعَّلَ",
+          "meaning": null
+        },
+        "doer": {
+          "surface": "المعلمُ",
+          "grammar_role": "فاعل",
+          "meaning_role": "doer",
+          "entity_id": "ent_7_1",
+          "case": "nom",
+          "meaning": null
+        },
+        "receiver": null,
+        "other_slots": [
+          {
+            "surface": "على الطلابِ",
+            "grammar_role": "مجرور بحرف",
+            "meaning_role": "recipient",
+            "entity_id": "ent_7_3",
+            "case": "gen",
+            "meaning": null
+          }
+        ],
+        "confidence": 1.0
+      },
+      {
+        "id": "ev_7_3",
+        "sent_id": 1,
+        "clause_span": "ثم بدأ الدرس",
+        "verb": {
+          "surface": "بدأَ",
+          "tense": "past",
+          "negation": false,
+          "voice": "active",
+          "root": "ب.د.#",
+          "pattern": "فَعَلَ",
+          "meaning": null
+        },
+        "doer": {
+          "surface": "المعلمُ",
+          "grammar_role": "فاعل",
+          "meaning_role": "doer",
+          "entity_id": "ent_7_1",
+          "case": "nom",
+          "meaning": null
+        },
+        "receiver": {
+          "surface": "الدرسَ",
+          "grammar_role": "مفعول به",
+          "meaning_role": "receiver",
+          "entity_id": "ent_7_4",
+          "case": "acc",
+          "meaning": null
+        },
+        "other_slots": [],
+        "confidence": 1.0
+      }
+    ],
+    "descriptions": [],
+    "entities": [
+      {
+        "id": "ent_7_1",
+        "head_word": "المعلم",
+        "clean_word": "المعلم",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "s",
+        "root": "ع.ل.م",
+        "lemma": "معلم",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "ev_7_1",
+            "grammar_role": "فاعل",
+            "meaning_role": "doer",
+            "surface": "المعلمُ"
+          },
+          {
+            "sent_id": 1,
+            "record_id": "ev_7_2",
+            "grammar_role": "فاعل",
+            "meaning_role": "doer",
+            "surface": "المعلمُ"
+          },
+          {
+            "sent_id": 1,
+            "record_id": "ev_7_3",
+            "grammar_role": "فاعل",
+            "meaning_role": "doer",
+            "surface": "المعلمُ"
+          }
+        ]
+      },
+      {
+        "id": "ent_7_2",
+        "head_word": "الفصل",
+        "clean_word": "الفصل",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "s",
+        "root": "ف.ص.ل",
+        "lemma": "فصل",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "ev_7_1",
+            "grammar_role": "مفعول به",
+            "meaning_role": "location",
+            "surface": "الفصلَ"
+          }
+        ]
+      },
+      {
+        "id": "ent_7_3",
+        "head_word": "الطلاب",
+        "clean_word": "الطلاب",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "p",
+        "root": "ط.ل.ب",
+        "lemma": "طالب",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "ev_7_2",
+            "grammar_role": "مجرور بحرف",
+            "meaning_role": "recipient",
+            "surface": "على الطلابِ"
+          }
+        ]
+      },
+      {
+        "id": "ent_7_4",
+        "head_word": "الدرس",
+        "clean_word": "الدرس",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "s",
+        "root": "د.ر.س",
+        "lemma": "درس",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "ev_7_3",
+            "grammar_role": "مفعول به",
+            "meaning_role": "receiver",
+            "surface": "الدرسَ"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "id": "link_7_1",
+        "from_id": "ev_7_2",
+        "to_id": "ev_7_1",
+        "type": "so",
+        "confidence": 1.0
+      },
+      {
+        "id": "link_7_2",
+        "from_id": "ev_7_3",
+        "to_id": "ev_7_2",
+        "type": "then",
+        "confidence": 1.0
+      }
+    ],
+    "undecided": [],
+    "metadata": {}
+  },
+  {
+    "id": "store_ex_08",
+    "text": "سافرَ المهندسُ إلى القاهرةِ يومَ الخميسِ.",
+    "events": [
+      {
+        "id": "ev_8_1",
+        "sent_id": 1,
+        "clause_span": "سافر المهندس إلى القاهرة يوم الخميس",
+        "verb": {
+          "surface": "سافرَ",
+          "tense": "past",
+          "negation": false,
+          "voice": "active",
+          "root": "س.ف.ر",
+          "pattern": "فَاعَلَ",
+          "meaning": null
+        },
+        "doer": {
+          "surface": "المهندسُ",
+          "grammar_role": "فاعل",
+          "meaning_role": "doer",
+          "entity_id": "ent_8_1",
+          "case": "nom",
+          "meaning": null
+        },
+        "receiver": null,
+        "other_slots": [
+          {
+            "surface": "إلى القاهرةِ",
+            "grammar_role": "مجرور بحرف",
+            "meaning_role": "destination",
+            "entity_id": "ent_8_2",
+            "case": "gen",
+            "meaning": null
+          },
+          {
+            "surface": "يومَ الخميسِ",
+            "grammar_role": "ظرف",
+            "meaning_role": "time",
+            "entity_id": null,
+            "case": "acc",
+            "meaning": null
+          }
+        ],
+        "confidence": 1.0
+      }
+    ],
+    "descriptions": [],
+    "entities": [
+      {
+        "id": "ent_8_1",
+        "head_word": "المهندس",
+        "clean_word": "المهندس",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "s",
+        "root": "ه.ن.د.س",
+        "lemma": "مهندس",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "ev_8_1",
+            "grammar_role": "فاعل",
+            "meaning_role": "doer",
+            "surface": "المهندسُ"
+          }
+        ]
+      },
+      {
+        "id": "ent_8_2",
+        "head_word": "القاهرة",
+        "clean_word": "القاهرة",
+        "definiteness": "definite",
+        "gender": "f",
+        "number": "s",
+        "root": "ق.ه.ر",
+        "lemma": "قاهرة",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "ev_8_1",
+            "grammar_role": "مجرور بحرف",
+            "meaning_role": "destination",
+            "surface": "إلى القاهرةِ"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "undecided": [],
+    "metadata": {}
+  },
+  {
+    "id": "store_ex_09",
+    "text": "استقبلَ المديرُ المعلمينَ والطلابَ في القاعةِ الكبرى.",
+    "events": [
+      {
+        "id": "ev_9_1",
+        "sent_id": 1,
+        "clause_span": "استقبل المدير المعلمين والطلاب في القاعة الكبرى",
+        "verb": {
+          "surface": "استقبلَ",
+          "tense": "past",
+          "negation": false,
+          "voice": "active",
+          "root": "ق.ب.ل",
+          "pattern": "ٱِسْتَفْعَلَ",
+          "meaning": null
+        },
+        "doer": {
+          "surface": "المديرُ",
+          "grammar_role": "فاعل",
+          "meaning_role": "doer",
+          "entity_id": "ent_9_1",
+          "case": "nom",
+          "meaning": null
+        },
+        "receiver": {
+          "surface": "المعلمينَ",
+          "grammar_role": "مفعول به",
+          "meaning_role": "receiver",
+          "entity_id": "ent_9_2",
+          "case": "acc",
+          "meaning": null
+        },
+        "other_slots": [
+          {
+            "surface": "والطلابَ",
+            "grammar_role": "معطوف",
+            "meaning_role": "receiver",
+            "entity_id": "ent_9_3",
+            "case": "acc",
+            "meaning": null
+          },
+          {
+            "surface": "في القاعةِ الكبرى",
+            "grammar_role": "مجرور بحرف",
+            "meaning_role": "location",
+            "entity_id": "ent_9_4",
+            "case": "gen",
+            "meaning": null
+          }
+        ],
+        "confidence": 1.0
+      }
+    ],
+    "descriptions": [],
+    "entities": [
+      {
+        "id": "ent_9_1",
+        "head_word": "المدير",
+        "clean_word": "المدير",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "s",
+        "root": "د.#.ر",
+        "lemma": "مدير",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "ev_9_1",
+            "grammar_role": "فاعل",
+            "meaning_role": "doer",
+            "surface": "المديرُ"
+          }
+        ]
+      },
+      {
+        "id": "ent_9_2",
+        "head_word": "المعلمين",
+        "clean_word": "المعلمين",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "p",
+        "root": "ع.ل.م",
+        "lemma": "معلم",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "ev_9_1",
+            "grammar_role": "مفعول به",
+            "meaning_role": "receiver",
+            "surface": "المعلمينَ"
+          }
+        ]
+      },
+      {
+        "id": "ent_9_3",
+        "head_word": "الطلاب",
+        "clean_word": "الطلاب",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "p",
+        "root": "ط.ل.ب",
+        "lemma": "طالب",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "ev_9_1",
+            "grammar_role": "معطوف",
+            "meaning_role": "receiver",
+            "surface": "والطلابَ"
+          }
+        ]
+      },
+      {
+        "id": "ent_9_4",
+        "head_word": "القاعة",
+        "clean_word": "القاعة",
+        "definiteness": "definite",
+        "gender": "f",
+        "number": "s",
+        "root": "ق.#.ع",
+        "lemma": "قاعة",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "ev_9_1",
+            "grammar_role": "مجرور بحرف",
+            "meaning_role": "location",
+            "surface": "في القاعةِ الكبرى"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "undecided": [],
+    "metadata": {}
+  },
+  {
+    "id": "store_ex_10",
+    "text": "حضرَ الرجلُ الذي فازَ بالجائزةِ.",
+    "events": [
+      {
+        "id": "ev_10_1",
+        "sent_id": 1,
+        "clause_span": "حضر الرجل",
+        "verb": {
+          "surface": "حضرَ",
+          "tense": "past",
+          "negation": false,
+          "voice": "active",
+          "root": "ح.ض.ر",
+          "pattern": "فَعَلَ",
+          "meaning": null
+        },
+        "doer": {
+          "surface": "الرجلُ",
+          "grammar_role": "فاعل",
+          "meaning_role": "doer",
+          "entity_id": "ent_10_1",
+          "case": "nom",
+          "meaning": null
+        },
+        "receiver": null,
+        "other_slots": [],
+        "confidence": 1.0
+      },
+      {
+        "id": "ev_10_2",
+        "sent_id": 1,
+        "clause_span": "فاز بالجائزة",
+        "verb": {
+          "surface": "فازَ",
+          "tense": "past",
+          "negation": false,
+          "voice": "active",
+          "root": "ف.#.ز",
+          "pattern": "فَالَ",
+          "meaning": null
+        },
+        "doer": {
+          "surface": "الرجلُ",
+          "grammar_role": "فاعل_مستتر",
+          "meaning_role": "doer",
+          "entity_id": "ent_10_1",
+          "case": "nom",
+          "meaning": null
+        },
+        "receiver": null,
+        "other_slots": [
+          {
+            "surface": "بالجائزةِ",
+            "grammar_role": "مجرور بحرف",
+            "meaning_role": "theme",
+            "entity_id": "ent_10_2",
+            "case": "gen",
+            "meaning": null
+          }
+        ],
+        "confidence": 1.0
+      }
+    ],
+    "descriptions": [],
+    "entities": [
+      {
+        "id": "ent_10_1",
+        "head_word": "الرجل",
+        "clean_word": "الرجل",
+        "definiteness": "definite",
+        "gender": "m",
+        "number": "s",
+        "root": "ر.ج.ل",
+        "lemma": "رجل",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "ev_10_1",
+            "grammar_role": "فاعل",
+            "meaning_role": "doer",
+            "surface": "الرجلُ"
+          },
+          {
+            "sent_id": 1,
+            "record_id": "ev_10_2",
+            "grammar_role": "فاعل",
+            "meaning_role": "doer",
+            "surface": "الرجلُ"
+          }
+        ]
+      },
+      {
+        "id": "ent_10_2",
+        "head_word": "الجائزة",
+        "clean_word": "الجائزة",
+        "definiteness": "definite",
+        "gender": "f",
+        "number": "s",
+        "root": "ج.#.ز",
+        "lemma": "جائزة",
+        "mentions": [
+          {
+            "sent_id": 1,
+            "record_id": "ev_10_2",
+            "grammar_role": "مجرور بحرف",
+            "meaning_role": "theme",
+            "surface": "بالجائزةِ"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "id": "link_10_1",
+        "from_id": "ev_10_2",
+        "to_id": "ent_10_1",
+        "type": "relative",
+        "confidence": 1.0
+      }
+    ],
+    "undecided": [],
+    "metadata": {}
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "arm": "bpe8k_flat_s102",
+  "total_params": 1877120,
+  "non_embedding_params": 853120,
+  "words_seen": 5001216,
+  "wall_time_sec": 2505.53,
+  "peak_ram_mb": 2128.4,
+  "words_per_sec": 1996.1,
+  "initial_dev_bpc": 3.7742,
+  "final_dev_bpc": 2.1979,
+  "bpc_decreased": "YES",
+  "unseen_dev_bpw": 31.6307,
+  "unseen_dev_bpw_method": "in_context_v2 (audit fix; see AUDIT.md)",
+  "seed": 102
+}

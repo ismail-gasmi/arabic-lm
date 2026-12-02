@@ -1,0 +1,13 @@
+{
+  "arm": "rp_pooled_tree_s42",
+  "total_params": 2296704,
+  "non_embedding_params": 1066624,
+  "words_seen": 5001216,
+  "wall_time_sec": 8649.54,
+  "peak_ram_mb": 4091.1,
+  "words_per_sec": 578.2,
+  "initial_dev_bpc": 8.0764,
+  "final_dev_bpc": 2.1766,
+  "bpc_decreased": "YES",
+  "unseen_dev_bpw": 32.6627
+}

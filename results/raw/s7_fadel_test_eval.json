@@ -1,0 +1,349 @@
+{
+  "timestamp": "2026-11-13 16:17:24",
+  "dataset": "Fadel et al. (2019) Tashkeela Benchmark (dataset/val.txt)",
+  "total_sentences": 2500,
+  "total_words": 108946,
+  "total_case_bearing_words": 52854,
+  "total_decided": 27882,
+  "total_not_checkable": 11156,
+  "total_checkable": 15710,
+  "total_correct_gen": 14436,
+  "total_errors": 1274,
+  "coverage_all_words_pct": 25.59,
+  "coverage_all_words_ci95": [
+    24.24,
+    25.11
+  ],
+  "coverage_case_bearing_words_pct": 52.75,
+  "coverage_case_bearing_words_ci95": [
+    50.03,
+    51.76
+  ],
+  "accuracy_pct": 91.89,
+  "accuracy_ci95": [
+    91.19,
+    92.59
+  ],
+  "categories": {
+    "jar": {
+      "decided_total": 15835,
+      "not_checkable": 6788,
+      "checkable": 8516,
+      "correct_gen": 8139,
+      "errors": 377,
+      "accuracy_pct": 95.57,
+      "share_of_all_words_pct": 14.53
+    },
+    "idafa": {
+      "decided_total": 10907,
+      "not_checkable": 4068,
+      "checkable": 6411,
+      "correct_gen": 5569,
+      "errors": 842,
+      "accuracy_pct": 86.87,
+      "share_of_all_words_pct": 10.01
+    },
+    "naat": {
+      "decided_total": 226,
+      "not_checkable": 31,
+      "checkable": 187,
+      "correct_gen": 147,
+      "errors": 40,
+      "accuracy_pct": 78.61,
+      "share_of_all_words_pct": 0.21
+    },
+    "zarf": {
+      "decided_total": 914,
+      "not_checkable": 269,
+      "checkable": 596,
+      "correct_gen": 581,
+      "errors": 15,
+      "accuracy_pct": 97.48,
+      "share_of_all_words_pct": 0.84
+    }
+  },
+  "certainty": {
+    "all_k_agree": {
+      "decided_total": 23482,
+      "not_checkable": 8311,
+      "checkable": 14319,
+      "correct_gen": 13394,
+      "errors": 925,
+      "accuracy_pct": 93.54
+    },
+    "top1_only": {
+      "decided_total": 4400,
+      "not_checkable": 2845,
+      "checkable": 1391,
+      "correct_gen": 1042,
+      "errors": 349,
+      "accuracy_pct": 74.91
+    }
+  },
+  "elapsed_sec": 23.98,
+  "words_per_sec": 4543.4,
+  "top_20_errors": [
+    {
+      "sent_idx": 3,
+      "sentence_snippet": "بَنَى صَلَاتَهُ عَلَى ظَنٍّ بَانَ خَطَؤُهُ فَتَبَيَّنَ عَدَمُ انْعِقَادِ",
+      "vocalized_word": "بَانَ",
+      "clean_word": "بان",
+      "pos": "conj_sub",
+      "rules": [
+        "jar_bi"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_acc",
+      "reason": "surface_fatha_'َ'"
+    },
+    {
+      "sent_idx": 4,
+      "sentence_snippet": "سَمِعْتُ أَبِي يُحَدِّثُ عَنْ حَبَّةَ الْعُرَنِيِّ قَالَ رَأَيْتُ عَلِيًّا",
+      "vocalized_word": "حَبَّةَ",
+      "clean_word": "حبة",
+      "pos": "noun",
+      "rules": [
+        "jar_an"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_acc",
+      "reason": "surface_fatha_'َ'"
+    },
+    {
+      "sent_idx": 7,
+      "sentence_snippet": "بِأَنَّهُمْ يَقْرَؤُنَ الْقُرْآنَ لَا يُجَاوِزُ تَرَاقِيَهُمْ يَعْنِي",
+      "vocalized_word": "الْقُرْآنَ",
+      "clean_word": "القرآن",
+      "pos": "noun_prop",
+      "rules": [
+        "al_idafa_def"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_acc",
+      "reason": "surface_fatha_'َ'"
+    },
+    {
+      "sent_idx": 10,
+      "sentence_snippet": "فَلَوْ اغْتَسَلَ غَدْوَةً وَأَخَّرَ الْإِحْرَامَ لَا قَبْلَهُ مَعَ أَنَّهُ",
+      "vocalized_word": "الْإِحْرَامَ",
+      "clean_word": "الإحرام",
+      "pos": "noun",
+      "rules": [
+        "al_idafa_def"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_acc",
+      "reason": "surface_fatha_'َ'"
+    },
+    {
+      "sent_idx": 14,
+      "sentence_snippet": "أَوْ كَاتَبَهُ أَيْ كَاتَبَ الْمُكَاتَبُ رَقِيقًا بِإِذْنِ سَيِّدِهِ فَأَدَّى",
+      "vocalized_word": "الْمُكَاتَبُ",
+      "clean_word": "المكاتب",
+      "pos": "noun",
+      "rules": [
+        "al_idafa_def"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_nom",
+      "reason": "surface_damma_'ُ'"
+    },
+    {
+      "sent_idx": 17,
+      "sentence_snippet": "بِهِ أَيْ بِالْإِعْتَاقِ لِلصَّنَمِ الْمُسْلِمُ عِنْدَ قَصْدِ التَّعْظِيمِ لِأَنَّ",
+      "vocalized_word": "الْمُسْلِمُ",
+      "clean_word": "المسلم",
+      "pos": "adj",
+      "rules": [
+        "al_naat_def"
+      ],
+      "certainty": "top1_only",
+      "status": "error_nom",
+      "reason": "surface_damma_'ُ'"
+    },
+    {
+      "sent_idx": 19,
+      "sentence_snippet": "ذَلِكَ أَحَبُّ إلَى مَالِكٍ أَيُطْعِمُ أَمْ يَكْسُو أَمْ يَصُومُ",
+      "vocalized_word": "أَيُطْعِمُ",
+      "clean_word": "أيطعم",
+      "pos": "noun_prop",
+      "rules": [
+        "idafa_chain"
+      ],
+      "certainty": "top1_only",
+      "status": "error_nom",
+      "reason": "surface_damma_'ُ'"
+    },
+    {
+      "sent_idx": 19,
+      "sentence_snippet": "قَالَ قَالَ لِي مَالِكٌ الصِّيَامُ أَبْيَنُ عِنْدِي مِنْ الْإِطْعَامِ",
+      "vocalized_word": "الصِّيَامُ",
+      "clean_word": "الصيام",
+      "pos": "noun",
+      "rules": [
+        "al_idafa_def"
+      ],
+      "certainty": "top1_only",
+      "status": "error_nom",
+      "reason": "surface_damma_'ُ'"
+    },
+    {
+      "sent_idx": 20,
+      "sentence_snippet": "بِأَوَّلِ جَزْءٍ مِنْ شَوَّالٍ وَالظَّاهِرُ أَنَّ الْحُكْمَ كَذَلِكَ لِأَنَّ",
+      "vocalized_word": "وَالظَّاهِرُ",
+      "clean_word": "والظاهر",
+      "pos": "noun",
+      "rules": [
+        "idafa_chain"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_nom",
+      "reason": "surface_damma_'ُ'"
+    },
+    {
+      "sent_idx": 21,
+      "sentence_snippet": "نِهَايَةٌ وَهَذَا إنْ مَلَكَ الْمَهْرَ وَالنَّفَقَةَ وَإِلَّا فَلَا إثْمَ",
+      "vocalized_word": "الْمَهْرَ",
+      "clean_word": "المهر",
+      "pos": "noun",
+      "rules": [
+        "al_idafa_def"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_acc",
+      "reason": "surface_fatha_'َ'"
+    },
+    {
+      "sent_idx": 21,
+      "sentence_snippet": "بِعَاقِدٍ رَشِيدٍ وَشُهُودٍ عُدُولٍ وَالِاسْتِدَانَةُ لَهُ وَالنَّظَرُ إلَيْهَا قَبْلَهُ",
+      "vocalized_word": "وَالِاسْتِدَانَةُ",
+      "clean_word": "والاستدانة",
+      "pos": "noun",
+      "rules": [
+        "al_idafa_def"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_nom",
+      "reason": "surface_damma_'ُ'"
+    },
+    {
+      "sent_idx": 22,
+      "sentence_snippet": "وَهُوَ قَوْلُ أَبِي يُوسُفَ الْأَوَّلُ ثُمَّ رَجَعَ وَقَالَ الْكَفَالَةُ",
+      "vocalized_word": "الْأَوَّلُ",
+      "clean_word": "الأول",
+      "pos": "adj",
+      "rules": [
+        "idafa_chain",
+        "al_idafa_def"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_nom",
+      "reason": "surface_damma_'ُ'"
+    },
+    {
+      "sent_idx": 29,
+      "sentence_snippet": "إنْ هِيَا اسْتَدْخَلَتْ مَنِيَّهُ الْمُحْتَرَمَ أَوْ وَطَيًّا بِقَلْبِ الْهَمْزَةِ",
+      "vocalized_word": "الْمُحْتَرَمَ",
+      "clean_word": "المحترم",
+      "pos": "noun",
+      "rules": [
+        "al_idafa_def"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_acc",
+      "reason": "surface_fatha_'َ'"
+    },
+    {
+      "sent_idx": 29,
+      "sentence_snippet": "مَعْنَى ذَلِكَ الْوَطْءُ بِشُبْهَةٍ وَاسْتِدْخَالُ الْمَرْأَةُ مَنِيَّ مَنْ تَظُنُّهُ",
+      "vocalized_word": "وَاسْتِدْخَالُ",
+      "clean_word": "واستدخال",
+      "pos": "noun_prop",
+      "rules": [
+        "idafa_chain"
+      ],
+      "certainty": "top1_only",
+      "status": "error_nom",
+      "reason": "surface_damma_'ُ'"
+    },
+    {
+      "sent_idx": 29,
+      "sentence_snippet": "ذَلِكَ الْوَطْءُ بِشُبْهَةٍ وَاسْتِدْخَالُ الْمَرْأَةُ مَنِيَّ مَنْ تَظُنُّهُ زَوْجَهَا",
+      "vocalized_word": "الْمَرْأَةُ",
+      "clean_word": "المرأة",
+      "pos": "noun",
+      "rules": [
+        "idafa_chain",
+        "al_idafa_def"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_nom",
+      "reason": "surface_damma_'ُ'"
+    },
+    {
+      "sent_idx": 29,
+      "sentence_snippet": "الْأَطِبَّاءِ الْمَنِيُّ إذَا ضَرَبَهُ الْهَوَاءُ لَا يَنْعَقِدُ مِنْهُ الْوَلَدُ",
+      "vocalized_word": "الْهَوَاءُ",
+      "clean_word": "الهواء",
+      "pos": "noun",
+      "rules": [
+        "al_idafa_def"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_nom",
+      "reason": "surface_damma_'ُ'"
+    },
+    {
+      "sent_idx": 37,
+      "sentence_snippet": "حَمَّادٌ أَخْبَرَنَا قَتَادَةُ وَثَابِتٌ وَحُمَيْدٌ عَنْ أَنَسٍ أَنَّ رَجُلًا",
+      "vocalized_word": "وَحُمَيْدٌ",
+      "clean_word": "وحميد",
+      "pos": "noun_prop",
+      "rules": [
+        "al_idafa_def"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_nom",
+      "reason": "surface_damma_'ٌ'"
+    },
+    {
+      "sent_idx": 38,
+      "sentence_snippet": "ثُمَّ إنَّهُ خَالَفَ وَفَعَلَ بَعْضَ هَذِهِ الشُّرُوطِ فَإِنَّ الْخِيَارَ",
+      "vocalized_word": "بَعْضَ",
+      "clean_word": "بعض",
+      "pos": "noun",
+      "rules": [
+        "jar_bi"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_acc",
+      "reason": "surface_fatha_'َ'"
+    },
+    {
+      "sent_idx": 40,
+      "sentence_snippet": "لِبَعْضِ الْحِسَابِ إلَخْ نَقَلَ الْإِسْنَوِيُّ عَنْ صَاحِبِ الْإِقْلِيدِ أَنَّ",
+      "vocalized_word": "الْإِسْنَوِيُّ",
+      "clean_word": "الإسنوي",
+      "pos": "noun_prop",
+      "rules": [
+        "al_idafa_def"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_nom",
+      "reason": "surface_damma_'ُّ'"
+    },
+    {
+      "sent_idx": 41,
+      "sentence_snippet": "أَنْصَابِ مَكّةَ عَامِدِينَ لِيَثْرِبِ فِي ذِي",
+      "vocalized_word": "مَكّةَ",
+      "clean_word": "مكة",
+      "pos": "noun_prop",
+      "rules": [
+        "al_idafa_def"
+      ],
+      "certainty": "all_k_agree",
+      "status": "error_acc",
+      "reason": "surface_fatha_'َ'"
+    }
+  ]
+}

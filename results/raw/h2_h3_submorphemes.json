@@ -1,0 +1,2043 @@
+{
+  "h2_permutations_w2v": {
+    "n_families": 448,
+    "n_pairs": 1449,
+    "observed_mean_sim": 0.1546219289302826,
+    "observed_std_sim": 0.21124649047851562,
+    "ocp_null_mean": 0.15651993453502655,
+    "ocp_null_std": 0.0064654964953660965,
+    "ocp_effect_d": -0.2935591421485237,
+    "ocp_p_value": 0.7647,
+    "rand_null_mean": 0.15636716783046722,
+    "rand_null_std": 0.0066634113900363445,
+    "rand_effect_d": -0.26191372527205053,
+    "rand_p_value": 0.7956,
+    "inplace_2of3_mean": 0.1545727554687175,
+    "top_10_families": [
+      {
+        "characters": [
+          "ج",
+          "د",
+          "ع"
+        ],
+        "roots": [
+          "ج.د.ع",
+          "ج.ع.د"
+        ],
+        "count": 2,
+        "mean_sim": 0.7803485989570618,
+        "glosses": {
+          "ج.د.ع": [
+            "amputate",
+            "macho",
+            "mutilated"
+          ],
+          "ج.ع.د": [
+            "be_curly",
+            "be_wavy",
+            "be_wrinkled"
+          ]
+        }
+      },
+      {
+        "characters": [
+          "خ",
+          "ش",
+          "م"
+        ],
+        "roots": [
+          "خ.ش.م",
+          "ش.م.خ"
+        ],
+        "count": 2,
+        "mean_sim": 0.7122060656547546,
+        "glosses": {
+          "خ.ش.م": [
+            "intoxicate",
+            "make_drunk",
+            "mouth"
+          ],
+          "ش.م.خ": [
+            "be_arrogant",
+            "be_lofty",
+            "be_proud"
+          ]
+        }
+      },
+      {
+        "characters": [
+          "ش",
+          "ط",
+          "ف"
+        ],
+        "roots": [
+          "ش.ط.ف",
+          "ش.ف.ط"
+        ],
+        "count": 2,
+        "mean_sim": 0.7020631432533264,
+        "glosses": {
+          "ش.ط.ف": [
+            "chunk",
+            "chunks",
+            "piece"
+          ],
+          "ش.ف.ط": [
+            "sip",
+            "siphon",
+            "siphon_out"
+          ]
+        }
+      },
+      {
+        "characters": [
+          "ب",
+          "ر",
+          "ن"
+        ],
+        "roots": [
+          "ب.ن.ر",
+          "ن.ب.ر"
+        ],
+        "count": 2,
+        "mean_sim": 0.580766499042511,
+        "glosses": {
+          "ب.ن.ر": [
+            "glass"
+          ],
+          "ن.ب.ر": [
+            "accentuation",
+            "accentuations",
+            "barn"
+          ]
+        }
+      },
+      {
+        "characters": [
+          "ت",
+          "ح",
+          "ن"
+        ],
+        "roots": [
+          "ح.ن.ت",
+          "ن.ح.ت"
+        ],
+        "count": 2,
+        "mean_sim": 0.5762054920196533,
+        "glosses": {
+          "ح.ن.ت": [
+            "hanouti",
+            "pub",
+            "pubs"
+          ],
+          "ن.ح.ت": [
+            "chips",
+            "chisel",
+            "chisels"
+          ]
+        }
+      },
+      {
+        "characters": [
+          "خ",
+          "ط",
+          "م"
+        ],
+        "roots": [
+          "خ.ط.م",
+          "م.خ.ط"
+        ],
+        "count": 2,
+        "mean_sim": 0.552899956703186,
+        "glosses": {
+          "خ.ط.م": [
+            "muzzle",
+            "noseband",
+            "snout"
+          ],
+          "م.خ.ط": [
+            "blow_the_nose",
+            "mucous",
+            "nasal_mucus"
+          ]
+        }
+      },
+      {
+        "characters": [
+          "ب",
+          "ح",
+          "ن"
+        ],
+        "roots": [
+          "ن.ب.ح",
+          "ن.ح.ب"
+        ],
+        "count": 2,
+        "mean_sim": 0.5504689812660217,
+        "glosses": {
+          "ن.ب.ح": [
+            "bark",
+            "bark_at_each_other",
+            "barking"
+          ],
+          "ن.ح.ب": [
+            "lamentation",
+            "sob",
+            "weep"
+          ]
+        }
+      },
+      {
+        "characters": [
+          "ط",
+          "غ",
+          "ل"
+        ],
+        "roots": [
+          "غ.ل.ط",
+          "ل.غ.ط"
+        ],
+        "count": 2,
+        "mean_sim": 0.5472581386566162,
+        "glosses": {
+          "غ.ل.ط": [
+            "be_forced_to_err",
+            "be_mistaken",
+            "blunder"
+          ],
+          "ل.غ.ط": [
+            "be_clamorous",
+            "be_noisy",
+            "clamor"
+          ]
+        }
+      },
+      {
+        "characters": [
+          "ض",
+          "ع",
+          "ل"
+        ],
+        "roots": [
+          "ض.ل.ع",
+          "ع.ض.ل"
+        ],
+        "count": 2,
+        "mean_sim": 0.5450339913368225,
+        "glosses": {
+          "ض.ل.ع": [
+            "affection",
+            "affectionate_for",
+            "assume"
+          ],
+          "ع.ض.ل": [
+            "be_difficult",
+            "chronic",
+            "difficulties"
+          ]
+        }
+      },
+      {
+        "characters": [
+          "ب",
+          "ع",
+          "ن"
+        ],
+        "roots": [
+          "ع.ن.ب",
+          "ن.ب.ع"
+        ],
+        "count": 2,
+        "mean_sim": 0.5441016554832458,
+        "glosses": {
+          "ع.ن.ب": [
+            "annaba_(alg.)",
+            "annabi",
+            "grape"
+          ],
+          "ن.ب.ع": [
+            "be_made_to_gush_forth",
+            "cause_to_gush_forth",
+            "emanate"
+          ]
+        }
+      }
+    ]
+  },
+  "h3_nuclei_w2v": {
+    "C1_C2": {
+      "n_nuclei": 354,
+      "n_pairs": 5095,
+      "observed_mean_sim": 0.15263549983501434,
+      "observed_std_sim": 0.21027547121047974,
+      "null_mean": 0.15623462200164795,
+      "null_std": 0.006628122646361589,
+      "effect_d": -0.5430077804322603,
+      "p_value": 0.5808,
+      "top_10_nuclei": [
+        {
+          "nucleus": "ج-ث",
+          "roots": [
+            "ج.ث.ث",
+            "ج.ث.م"
+          ],
+          "count": 2,
+          "mean_sim": 0.6058385372161865,
+          "glosses": {
+            "ج.ث.ث": [
+              "be_genuflected",
+              "be_knelt",
+              "corpse"
+            ],
+            "ج.ث.م": [
+              "beset",
+              "bodily",
+              "body"
+            ]
+          }
+        },
+        {
+          "nucleus": "غ-ف",
+          "roots": [
+            "غ.ف.ر",
+            "غ.ف.ل"
+          ],
+          "count": 2,
+          "mean_sim": 0.5824419856071472,
+          "glosses": {
+            "غ.ف.ر": [
+              "abdel_ghaffar",
+              "abdel_ghafour",
+              "abundant"
+            ],
+            "غ.ف.ل": [
+              "anonymity",
+              "anonymous",
+              "apathetic"
+            ]
+          }
+        },
+        {
+          "nucleus": "ض-خ",
+          "roots": [
+            "ض.خ.خ",
+            "ض.خ.م"
+          ],
+          "count": 2,
+          "mean_sim": 0.4950772821903229,
+          "glosses": {
+            "ض.خ.خ": [
+              "inject",
+              "injecting",
+              "pump"
+            ],
+            "ض.خ.م": [
+              "amplifier",
+              "amplify",
+              "be_amplified"
+            ]
+          }
+        },
+        {
+          "nucleus": "ش-ق",
+          "roots": [
+            "ش.ق.ر",
+            "ش.ق.ف",
+            "ش.ق.ق"
+          ],
+          "count": 3,
+          "mean_sim": 0.459421306848526,
+          "glosses": {
+            "ش.ق.ر": [
+              "be_blond",
+              "be_of_fair_complexion",
+              "blond"
+            ],
+            "ش.ق.ف": [
+              "potsherds"
+            ],
+            "ش.ق.ق": [
+              "apartment",
+              "apartments",
+              "be_split"
+            ]
+          }
+        },
+        {
+          "nucleus": "ج-ح",
+          "roots": [
+            "ج.ح.ح",
+            "ج.ح.ر",
+            "ج.ح.ش",
+            "ج.ح.ظ",
+            "ج.ح.م"
+          ],
+          "count": 5,
+          "mean_sim": 0.45697892010211943,
+          "glosses": {
+            "ج.ح.ح": [
+              "juha"
+            ],
+            "ج.ح.ر": [
+              "burrow",
+              "burrows",
+              "hide"
+            ],
+            "ج.ح.ش": [
+              "horses",
+              "young_donkey",
+              "young_donkeys"
+            ],
+            "ج.ح.ظ": [
+              "jahiz",
+              "protrude",
+              "protrusion"
+            ],
+            "ج.ح.م": [
+              "hell",
+              "hellish",
+              "infernal"
+            ]
+          }
+        },
+        {
+          "nucleus": "ر-ط",
+          "roots": [
+            "ر.ط.ب",
+            "ر.ط.ل",
+            "ر.ط.م"
+          ],
+          "count": 3,
+          "mean_sim": 0.44985829790433246,
+          "glosses": {
+            "ر.ط.ب": [
+              "be_damp",
+              "be_moist",
+              "be_moistened"
+            ],
+            "ر.ط.ل": [
+              "ratl_(weight_measure_=_3_kg)",
+              "ratls_(weight_measure_=_3_kg)"
+            ],
+            "ر.ط.م": [
+              "be_implicated",
+              "be_involved",
+              "breakwater"
+            ]
+          }
+        },
+        {
+          "nucleus": "د-س",
+          "roots": [
+            "د.س.ر",
+            "د.س.س",
+            "د.س.ق",
+            "د.س.م"
+          ],
+          "count": 4,
+          "mean_sim": 0.44537829359372455,
+          "glosses": {
+            "د.س.ر": [
+              "airscrew",
+              "dawasir",
+              "dowel"
+            ],
+            "د.س.س": [
+              "be_hidden",
+              "conspirator",
+              "insert"
+            ],
+            "د.س.ق": [
+              "dasouki",
+              "dasouqi",
+              "dassouqi"
+            ],
+            "د.س.م": [
+              "amaranth",
+              "fat",
+              "fatness"
+            ]
+          }
+        },
+        {
+          "nucleus": "ق-ز",
+          "roots": [
+            "ق.ز.ح",
+            "ق.ز.ز",
+            "ق.ز.ل",
+            "ق.ز.م"
+          ],
+          "count": 4,
+          "mean_sim": 0.43267575403054553,
+          "glosses": {
+            "ق.ز.ح": [
+              "be_iridescent",
+              "embellish",
+              "iridescence"
+            ],
+            "ق.ز.ز": [
+              "abhorrence",
+              "be_disgusted",
+              "bottle"
+            ],
+            "ق.ز.ل": [
+              "limping"
+            ],
+            "ق.ز.م": [
+              "dwarf",
+              "dwarfed",
+              "dwarfish"
+            ]
+          }
+        },
+        {
+          "nucleus": "ج-ف",
+          "roots": [
+            "ج.ف.ر",
+            "ج.ف.ف",
+            "ج.ف.ن"
+          ],
+          "count": 3,
+          "mean_sim": 0.4245099027951558,
+          "glosses": {
+            "ج.ف.ر": [
+              "divination",
+              "fortunetelling",
+              "hole"
+            ],
+            "ج.ف.ف": [
+              "be_dehydrated",
+              "be_dried",
+              "be_dry"
+            ],
+            "ج.ف.ن": [
+              "bowl",
+              "bowls",
+              "eyelid"
+            ]
+          }
+        },
+        {
+          "nucleus": "ح-ن",
+          "roots": [
+            "ح.ن.ت",
+            "ح.ن.ش",
+            "ح.ن.ط",
+            "ح.ن.ف",
+            "ح.ن.ق",
+            "ح.ن.ك",
+            "ح.ن.ن"
+          ],
+          "count": 7,
+          "mean_sim": 0.42207021869364236,
+          "glosses": {
+            "ح.ن.ت": [
+              "hanouti",
+              "pub",
+              "pubs"
+            ],
+            "ح.ن.ش": [
+              "hanashat_??",
+              "hanish",
+              "snake"
+            ],
+            "ح.ن.ط": [
+              "embalm",
+              "embalmed",
+              "embalming"
+            ],
+            "ح.ن.ف": [
+              "bend_sideways",
+              "clubfoot",
+              "faucet"
+            ],
+            "ح.ن.ق": [
+              "anger",
+              "angry",
+              "annoyed"
+            ],
+            "ح.ن.ك": [
+              "experience",
+              "experienced",
+              "make_experienced"
+            ],
+            "ح.ن.ن": [
+              "advantage",
+              "affection",
+              "affectionate"
+            ]
+          }
+        }
+      ]
+    },
+    "C2_C3": {
+      "n_nuclei": 309,
+      "n_pairs": 6730,
+      "observed_mean_sim": 0.15021838247776031,
+      "observed_std_sim": 0.20660008490085602,
+      "null_mean": 0.15623462200164795,
+      "null_std": 0.006628122646361589,
+      "effect_d": -0.9076837959825865,
+      "p_value": 0.3628,
+      "top_10_nuclei": [
+        {
+          "nucleus": "ك-ه",
+          "roots": [
+            "ف.ك.ه",
+            "ن.ك.ه"
+          ],
+          "count": 2,
+          "mean_sim": 0.8201004266738892,
+          "glosses": {
+            "ف.ك.ه": [
+              "amusement",
+              "amusing",
+              "banter"
+            ],
+            "ن.ك.ه": [
+              "blow",
+              "blowing",
+              "breath"
+            ]
+          }
+        },
+        {
+          "nucleus": "ر-ل",
+          "roots": [
+            "غ.ر.ل",
+            "ك.ر.ل"
+          ],
+          "count": 2,
+          "mean_sim": 0.6875249147415161,
+          "glosses": {
+            "غ.ر.ل": [
+              "foreskin",
+              "foreskins",
+              "prepuce"
+            ],
+            "ك.ر.ل": [
+              "choir"
+            ]
+          }
+        },
+        {
+          "nucleus": "ن-ط",
+          "roots": [
+            "ح.ن.ط",
+            "س.ن.ط"
+          ],
+          "count": 2,
+          "mean_sim": 0.679673433303833,
+          "glosses": {
+            "ح.ن.ط": [
+              "embalm",
+              "embalmed",
+              "embalming"
+            ],
+            "س.ن.ط": [
+              "gum_arabic",
+              "sant_(acacia)",
+              "wart"
+            ]
+          }
+        },
+        {
+          "nucleus": "ط-خ",
+          "roots": [
+            "ب.ط.خ",
+            "ل.ط.خ"
+          ],
+          "count": 2,
+          "mean_sim": 0.6009424924850464,
+          "glosses": {
+            "ب.ط.خ": [
+              "watermelon"
+            ],
+            "ل.ط.خ": [
+              "be_soiled",
+              "be_stained",
+              "blemish"
+            ]
+          }
+        },
+        {
+          "nucleus": "ص-ع",
+          "roots": [
+            "ق.ص.ع",
+            "ن.ص.ع"
+          ],
+          "count": 2,
+          "mean_sim": 0.5778639912605286,
+          "glosses": {
+            "ق.ص.ع": [
+              "cretinism",
+              "gulp",
+              "kettle"
+            ],
+            "ن.ص.ع": [
+              "acknowledge",
+              "be_acknowledged",
+              "be_bright"
+            ]
+          }
+        },
+        {
+          "nucleus": "س-غ",
+          "roots": [
+            "ر.س.غ",
+            "ن.س.غ"
+          ],
+          "count": 2,
+          "mean_sim": 0.5677879452705383,
+          "glosses": {
+            "ر.س.غ": [
+              "wrist",
+              "wrists"
+            ],
+            "ن.س.غ": [
+              "sap_(plant)"
+            ]
+          }
+        },
+        {
+          "nucleus": "د-غ",
+          "roots": [
+            "ص.د.غ",
+            "ل.د.غ"
+          ],
+          "count": 2,
+          "mean_sim": 0.5495758056640625,
+          "glosses": {
+            "ص.د.غ": [
+              "temple_(anat)",
+              "temples_(anat)",
+              "temporal_(anat)"
+            ],
+            "ل.د.غ": [
+              "bit",
+              "bite",
+              "biting"
+            ]
+          }
+        },
+        {
+          "nucleus": "د-ج",
+          "roots": [
+            "خ.د.ج",
+            "ه.د.ج"
+          ],
+          "count": 2,
+          "mean_sim": 0.5314861536026001,
+          "glosses": {
+            "خ.د.ج": [
+              "abortion",
+              "miscarriage",
+              "preemie"
+            ],
+            "ه.د.ج": [
+              "camel_litter",
+              "camel_litters",
+              "hobble"
+            ]
+          }
+        },
+        {
+          "nucleus": "ج-س",
+          "roots": [
+            "ر.ج.س",
+            "م.ج.س",
+            "ن.ج.س",
+            "ه.ج.س"
+          ],
+          "count": 4,
+          "mean_sim": 0.47293558220068616,
+          "glosses": {
+            "ر.ج.س": [
+              "atrocities",
+              "atrocity",
+              "be_disgraceful"
+            ],
+            "م.ج.س": [
+              "magi",
+              "magian",
+              "magus"
+            ],
+            "ن.ج.س": [
+              "be_contaminated",
+              "be_dirty",
+              "be_impure"
+            ],
+            "ه.ج.س": [
+              "apprehension",
+              "apprehensions",
+              "braggart"
+            ]
+          }
+        },
+        {
+          "nucleus": "ز-ه",
+          "roots": [
+            "ت.ز.ه",
+            "ن.ز.ه"
+          ],
+          "count": 2,
+          "mean_sim": 0.4499180316925049,
+          "glosses": {
+            "ت.ز.ه": [
+              "fresh",
+              "tender"
+            ],
+            "ن.ز.ه": [
+              "be_decent",
+              "be_entertained",
+              "be_respectable"
+            ]
+          }
+        }
+      ]
+    },
+    "C1_C3": {
+      "n_nuclei": 346,
+      "n_pairs": 5515,
+      "observed_mean_sim": 0.15737664699554443,
+      "observed_std_sim": 0.20999102294445038,
+      "null_mean": 0.15623462200164795,
+      "null_std": 0.006628122646361589,
+      "effect_d": 0.1722999188199063,
+      "p_value": 0.8616,
+      "top_10_nuclei": [
+        {
+          "nucleus": "ش-ج",
+          "roots": [
+            "ش.ر.ج",
+            "ش.ن.ج"
+          ],
+          "count": 2,
+          "mean_sim": 0.8077951073646545,
+          "glosses": {
+            "ش.ر.ج": [
+              "anal",
+              "anus",
+              "loop"
+            ],
+            "ش.ن.ج": [
+              "contract",
+              "convulse",
+              "convulsion"
+            ]
+          }
+        },
+        {
+          "nucleus": "د-ف",
+          "roots": [
+            "د.ف.ف",
+            "د.ل.ف"
+          ],
+          "count": 2,
+          "mean_sim": 0.7064285278320312,
+          "glosses": {
+            "د.ف.ف": [
+              "cover",
+              "flank",
+              "flanks"
+            ],
+            "د.ل.ف": [
+              "approach",
+              "grope",
+              "ricochet"
+            ]
+          }
+        },
+        {
+          "nucleus": "خ-ز",
+          "roots": [
+            "خ.ب.ز",
+            "خ.ر.ز",
+            "خ.ز.ز"
+          ],
+          "count": 3,
+          "mean_sim": 0.6069430112838745,
+          "glosses": {
+            "خ.ب.ز": [
+              "bake",
+              "baker",
+              "bakeries"
+            ],
+            "خ.ر.ز": [
+              "awl",
+              "awls",
+              "beads"
+            ],
+            "خ.ز.ز": [
+              "pierce",
+              "silk",
+              "silk_fabric"
+            ]
+          }
+        },
+        {
+          "nucleus": "ص-غ",
+          "roots": [
+            "ص.ب.غ",
+            "ص.د.غ",
+            "ص.م.غ"
+          ],
+          "count": 3,
+          "mean_sim": 0.591384102900823,
+          "glosses": {
+            "ص.ب.غ": [
+              "baptist",
+              "be_colored",
+              "be_dyed"
+            ],
+            "ص.د.غ": [
+              "temple_(anat)",
+              "temples_(anat)",
+              "temporal_(anat)"
+            ],
+            "ص.م.غ": [
+              "be_glued",
+              "be_pasted",
+              "glue"
+            ]
+          }
+        },
+        {
+          "nucleus": "ر-س",
+          "roots": [
+            "ر.ج.س",
+            "ر.ف.س",
+            "ر.ك.س",
+            "ر.م.س"
+          ],
+          "count": 4,
+          "mean_sim": 0.5567210465669632,
+          "glosses": {
+            "ر.ج.س": [
+              "atrocities",
+              "atrocity",
+              "be_disgraceful"
+            ],
+            "ر.ف.س": [
+              "kick",
+              "kick_each_other",
+              "kicks"
+            ],
+            "ر.ك.س": [
+              "be_thrown_back",
+              "decline",
+              "degenerate"
+            ],
+            "ر.م.س": [
+              "be_immersed",
+              "bury",
+              "cover"
+            ]
+          }
+        },
+        {
+          "nucleus": "م-ط",
+          "roots": [
+            "م.خ.ط",
+            "م.ش.ط",
+            "م.ط.ط",
+            "م.ع.ط",
+            "م.غ.ط",
+            "م.ل.ط"
+          ],
+          "count": 6,
+          "mean_sim": 0.5443837781747182,
+          "glosses": {
+            "م.خ.ط": [
+              "blow_the_nose",
+              "mucous",
+              "nasal_mucus"
+            ],
+            "م.ش.ط": [
+              "barber",
+              "coiffeuse",
+              "comb"
+            ],
+            "م.ط.ط": [
+              "be_elastic",
+              "be_stretched",
+              "draw_tight"
+            ],
+            "م.ع.ط": [
+              "bald",
+              "pluck_out",
+              "plucking_out"
+            ],
+            "م.غ.ط": [
+              "elastic",
+              "extend",
+              "stretch"
+            ],
+            "م.ل.ط": [
+              "hairless",
+              "mortar",
+              "nude"
+            ]
+          }
+        },
+        {
+          "nucleus": "ر-ج",
+          "roots": [
+            "ر.ت.ج",
+            "ر.ج.ج"
+          ],
+          "count": 2,
+          "mean_sim": 0.537900447845459,
+          "glosses": {
+            "ر.ت.ج": [
+              "be_speechless",
+              "bolt",
+              "gate"
+            ],
+            "ر.ج.ج": [
+              "be_blurred",
+              "concussion",
+              "convulse"
+            ]
+          }
+        },
+        {
+          "nucleus": "س-خ",
+          "roots": [
+            "س.ب.خ",
+            "س.ل.خ",
+            "س.ن.خ"
+          ],
+          "count": 3,
+          "mean_sim": 0.5324122409025828,
+          "glosses": {
+            "س.ب.خ": [
+              "be_sound_asleep",
+              "bog",
+              "bogs"
+            ],
+            "س.ل.خ": [
+              "abandon",
+              "cinnamon_tree",
+              "dissident"
+            ],
+            "س.ن.خ": [
+              "alveoli",
+              "alveolus",
+              "origin"
+            ]
+          }
+        },
+        {
+          "nucleus": "ب-ص",
+          "roots": [
+            "ب.ر.ص",
+            "ب.ص.ص"
+          ],
+          "count": 2,
+          "mean_sim": 0.5294361114501953,
+          "glosses": {
+            "ب.ر.ص": [
+              "gecko",
+              "have_leprosy",
+              "leper"
+            ],
+            "ب.ص.ص": [
+              "detective",
+              "embers",
+              "glow"
+            ]
+          }
+        },
+        {
+          "nucleus": "غ-س",
+          "roots": [
+            "غ.ر.س",
+            "غ.ط.س",
+            "غ.م.س"
+          ],
+          "count": 3,
+          "mean_sim": 0.5143685738245646,
+          "glosses": {
+            "غ.ر.س": [
+              "be_implanted",
+              "be_planted",
+              "cultivation"
+            ],
+            "غ.ط.س": [
+              "baptism",
+              "bathtub",
+              "bathtubs"
+            ],
+            "غ.م.س": [
+              "be_immersed",
+              "be_plunged",
+              "buried"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "h2_permutations_learned": {
+    "n_families": 540,
+    "n_pairs": 2008,
+    "observed_mean_sim": 0.5965417623519897,
+    "observed_std_sim": 0.26046252250671387,
+    "ocp_null_mean": 0.6375909447669983,
+    "ocp_null_std": 0.008259488269686699,
+    "ocp_effect_d": -4.969942576910474,
+    "ocp_p_value": 0.0,
+    "rand_null_mean": 0.6091317534446716,
+    "rand_null_std": 0.008377358317375183,
+    "rand_effect_d": -1.5028593281690517,
+    "rand_p_value": 0.1321,
+    "inplace_2of3_mean": 0.596497481748694,
+    "top_10_families": [
+      {
+        "characters": [
+          "ح",
+          "ش",
+          "ط"
+        ],
+        "roots": [
+          "ش.ح.ط",
+          "ش.ط.ح"
+        ],
+        "count": 2,
+        "mean_sim": 0.9477177858352661,
+        "glosses": {
+          "ش.ح.ط": [
+            "be_remote",
+            "be_stranded",
+            "braid"
+          ],
+          "ش.ط.ح": [
+            "escapade",
+            "escapades",
+            "roam"
+          ]
+        }
+      },
+      {
+        "characters": [
+          "ز",
+          "ع",
+          "ق"
+        ],
+        "roots": [
+          "ز.ع.ق",
+          "ع.ز.ق",
+          "ق.ز.ع"
+        ],
+        "count": 3,
+        "mean_sim": 0.9476580222447714,
+        "glosses": {
+          "ز.ع.ق": [
+            "brackish",
+            "cries",
+            "cry"
+          ],
+          "ع.ز.ق": [
+            "dig_up",
+            "hoe",
+            "hoes"
+          ],
+          "ق.ز.ع": [
+            "cloud",
+            "dwarf",
+            "pygmy"
+          ]
+        }
+      },
+      {
+        "characters": [
+          "ذ",
+          "ر",
+          "ف"
+        ],
+        "roots": [
+          "ذ.ر.ف",
+          "ذ.ف.ر"
+        ],
+        "count": 2,
+        "mean_sim": 0.9471355676651001,
+        "glosses": {
+          "ذ.ر.ف": [
+            "exceed",
+            "flow",
+            "flowing"
+          ],
+          "ذ.ف.ر": [
+            "stench"
+          ]
+        }
+      },
+      {
+        "characters": [
+          "ز",
+          "ق",
+          "ن"
+        ],
+        "roots": [
+          "ز.ن.ق",
+          "ن.ز.ق"
+        ],
+        "count": 2,
+        "mean_sim": 0.9438190460205078,
+        "glosses": {
+          "ز.ن.ق": [
+            "alley",
+            "alleys",
+            "be_tight-fisted"
+          ],
+          "ن.ز.ق": [
+            "be_rash",
+            "haste",
+            "hasty"
+          ]
+        }
+      },
+      {
+        "characters": [
+          "ب",
+          "ج",
+          "ق"
+        ],
+        "roots": [
+          "ب.ق.ج",
+          "ق.ب.ج"
+        ],
+        "count": 2,
+        "mean_sim": 0.943573534488678,
+        "glosses": {
+          "ب.ق.ج": [
+            "bundle",
+            "bundles",
+            "package"
+          ],
+          "ق.ب.ج": [
+            "partridge",
+            "partridges"
+          ]
+        }
+      },
+      {
+        "characters": [
+          "ش",
+          "ش",
+          "ك"
+        ],
+        "roots": [
+          "ش.ك.ش",
+          "ك.ش.ش"
+        ],
+        "count": 2,
+        "mean_sim": 0.9428905844688416,
+        "glosses": {
+          "ش.ك.ش": [
+            "hammer",
+            "hammers"
+          ],
+          "ك.ش.ش": [
+            "lock_of_hair",
+            "recoil"
+          ]
+        }
+      },
+      {
+        "characters": [
+          "ت",
+          "ح",
+          "ر"
+        ],
+        "roots": [
+          "ت.ر.ح",
+          "ح.ت.ر"
+        ],
+        "count": 2,
+        "mean_sim": 0.9420937299728394,
+        "glosses": {
+          "ت.ر.ح": [
+            "be_sad",
+            "distress",
+            "grief"
+          ],
+          "ح.ت.ر": [
+            "bit",
+            "border",
+            "borders"
+          ]
+        }
+      },
+      {
+        "characters": [
+          "ث",
+          "د",
+          "م"
+        ],
+        "roots": [
+          "ث.م.د",
+          "د.م.ث"
+        ],
+        "count": 2,
+        "mean_sim": 0.941536545753479,
+        "glosses": {
+          "ث.م.د": [
+            "antimony"
+          ],
+          "د.م.ث": [
+            "be_gentle",
+            "be_mild",
+            "gentle"
+          ]
+        }
+      },
+      {
+        "characters": [
+          "ث",
+          "ر",
+          "ف"
+        ],
+        "roots": [
+          "ث.ف.ر",
+          "ر.ف.ث"
+        ],
+        "count": 2,
+        "mean_sim": 0.9386212229728699,
+        "glosses": {
+          "ث.ف.ر": [
+            "crupper",
+            "cruppers"
+          ],
+          "ر.ف.ث": [
+            "behave_obscenely",
+            "obscenity"
+          ]
+        }
+      },
+      {
+        "characters": [
+          "ج",
+          "ر",
+          "ض"
+        ],
+        "roots": [
+          "ض.ج.ر",
+          "ض.ر.ج"
+        ],
+        "count": 2,
+        "mean_sim": 0.9384204149246216,
+        "glosses": {
+          "ض.ج.ر": [
+            "annoy",
+            "annoying",
+            "be_angry"
+          ],
+          "ض.ر.ج": [
+            "be_bloody",
+            "be_red",
+            "bloodshot"
+          ]
+        }
+      }
+    ]
+  },
+  "h3_nuclei_learned": {
+    "C1_C2": {
+      "n_nuclei": 376,
+      "n_pairs": 7329,
+      "observed_mean_sim": 0.5979043841362,
+      "observed_std_sim": 0.2659461796283722,
+      "null_mean": 0.6090559959411621,
+      "null_std": 0.008486853912472725,
+      "effect_d": -1.3139865396496533,
+      "p_value": 0.1863,
+      "top_10_nuclei": [
+        {
+          "nucleus": "م-ذ",
+          "roots": [
+            "م.ذ.ر",
+            "م.ذ.ق",
+            "م.ذ.ل"
+          ],
+          "count": 3,
+          "mean_sim": 0.9518296321233114,
+          "glosses": {
+            "م.ذ.ر": [
+              "become_rotten",
+              "disperse",
+              "rotten"
+            ],
+            "م.ذ.ق": [
+              "dilute",
+              "diluted",
+              "diluting"
+            ],
+            "م.ذ.ل": [
+              "added_to",
+              "disclose",
+              "disclosing"
+            ]
+          }
+        },
+        {
+          "nucleus": "ث-ف",
+          "roots": [
+            "ث.ف.ر",
+            "ث.ف.ل"
+          ],
+          "count": 2,
+          "mean_sim": 0.9409342408180237,
+          "glosses": {
+            "ث.ف.ر": [
+              "crupper",
+              "cruppers"
+            ],
+            "ث.ف.ل": [
+              "dregs",
+              "form_a_sediment",
+              "sediment"
+            ]
+          }
+        },
+        {
+          "nucleus": "م-ق",
+          "roots": [
+            "م.ق.ت",
+            "م.ق.ل"
+          ],
+          "count": 2,
+          "mean_sim": 0.9279763698577881,
+          "glosses": {
+            "م.ق.ت": [
+              "abhor",
+              "aversion",
+              "be_hated"
+            ],
+            "م.ق.ل": [
+              "eye",
+              "eyeball",
+              "eyeballs"
+            ]
+          }
+        },
+        {
+          "nucleus": "ط-غ",
+          "roots": [
+            "ط.غ.ر",
+            "ط.غ.م"
+          ],
+          "count": 2,
+          "mean_sim": 0.9278644323348999,
+          "glosses": {
+            "ط.غ.ر": [
+              "ottoman_calligraphic_signature",
+              "tughra_(weight_measure)"
+            ],
+            "ط.غ.م": [
+              "band",
+              "clique",
+              "common_people"
+            ]
+          }
+        },
+        {
+          "nucleus": "س-ذ",
+          "roots": [
+            "س.ذ.ب",
+            "س.ذ.ج"
+          ],
+          "count": 2,
+          "mean_sim": 0.9262225031852722,
+          "glosses": {
+            "س.ذ.ب": [
+              "herb_of_grace",
+              "related_to_rue",
+              "rue"
+            ],
+            "س.ذ.ج": [
+              "innocence",
+              "naive",
+              "naivete"
+            ]
+          }
+        },
+        {
+          "nucleus": "ض-ن",
+          "roots": [
+            "ض.ن.ك",
+            "ض.ن.ن"
+          ],
+          "count": 2,
+          "mean_sim": 0.925201416015625,
+          "glosses": {
+            "ض.ن.ك": [
+              "be_miserable",
+              "be_poor",
+              "exhausted"
+            ],
+            "ض.ن.ن": [
+              "economical",
+              "economize",
+              "economizing"
+            ]
+          }
+        },
+        {
+          "nucleus": "ز-غ",
+          "roots": [
+            "ز.غ.ب",
+            "ز.غ.ر",
+            "ز.غ.ل"
+          ],
+          "count": 3,
+          "mean_sim": 0.921000599861145,
+          "glosses": {
+            "ز.غ.ب": [
+              "fluff",
+              "fluffy",
+              "fuzz"
+            ],
+            "ز.غ.ر": [
+              "eye",
+              "leer_at",
+              "zighari"
+            ],
+            "ز.غ.ل": [
+              "adulterate",
+              "adulteration",
+              "counterfeit"
+            ]
+          }
+        },
+        {
+          "nucleus": "د-غ",
+          "roots": [
+            "د.غ.ر",
+            "د.غ.ل",
+            "د.غ.م"
+          ],
+          "count": 3,
+          "mean_sim": 0.9156553347905477,
+          "glosses": {
+            "د.غ.ر": [
+              "assault",
+              "attach",
+              "direct"
+            ],
+            "د.غ.ل": [
+              "corrupted",
+              "corruption",
+              "defectiveness"
+            ],
+            "د.غ.م": [
+              "be_embodied",
+              "be_incorporated",
+              "be_inserted"
+            ]
+          }
+        },
+        {
+          "nucleus": "ر-ذ",
+          "roots": [
+            "ر.ذ.ذ",
+            "ر.ذ.ل"
+          ],
+          "count": 2,
+          "mean_sim": 0.912168025970459,
+          "glosses": {
+            "ر.ذ.ذ": [
+              "atomizer",
+              "drizzle",
+              "pulverizer"
+            ],
+            "ر.ذ.ل": [
+              "be_contemptible",
+              "be_despicable",
+              "be_rejected"
+            ]
+          }
+        },
+        {
+          "nucleus": "ن-ر",
+          "roots": [
+            "ن.ر.ج",
+            "ن.ر.د"
+          ],
+          "count": 2,
+          "mean_sim": 0.9111232161521912,
+          "glosses": {
+            "ن.ر.ج": [
+              "threshing_machine",
+              "threshing_machines"
+            ],
+            "ن.ر.د": [
+              "backgammon",
+              "tricktrack"
+            ]
+          }
+        }
+      ]
+    },
+    "C2_C3": {
+      "n_nuclei": 355,
+      "n_pairs": 9073,
+      "observed_mean_sim": 0.5961943864822388,
+      "observed_std_sim": 0.26067888736724854,
+      "null_mean": 0.6090559959411621,
+      "null_std": 0.008486853912472725,
+      "effect_d": -1.5154743549928726,
+      "p_value": 0.1271,
+      "top_10_nuclei": [
+        {
+          "nucleus": "غ-ث",
+          "roots": [
+            "ب.غ.ث",
+            "ض.غ.ث"
+          ],
+          "count": 2,
+          "mean_sim": 0.9554777145385742,
+          "glosses": {
+            "ب.غ.ث": [
+              "sparrows"
+            ],
+            "ض.غ.ث": [
+              "bouquet",
+              "bouquets",
+              "confuse"
+            ]
+          }
+        },
+        {
+          "nucleus": "ع-ط",
+          "roots": [
+            "س.ع.ط",
+            "م.ع.ط"
+          ],
+          "count": 2,
+          "mean_sim": 0.9497498273849487,
+          "glosses": {
+            "س.ع.ط": [
+              "snuff",
+              "snuffbox",
+              "take_snuff"
+            ],
+            "م.ع.ط": [
+              "bald",
+              "pluck_out",
+              "plucking_out"
+            ]
+          }
+        },
+        {
+          "nucleus": "م-ه",
+          "roots": [
+            "ع.م.ه",
+            "ك.م.ه"
+          ],
+          "count": 2,
+          "mean_sim": 0.9473866820335388,
+          "glosses": {
+            "ع.م.ه": [
+              "blind",
+              "hesitant",
+              "indecisive"
+            ],
+            "ك.م.ه": [
+              "blindness_from_birth",
+              "born_blind"
+            ]
+          }
+        },
+        {
+          "nucleus": "ك-ش",
+          "roots": [
+            "ش.ك.ش",
+            "ع.ك.ش",
+            "ن.ك.ش"
+          ],
+          "count": 3,
+          "mean_sim": 0.9469059109687805,
+          "glosses": {
+            "ش.ك.ش": [
+              "hammer",
+              "hammers"
+            ],
+            "ع.ك.ش": [
+              "clumsiness",
+              "spider",
+              "spider_web"
+            ],
+            "ن.ك.ش": [
+              "dredge",
+              "dredges",
+              "dredging"
+            ]
+          }
+        },
+        {
+          "nucleus": "ش-ت",
+          "roots": [
+            "ب.ش.ت",
+            "د.ش.ت",
+            "ط.ش.ت"
+          ],
+          "count": 3,
+          "mean_sim": 0.9403392473856608,
+          "glosses": {
+            "ب.ش.ت": [
+              "cloak"
+            ],
+            "د.ش.ت": [
+              "rubbish",
+              "trash"
+            ],
+            "ط.ش.ت": [
+              "basin",
+              "basins",
+              "tub"
+            ]
+          }
+        },
+        {
+          "nucleus": "ن-ث",
+          "roots": [
+            "ح.ن.ث",
+            "خ.ن.ث"
+          ],
+          "count": 2,
+          "mean_sim": 0.9338873028755188,
+          "glosses": {
+            "ح.ن.ث": [
+              "be_pious",
+              "break_oath",
+              "perjure"
+            ],
+            "خ.ن.ث": [
+              "be_effeminate",
+              "be_soft",
+              "bisexual"
+            ]
+          }
+        },
+        {
+          "nucleus": "ت-ه",
+          "roots": [
+            "س.ت.ه",
+            "ع.ت.ه"
+          ],
+          "count": 2,
+          "mean_sim": 0.9251120686531067,
+          "glosses": {
+            "س.ت.ه": [
+              "anus",
+              "backside",
+              "backsides"
+            ],
+            "ع.ت.ه": [
+              "be_demented",
+              "insane",
+              "insanity"
+            ]
+          }
+        },
+        {
+          "nucleus": "ر-ل",
+          "roots": [
+            "غ.ر.ل",
+            "ك.ر.ل"
+          ],
+          "count": 2,
+          "mean_sim": 0.9220229387283325,
+          "glosses": {
+            "غ.ر.ل": [
+              "foreskin",
+              "foreskins",
+              "prepuce"
+            ],
+            "ك.ر.ل": [
+              "choir"
+            ]
+          }
+        },
+        {
+          "nucleus": "غ-ص",
+          "roots": [
+            "م.غ.ص",
+            "ن.غ.ص"
+          ],
+          "count": 2,
+          "mean_sim": 0.919376790523529,
+          "glosses": {
+            "م.غ.ص": [
+              "colic",
+              "colicky",
+              "have_colic"
+            ],
+            "ن.غ.ص": [
+              "be_disturbed",
+              "be_made_loathsome",
+              "become_loathsome"
+            ]
+          }
+        },
+        {
+          "nucleus": "م-ث",
+          "roots": [
+            "د.م.ث",
+            "ر.م.ث",
+            "ط.م.ث"
+          ],
+          "count": 3,
+          "mean_sim": 0.9146749973297119,
+          "glosses": {
+            "د.م.ث": [
+              "be_gentle",
+              "be_mild",
+              "gentle"
+            ],
+            "ر.م.ث": [
+              "log_raft",
+              "log_rafts"
+            ],
+            "ط.م.ث": [
+              "menstrual",
+              "menstruate",
+              "menstruating"
+            ]
+          }
+        }
+      ]
+    },
+    "C1_C3": {
+      "n_nuclei": 385,
+      "n_pairs": 7609,
+      "observed_mean_sim": 0.595702588558197,
+      "observed_std_sim": 0.26621973514556885,
+      "null_mean": 0.6090559959411621,
+      "null_std": 0.008486853912472725,
+      "effect_d": -1.573422556895933,
+      "p_value": 0.1147,
+      "top_10_nuclei": [
+        {
+          "nucleus": "ش-ش",
+          "roots": [
+            "ش.ر.ش",
+            "ش.ك.ش"
+          ],
+          "count": 2,
+          "mean_sim": 0.9593355655670166,
+          "glosses": {
+            "ش.ر.ش": [
+              "root",
+              "roots",
+              "take_root"
+            ],
+            "ش.ك.ش": [
+              "hammer",
+              "hammers"
+            ]
+          }
+        },
+        {
+          "nucleus": "ز-ت",
+          "roots": [
+            "ز.ف.ت",
+            "ز.م.ت"
+          ],
+          "count": 2,
+          "mean_sim": 0.953098714351654,
+          "glosses": {
+            "ز.ف.ت": [
+              "asphalt",
+              "asphalting",
+              "asphalting_machine"
+            ],
+            "ز.م.ت": [
+              "be_prim",
+              "be_sedate",
+              "composed"
+            ]
+          }
+        },
+        {
+          "nucleus": "ذ-ف",
+          "roots": [
+            "ذ.ر.ف",
+            "ذ.ل.ف"
+          ],
+          "count": 2,
+          "mean_sim": 0.9512844085693359,
+          "glosses": {
+            "ذ.ر.ف": [
+              "exceed",
+              "flow",
+              "flowing"
+            ],
+            "ذ.ل.ف": [
+              "small-nosed"
+            ]
+          }
+        },
+        {
+          "nucleus": "ص-ج",
+          "roots": [
+            "ص.ل.ج",
+            "ص.ن.ج"
+          ],
+          "count": 2,
+          "mean_sim": 0.9490024447441101,
+          "glosses": {
+            "ص.ل.ج": [
+              "cocoon",
+              "golf_club",
+              "golf_clubs"
+            ],
+            "ص.ن.ج": [
+              "castanets",
+              "cymbal",
+              "cymbalist"
+            ]
+          }
+        },
+        {
+          "nucleus": "ث-د",
+          "roots": [
+            "ث.ر.د",
+            "ث.م.د"
+          ],
+          "count": 2,
+          "mean_sim": 0.9469425678253174,
+          "glosses": {
+            "ث.ر.د": [
+              "bowl",
+              "broth",
+              "sop"
+            ],
+            "ث.م.د": [
+              "antimony"
+            ]
+          }
+        },
+        {
+          "nucleus": "ط-ت",
+          "roots": [
+            "ط.س.ت",
+            "ط.ش.ت"
+          ],
+          "count": 2,
+          "mean_sim": 0.944855809211731,
+          "glosses": {
+            "ط.س.ت": [
+              "basin",
+              "basins",
+              "tub"
+            ],
+            "ط.ش.ت": [
+              "basin",
+              "basins",
+              "tub"
+            ]
+          }
+        },
+        {
+          "nucleus": "ر-ج",
+          "roots": [
+            "ر.ت.ج",
+            "ر.ج.ج",
+            "ر.ه.ج"
+          ],
+          "count": 3,
+          "mean_sim": 0.9448454181353251,
+          "glosses": {
+            "ر.ت.ج": [
+              "be_speechless",
+              "bolt",
+              "gate"
+            ],
+            "ر.ج.ج": [
+              "be_blurred",
+              "concussion",
+              "convulse"
+            ],
+            "ر.ه.ج": [
+              "dust"
+            ]
+          }
+        },
+        {
+          "nucleus": "ك-ج",
+          "roots": [
+            "ك.ر.ج",
+            "ك.س.ج"
+          ],
+          "count": 2,
+          "mean_sim": 0.9442251920700073,
+          "glosses": {
+            "ك.ر.ج": [
+              "garage",
+              "georgians"
+            ],
+            "ك.س.ج": [
+              "swordfish"
+            ]
+          }
+        },
+        {
+          "nucleus": "د-ت",
+          "roots": [
+            "د.س.ت",
+            "د.ش.ت"
+          ],
+          "count": 2,
+          "mean_sim": 0.9440317749977112,
+          "glosses": {
+            "د.س.ت": [
+              "boiler",
+              "boilers",
+              "caldron"
+            ],
+            "د.ش.ت": [
+              "rubbish",
+              "trash"
+            ]
+          }
+        },
+        {
+          "nucleus": "ع-ص",
+          "roots": [
+            "ع.ر.ص",
+            "ع.ص.ص",
+            "ع.ف.ص",
+            "ع.ق.ص"
+          ],
+          "count": 4,
+          "mean_sim": 0.9434261322021484,
+          "glosses": {
+            "ع.ر.ص": [
+              "be_lively",
+              "courtyard",
+              "courtyards"
+            ],
+            "ع.ص.ص": [
+              "coccyx",
+              "harden",
+              "hardening"
+            ],
+            "ع.ف.ص": [
+              "bitter",
+              "bitter_taste",
+              "gallnuts"
+            ],
+            "ع.ق.ص": [
+              "braid",
+              "braided",
+              "braiding"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

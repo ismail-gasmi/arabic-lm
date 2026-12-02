@@ -1,0 +1,1716 @@
+- id: pat_001_123
+  rank: 1
+  unvowelled: '123'
+  corpus_frequency: 5949290
+  name_ar: فَعَلَ / فَعْل
+  vowelled_patterns:
+  - فَعَلَ
+  - فَعْل
+  - فِعْل
+  - فُعْل
+  function: several functions (verb Form I base action, verbal noun, or primary noun)
+  example: 'كَتَبَ (verb: wrote) / حَمْد (verbal noun: praise, root ح.م.د)'
+  source: Ryding 2005, p. 87; al-Ghalayini, جامع الدروس العربية, ج1 ص168
+  reviewed_by_ismail: false
+- id: pat_002_12
+  rank: 2
+  unvowelled: '12'
+  corpus_frequency: 1491868
+  name_ar: فَعّ (مضعف / ناقص)
+  vowelled_patterns:
+  - فَعّ
+  - فُعّ
+  - فِعّ
+  function: several functions (Form I geminate verb / primary noun / defective imperative)
+  example: 'مَدّ (geminate: extend, root م.د.د) / قُلْ (imperative: say, root ق.و.ل)'
+  source: Ryding 2005, p. 441; al-Ghalayini, جامع الدروس العربية, ج1 ص52
+  reviewed_by_ismail: false
+- id: pat_003_1alif3
+  rank: 3
+  unvowelled: 1ا3
+  corpus_frequency: 1446306
+  name_ar: فَالَ (أجوف)
+  vowelled_patterns:
+  - فَالَ
+  - فَال
+  function: several functions (Form I hollow verb past tense or hollow noun)
+  example: 'قَالَ (hollow verb: said, root ق.و.ل) / بَاب (noun: door, root ب.و.ب)'
+  source: Ryding 2005, p. 445; al-Ghalayini, جامع الدروس العربية, ج1 ص58
+  reviewed_by_ismail: false
+- id: pat_004_12alif3
+  rank: 4
+  unvowelled: 12ا3
+  corpus_frequency: 1118527
+  name_ar: فِعَال / فَعَال
+  vowelled_patterns:
+  - فِعَال
+  - فَعَال
+  - فَعَّال
+  function: several functions (Form I verbal noun, broken plural, or noun)
+  example: 'كِتَاب (noun/source: book, root ك.ت.ب) / كِلَاب (broken plural of كَلْب:
+    dogs)'
+  source: Ryding 2005, p. 142; al-Ghalayini, جامع الدروس العربية, ج1 ص175
+  reviewed_by_ismail: false
+- id: pat_005_1waw3
+  rank: 5
+  unvowelled: 1و3
+  corpus_frequency: 1109932
+  name_ar: فَوْل / فُول (أجوف واوي)
+  vowelled_patterns:
+  - فَوْل
+  - فُول
+  - فَوَّلَ
+  function: several functions (Form I hollow waw verbal noun, hollow noun, or Form
+    II hollow past)
+  example: 'قَوْل (verbal noun: saying, root ق.و.ل) / سُوق (noun: market, root س.و.ق)'
+  source: Ryding 2005, p. 446; al-Ghalayini, جامع الدروس العربية, ج1 ص60
+  reviewed_by_ismail: false
+- id: pat_006_1ya3
+  rank: 6
+  unvowelled: 1ي3
+  corpus_frequency: 1106732
+  name_ar: فَيْل / فِيل (أجوف يائي)
+  vowelled_patterns:
+  - فَيْع
+  - فِيع
+  - فَيَّعَ
+  function: several functions (Form I hollow ya verbal noun, hollow noun, or Form
+    II hollow past)
+  example: 'بَيْت (noun: house, root ب.ي.ت) / بَيْع (verbal noun: selling, root ب.ي.ع)'
+  source: Ryding 2005, p. 448; al-Ghalayini, جامع الدروس العربية, ج1 ص61
+  reviewed_by_ismail: false
+- id: pat_007_1alif23
+  rank: 7
+  unvowelled: 1ا23
+  corpus_frequency: 1027935
+  name_ar: فَاعِل
+  vowelled_patterns:
+  - فَاعِل
+  function: active participle (the doer)
+  example: 'كَاتِب (doer: writer, root ك.ت.ب) / عَالِم (doer: scholar, root ع.ل.م)'
+  source: Ryding 2005, p. 102; al-Ghalayini, جامع الدروس العربية, ج1 ص168
+  reviewed_by_ismail: false
+- id: pat_008_12ya3
+  rank: 8
+  unvowelled: 12ي3
+  corpus_frequency: 909484
+  name_ar: فَعِيل
+  vowelled_patterns:
+  - فَعِيل
+  function: adjective (فعيل…)
+  example: 'كَبِير (adjective: big, root ك.ب.ر) / شَرِيف (adjective: noble, root ش.ر.ف)'
+  source: Ryding 2005, p. 110; al-Ghalayini, جامع الدروس العربية, ج1 ص172
+  reviewed_by_ismail: false
+- id: pat_009_م123
+  rank: 9
+  unvowelled: م123
+  corpus_frequency: 585710
+  name_ar: مَفْعَل / مُفَعَّل
+  vowelled_patterns:
+  - مَفْعَل
+  - مَفْعِل
+  - مُفَعَّل
+  function: several functions (place/time noun مَفْعَل or Form II passive participle
+    مُفَعَّل)
+  example: 'مَكْتَب (place: office, root ك.ت.ب) / مُدَرَّب (Form II passive: trained,
+    root د.ر.ب)'
+  source: Ryding 2005, p. 115; al-Ghalayini, جامع الدروس العربية, ج1 ص195
+  reviewed_by_ismail: false
+- id: pat_010_12waw3
+  rank: 10
+  unvowelled: 12و3
+  corpus_frequency: 487766
+  name_ar: فُعُول / فَعُول
+  vowelled_patterns:
+  - فُعُول
+  - فَعُول
+  function: several functions (Form I verbal noun, broken plural, or intensive adjective)
+  example: 'دُخُول (verbal noun: entering, root د.خ.ل) / قُلُوب (broken plural of
+    قَلْب: hearts)'
+  source: Ryding 2005, p. 145; al-Ghalayini, جامع الدروس العربية, ج1 ص180
+  reviewed_by_ismail: false
+- id: pat_011_hamza_a23
+  rank: 11
+  unvowelled: أ23
+  corpus_frequency: 451053
+  name_ar: أَفْع (مثال / مهموز)
+  vowelled_patterns:
+  - أَفْع
+  - أَمْر
+  function: several functions (Form I imperative or assimilated/hamzated noun)
+  example: 'أَمْر (noun/source: command/matter, root أ.م.ر)'
+  source: Ryding 2005, p. 450; al-Ghalayini, جامع الدروس العربية, ج1 ص65
+  reviewed_by_ismail: false
+- id: pat_012_hamza_a123
+  rank: 12
+  unvowelled: أ123
+  corpus_frequency: 416742
+  name_ar: أَفْعَلَ / أَفْعَل
+  vowelled_patterns:
+  - أَفْعَلَ
+  - أَفْعَل
+  function: several functions (verb Form IV causative or comparative/superlative adjective)
+  example: 'أَرْسَلَ (Form IV verb: sent, root ر.س.ل) / أَكْبَر (comparative: bigger,
+    root ك.ب.ر)'
+  source: Ryding 2005, p. 501; al-Ghalayini, جامع الدروس العربية, ج1 ص190
+  reviewed_by_ismail: false
+- id: pat_013_waw23
+  rank: 13
+  unvowelled: و23
+  corpus_frequency: 394915
+  name_ar: وَفْع (معتل الفاء)
+  vowelled_patterns:
+  - وَفْع
+  - وَفَعَ
+  function: several functions (Form I assimilated verb past or assimilated verbal
+    noun)
+  example: 'وَقَفَ (assimilated verb: stood, root و.ق.ف) / وَعْد (verbal noun: promise,
+    root و.ع.د)'
+  source: Ryding 2005, p. 438; al-Ghalayini, جامع الدروس العربية, ج1 ص48
+  reviewed_by_ismail: false
+- id: pat_014_123ya
+  rank: 14
+  unvowelled: 123ي
+  corpus_frequency: 367074
+  name_ar: فَعْلِيّ (نسبة)
+  vowelled_patterns:
+  - فَعْلِيّ
+  - فَعَلِيّ
+  function: adjective (نسبة)
+  example: 'وَطَنِيّ (nisba: national, root و.ط.ن) / شَمْسِيّ (nisba: solar, root
+    ش.م.س)'
+  source: Ryding 2005, p. 280; al-Ghalayini, جامع الدروس العربية, ج1 ص215
+  reviewed_by_ismail: false
+- id: pat_015_12ya
+  rank: 15
+  unvowelled: 12ي
+  corpus_frequency: 366611
+  name_ar: فَعِي (منقوص / أجوف يائي)
+  vowelled_patterns:
+  - فَعِيّ
+  - فَعْي
+  function: several functions (Form I defective noun / verbal noun)
+  example: 'نَبِيّ (noun: prophet, root ن.ب.أ) / رَمْي (verbal noun: throwing, root
+    ر.م.ي)'
+  source: Ryding 2005, p. 455; al-Ghalayini, جامع الدروس العربية, ج1 ص72
+  reviewed_by_ismail: false
+- id: pat_016_ت12ya3
+  rank: 16
+  unvowelled: ت12ي3
+  corpus_frequency: 356386
+  name_ar: تَفْعِيل
+  vowelled_patterns:
+  - تَفْعِيل
+  function: verbal noun (مصدر)
+  example: 'تَعْلِيم (Form II verbal noun: teaching, root ع.ل.م) / تَدْرِيب (training,
+    root د.ر.ب)'
+  source: Ryding 2005, p. 492; al-Ghalayini, جامع الدروس العربية, ج1 ص185
+  reviewed_by_ismail: false
+- id: pat_017_م1alif23
+  rank: 17
+  unvowelled: م1ا23
+  corpus_frequency: 312195
+  name_ar: مَفَاعِل / مُفَاعِل
+  vowelled_patterns:
+  - مَفَاعِل
+  - مُفَاعِل
+  - مُفَاعَل
+  function: several functions (broken plural مَفَاعِل or Form III active/passive participle)
+  example: 'مَسَاجِد (broken plural of مَسْجِد: mosques) / مُشَارِك (Form III doer:
+    participant)'
+  source: Ryding 2005, p. 150; al-Ghalayini, جامع الدروس العربية, ج1 ص198
+  reviewed_by_ismail: false
+- id: pat_018_hamza_a12alif3
+  rank: 18
+  unvowelled: أ12ا3
+  corpus_frequency: 287056
+  name_ar: أَفْعَال
+  vowelled_patterns:
+  - أَفْعَال
+  function: broken plural (with its singular pattern فَعَل / فَعْل)
+  example: 'أَوْلَاد (broken plural of وَلَد: boys/children) / أَقْلَام (plural of
+    قَلَم: pens)'
+  source: Ryding 2005, p. 148; al-Ghalayini, جامع الدروس العربية, ج1 ص182
+  reviewed_by_ismail: false
+- id: pat_019_ت123
+  rank: 19
+  unvowelled: ت123
+  corpus_frequency: 240945
+  name_ar: تَفَعَّلَ / تَفَعُّل
+  vowelled_patterns:
+  - تَفَعَّلَ
+  - تَفَعُّل
+  function: several functions (verb Form V reflexive of II or Form V verbal noun)
+  example: 'تَعَلَّمَ (Form V verb: learned, root ع.ل.م) / تَقَدُّم (verbal noun:
+    progress, root ق.د.م)'
+  source: Ryding 2005, p. 515; al-Ghalayini, جامع الدروس العربية, ج1 ص186
+  reviewed_by_ismail: false
+- id: pat_020_1alif2ya
+  rank: 20
+  unvowelled: 1ا2ي
+  corpus_frequency: 231747
+  name_ar: فَاعِي (منقوص)
+  vowelled_patterns:
+  - فَاعِي
+  function: active participle (the doer)
+  example: 'قَاضِي (doer: judge, root ق.ض.ي) / رَاعِي (doer: shepherd/sponsor, root
+    ر.ع.ي)'
+  source: Ryding 2005, p. 104; al-Ghalayini, جامع الدروس العربية, ج1 ص170
+  reviewed_by_ismail: false
+- id: pat_021_1alifئ3
+  rank: 21
+  unvowelled: 1ائ3
+  corpus_frequency: 222341
+  name_ar: فَائِل (أجوف)
+  vowelled_patterns:
+  - فَائِل
+  function: active participle (the doer)
+  example: 'قَائِل (doer: speaker/sayer, root ق.و.ل) / فَائِز (doer: winner, root
+    ف.و.ز)'
+  source: Ryding 2005, p. 105; al-Ghalayini, جامع الدروس العربية, ج1 ص170
+  reviewed_by_ismail: false
+- id: pat_022_hamza_i12alif3
+  rank: 22
+  unvowelled: إ12ا3
+  corpus_frequency: 218533
+  name_ar: إِفْعَال
+  vowelled_patterns:
+  - إِفْعَال
+  function: verbal noun (مصدر)
+  example: 'إِنْتَاج (Form IV verbal noun: production, root ن.ت.ج) / إِرْسَال (sending,
+    root ر.س.ل)'
+  source: Ryding 2005, p. 504; al-Ghalayini, جامع الدروس العربية, ج1 ص187
+  reviewed_by_ismail: false
+- id: pat_023_hamza_i2
+  rank: 23
+  unvowelled: إ2
+  corpus_frequency: 218273
+  name_ar: إِفّ / إِذ
+  vowelled_patterns:
+  - إِذْ
+  - إِنْ
+  function: several functions (particle or reduced stem)
+  example: 'إِذْ (particle: since/when)'
+  source: Ryding 2005, p. 380; al-Ghalayini, جامع الدروس العربية, ج1 ص120
+  reviewed_by_ismail: false
+- id: pat_024_alif2ل3
+  rank: 24
+  unvowelled: ا2ل3
+  corpus_frequency: 197200
+  name_ar: اِفْتَعَلَ (مبدل)
+  vowelled_patterns:
+  - اِفْتَعَلَ
+  function: verb Form VIII (reflexive/middle)
+  example: 'اِتَّصَلَ (Form VIII verb: contacted, root و.ص.ل)'
+  source: Ryding 2005, p. 530; al-Ghalayini, جامع الدروس العربية, ج1 ص188
+  reviewed_by_ismail: false
+- id: pat_025_alif1ت2alif3
+  rank: 25
+  unvowelled: ا1ت2ا3
+  corpus_frequency: 196679
+  name_ar: اِفْتِعَال
+  vowelled_patterns:
+  - اِفْتِعَال
+  function: verbal noun (مصدر)
+  example: 'اِجْتِمَاع (Form VIII verbal noun: meeting, root ج.م.ع) / اِقْتِصَاد (economy,
+    root ق.ص.د)'
+  source: Ryding 2005, p. 533; al-Ghalayini, جامع الدروس العربية, ج1 ص188
+  reviewed_by_ismail: false
+- id: pat_026_م12waw3
+  rank: 26
+  unvowelled: م12و3
+  corpus_frequency: 196272
+  name_ar: مَفْعُول
+  vowelled_patterns:
+  - مَفْعُول
+  function: passive participle (the thing done)
+  example: 'مَكْتُوب (patient: written thing/letter, root ك.ت.ب) / مَعْلُوم (known,
+    root ع.ل.م)'
+  source: Ryding 2005, p. 106; al-Ghalayini, جامع الدروس العربية, ج1 ص171
+  reviewed_by_ismail: false
+- id: pat_027_alif12
+  rank: 27
+  unvowelled: ا12
+  corpus_frequency: 185547
+  name_ar: اِفْعّ (مضعف أمر)
+  vowelled_patterns:
+  - اِفْعّ
+  function: several functions (imperative or reduced Form VIII/Form I)
+  example: 'اِرْدُدْ (imperative: return, root ر.د.د)'
+  source: Ryding 2005, p. 442; al-Ghalayini, جامع الدروس العربية, ج1 ص54
+  reviewed_by_ismail: false
+- id: pat_028_12alif_maq
+  rank: 28
+  unvowelled: 12ى
+  corpus_frequency: 184921
+  name_ar: فَعْلَى / فَعَلَى
+  vowelled_patterns:
+  - فَعْلَى
+  - فَعَلَى
+  function: several functions (feminine adjective or broken plural)
+  example: 'كُبْرَى (feminine comparative: greatest, root ك.ب.ر) / مَرْضَى (broken
+    plural: sick)'
+  source: Ryding 2005, p. 112; al-Ghalayini, جامع الدروس العربية, ج1 ص178
+  reviewed_by_ismail: false
+- id: pat_029_23
+  rank: 29
+  unvowelled: '23'
+  corpus_frequency: 183399
+  name_ar: عَلَ (ناقص / مثال)
+  vowelled_patterns:
+  - عَلَ
+  - عَلْ
+  function: several functions (assimilated imperative or particle)
+  example: 'عِدْ (imperative of وَعَدَ: promise, root و.ع.د) / خُذْ (imperative: take,
+    root أ.خ.ذ)'
+  source: Ryding 2005, p. 440; al-Ghalayini, جامع الدروس العربية, ج1 ص50
+  reviewed_by_ismail: false
+- id: pat_030_1yaalif3
+  rank: 30
+  unvowelled: 1يا3
+  corpus_frequency: 173614
+  name_ar: فِيَال (أجوف)
+  vowelled_patterns:
+  - فِيَال
+  function: several functions (hollow verbal noun or broken plural)
+  example: 'دِيَار (broken plural of دَار: homes, root د.و.ر) / رِيَاح (plural of
+    رِيح: winds)'
+  source: Ryding 2005, p. 144; al-Ghalayini, جامع الدروس العربية, ج1 ص176
+  reviewed_by_ismail: false
+- id: pat_031_wawalif23
+  rank: 31
+  unvowelled: وا23
+  corpus_frequency: 155456
+  name_ar: وَاعِل (مثال فاعل)
+  vowelled_patterns:
+  - وَاعِل
+  function: active participle (the doer)
+  example: 'وَاصِل (doer: arriving/connecting, root و.ص.ل) / وَاضِح (clear, root و.ض.ح)'
+  source: Ryding 2005, p. 103; al-Ghalayini, جامع الدروس العربية, ج1 ص169
+  reviewed_by_ismail: false
+- id: pat_032_12alifhamza
+  rank: 32
+  unvowelled: 12اء
+  corpus_frequency: 147296
+  name_ar: فُعَلَاء / فَعْلَاء
+  vowelled_patterns:
+  - فُعَلَاء
+  - فَعْلَاء
+  function: several functions (broken plural فُعَلَاء or feminine color/defect adjective
+    فَعْلَاء)
+  example: 'عُلَمَاء (broken plural of عَالِم: scholars) / صَحْرَاء (noun: desert)'
+  source: Ryding 2005, p. 149; al-Ghalayini, جامع الدروس العربية, ج1 ص184
+  reviewed_by_ismail: false
+- id: pat_033_13
+  rank: 33
+  unvowelled: '13'
+  corpus_frequency: 143403
+  name_ar: فَل (أجوف مجزوم/أمر)
+  vowelled_patterns:
+  - فَلْ
+  function: several functions (hollow jussive/imperative or reduced stem)
+  example: 'قُلْ (imperative: say!, root ق.و.ل) / يَقُلْ (jussive: says)'
+  source: Ryding 2005, p. 446; al-Ghalayini, جامع الدروس العربية, ج1 ص62
+  reviewed_by_ismail: false
+- id: pat_034_1alif2
+  rank: 34
+  unvowelled: 1ا2
+  corpus_frequency: 141727
+  name_ar: فَاع (منقوص)
+  vowelled_patterns:
+  - فَاعٍ
+  function: active participle (the doer)
+  example: 'قَاضٍ (doer: judge, root ق.ض.ي) / مَاضٍ (doer: past, root م.ض.ي)'
+  source: Ryding 2005, p. 104; al-Ghalayini, جامع الدروس العربية, ج1 ص170
+  reviewed_by_ismail: false
+- id: pat_035_12waw
+  rank: 35
+  unvowelled: 12و
+  corpus_frequency: 135528
+  name_ar: فَعْو (معتل اللام بالواو)
+  vowelled_patterns:
+  - فَعْو
+  function: several functions (defective verbal noun or noun)
+  example: 'غَزْو (verbal noun: raiding, root غ.ز.و) / عَفْو (pardon, root ع.ف.و)'
+  source: Ryding 2005, p. 452; al-Ghalayini, جامع الدروس العربية, ج1 ص68
+  reviewed_by_ismail: false
+- id: pat_036_12alif
+  rank: 36
+  unvowelled: 12ا
+  corpus_frequency: 135186
+  name_ar: فَعَا (معتل اللام)
+  vowelled_patterns:
+  - فَعَا
+  function: verb Form I (base action)
+  example: 'دَعَا (Form I defective verb: called/invited, root د.ع.و)'
+  source: Ryding 2005, p. 453; al-Ghalayini, جامع الدروس العربية, ج1 ص69
+  reviewed_by_ismail: false
+- id: pat_037_1ت23
+  rank: 37
+  unvowelled: 1ت23
+  corpus_frequency: 130715
+  name_ar: اِفْتَعَلَ (ماض/أمر)
+  vowelled_patterns:
+  - اِفْتَعَلَ
+  function: verb Form VIII (reflexive/middle)
+  example: 'اِشْتَرَكَ (Form VIII verb: participated, root ش.ر.ك)'
+  source: Ryding 2005, p. 529; al-Ghalayini, جامع الدروس العربية, ج1 ص188
+  reviewed_by_ismail: false
+- id: pat_038_م1alif3
+  rank: 38
+  unvowelled: م1ا3
+  corpus_frequency: 128858
+  name_ar: مَفَال (أجوف مكان/مصدر)
+  vowelled_patterns:
+  - مَفَال
+  function: place/time noun (مَفْعَل، مَفْعَلة)
+  example: 'مَقَام (place: station/status, root ق.و.م) / مَجَال (domain, root ج.و.ل)'
+  source: Ryding 2005, p. 116; al-Ghalayini, جامع الدروس العربية, ج1 ص196
+  reviewed_by_ismail: false
+- id: pat_039_م1ت23
+  rank: 39
+  unvowelled: م1ت23
+  corpus_frequency: 104257
+  name_ar: مُفْتَعِل / مُفْتَعَل
+  vowelled_patterns:
+  - مُفْتَعِل
+  - مُفْتَعَل
+  function: several functions (Form VIII active participle مُفْتَعِل or passive participle
+    مُفْتَعَل)
+  example: 'مُشْتَرِك (Form VIII doer: participant, root ش.ر.ك) / مُجْتَمَع (society/place)'
+  source: Ryding 2005, p. 532; al-Ghalayini, جامع الدروس العربية, ج1 ص188
+  reviewed_by_ismail: false
+- id: pat_040_312م
+  rank: 40
+  unvowelled: 312م
+  corpus_frequency: 102801
+  name_ar: عَلِم (مقلوب / خاص)
+  vowelled_patterns:
+  - عَلِم
+  function: unknown
+  example: 'حِلْم (noun: forbearance, root ح.ل.م)'
+  source: Ryding 2005, p. 88; al-Ghalayini, جامع الدروس العربية, ج1 ص160
+  reviewed_by_ismail: false
+- id: pat_041_hamza_awaw3
+  rank: 41
+  unvowelled: أو3
+  corpus_frequency: 102184
+  name_ar: أَوْل (مهموز أجوف)
+  vowelled_patterns:
+  - أَوْل
+  function: several functions (hamzated hollow noun or verbal noun)
+  example: 'أَوْج (noun: peak/zenith, root أ.و.ج)'
+  source: Ryding 2005, p. 450; al-Ghalayini, جامع الدروس العربية, ج1 ص66
+  reviewed_by_ismail: false
+- id: pat_042_alif1ت23
+  rank: 42
+  unvowelled: ا1ت23
+  corpus_frequency: 100184
+  name_ar: اِفْتَعَلَ
+  vowelled_patterns:
+  - اِفْتَعَلَ
+  function: verb Form VIII (reflexive/middle)
+  example: 'اِعْتَمَدَ (Form VIII verb: relied, root ع.م.د)'
+  source: Ryding 2005, p. 529; al-Ghalayini, جامع الدروس العربية, ج1 ص188
+  reviewed_by_ismail: false
+- id: pat_043_12alif3ya
+  rank: 43
+  unvowelled: 12ا3ي
+  corpus_frequency: 99172
+  name_ar: فِعَالِيّ / فَعَالِيّ
+  vowelled_patterns:
+  - فِعَالِيّ
+  function: adjective (نسبة)
+  example: 'نِظَامِيّ (nisba: systematic/regular, root ن.ظ.م)'
+  source: Ryding 2005, p. 282; al-Ghalayini, جامع الدروس العربية, ج1 ص216
+  reviewed_by_ismail: false
+- id: pat_044_hamza_i1alif3
+  rank: 44
+  unvowelled: إ1ا3
+  corpus_frequency: 95627
+  name_ar: إِفَالَة (أجوف مصدر رابع)
+  vowelled_patterns:
+  - إِفَالَة
+  function: verbal noun (مصدر)
+  example: 'إِدَارَة (Form IV verbal noun: administration, root د.و.ر)'
+  source: Ryding 2005, p. 505; al-Ghalayini, جامع الدروس العربية, ج1 ص187
+  reviewed_by_ismail: false
+- id: pat_045_م1ya3
+  rank: 45
+  unvowelled: م1ي3
+  corpus_frequency: 95086
+  name_ar: مَفِيل / مُفِيل
+  vowelled_patterns:
+  - مَفِيل
+  - مُفِيل
+  function: several functions (hollow ya place noun or Form IV active participle)
+  example: 'مَصِير (noun/destiny: destination, root ص.ي.ر)'
+  source: Ryding 2005, p. 117; al-Ghalayini, جامع الدروس العربية, ج1 ص197
+  reviewed_by_ismail: false
+- id: pat_046_1wawalif3
+  rank: 46
+  unvowelled: 1وا3
+  corpus_frequency: 89759
+  name_ar: فَوَال (أجوف جمع)
+  vowelled_patterns:
+  - فَوَال
+  function: broken plural (with its singular pattern فَوْل)
+  example: 'أَفْوَاج (broken plural: groups, root ف.و.ج)'
+  source: Ryding 2005, p. 146; al-Ghalayini, جامع الدروس العربية, ج1 ص181
+  reviewed_by_ismail: false
+- id: pat_047_hamza_a12
+  rank: 47
+  unvowelled: أ12
+  corpus_frequency: 81803
+  name_ar: أَفَعّ / أَقَلّ
+  vowelled_patterns:
+  - أَفَعّ
+  function: comparative (أفعل)
+  example: 'أَقَلّ (comparative: less/fewer, root ق.ل.ل) / أَشَدّ (more severe, root
+    ش.د.د)'
+  source: Ryding 2005, p. 245; al-Ghalayini, جامع الدروس العربية, ج1 ص192
+  reviewed_by_ismail: false
+- id: pat_048_madda23
+  rank: 48
+  unvowelled: آ23
+  corpus_frequency: 81426
+  name_ar: آفَلَ (مهموز الفاء فاعل)
+  vowelled_patterns:
+  - آفَلَ
+  - آفِل
+  function: several functions (Form III verb or active participle with hamza)
+  example: 'آمَنَ (Form IV verb: believed, root أ.م.ن) / آخِر (active participle:
+    last/other)'
+  source: Ryding 2005, p. 502; al-Ghalayini, جامع الدروس العربية, ج1 ص169
+  reviewed_by_ismail: false
+- id: pat_049_مwaw23
+  rank: 49
+  unvowelled: مو23
+  corpus_frequency: 80890
+  name_ar: مَوْفِع (مثال مكان)
+  vowelled_patterns:
+  - مَوْفِع
+  function: place/time noun (مَفْعَل، مَفْعَلة)
+  example: 'مَوْقِع (place: location/site, root و.ق.ع) / مَوْعِد (appointment, root
+    و.ع.د)'
+  source: Ryding 2005, p. 115; al-Ghalayini, جامع الدروس العربية, ج1 ص195
+  reviewed_by_ismail: false
+- id: pat_050_م12
+  rank: 50
+  unvowelled: م12
+  corpus_frequency: 76217
+  name_ar: مَفَعّ (مضعف مكان)
+  vowelled_patterns:
+  - مَفَعّ
+  function: place/time noun (مَفْعَل، مَفْعَلة)
+  example: 'مَحَلّ (place: place/shop, root ح.ل.ل) / مَمَرّ (corridor, root م.ر.ر)'
+  source: Ryding 2005, p. 116; al-Ghalayini, جامع الدروس العربية, ج1 ص195
+  reviewed_by_ismail: false
+- id: pat_051_12alifya
+  rank: 51
+  unvowelled: 12اي
+  corpus_frequency: 75755
+  name_ar: فَعْلِيّ (نسبة)
+  vowelled_patterns:
+  - فَعْلِيّ
+  function: adjective (نسبة)
+  example: 'عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_052_alifست12alif3
+  rank: 52
+  unvowelled: است12ا3
+  corpus_frequency: 74651
+  name_ar: اِسْتِفْعَال
+  vowelled_patterns:
+  - اِسْتِفْعَال
+  function: verbal noun (مصدر)
+  example: 'اِسْتِخْدَام (Form X verbal noun: usage, root خ.د.م)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_053_1waw3ya
+  rank: 53
+  unvowelled: 1و3ي
+  corpus_frequency: 74034
+  name_ar: فَعْلِيّ (نسبة)
+  vowelled_patterns:
+  - فَعْلِيّ
+  function: adjective (نسبة)
+  example: 'عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_054_12hamza_a
+  rank: 54
+  unvowelled: 12أ
+  corpus_frequency: 71905
+  name_ar: وزن 12أ
+  vowelled_patterns:
+  - 12أ
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 12أ
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_055_hamza_a1alif3
+  rank: 55
+  unvowelled: أ1ا3
+  corpus_frequency: 71459
+  name_ar: وزن أ1ا3
+  vowelled_patterns:
+  - أ1ا3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن أ1ا3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_056_21م3
+  rank: 56
+  unvowelled: 21م3
+  corpus_frequency: 69723
+  name_ar: وزن 21م3
+  vowelled_patterns:
+  - 21م3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 21م3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_057_1alif23ya
+  rank: 57
+  unvowelled: 1ا23ي
+  corpus_frequency: 67349
+  name_ar: فَاعِل
+  vowelled_patterns:
+  - فَاعِل
+  function: active participle (the doer)
+  example: 'عَامِل (doer: worker, root ع.م.ل)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_058_waw2waw3
+  rank: 58
+  unvowelled: و2و3
+  corpus_frequency: 66675
+  name_ar: وزن و2و3
+  vowelled_patterns:
+  - و2و3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن و2و3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_059_1hamza_a3
+  rank: 59
+  unvowelled: 1أ3
+  corpus_frequency: 65996
+  name_ar: وزن 1أ3
+  vowelled_patterns:
+  - 1أ3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 1أ3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_060_hamza_aya3
+  rank: 60
+  unvowelled: أي3
+  corpus_frequency: 65707
+  name_ar: وزن أي3
+  vowelled_patterns:
+  - أي3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن أي3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_061_1alifhamza
+  rank: 61
+  unvowelled: 1اء
+  corpus_frequency: 61554
+  name_ar: وزن 1اء
+  vowelled_patterns:
+  - 1اء
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 1اء
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_062_hamza_a2
+  rank: 62
+  unvowelled: أ2
+  corpus_frequency: 61264
+  name_ar: وزن أ2
+  vowelled_patterns:
+  - أ2
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن أ2
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_063_12alifئ3
+  rank: 63
+  unvowelled: 12ائ3
+  corpus_frequency: 61097
+  name_ar: وزن 12ائ3
+  vowelled_patterns:
+  - 12ائ3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 12ائ3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_064_hamza_a2waw
+  rank: 64
+  unvowelled: أ2و
+  corpus_frequency: 60000
+  name_ar: وزن أ2و
+  vowelled_patterns:
+  - أ2و
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن أ2و
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_065_ت1alif23
+  rank: 65
+  unvowelled: ت1ا23
+  corpus_frequency: 59227
+  name_ar: تَفَاعَلَ / تَفَاعُل
+  vowelled_patterns:
+  - تَفَاعَلَ
+  - تَفَاعُل
+  function: several functions (verb Form VI reciprocal or verbal noun)
+  example: 'تَعَاوَنَ (Form VI verb: cooperated, root ع.و.ن) / تَعَاوُن (cooperation)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_066_yawaw3
+  rank: 66
+  unvowelled: يو3
+  corpus_frequency: 56355
+  name_ar: وزن يو3
+  vowelled_patterns:
+  - يو3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن يو3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_067_123alifhamza
+  rank: 67
+  unvowelled: 123اء
+  corpus_frequency: 56017
+  name_ar: وزن 123اء
+  vowelled_patterns:
+  - 123اء
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 123اء
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_068_1234
+  rank: 68
+  unvowelled: '1234'
+  corpus_frequency: 56008
+  name_ar: فَعْلَلَ (رباعي)
+  vowelled_patterns:
+  - فَعْلَلَ
+  function: several functions (quadriliteral verb or noun)
+  example: 'تَرْجَمَ (quadriliteral verb: translated)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_069_hamza_a12alifhamza
+  rank: 69
+  unvowelled: أ12اء
+  corpus_frequency: 55827
+  name_ar: أَفْعَال
+  vowelled_patterns:
+  - أَفْعَال
+  function: broken plural (with its singular pattern فَعَل / فَعْل)
+  example: 'أَسْمَاء (broken plural: names, root س.م.و)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_070_hamza_a23ya4ya
+  rank: 70
+  unvowelled: أ23ي4ي
+  corpus_frequency: 55588
+  name_ar: فَعْلِيّ (نسبة)
+  vowelled_patterns:
+  - فَعْلِيّ
+  function: adjective (نسبة)
+  example: 'عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_071_ت1waw3
+  rank: 71
+  unvowelled: ت1و3
+  corpus_frequency: 55505
+  name_ar: وزن ت1و3
+  vowelled_patterns:
+  - ت1و3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن ت1و3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_072_waw2ya3
+  rank: 72
+  unvowelled: و2ي3
+  corpus_frequency: 54838
+  name_ar: وزن و2ي3
+  vowelled_patterns:
+  - و2ي3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن و2ي3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_073_hamza_a1wawalif3
+  rank: 73
+  unvowelled: أ1وا3
+  corpus_frequency: 53297
+  name_ar: وزن أ1وا3
+  vowelled_patterns:
+  - أ1وا3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن أ1وا3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_074_م12alif_maq
+  rank: 74
+  unvowelled: م12ى
+  corpus_frequency: 52461
+  name_ar: مَفْعَل
+  vowelled_patterns:
+  - مَفْعَل
+  - مَفْعِل
+  function: place/time noun (مَفْعَل، مَفْعَلة)
+  example: 'مَدْخَل (place: entrance, root د.خ.ل)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_075_hamza_awaw2alif_maq
+  rank: 75
+  unvowelled: أو2ى
+  corpus_frequency: 49952
+  name_ar: وزن أو2ى
+  vowelled_patterns:
+  - أو2ى
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن أو2ى
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_076_1yaalif3ya
+  rank: 76
+  unvowelled: 1يا3ي
+  corpus_frequency: 49178
+  name_ar: فَعْلِيّ (نسبة)
+  vowelled_patterns:
+  - فَعْلِيّ
+  function: adjective (نسبة)
+  example: 'عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_077_مؤ23
+  rank: 77
+  unvowelled: مؤ23
+  corpus_frequency: 49024
+  name_ar: وزن مؤ23
+  vowelled_patterns:
+  - مؤ23
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن مؤ23
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_078_ya2
+  rank: 78
+  unvowelled: ي2
+  corpus_frequency: 48296
+  name_ar: وزن ي2
+  vowelled_patterns:
+  - ي2
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن ي2
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_079_م12ya
+  rank: 79
+  unvowelled: م12ي
+  corpus_frequency: 47982
+  name_ar: مَفْعَل
+  vowelled_patterns:
+  - مَفْعَل
+  - مَفْعِل
+  function: place/time noun (مَفْعَل، مَفْعَلة)
+  example: 'مَدْخَل (place: entrance, root د.خ.ل)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_080_alif123
+  rank: 80
+  unvowelled: ا123
+  corpus_frequency: 46251
+  name_ar: وزن ا123
+  vowelled_patterns:
+  - ا123
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن ا123
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_081_1م23
+  rank: 81
+  unvowelled: 1م23
+  corpus_frequency: 46190
+  name_ar: وزن 1م23
+  vowelled_patterns:
+  - 1م23
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 1م23
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_082_21مwaw3
+  rank: 82
+  unvowelled: 21مو3
+  corpus_frequency: 46141
+  name_ar: وزن 21مو3
+  vowelled_patterns:
+  - 21مو3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 21مو3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_083_123alifن
+  rank: 83
+  unvowelled: 123ان
+  corpus_frequency: 45820
+  name_ar: وزن 123ان
+  vowelled_patterns:
+  - 123ان
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 123ان
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_084_1yahamza
+  rank: 84
+  unvowelled: 1يء
+  corpus_frequency: 45543
+  name_ar: وزن 1يء
+  vowelled_patterns:
+  - 1يء
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 1يء
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_085_waw2alifya
+  rank: 85
+  unvowelled: و2اي
+  corpus_frequency: 45471
+  name_ar: فَعْلِيّ (نسبة)
+  vowelled_patterns:
+  - فَعْلِيّ
+  function: adjective (نسبة)
+  example: 'عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_086_alifت2alif3
+  rank: 86
+  unvowelled: ات2ا3
+  corpus_frequency: 44093
+  name_ar: وزن ات2ا3
+  vowelled_patterns:
+  - ات2ا3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن ات2ا3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_087_ت1wawya3
+  rank: 87
+  unvowelled: ت1وي3
+  corpus_frequency: 43982
+  name_ar: وزن ت1وي3
+  vowelled_patterns:
+  - ت1وي3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن ت1وي3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_088_مت123
+  rank: 88
+  unvowelled: مت123
+  corpus_frequency: 42164
+  name_ar: وزن مت123
+  vowelled_patterns:
+  - مت123
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن مت123
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_089_1waw
+  rank: 89
+  unvowelled: 1و
+  corpus_frequency: 41930
+  name_ar: وزن 1و
+  vowelled_patterns:
+  - 1و
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 1و
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_090_hamza_i12alifhamza
+  rank: 90
+  unvowelled: إ12اء
+  corpus_frequency: 41842
+  name_ar: إِفْعَال
+  vowelled_patterns:
+  - إِفْعَال
+  function: verbal noun (مصدر)
+  example: 'إِعْلَان (Form IV verbal noun: announcement, root ع.ل.ن)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_091_م1waw3
+  rank: 91
+  unvowelled: م1و3
+  corpus_frequency: 41489
+  name_ar: وزن م1و3
+  vowelled_patterns:
+  - م1و3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن م1و3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_092_hamza_i2alif3
+  rank: 92
+  unvowelled: إ2ا3
+  corpus_frequency: 40930
+  name_ar: وزن إ2ا3
+  vowelled_patterns:
+  - إ2ا3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن إ2ا3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_093_hamza_a23alif_maq
+  rank: 93
+  unvowelled: أ23ى
+  corpus_frequency: 40763
+  name_ar: وزن أ23ى
+  vowelled_patterns:
+  - أ23ى
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن أ23ى
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_094_12waw3ya
+  rank: 94
+  unvowelled: 12و3ي
+  corpus_frequency: 40491
+  name_ar: فُعُول
+  vowelled_patterns:
+  - فُعُول
+  function: several functions (Form I verbal noun or broken plural)
+  example: 'شُعُور (verbal noun: feeling, root ش.ع.ر)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_095_ت1alif2alif_maq
+  rank: 95
+  unvowelled: ت1ا2ى
+  corpus_frequency: 39603
+  name_ar: تَفَاعَلَ / تَفَاعُل
+  vowelled_patterns:
+  - تَفَاعَلَ
+  - تَفَاعُل
+  function: several functions (verb Form VI reciprocal or verbal noun)
+  example: 'تَعَاوَنَ (Form VI verb: cooperated, root ع.و.ن) / تَعَاوُن (cooperation)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_096_ل123
+  rank: 96
+  unvowelled: ل123
+  corpus_frequency: 38993
+  name_ar: وزن ل123
+  vowelled_patterns:
+  - ل123
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن ل123
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_097_1ya3ya
+  rank: 97
+  unvowelled: 1ي3ي
+  corpus_frequency: 38925
+  name_ar: فَعْلِيّ (نسبة)
+  vowelled_patterns:
+  - فَعْلِيّ
+  function: adjective (نسبة)
+  example: 'عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_098_waw2ya
+  rank: 98
+  unvowelled: و2ي
+  corpus_frequency: 38552
+  name_ar: فَعْلِيّ (نسبة)
+  vowelled_patterns:
+  - فَعْلِيّ
+  function: adjective (نسبة)
+  example: 'عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_099_تhamza_a2ya3
+  rank: 99
+  unvowelled: تأ2ي3
+  corpus_frequency: 38516
+  name_ar: وزن تأ2ي3
+  vowelled_patterns:
+  - تأ2ي3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن تأ2ي3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_100_hamza_a2ya3
+  rank: 100
+  unvowelled: أ2ي3
+  corpus_frequency: 38377
+  name_ar: وزن أ2ي3
+  vowelled_patterns:
+  - أ2ي3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن أ2ي3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_101_1wawalif23
+  rank: 101
+  unvowelled: 1وا23
+  corpus_frequency: 38295
+  name_ar: وزن 1وا23
+  vowelled_patterns:
+  - 1وا23
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 1وا23
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_102_1ya
+  rank: 102
+  unvowelled: 1ي
+  corpus_frequency: 38132
+  name_ar: فَعْلِيّ (نسبة)
+  vowelled_patterns:
+  - فَعْلِيّ
+  function: adjective (نسبة)
+  example: 'عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_103_12ya3ya
+  rank: 103
+  unvowelled: 12ي3ي
+  corpus_frequency: 37961
+  name_ar: فَعِيل
+  vowelled_patterns:
+  - فَعِيل
+  function: adjective (فعيل…)
+  example: 'قَرِيب (adjective: near, root ق.ر.ب)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_104_hamza_a2ya
+  rank: 104
+  unvowelled: أ2ي
+  corpus_frequency: 37299
+  name_ar: فَعْلِيّ (نسبة)
+  vowelled_patterns:
+  - فَعْلِيّ
+  function: adjective (نسبة)
+  example: 'عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_105_1wawalifya
+  rank: 105
+  unvowelled: 1واي
+  corpus_frequency: 37279
+  name_ar: فَعْلِيّ (نسبة)
+  vowelled_patterns:
+  - فَعْلِيّ
+  function: adjective (نسبة)
+  example: 'عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_106_مت23
+  rank: 106
+  unvowelled: مت23
+  corpus_frequency: 37274
+  name_ar: وزن مت23
+  vowelled_patterns:
+  - مت23
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن مت23
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_107_hamza_a12alif_maq
+  rank: 107
+  unvowelled: أ12ى
+  corpus_frequency: 34926
+  name_ar: أَفْعَلَ / أَفْعَل
+  vowelled_patterns:
+  - أَفْعَلَ
+  - أَفْعَل
+  function: several functions (verb Form IV causative or comparative adjective)
+  example: 'أَحْسَنَ (verb: did well, root ح.س.ن) / أَفْضَل (comparative: better)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_108_alifن12alif3
+  rank: 108
+  unvowelled: ان12ا3
+  corpus_frequency: 34448
+  name_ar: اِنْفِعَال
+  vowelled_patterns:
+  - اِنْفِعَال
+  function: verbal noun (مصدر)
+  example: 'اِنْطِلَاق (Form VII verbal noun: launch/departure, root ط.ل.ق)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_109_مwaw2waw3
+  rank: 109
+  unvowelled: مو2و3
+  corpus_frequency: 34434
+  name_ar: وزن مو2و3
+  vowelled_patterns:
+  - مو2و3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن مو2و3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_110_1yaalif
+  rank: 110
+  unvowelled: 1يا
+  corpus_frequency: 33622
+  name_ar: وزن 1يا
+  vowelled_patterns:
+  - 1يا
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 1يا
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_111_312wawم
+  rank: 111
+  unvowelled: 312وم
+  corpus_frequency: 33563
+  name_ar: وزن 312وم
+  vowelled_patterns:
+  - 312وم
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 312وم
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_112_1yaئ
+  rank: 112
+  unvowelled: 1يئ
+  corpus_frequency: 32854
+  name_ar: وزن 1يئ
+  vowelled_patterns:
+  - 1يئ
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 1يئ
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_113_مwawalif23
+  rank: 113
+  unvowelled: موا23
+  corpus_frequency: 32571
+  name_ar: وزن موا23
+  vowelled_patterns:
+  - موا23
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن موا23
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_114_م1hamza_a3
+  rank: 114
+  unvowelled: م1أ3
+  corpus_frequency: 32318
+  name_ar: وزن م1أ3
+  vowelled_patterns:
+  - م1أ3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن م1أ3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_115_ت1yaya3
+  rank: 115
+  unvowelled: ت1يي3
+  corpus_frequency: 32230
+  name_ar: وزن ت1يي3
+  vowelled_patterns:
+  - ت1يي3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن ت1يي3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_116_ست123
+  rank: 116
+  unvowelled: ست123
+  corpus_frequency: 32217
+  name_ar: اِسْتَفْعَلَ (عاشر)
+  vowelled_patterns:
+  - اِسْتَفْعَلَ
+  function: verb Form X (seeking/requesting)
+  example: 'اِسْتَقْبَلَ (Form X verb: received/welcomed, root ق.ب.ل)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_117_ت12ya
+  rank: 117
+  unvowelled: ت12ي
+  corpus_frequency: 32169
+  name_ar: تَفْعِيل
+  vowelled_patterns:
+  - تَفْعِيل
+  function: verbal noun (مصدر)
+  example: 'تَنْظِيم (Form II verbal noun: organizing, root ن.ظ.م)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_118_تwaw23
+  rank: 118
+  unvowelled: تو23
+  corpus_frequency: 31970
+  name_ar: وزن تو23
+  vowelled_patterns:
+  - تو23
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن تو23
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_119_تwaw2ya3
+  rank: 119
+  unvowelled: تو2ي3
+  corpus_frequency: 31841
+  name_ar: وزن تو2ي3
+  vowelled_patterns:
+  - تو2ي3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن تو2ي3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_120_12hamza
+  rank: 120
+  unvowelled: 12ء
+  corpus_frequency: 31101
+  name_ar: وزن 12ء
+  vowelled_patterns:
+  - 12ء
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 12ء
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_121_1ئya3
+  rank: 121
+  unvowelled: 1ئي3
+  corpus_frequency: 31032
+  name_ar: وزن 1ئي3
+  vowelled_patterns:
+  - 1ئي3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 1ئي3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_122_waw2alif3
+  rank: 122
+  unvowelled: و2ا3
+  corpus_frequency: 30955
+  name_ar: وزن و2ا3
+  vowelled_patterns:
+  - و2ا3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن و2ا3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_123_1wawalif_maq
+  rank: 123
+  unvowelled: 1وى
+  corpus_frequency: 30597
+  name_ar: وزن 1وى
+  vowelled_patterns:
+  - 1وى
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 1وى
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_124_1wawalifhamza
+  rank: 124
+  unvowelled: 1واء
+  corpus_frequency: 30283
+  name_ar: وزن 1واء
+  vowelled_patterns:
+  - 1واء
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 1واء
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_125_ت1ya3
+  rank: 125
+  unvowelled: ت1ي3
+  corpus_frequency: 29950
+  name_ar: وزن ت1ي3
+  vowelled_patterns:
+  - ت1ي3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن ت1ي3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_126_م123ya
+  rank: 126
+  unvowelled: م123ي
+  corpus_frequency: 29783
+  name_ar: مَفْعَل
+  vowelled_patterns:
+  - مَفْعَل
+  - مَفْعِل
+  function: place/time noun (مَفْعَل، مَفْعَلة)
+  example: 'مَدْخَل (place: entrance, root د.خ.ل)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_127_ya2ya3
+  rank: 127
+  unvowelled: ي2ي3
+  corpus_frequency: 29413
+  name_ar: وزن ي2ي3
+  vowelled_patterns:
+  - ي2ي3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن ي2ي3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_128_123alif4
+  rank: 128
+  unvowelled: 123ا4
+  corpus_frequency: 29279
+  name_ar: فَعْلَلَ (رباعي)
+  vowelled_patterns:
+  - فَعْلَلَ
+  function: several functions (quadriliteral verb or noun)
+  example: 'تَرْجَمَ (quadriliteral verb: translated)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_129_hamza_i12alif3ya
+  rank: 129
+  unvowelled: إ12ا3ي
+  corpus_frequency: 28396
+  name_ar: إِفْعَال
+  vowelled_patterns:
+  - إِفْعَال
+  function: verbal noun (مصدر)
+  example: 'إِعْلَان (Form IV verbal noun: announcement, root ع.ل.ن)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_130_1wawya34
+  rank: 130
+  unvowelled: 1وي34
+  corpus_frequency: 28222
+  name_ar: فَعْلَلَ (رباعي)
+  vowelled_patterns:
+  - فَعْلَلَ
+  function: several functions (quadriliteral verb or noun)
+  example: 'تَرْجَمَ (quadriliteral verb: translated)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_131_1yawaw3
+  rank: 131
+  unvowelled: 1يو3
+  corpus_frequency: 28092
+  name_ar: وزن 1يو3
+  vowelled_patterns:
+  - 1يو3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 1يو3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_132_waw23ya
+  rank: 132
+  unvowelled: و23ي
+  corpus_frequency: 27930
+  name_ar: فَعْلِيّ (نسبة)
+  vowelled_patterns:
+  - فَعْلِيّ
+  function: adjective (نسبة)
+  example: 'عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_133_م1234
+  rank: 133
+  unvowelled: م1234
+  corpus_frequency: 27783
+  name_ar: مَفْعَل
+  vowelled_patterns:
+  - مَفْعَل
+  - مَفْعِل
+  function: place/time noun (مَفْعَل، مَفْعَلة)
+  example: 'مَدْخَل (place: entrance, root د.خ.ل)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_134_1ت2ya
+  rank: 134
+  unvowelled: 1ت2ي
+  corpus_frequency: 27144
+  name_ar: فَعْلِيّ (نسبة)
+  vowelled_patterns:
+  - فَعْلِيّ
+  function: adjective (نسبة)
+  example: 'عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_135_1234ya
+  rank: 135
+  unvowelled: 1234ي
+  corpus_frequency: 26572
+  name_ar: فَعْلِيّ (نسبة)
+  vowelled_patterns:
+  - فَعْلِيّ
+  function: adjective (نسبة)
+  example: 'عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_136_12wawya
+  rank: 136
+  unvowelled: 12وي
+  corpus_frequency: 26534
+  name_ar: فُعُول
+  vowelled_patterns:
+  - فُعُول
+  function: several functions (Form I verbal noun or broken plural)
+  example: 'شُعُور (verbal noun: feeling, root ش.ع.ر)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_137_1alif3ya
+  rank: 137
+  unvowelled: 1ا3ي
+  corpus_frequency: 26098
+  name_ar: فَعْلِيّ (نسبة)
+  vowelled_patterns:
+  - فَعْلِيّ
+  function: adjective (نسبة)
+  example: 'عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_138_alif1ت2alif3ya
+  rank: 138
+  unvowelled: ا1ت2ا3ي
+  corpus_frequency: 25808
+  name_ar: اِفْتِعَال
+  vowelled_patterns:
+  - اِفْتِعَال
+  function: verbal noun (مصدر)
+  example: 'اِخْتِيَار (Form VIII verbal noun: selection, root خ.ي.ر)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_139_12alif34
+  rank: 139
+  unvowelled: 12ا34
+  corpus_frequency: 25605
+  name_ar: فَعْلَلَ (رباعي)
+  vowelled_patterns:
+  - فَعْلَلَ
+  function: several functions (quadriliteral verb or noun)
+  example: 'تَرْجَمَ (quadriliteral verb: translated)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_140_hamza_i23
+  rank: 140
+  unvowelled: إ23
+  corpus_frequency: 25597
+  name_ar: وزن إ23
+  vowelled_patterns:
+  - إ23
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن إ23
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_141_12alifك
+  rank: 141
+  unvowelled: 12اك
+  corpus_frequency: 25551
+  name_ar: وزن 12اك
+  vowelled_patterns:
+  - 12اك
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن 12اك
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_142_1wawya
+  rank: 142
+  unvowelled: 1وي
+  corpus_frequency: 25464
+  name_ar: فَعْلِيّ (نسبة)
+  vowelled_patterns:
+  - فَعْلِيّ
+  function: adjective (نسبة)
+  example: 'عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_143_ت1alifwaw3
+  rank: 143
+  unvowelled: ت1او3
+  corpus_frequency: 25394
+  name_ar: وزن ت1او3
+  vowelled_patterns:
+  - ت1او3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن ت1او3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_144_م1ت2ya
+  rank: 144
+  unvowelled: م1ت2ي
+  corpus_frequency: 24554
+  name_ar: فَعْلِيّ (نسبة)
+  vowelled_patterns:
+  - فَعْلِيّ
+  function: adjective (نسبة)
+  example: 'عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_145_1alif2waw3
+  rank: 145
+  unvowelled: 1ا2و3
+  corpus_frequency: 24420
+  name_ar: فَاعِل
+  vowelled_patterns:
+  - فَاعِل
+  function: active participle (the doer)
+  example: 'عَامِل (doer: worker, root ع.م.ل)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_146_ؤ23
+  rank: 146
+  unvowelled: ؤ23
+  corpus_frequency: 24266
+  name_ar: وزن ؤ23
+  vowelled_patterns:
+  - ؤ23
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن ؤ23
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_147_hamza_a12ya
+  rank: 147
+  unvowelled: أ12ي
+  corpus_frequency: 24155
+  name_ar: أَفْعَلَ / أَفْعَل
+  vowelled_patterns:
+  - أَفْعَلَ
+  - أَفْعَل
+  function: several functions (verb Form IV causative or comparative adjective)
+  example: 'أَحْسَنَ (verb: did well, root ح.س.ن) / أَفْضَل (comparative: better)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_148_hamza_a2alif3
+  rank: 148
+  unvowelled: أ2ا3
+  corpus_frequency: 23940
+  name_ar: وزن أ2ا3
+  vowelled_patterns:
+  - أ2ا3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن أ2ا3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_149_تalif2ya3
+  rank: 149
+  unvowelled: تا2ي3
+  corpus_frequency: 23902
+  name_ar: وزن تا2ي3
+  vowelled_patterns:
+  - تا2ي3
+  function: several functions (nominal or derived pattern)
+  example: مثال من الأصل على وزن تا2ي3
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false
+- id: pat_150_hamza_a23ya
+  rank: 150
+  unvowelled: أ23ي
+  corpus_frequency: 23392
+  name_ar: فَعْلِيّ (نسبة)
+  vowelled_patterns:
+  - فَعْلِيّ
+  function: adjective (نسبة)
+  example: 'عَرَبِيّ (nisba: Arab/Arabic, root ع.ر.ب)'
+  source: Ryding 2005, p. 85-155; al-Ghalayini, جامع الدروس العربية, ج1 ص160-220
+  reviewed_by_ismail: false

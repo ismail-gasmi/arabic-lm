@@ -1,0 +1,930 @@
+{
+  "metadata": {
+    "task": "11-A3 Leave-One-Out Ablation on Dev",
+    "date": "2026-11-14 09:17:19",
+    "dataset": "ar_padt-ud-dev.conllu",
+    "num_sentences": 909
+  },
+  "conditions": {
+    "frozen_full": {
+      "name": "frozen_full",
+      "description": "All frozen rules (Items 1-5 active)",
+      "disabled_items": [],
+      "elapsed_sec": 16.59,
+      "setting_G": {
+        "coverage_X_pct": 45.76,
+        "coverage_X_ci95": [
+          44.87,
+          46.54
+        ],
+        "accuracy_Y_pct": 99.23,
+        "accuracy_Y_ci95": [
+          98.99,
+          99.45
+        ],
+        "total_decided": 6901,
+        "total_correct": 6848,
+        "total_case_bearing": 15082,
+        "links": {
+          "jar": {
+            "tp": 3292,
+            "fp": 573,
+            "fn": 879,
+            "precision": 85.17,
+            "recall": 78.93,
+            "f1": 81.93
+          },
+          "idafa_pure": {
+            "note": "Gold idafa = nmod with Case=Gen and no ADP child (3,590 links)",
+            "tp": 1830,
+            "fp": 748,
+            "fn": 1760,
+            "precision": 70.99,
+            "recall": 50.97,
+            "f1": 59.34
+          },
+          "idafa_all_nmod": {
+            "note": "Unconstrained nmod with Case=Gen including PPs (5,490 links)",
+            "tp": 1830,
+            "fp": 748,
+            "fn": 3660,
+            "precision": 70.99,
+            "recall": 33.33,
+            "f1": 45.36
+          },
+          "naat": {
+            "tp": 1632,
+            "fp": 598,
+            "fn": 591,
+            "precision": 73.18,
+            "recall": 73.41,
+            "f1": 73.3
+          }
+        },
+        "verb_mood": {
+          "total_decided": 160,
+          "total_annotated": 160,
+          "total_correct": 160,
+          "accuracy_pct": 100.0,
+          "sub": {
+            "decided": 99,
+            "annotated": 99,
+            "correct": 99
+          },
+          "jus": {
+            "decided": 61,
+            "annotated": 61,
+            "correct": 61
+          }
+        }
+      },
+      "setting_C": {
+        "coverage_X_pct": 41.91,
+        "coverage_X_ci95": [
+          41.03,
+          42.7
+        ],
+        "accuracy_Y_pct": 96.65,
+        "accuracy_Y_ci95": [
+          96.15,
+          97.12
+        ],
+        "total_decided": 6321,
+        "total_correct": 6109,
+        "total_case_bearing": 15082,
+        "links": {
+          "jar": {
+            "tp": 2466,
+            "fp": 308,
+            "fn": 1705,
+            "precision": 88.9,
+            "recall": 59.12,
+            "f1": 71.02
+          },
+          "idafa_pure": {
+            "note": "Gold idafa = nmod with Case=Gen and no ADP child (3,590 links)",
+            "tp": 1922,
+            "fp": 1335,
+            "fn": 1668,
+            "precision": 59.01,
+            "recall": 53.54,
+            "f1": 56.14
+          },
+          "idafa_all_nmod": {
+            "note": "Unconstrained nmod with Case=Gen including PPs (5,490 links)",
+            "tp": 1922,
+            "fp": 1335,
+            "fn": 3568,
+            "precision": 59.01,
+            "recall": 35.01,
+            "f1": 43.95
+          },
+          "naat": {
+            "tp": 1436,
+            "fp": 631,
+            "fn": 787,
+            "precision": 69.47,
+            "recall": 64.6,
+            "f1": 66.95
+          }
+        },
+        "verb_mood": {
+          "total_decided": 192,
+          "total_annotated": 180,
+          "total_correct": 179,
+          "accuracy_pct": 99.44,
+          "sub": {
+            "decided": 149,
+            "annotated": 137,
+            "correct": 136
+          },
+          "jus": {
+            "decided": 43,
+            "annotated": 43,
+            "correct": 43
+          }
+        }
+      }
+    },
+    "minus_item1": {
+      "name": "minus_item1",
+      "description": "Frozen minus Item 1 (Non-construct proper/pron, Al trust)",
+      "disabled_items": [
+        1
+      ],
+      "elapsed_sec": 6.23,
+      "setting_G": {
+        "coverage_X_pct": 45.71,
+        "coverage_X_ci95": [
+          44.82,
+          46.5
+        ],
+        "accuracy_Y_pct": 99.23,
+        "accuracy_Y_ci95": [
+          98.99,
+          99.44
+        ],
+        "total_decided": 6894,
+        "total_correct": 6841,
+        "total_case_bearing": 15082,
+        "links": {
+          "jar": {
+            "tp": 3292,
+            "fp": 573,
+            "fn": 879,
+            "precision": 85.17,
+            "recall": 78.93,
+            "f1": 81.93
+          },
+          "idafa_pure": {
+            "note": "Gold idafa = nmod with Case=Gen and no ADP child (3,590 links)",
+            "tp": 1823,
+            "fp": 748,
+            "fn": 1767,
+            "precision": 70.91,
+            "recall": 50.78,
+            "f1": 59.18
+          },
+          "idafa_all_nmod": {
+            "note": "Unconstrained nmod with Case=Gen including PPs (5,490 links)",
+            "tp": 1823,
+            "fp": 748,
+            "fn": 3667,
+            "precision": 70.91,
+            "recall": 33.21,
+            "f1": 45.23
+          },
+          "naat": {
+            "tp": 1632,
+            "fp": 598,
+            "fn": 591,
+            "precision": 73.18,
+            "recall": 73.41,
+            "f1": 73.3
+          }
+        },
+        "verb_mood": {
+          "total_decided": 160,
+          "total_annotated": 160,
+          "total_correct": 160,
+          "accuracy_pct": 100.0,
+          "sub": {
+            "decided": 99,
+            "annotated": 99,
+            "correct": 99
+          },
+          "jus": {
+            "decided": 61,
+            "annotated": 61,
+            "correct": 61
+          }
+        }
+      },
+      "setting_C": {
+        "coverage_X_pct": 43.67,
+        "coverage_X_ci95": [
+          42.79,
+          44.49
+        ],
+        "accuracy_Y_pct": 94.73,
+        "accuracy_Y_ci95": [
+          94.09,
+          95.36
+        ],
+        "total_decided": 6587,
+        "total_correct": 6240,
+        "total_case_bearing": 15082,
+        "links": {
+          "jar": {
+            "tp": 2435,
+            "fp": 305,
+            "fn": 1736,
+            "precision": 88.87,
+            "recall": 58.38,
+            "f1": 70.47
+          },
+          "idafa_pure": {
+            "note": "Gold idafa = nmod with Case=Gen and no ADP child (3,590 links)",
+            "tp": 1928,
+            "fp": 2172,
+            "fn": 1662,
+            "precision": 47.02,
+            "recall": 53.7,
+            "f1": 50.14
+          },
+          "idafa_all_nmod": {
+            "note": "Unconstrained nmod with Case=Gen including PPs (5,490 links)",
+            "tp": 1928,
+            "fp": 2172,
+            "fn": 3562,
+            "precision": 47.02,
+            "recall": 35.12,
+            "f1": 40.21
+          },
+          "naat": {
+            "tp": 1343,
+            "fp": 538,
+            "fn": 880,
+            "precision": 71.4,
+            "recall": 60.41,
+            "f1": 65.45
+          }
+        },
+        "verb_mood": {
+          "total_decided": 192,
+          "total_annotated": 180,
+          "total_correct": 179,
+          "accuracy_pct": 99.44,
+          "sub": {
+            "decided": 149,
+            "annotated": 137,
+            "correct": 136
+          },
+          "jus": {
+            "decided": 43,
+            "annotated": 43,
+            "correct": 43
+          }
+        }
+      },
+      "delta_vs_full": {
+        "setting_G": {
+          "delta_coverage_pp": -0.05,
+          "delta_accuracy_pp": 0.0,
+          "delta_decided": -7,
+          "delta_correct": -7
+        },
+        "setting_C": {
+          "delta_coverage_pp": 1.76,
+          "delta_accuracy_pp": -1.92,
+          "delta_decided": 266,
+          "delta_correct": 131
+        }
+      }
+    },
+    "minus_item2": {
+      "name": "minus_item2",
+      "description": "Frozen minus Item 2 (Indefinite idafa construct)",
+      "disabled_items": [
+        2
+      ],
+      "elapsed_sec": 6.2,
+      "setting_G": {
+        "coverage_X_pct": 42.36,
+        "coverage_X_ci95": [
+          41.45,
+          43.19
+        ],
+        "accuracy_Y_pct": 99.22,
+        "accuracy_Y_ci95": [
+          98.96,
+          99.44
+        ],
+        "total_decided": 6389,
+        "total_correct": 6339,
+        "total_case_bearing": 15082,
+        "links": {
+          "jar": {
+            "tp": 3292,
+            "fp": 573,
+            "fn": 879,
+            "precision": 85.17,
+            "recall": 78.93,
+            "f1": 81.93
+          },
+          "idafa_pure": {
+            "note": "Gold idafa = nmod with Case=Gen and no ADP child (3,590 links)",
+            "tp": 1342,
+            "fp": 724,
+            "fn": 2248,
+            "precision": 64.96,
+            "recall": 37.38,
+            "f1": 47.45
+          },
+          "idafa_all_nmod": {
+            "note": "Unconstrained nmod with Case=Gen including PPs (5,490 links)",
+            "tp": 1342,
+            "fp": 724,
+            "fn": 4148,
+            "precision": 64.96,
+            "recall": 24.44,
+            "f1": 35.52
+          },
+          "naat": {
+            "tp": 1631,
+            "fp": 596,
+            "fn": 592,
+            "precision": 73.24,
+            "recall": 73.37,
+            "f1": 73.3
+          }
+        },
+        "verb_mood": {
+          "total_decided": 160,
+          "total_annotated": 160,
+          "total_correct": 160,
+          "accuracy_pct": 100.0,
+          "sub": {
+            "decided": 99,
+            "annotated": 99,
+            "correct": 99
+          },
+          "jus": {
+            "decided": 61,
+            "annotated": 61,
+            "correct": 61
+          }
+        }
+      },
+      "setting_C": {
+        "coverage_X_pct": 38.39,
+        "coverage_X_ci95": [
+          37.53,
+          39.18
+        ],
+        "accuracy_Y_pct": 96.98,
+        "accuracy_Y_ci95": [
+          96.47,
+          97.48
+        ],
+        "total_decided": 5790,
+        "total_correct": 5615,
+        "total_case_bearing": 15082,
+        "links": {
+          "jar": {
+            "tp": 2483,
+            "fp": 308,
+            "fn": 1688,
+            "precision": 88.96,
+            "recall": 59.53,
+            "f1": 71.33
+          },
+          "idafa_pure": {
+            "note": "Gold idafa = nmod with Case=Gen and no ADP child (3,590 links)",
+            "tp": 1479,
+            "fp": 1216,
+            "fn": 2111,
+            "precision": 54.88,
+            "recall": 41.2,
+            "f1": 47.06
+          },
+          "idafa_all_nmod": {
+            "note": "Unconstrained nmod with Case=Gen including PPs (5,490 links)",
+            "tp": 1479,
+            "fp": 1216,
+            "fn": 4011,
+            "precision": 54.88,
+            "recall": 26.94,
+            "f1": 36.14
+          },
+          "naat": {
+            "tp": 1429,
+            "fp": 622,
+            "fn": 794,
+            "precision": 69.67,
+            "recall": 64.28,
+            "f1": 66.87
+          }
+        },
+        "verb_mood": {
+          "total_decided": 192,
+          "total_annotated": 180,
+          "total_correct": 179,
+          "accuracy_pct": 99.44,
+          "sub": {
+            "decided": 149,
+            "annotated": 137,
+            "correct": 136
+          },
+          "jus": {
+            "decided": 43,
+            "annotated": 43,
+            "correct": 43
+          }
+        }
+      },
+      "delta_vs_full": {
+        "setting_G": {
+          "delta_coverage_pp": -3.4,
+          "delta_accuracy_pp": -0.01,
+          "delta_decided": -512,
+          "delta_correct": -509
+        },
+        "setting_C": {
+          "delta_coverage_pp": -3.52,
+          "delta_accuracy_pp": 0.33,
+          "delta_decided": -531,
+          "delta_correct": -494
+        }
+      }
+    },
+    "minus_item3": {
+      "name": "minus_item3",
+      "description": "Frozen minus Item 3 (Atf coordination links)",
+      "disabled_items": [
+        3
+      ],
+      "elapsed_sec": 6.28,
+      "setting_G": {
+        "coverage_X_pct": 45.45,
+        "coverage_X_ci95": [
+          44.55,
+          46.26
+        ],
+        "accuracy_Y_pct": 99.27,
+        "accuracy_Y_ci95": [
+          99.03,
+          99.48
+        ],
+        "total_decided": 6855,
+        "total_correct": 6805,
+        "total_case_bearing": 15082,
+        "links": {
+          "jar": {
+            "tp": 3292,
+            "fp": 573,
+            "fn": 879,
+            "precision": 85.17,
+            "recall": 78.93,
+            "f1": 81.93
+          },
+          "idafa_pure": {
+            "note": "Gold idafa = nmod with Case=Gen and no ADP child (3,590 links)",
+            "tp": 1830,
+            "fp": 748,
+            "fn": 1760,
+            "precision": 70.99,
+            "recall": 50.97,
+            "f1": 59.34
+          },
+          "idafa_all_nmod": {
+            "note": "Unconstrained nmod with Case=Gen including PPs (5,490 links)",
+            "tp": 1830,
+            "fp": 748,
+            "fn": 3660,
+            "precision": 70.99,
+            "recall": 33.33,
+            "f1": 45.36
+          },
+          "naat": {
+            "tp": 1658,
+            "fp": 559,
+            "fn": 565,
+            "precision": 74.79,
+            "recall": 74.58,
+            "f1": 74.68
+          }
+        },
+        "verb_mood": {
+          "total_decided": 160,
+          "total_annotated": 160,
+          "total_correct": 160,
+          "accuracy_pct": 100.0,
+          "sub": {
+            "decided": 99,
+            "annotated": 99,
+            "correct": 99
+          },
+          "jus": {
+            "decided": 61,
+            "annotated": 61,
+            "correct": 61
+          }
+        }
+      },
+      "setting_C": {
+        "coverage_X_pct": 41.69,
+        "coverage_X_ci95": [
+          40.8,
+          42.48
+        ],
+        "accuracy_Y_pct": 96.64,
+        "accuracy_Y_ci95": [
+          96.15,
+          97.11
+        ],
+        "total_decided": 6287,
+        "total_correct": 6076,
+        "total_case_bearing": 15082,
+        "links": {
+          "jar": {
+            "tp": 2466,
+            "fp": 308,
+            "fn": 1705,
+            "precision": 88.9,
+            "recall": 59.12,
+            "f1": 71.02
+          },
+          "idafa_pure": {
+            "note": "Gold idafa = nmod with Case=Gen and no ADP child (3,590 links)",
+            "tp": 1922,
+            "fp": 1335,
+            "fn": 1668,
+            "precision": 59.01,
+            "recall": 53.54,
+            "f1": 56.14
+          },
+          "idafa_all_nmod": {
+            "note": "Unconstrained nmod with Case=Gen including PPs (5,490 links)",
+            "tp": 1922,
+            "fp": 1335,
+            "fn": 3568,
+            "precision": 59.01,
+            "recall": 35.01,
+            "f1": 43.95
+          },
+          "naat": {
+            "tp": 1449,
+            "fp": 597,
+            "fn": 774,
+            "precision": 70.82,
+            "recall": 65.18,
+            "f1": 67.88
+          }
+        },
+        "verb_mood": {
+          "total_decided": 192,
+          "total_annotated": 180,
+          "total_correct": 179,
+          "accuracy_pct": 99.44,
+          "sub": {
+            "decided": 149,
+            "annotated": 137,
+            "correct": 136
+          },
+          "jus": {
+            "decided": 43,
+            "annotated": 43,
+            "correct": 43
+          }
+        }
+      },
+      "delta_vs_full": {
+        "setting_G": {
+          "delta_coverage_pp": -0.31,
+          "delta_accuracy_pp": 0.04,
+          "delta_decided": -46,
+          "delta_correct": -43
+        },
+        "setting_C": {
+          "delta_coverage_pp": -0.22,
+          "delta_accuracy_pp": -0.01,
+          "delta_decided": -34,
+          "delta_correct": -33
+        }
+      }
+    },
+    "minus_item4": {
+      "name": "minus_item4",
+      "description": "Frozen minus Item 4 (Standalone naat links)",
+      "disabled_items": [
+        4
+      ],
+      "elapsed_sec": 6.58,
+      "setting_G": {
+        "coverage_X_pct": 45.76,
+        "coverage_X_ci95": [
+          44.87,
+          46.54
+        ],
+        "accuracy_Y_pct": 99.23,
+        "accuracy_Y_ci95": [
+          98.99,
+          99.45
+        ],
+        "total_decided": 6901,
+        "total_correct": 6848,
+        "total_case_bearing": 15082,
+        "links": {
+          "jar": {
+            "tp": 3292,
+            "fp": 573,
+            "fn": 879,
+            "precision": 85.17,
+            "recall": 78.93,
+            "f1": 81.93
+          },
+          "idafa_pure": {
+            "note": "Gold idafa = nmod with Case=Gen and no ADP child (3,590 links)",
+            "tp": 1830,
+            "fp": 748,
+            "fn": 1760,
+            "precision": 70.99,
+            "recall": 50.97,
+            "f1": 59.34
+          },
+          "idafa_all_nmod": {
+            "note": "Unconstrained nmod with Case=Gen including PPs (5,490 links)",
+            "tp": 1830,
+            "fp": 748,
+            "fn": 3660,
+            "precision": 70.99,
+            "recall": 33.33,
+            "f1": 45.36
+          },
+          "naat": {
+            "tp": 1054,
+            "fp": 296,
+            "fn": 1169,
+            "precision": 78.07,
+            "recall": 47.41,
+            "f1": 59.0
+          }
+        },
+        "verb_mood": {
+          "total_decided": 160,
+          "total_annotated": 160,
+          "total_correct": 160,
+          "accuracy_pct": 100.0,
+          "sub": {
+            "decided": 99,
+            "annotated": 99,
+            "correct": 99
+          },
+          "jus": {
+            "decided": 61,
+            "annotated": 61,
+            "correct": 61
+          }
+        }
+      },
+      "setting_C": {
+        "coverage_X_pct": 41.91,
+        "coverage_X_ci95": [
+          41.03,
+          42.7
+        ],
+        "accuracy_Y_pct": 96.65,
+        "accuracy_Y_ci95": [
+          96.15,
+          97.12
+        ],
+        "total_decided": 6321,
+        "total_correct": 6109,
+        "total_case_bearing": 15082,
+        "links": {
+          "jar": {
+            "tp": 2466,
+            "fp": 308,
+            "fn": 1705,
+            "precision": 88.9,
+            "recall": 59.12,
+            "f1": 71.02
+          },
+          "idafa_pure": {
+            "note": "Gold idafa = nmod with Case=Gen and no ADP child (3,590 links)",
+            "tp": 1922,
+            "fp": 1335,
+            "fn": 1668,
+            "precision": 59.01,
+            "recall": 53.54,
+            "f1": 56.14
+          },
+          "idafa_all_nmod": {
+            "note": "Unconstrained nmod with Case=Gen including PPs (5,490 links)",
+            "tp": 1922,
+            "fp": 1335,
+            "fn": 3568,
+            "precision": 59.01,
+            "recall": 35.01,
+            "f1": 43.95
+          },
+          "naat": {
+            "tp": 905,
+            "fp": 335,
+            "fn": 1318,
+            "precision": 72.98,
+            "recall": 40.71,
+            "f1": 52.27
+          }
+        },
+        "verb_mood": {
+          "total_decided": 192,
+          "total_annotated": 180,
+          "total_correct": 179,
+          "accuracy_pct": 99.44,
+          "sub": {
+            "decided": 149,
+            "annotated": 137,
+            "correct": 136
+          },
+          "jus": {
+            "decided": 43,
+            "annotated": 43,
+            "correct": 43
+          }
+        }
+      },
+      "delta_vs_full": {
+        "setting_G": {
+          "delta_coverage_pp": 0.0,
+          "delta_accuracy_pp": 0.0,
+          "delta_decided": 0,
+          "delta_correct": 0
+        },
+        "setting_C": {
+          "delta_coverage_pp": 0.0,
+          "delta_accuracy_pp": 0.0,
+          "delta_decided": 0,
+          "delta_correct": 0
+        }
+      }
+    },
+    "minus_item5": {
+      "name": "minus_item5",
+      "description": "Frozen minus Item 5 (Inna, verbal mood, demonstrative badal)",
+      "disabled_items": [
+        5
+      ],
+      "elapsed_sec": 6.4,
+      "setting_G": {
+        "coverage_X_pct": 44.46,
+        "coverage_X_ci95": [
+          43.6,
+          45.25
+        ],
+        "accuracy_Y_pct": 99.24,
+        "accuracy_Y_ci95": [
+          99.0,
+          99.45
+        ],
+        "total_decided": 6706,
+        "total_correct": 6655,
+        "total_case_bearing": 15082,
+        "links": {
+          "jar": {
+            "tp": 3292,
+            "fp": 574,
+            "fn": 879,
+            "precision": 85.15,
+            "recall": 78.93,
+            "f1": 81.92
+          },
+          "idafa_pure": {
+            "note": "Gold idafa = nmod with Case=Gen and no ADP child (3,590 links)",
+            "tp": 1839,
+            "fp": 748,
+            "fn": 1751,
+            "precision": 71.09,
+            "recall": 51.23,
+            "f1": 59.54
+          },
+          "idafa_all_nmod": {
+            "note": "Unconstrained nmod with Case=Gen including PPs (5,490 links)",
+            "tp": 1839,
+            "fp": 748,
+            "fn": 3651,
+            "precision": 71.09,
+            "recall": 33.5,
+            "f1": 45.54
+          },
+          "naat": {
+            "tp": 1632,
+            "fp": 613,
+            "fn": 591,
+            "precision": 72.69,
+            "recall": 73.41,
+            "f1": 73.05
+          }
+        },
+        "verb_mood": {
+          "total_decided": 0,
+          "total_annotated": 0,
+          "total_correct": 0,
+          "accuracy_pct": 0.0,
+          "sub": {
+            "decided": 0,
+            "annotated": 0,
+            "correct": 0
+          },
+          "jus": {
+            "decided": 0,
+            "annotated": 0,
+            "correct": 0
+          }
+        }
+      },
+      "setting_C": {
+        "coverage_X_pct": 41.06,
+        "coverage_X_ci95": [
+          40.22,
+          41.84
+        ],
+        "accuracy_Y_pct": 96.58,
+        "accuracy_Y_ci95": [
+          96.07,
+          97.06
+        ],
+        "total_decided": 6193,
+        "total_correct": 5981,
+        "total_case_bearing": 15082,
+        "links": {
+          "jar": {
+            "tp": 2466,
+            "fp": 308,
+            "fn": 1705,
+            "precision": 88.9,
+            "recall": 59.12,
+            "f1": 71.02
+          },
+          "idafa_pure": {
+            "note": "Gold idafa = nmod with Case=Gen and no ADP child (3,590 links)",
+            "tp": 1928,
+            "fp": 1337,
+            "fn": 1662,
+            "precision": 59.05,
+            "recall": 53.7,
+            "f1": 56.25
+          },
+          "idafa_all_nmod": {
+            "note": "Unconstrained nmod with Case=Gen including PPs (5,490 links)",
+            "tp": 1928,
+            "fp": 1337,
+            "fn": 3562,
+            "precision": 59.05,
+            "recall": 35.12,
+            "f1": 44.04
+          },
+          "naat": {
+            "tp": 1436,
+            "fp": 640,
+            "fn": 787,
+            "precision": 69.17,
+            "recall": 64.6,
+            "f1": 66.81
+          }
+        },
+        "verb_mood": {
+          "total_decided": 28,
+          "total_annotated": 26,
+          "total_correct": 25,
+          "accuracy_pct": 96.15,
+          "sub": {
+            "decided": 28,
+            "annotated": 26,
+            "correct": 25
+          },
+          "jus": {
+            "decided": 0,
+            "annotated": 0,
+            "correct": 0
+          }
+        }
+      },
+      "delta_vs_full": {
+        "setting_G": {
+          "delta_coverage_pp": -1.3,
+          "delta_accuracy_pp": 0.01,
+          "delta_decided": -195,
+          "delta_correct": -193
+        },
+        "setting_C": {
+          "delta_coverage_pp": -0.85,
+          "delta_accuracy_pp": -0.07,
+          "delta_decided": -128,
+          "delta_correct": -128
+        }
+      }
+    }
+  }
+}

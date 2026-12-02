@@ -1,0 +1,12 @@
+[
+  {
+    "arm": "rp_pooled",
+    "checkpoint": "projects/arabic-lm/results/checkpoints/smoke5m/rp_pooled/checkpoint_latest.pt",
+    "total_items": 1000,
+    "acc_a_same_root": 91.6,
+    "acc_b_same_pattern": 86.8,
+    "acc_c_fake_root": 100.0,
+    "acc_overall": 92.8,
+    "status": "not checked by Ismail yet"
+  }
+]

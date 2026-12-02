@@ -1,0 +1,1852 @@
+{
+  "tashkeela": {
+    "corpus": "train_tashkeela.txt",
+    "is_vowelled": true,
+    "total_tokens_read": 1000000,
+    "wall_time_seconds": 637.52,
+    "tokens_per_second": 1568.6,
+    "category_shares": {
+      "real_root": {
+        "count": 564196,
+        "pct": 56.42
+      },
+      "particle_pseudo_root": {
+        "count": 421948,
+        "pct": 42.19
+      },
+      "NTWS": {
+        "count": 13856,
+        "pct": 1.39
+      }
+    },
+    "real_root_tokens": 564196,
+    "distinct_roots": {
+      "total": 2358,
+      "cover_90_pct": 428,
+      "cover_99_pct": 1199,
+      "cover_99_9_pct": 1929
+    },
+    "distinct_vowelled_patterns": {
+      "total": 2055,
+      "cover_90_pct": 195,
+      "cover_99_pct": 812,
+      "cover_99_9_pct": 1595
+    },
+    "distinct_unvowelled_patterns": {
+      "total": 1366,
+      "cover_90_pct": 95,
+      "cover_99_pct": 443,
+      "cover_99_9_pct": 961
+    },
+    "clitics": {
+      "distinct_proclitic_combos": 86,
+      "distinct_enclitics": 34,
+      "top_proclitics": [
+        [
+          "<NONE>",
+          247255
+        ],
+        [
+          "ال",
+          143401
+        ],
+        [
+          "وَ",
+          41068
+        ],
+        [
+          "يَ",
+          28557
+        ],
+        [
+          "وَ+ال",
+          20366
+        ],
+        [
+          "بِ",
+          14523
+        ],
+        [
+          "يُ",
+          10218
+        ],
+        [
+          "فَ",
+          9607
+        ],
+        [
+          "بِ+ال",
+          6562
+        ],
+        [
+          "تَ",
+          5872
+        ],
+        [
+          "أَ",
+          5190
+        ],
+        [
+          "لِ+ال",
+          4958
+        ],
+        [
+          "لَ",
+          3834
+        ],
+        [
+          "وَ+يَ",
+          3437
+        ],
+        [
+          "لِ",
+          2933
+        ]
+      ],
+      "top_enclitics": [
+        [
+          "<NONE>",
+          480226
+        ],
+        [
+          "3ms_poss",
+          38288
+        ],
+        [
+          "3ms_dobj",
+          19245
+        ],
+        [
+          "3fs_poss",
+          6815
+        ],
+        [
+          "3fs_dobj",
+          3431
+        ],
+        [
+          "3mp_poss",
+          2891
+        ],
+        [
+          "3d_poss",
+          2762
+        ],
+        [
+          "3ms_pron",
+          2101
+        ],
+        [
+          "3d_dobj",
+          1631
+        ],
+        [
+          "1s_poss",
+          1247
+        ],
+        [
+          "1p_poss",
+          1063
+        ],
+        [
+          "mA_rel",
+          1044
+        ],
+        [
+          "2ms_poss",
+          508
+        ],
+        [
+          "3mp_dobj",
+          481
+        ],
+        [
+          "2ms_dobj",
+          440
+        ]
+      ]
+    },
+    "h1_holds": true,
+    "top_50_patterns": [
+      {
+        "rank": 1,
+        "vowelled_pattern": "1ا3",
+        "unvowelled_pattern": "1ا3",
+        "count": 32038,
+        "pct_of_real_root_tokens": 5.679,
+        "example_word": "وكانت"
+      },
+      {
+        "rank": 2,
+        "vowelled_pattern": "1َ2ْ3",
+        "unvowelled_pattern": "123",
+        "count": 30908,
+        "pct_of_real_root_tokens": 5.478,
+        "example_word": "شعب"
+      },
+      {
+        "rank": 3,
+        "vowelled_pattern": "1َ2َ3",
+        "unvowelled_pattern": "123",
+        "count": 26138,
+        "pct_of_real_root_tokens": 4.633,
+        "example_word": "سفر"
+      },
+      {
+        "rank": 4,
+        "vowelled_pattern": "1ا2ِ3",
+        "unvowelled_pattern": "1ا23",
+        "count": 16454,
+        "pct_of_real_root_tokens": 2.916,
+        "example_word": "سيبارك"
+      },
+      {
+        "rank": 5,
+        "vowelled_pattern": "1َ2ِي3",
+        "unvowelled_pattern": "12ي3",
+        "count": 16041,
+        "pct_of_real_root_tokens": 2.843,
+        "example_word": "قَرِيبَةٌ"
+      },
+      {
+        "rank": 6,
+        "vowelled_pattern": "1َوْ3",
+        "unvowelled_pattern": "1و3",
+        "count": 15746,
+        "pct_of_real_root_tokens": 2.791,
+        "example_word": "لِصَوْتِ"
+      },
+      {
+        "rank": 7,
+        "vowelled_pattern": "1َ2ّ",
+        "unvowelled_pattern": "12",
+        "count": 14486,
+        "pct_of_real_root_tokens": 2.568,
+        "example_word": "الرَّبُّ"
+      },
+      {
+        "rank": 8,
+        "vowelled_pattern": "1َيْ3",
+        "unvowelled_pattern": "1ي3",
+        "count": 12801,
+        "pct_of_real_root_tokens": 2.269,
+        "example_word": "خَيْرًا"
+      },
+      {
+        "rank": 9,
+        "vowelled_pattern": "1ُ2ْ3",
+        "unvowelled_pattern": "123",
+        "count": 11413,
+        "pct_of_real_root_tokens": 2.023,
+        "example_word": "بعد"
+      },
+      {
+        "rank": 10,
+        "vowelled_pattern": "1َ2ا3",
+        "unvowelled_pattern": "12ا3",
+        "count": 9975,
+        "pct_of_real_root_tokens": 1.768,
+        "example_word": "الخلاص"
+      },
+      {
+        "rank": 11,
+        "vowelled_pattern": "1ِ2ْ3",
+        "unvowelled_pattern": "123",
+        "count": 9572,
+        "pct_of_real_root_tokens": 1.697,
+        "example_word": "مثل"
+      },
+      {
+        "rank": 12,
+        "vowelled_pattern": "1ِي3",
+        "unvowelled_pattern": "1ي3",
+        "count": 9497,
+        "pct_of_real_root_tokens": 1.683,
+        "example_word": "وليس"
+      },
+      {
+        "rank": 13,
+        "vowelled_pattern": "1ُ2ُو3",
+        "unvowelled_pattern": "12و3",
+        "count": 9494,
+        "pct_of_real_root_tokens": 1.683,
+        "example_word": "حُصُولِهِمْ"
+      },
+      {
+        "rank": 14,
+        "vowelled_pattern": "1ِ2ا3",
+        "unvowelled_pattern": "12ا3",
+        "count": 8968,
+        "pct_of_real_root_tokens": 1.59,
+        "example_word": "دراسات"
+      },
+      {
+        "rank": 15,
+        "vowelled_pattern": "1ُو3",
+        "unvowelled_pattern": "1و3",
+        "count": 8872,
+        "pct_of_real_root_tokens": 1.573,
+        "example_word": "فَيَقُولُ"
+      },
+      {
+        "rank": 16,
+        "vowelled_pattern": "1ْ2َ3",
+        "unvowelled_pattern": "123",
+        "count": 8412,
+        "pct_of_real_root_tokens": 1.491,
+        "example_word": "لِيَفْرَحَ"
+      },
+      {
+        "rank": 17,
+        "vowelled_pattern": "أَ1ْ2َ3",
+        "unvowelled_pattern": "أ123",
+        "count": 8073,
+        "pct_of_real_root_tokens": 1.431,
+        "example_word": "أعْلَنَتْ"
+      },
+      {
+        "rank": 18,
+        "vowelled_pattern": "مَ1ْ2َ3",
+        "unvowelled_pattern": "م123",
+        "count": 7171,
+        "pct_of_real_root_tokens": 1.271,
+        "example_word": "بِالْمَرْكَزِ"
+      },
+      {
+        "rank": 19,
+        "vowelled_pattern": "1ا2ِي",
+        "unvowelled_pattern": "1ا2ي",
+        "count": 6975,
+        "pct_of_real_root_tokens": 1.236,
+        "example_word": "التالية"
+      },
+      {
+        "rank": 20,
+        "vowelled_pattern": "تَ1ْ2ِي3",
+        "unvowelled_pattern": "ت12ي3",
+        "count": 6730,
+        "pct_of_real_root_tokens": 1.193,
+        "example_word": "الترتيب"
+      },
+      {
+        "rank": 21,
+        "vowelled_pattern": "اِ1ْ2",
+        "unvowelled_pattern": "ا12",
+        "count": 6676,
+        "pct_of_real_root_tokens": 1.183,
+        "example_word": "ابْنَ"
+      },
+      {
+        "rank": 22,
+        "vowelled_pattern": "1َ2َّ3",
+        "unvowelled_pattern": "123",
+        "count": 6554,
+        "pct_of_real_root_tokens": 1.162,
+        "example_word": "صَرْحًا"
+      },
+      {
+        "rank": 23,
+        "vowelled_pattern": "1ُ2ّ",
+        "unvowelled_pattern": "12",
+        "count": 5803,
+        "pct_of_real_root_tokens": 1.029,
+        "example_word": "كُلِّ"
+      },
+      {
+        "rank": 24,
+        "vowelled_pattern": "1ْ2ِ3",
+        "unvowelled_pattern": "123",
+        "count": 5684,
+        "pct_of_real_root_tokens": 1.007,
+        "example_word": "يَرْجعُ"
+      },
+      {
+        "rank": 25,
+        "vowelled_pattern": "أَ1ْ2ا3",
+        "unvowelled_pattern": "أ12ا3",
+        "count": 5649,
+        "pct_of_real_root_tokens": 1.001,
+        "example_word": "الْأحْدَاثِ"
+      },
+      {
+        "rank": 26,
+        "vowelled_pattern": "1ِ2ّ",
+        "unvowelled_pattern": "12",
+        "count": 5203,
+        "pct_of_real_root_tokens": 0.922,
+        "example_word": "ستحل"
+      },
+      {
+        "rank": 27,
+        "vowelled_pattern": "إِ2ّ",
+        "unvowelled_pattern": "إ2",
+        "count": 4862,
+        "pct_of_real_root_tokens": 0.862,
+        "example_word": "إنها"
+      },
+      {
+        "rank": 28,
+        "vowelled_pattern": "وَ2ْ3",
+        "unvowelled_pattern": "و23",
+        "count": 4806,
+        "pct_of_real_root_tokens": 0.852,
+        "example_word": "وضع"
+      },
+      {
+        "rank": 29,
+        "vowelled_pattern": "مُ1َ2َّ3",
+        "unvowelled_pattern": "م123",
+        "count": 4758,
+        "pct_of_real_root_tokens": 0.843,
+        "example_word": "ملخص"
+      },
+      {
+        "rank": 30,
+        "vowelled_pattern": "1ْ2ُ3",
+        "unvowelled_pattern": "123",
+        "count": 4567,
+        "pct_of_real_root_tokens": 0.809,
+        "example_word": "لِيُحْدِرَ"
+      },
+      {
+        "rank": 31,
+        "vowelled_pattern": "1ائِ3",
+        "unvowelled_pattern": "1ائ3",
+        "count": 4472,
+        "pct_of_real_root_tokens": 0.793,
+        "example_word": "الْفَائِزُونَ"
+      },
+      {
+        "rank": 32,
+        "vowelled_pattern": "مَ1ْ2ُو3",
+        "unvowelled_pattern": "م12و3",
+        "count": 4287,
+        "pct_of_real_root_tokens": 0.76,
+        "example_word": "الْمَكْتُوبَةَ"
+      },
+      {
+        "rank": 33,
+        "vowelled_pattern": "1َ2ا",
+        "unvowelled_pattern": "12ا",
+        "count": 4259,
+        "pct_of_real_root_tokens": 0.755,
+        "example_word": "لغزاً"
+      },
+      {
+        "rank": 34,
+        "vowelled_pattern": "1َ2ِ3",
+        "unvowelled_pattern": "123",
+        "count": 4120,
+        "pct_of_real_root_tokens": 0.73,
+        "example_word": "الْكَلِمَةُ"
+      },
+      {
+        "rank": 35,
+        "vowelled_pattern": "1ِ2اي",
+        "unvowelled_pattern": "12اي",
+        "count": 4048,
+        "pct_of_real_root_tokens": 0.717,
+        "example_word": "بِدَايَةِ"
+      },
+      {
+        "rank": 36,
+        "vowelled_pattern": "إِ1ْ2ا3",
+        "unvowelled_pattern": "إ12ا3",
+        "count": 3922,
+        "pct_of_real_root_tokens": 0.695,
+        "example_word": "إنْجَابَ"
+      },
+      {
+        "rank": 37,
+        "vowelled_pattern": "1َيِّ3",
+        "unvowelled_pattern": "1ي3",
+        "count": 3670,
+        "pct_of_real_root_tokens": 0.65,
+        "example_word": "الطَّيِّب"
+      },
+      {
+        "rank": 38,
+        "vowelled_pattern": "أَ2ْ3",
+        "unvowelled_pattern": "أ23",
+        "count": 3590,
+        "pct_of_real_root_tokens": 0.636,
+        "example_word": "لأَجْلِنَا"
+      },
+      {
+        "rank": 39,
+        "vowelled_pattern": "2ِ3",
+        "unvowelled_pattern": "23",
+        "count": 3320,
+        "pct_of_real_root_tokens": 0.588,
+        "example_word": "نجد"
+      },
+      {
+        "rank": 40,
+        "vowelled_pattern": "1ُ3",
+        "unvowelled_pattern": "13",
+        "count": 3274,
+        "pct_of_real_root_tokens": 0.58,
+        "example_word": "كنت"
+      },
+      {
+        "rank": 41,
+        "vowelled_pattern": "1ِ2َ3",
+        "unvowelled_pattern": "123",
+        "count": 3057,
+        "pct_of_real_root_tokens": 0.542,
+        "example_word": "قَبْلَ"
+      },
+      {
+        "rank": 42,
+        "vowelled_pattern": "وا2ِ3",
+        "unvowelled_pattern": "وا23",
+        "count": 2995,
+        "pct_of_real_root_tokens": 0.531,
+        "example_word": "يُوافِقُ"
+      },
+      {
+        "rank": 43,
+        "vowelled_pattern": "أَ2َ3",
+        "unvowelled_pattern": "أ23",
+        "count": 2820,
+        "pct_of_real_root_tokens": 0.5,
+        "example_word": "أَحَدَ"
+      },
+      {
+        "rank": 44,
+        "vowelled_pattern": "تَ1َ2َّ3",
+        "unvowelled_pattern": "ت123",
+        "count": 2801,
+        "pct_of_real_root_tokens": 0.496,
+        "example_word": "يتحدث"
+      },
+      {
+        "rank": 45,
+        "vowelled_pattern": "ا2لّٰ3",
+        "unvowelled_pattern": "ا2ل3",
+        "count": 2735,
+        "pct_of_real_root_tokens": 0.485,
+        "example_word": "الله"
+      },
+      {
+        "rank": 46,
+        "vowelled_pattern": "اِ1ْتِ2ا3",
+        "unvowelled_pattern": "ا1ت2ا3",
+        "count": 2574,
+        "pct_of_real_root_tokens": 0.456,
+        "example_word": "انتباهي"
+      },
+      {
+        "rank": 47,
+        "vowelled_pattern": "1ِواي",
+        "unvowelled_pattern": "1واي",
+        "count": 2480,
+        "pct_of_real_root_tokens": 0.44,
+        "example_word": "الرِّوَايَةِ"
+      },
+      {
+        "rank": 48,
+        "vowelled_pattern": "1ْتَ2ِ3",
+        "unvowelled_pattern": "1ت23",
+        "count": 2456,
+        "pct_of_real_root_tokens": 0.435,
+        "example_word": "يُعْتَرَفُ"
+      },
+      {
+        "rank": 49,
+        "vowelled_pattern": "1َ2ِّ3",
+        "unvowelled_pattern": "123",
+        "count": 2375,
+        "pct_of_real_root_tokens": 0.421,
+        "example_word": "يَصْعَدُ"
+      },
+      {
+        "rank": 50,
+        "vowelled_pattern": "1ْ2ِي",
+        "unvowelled_pattern": "12ي",
+        "count": 2308,
+        "pct_of_real_root_tokens": 0.409,
+        "example_word": "يَعْنِي"
+      }
+    ],
+    "top_50_roots": [
+      {
+        "rank": 1,
+        "root": "ق.#.ل",
+        "count": 33895,
+        "pct_of_real_root_tokens": 6.008,
+        "example_word": "فَيَقُولُ"
+      },
+      {
+        "rank": 2,
+        "root": "ك.#.ن",
+        "count": 10886,
+        "pct_of_real_root_tokens": 1.929,
+        "example_word": "وكانت"
+      },
+      {
+        "rank": 3,
+        "root": "ص.ح.ح",
+        "count": 8392,
+        "pct_of_real_root_tokens": 1.487,
+        "example_word": "صِحَّتِهِمْ"
+      },
+      {
+        "rank": 4,
+        "root": "ب.ن.#",
+        "count": 7550,
+        "pct_of_real_root_tokens": 1.338,
+        "example_word": "بِبِنَاءِ"
+      },
+      {
+        "rank": 5,
+        "root": "غ.#.ر",
+        "count": 7519,
+        "pct_of_real_root_tokens": 1.333,
+        "example_word": "لِغَيْرِ"
+      },
+      {
+        "rank": 6,
+        "root": "ذ.ه.ب",
+        "count": 5869,
+        "pct_of_real_root_tokens": 1.04,
+        "example_word": "تذهب"
+      },
+      {
+        "rank": 7,
+        "root": "ق.ض.#",
+        "count": 5441,
+        "pct_of_real_root_tokens": 0.964,
+        "example_word": "يُقَاضُونَ"
+      },
+      {
+        "rank": 8,
+        "root": "ج.م.ع",
+        "count": 5124,
+        "pct_of_real_root_tokens": 0.908,
+        "example_word": "مَجْمُوعَتِهِ"
+      },
+      {
+        "rank": 9,
+        "root": "ذ.ك.ر",
+        "count": 4978,
+        "pct_of_real_root_tokens": 0.882,
+        "example_word": "ذاكراً"
+      },
+      {
+        "rank": 10,
+        "root": "#.ن.ن",
+        "count": 4874,
+        "pct_of_real_root_tokens": 0.864,
+        "example_word": "إنها"
+      },
+      {
+        "rank": 11,
+        "root": "ق.د.م",
+        "count": 4727,
+        "pct_of_real_root_tokens": 0.838,
+        "example_word": "قَدَّمَ"
+      },
+      {
+        "rank": 12,
+        "root": "ج.#.ز",
+        "count": 4650,
+        "pct_of_real_root_tokens": 0.824,
+        "example_word": "بِجَائِزَةِ"
+      },
+      {
+        "rank": 13,
+        "root": "ص.ل.#",
+        "count": 4592,
+        "pct_of_real_root_tokens": 0.814,
+        "example_word": "صَلَاةِ"
+      },
+      {
+        "rank": 14,
+        "root": "ص.ح.ب",
+        "count": 4481,
+        "pct_of_real_root_tokens": 0.794,
+        "example_word": "الْمُصَاحِبَةِ"
+      },
+      {
+        "rank": 15,
+        "root": "ظ.ه.ر",
+        "count": 4261,
+        "pct_of_real_root_tokens": 0.755,
+        "example_word": "ظَهْرُهُ"
+      },
+      {
+        "rank": 16,
+        "root": "خ.ل.ف",
+        "count": 4257,
+        "pct_of_real_root_tokens": 0.755,
+        "example_word": "بِمُخْتَلَفِ"
+      },
+      {
+        "rank": 17,
+        "root": "ط.ل.ق",
+        "count": 4178,
+        "pct_of_real_root_tokens": 0.741,
+        "example_word": "اْنْطَلَقَتْ"
+      },
+      {
+        "rank": 18,
+        "root": "#.ح.د",
+        "count": 4103,
+        "pct_of_real_root_tokens": 0.727,
+        "example_word": "إحْدَى"
+      },
+      {
+        "rank": 19,
+        "root": "ف.ر.ع",
+        "count": 3948,
+        "pct_of_real_root_tokens": 0.7,
+        "example_word": "الْفَرْعِ"
+      },
+      {
+        "rank": 20,
+        "root": "ق.ب.ل",
+        "count": 3885,
+        "pct_of_real_root_tokens": 0.689,
+        "example_word": "قَبْلَ"
+      },
+      {
+        "rank": 21,
+        "root": "ر.#.#",
+        "count": 3847,
+        "pct_of_real_root_tokens": 0.682,
+        "example_word": "الرِّوَايَةِ"
+      },
+      {
+        "rank": 22,
+        "root": "#.ج.ب",
+        "count": 3575,
+        "pct_of_real_root_tokens": 0.634,
+        "example_word": "يَجِبُ"
+      },
+      {
+        "rank": 23,
+        "root": "ش.ر.ح",
+        "count": 3503,
+        "pct_of_real_root_tokens": 0.621,
+        "example_word": "وَشَرَائِحِ"
+      },
+      {
+        "rank": 24,
+        "root": "د.#.ن",
+        "count": 3333,
+        "pct_of_real_root_tokens": 0.591,
+        "example_word": "دُونَ"
+      },
+      {
+        "rank": 25,
+        "root": "ث.ن.#",
+        "count": 3175,
+        "pct_of_real_root_tokens": 0.563,
+        "example_word": "التثنية"
+      },
+      {
+        "rank": 26,
+        "root": "ب.#.ن",
+        "count": 3139,
+        "pct_of_real_root_tokens": 0.556,
+        "example_word": "بَيْنَ"
+      },
+      {
+        "rank": 27,
+        "root": "خ.#.ر",
+        "count": 3133,
+        "pct_of_real_root_tokens": 0.555,
+        "example_word": "خَيْرًا"
+      },
+      {
+        "rank": 28,
+        "root": "#.م.م",
+        "count": 3125,
+        "pct_of_real_root_tokens": 0.554,
+        "example_word": "بِأُمِّ"
+      },
+      {
+        "rank": 29,
+        "root": "ب.ع.د",
+        "count": 3070,
+        "pct_of_real_root_tokens": 0.544,
+        "example_word": "بَعِيدَةً"
+      },
+      {
+        "rank": 30,
+        "root": "ك.ل.م",
+        "count": 2973,
+        "pct_of_real_root_tokens": 0.527,
+        "example_word": "الْكَلِمَةُ"
+      },
+      {
+        "rank": 31,
+        "root": "ع.ل.م",
+        "count": 2972,
+        "pct_of_real_root_tokens": 0.527,
+        "example_word": "علم"
+      },
+      {
+        "rank": 32,
+        "root": "#.ج.ه",
+        "count": 2906,
+        "pct_of_real_root_tokens": 0.515,
+        "example_word": "الْوَجْهِ"
+      },
+      {
+        "rank": 33,
+        "root": "#.ل.ه",
+        "count": 2854,
+        "pct_of_real_root_tokens": 0.506,
+        "example_word": "إِلهُكَ"
+      },
+      {
+        "rank": 34,
+        "root": "ر.ع.#",
+        "count": 2763,
+        "pct_of_real_root_tokens": 0.49,
+        "example_word": "الرِّعَايَةِ"
+      },
+      {
+        "rank": 35,
+        "root": "ث.م.م",
+        "count": 2758,
+        "pct_of_real_root_tokens": 0.489,
+        "example_word": "ثم"
+      },
+      {
+        "rank": 36,
+        "root": "ص.ن.ف",
+        "count": 2739,
+        "pct_of_real_root_tokens": 0.485,
+        "example_word": "تَصْنِيفُهَا"
+      },
+      {
+        "rank": 37,
+        "root": "س.ل.م",
+        "count": 2694,
+        "pct_of_real_root_tokens": 0.477,
+        "example_word": "مُسْلِمِي"
+      },
+      {
+        "rank": 38,
+        "root": "ت.م.م",
+        "count": 2620,
+        "pct_of_real_root_tokens": 0.464,
+        "example_word": "لِيَتَمَكَّنَ"
+      },
+      {
+        "rank": 39,
+        "root": "ن.ه.#",
+        "count": 2607,
+        "pct_of_real_root_tokens": 0.462,
+        "example_word": "إِنْهَاءِ"
+      },
+      {
+        "rank": 40,
+        "root": "ح.ك.م",
+        "count": 2593,
+        "pct_of_real_root_tokens": 0.46,
+        "example_word": "مَحَاكِمِ"
+      },
+      {
+        "rank": 41,
+        "root": "ح.ق.ق",
+        "count": 2589,
+        "pct_of_real_root_tokens": 0.459,
+        "example_word": "تَحَقَّقَ"
+      },
+      {
+        "rank": 42,
+        "root": "#.خ.ر",
+        "count": 2588,
+        "pct_of_real_root_tokens": 0.459,
+        "example_word": "الأخيرة"
+      },
+      {
+        "rank": 43,
+        "root": "ق.#.م",
+        "count": 2555,
+        "pct_of_real_root_tokens": 0.453,
+        "example_word": "أَقَامَهُ"
+      },
+      {
+        "rank": 44,
+        "root": "ح.ر.م",
+        "count": 2491,
+        "pct_of_real_root_tokens": 0.442,
+        "example_word": "وَالْاِحْتِرَامِ"
+      },
+      {
+        "rank": 45,
+        "root": "#.ب.#",
+        "count": 2480,
+        "pct_of_real_root_tokens": 0.44,
+        "example_word": "الْأَبُ"
+      },
+      {
+        "rank": 46,
+        "root": "خ.ر.ج",
+        "count": 2463,
+        "pct_of_real_root_tokens": 0.437,
+        "example_word": "لِلْمُخْرِجِ"
+      },
+      {
+        "rank": 47,
+        "root": "ك.ث.ر",
+        "count": 2452,
+        "pct_of_real_root_tokens": 0.435,
+        "example_word": "كثيراً"
+      },
+      {
+        "rank": 48,
+        "root": "ع.ن.د",
+        "count": 2415,
+        "pct_of_real_root_tokens": 0.428,
+        "example_word": "عندما"
+      },
+      {
+        "rank": 49,
+        "root": "ب.#.ع",
+        "count": 2409,
+        "pct_of_real_root_tokens": 0.427,
+        "example_word": "بَاعَ"
+      },
+      {
+        "rank": 50,
+        "root": "#.ل.#",
+        "count": 2405,
+        "pct_of_real_root_tokens": 0.426,
+        "example_word": "الْأُولَى"
+      }
+    ]
+  },
+  "wikipedia": {
+    "corpus": "train_wiki.txt",
+    "is_vowelled": false,
+    "total_tokens_read": 1000000,
+    "wall_time_seconds": 634.14,
+    "tokens_per_second": 1576.9,
+    "category_shares": {
+      "real_root": {
+        "count": 595046,
+        "pct": 59.5
+      },
+      "particle_pseudo_root": {
+        "count": 348261,
+        "pct": 34.83
+      },
+      "NTWS": {
+        "count": 56684,
+        "pct": 5.67
+      },
+      "no_analysis": {
+        "count": 9,
+        "pct": 0.0
+      }
+    },
+    "real_root_tokens": 595046,
+    "distinct_roots": {
+      "total": 2972,
+      "cover_90_pct": 652,
+      "cover_99_pct": 1625,
+      "cover_99_9_pct": 2504
+    },
+    "distinct_vowelled_patterns": {
+      "total": 2630,
+      "cover_90_pct": 340,
+      "cover_99_pct": 1160,
+      "cover_99_9_pct": 2094
+    },
+    "distinct_unvowelled_patterns": {
+      "total": 1735,
+      "cover_90_pct": 171,
+      "cover_99_pct": 656,
+      "cover_99_9_pct": 1282
+    },
+    "clitics": {
+      "distinct_proclitic_combos": 94,
+      "distinct_enclitics": 34,
+      "top_proclitics": [
+        [
+          "<NONE>",
+          288291
+        ],
+        [
+          "ال",
+          171245
+        ],
+        [
+          "وَ",
+          25547
+        ],
+        [
+          "بِ",
+          16667
+        ],
+        [
+          "يَ",
+          14282
+        ],
+        [
+          "وَ+ال",
+          10733
+        ],
+        [
+          "تَ",
+          10381
+        ],
+        [
+          "لِ+ال",
+          8796
+        ],
+        [
+          "لِ",
+          7846
+        ],
+        [
+          "يُ",
+          7158
+        ],
+        [
+          "بِ+ال",
+          5661
+        ],
+        [
+          "تُ",
+          4612
+        ],
+        [
+          "لَ",
+          4206
+        ],
+        [
+          "فَ",
+          3003
+        ],
+        [
+          "وَ+يَ",
+          2380
+        ]
+      ],
+      "top_enclitics": [
+        [
+          "<NONE>",
+          556813
+        ],
+        [
+          "3ms_poss",
+          15340
+        ],
+        [
+          "3fs_poss",
+          7496
+        ],
+        [
+          "3ms_dobj",
+          3321
+        ],
+        [
+          "1s_poss",
+          3180
+        ],
+        [
+          "3fs_dobj",
+          2411
+        ],
+        [
+          "3mp_poss",
+          2152
+        ],
+        [
+          "mA_sub",
+          898
+        ],
+        [
+          "3mp_dobj",
+          491
+        ],
+        [
+          "2ms_poss",
+          403
+        ],
+        [
+          "3ms_pron",
+          369
+        ],
+        [
+          "3d_poss",
+          325
+        ],
+        [
+          "1p_poss",
+          321
+        ],
+        [
+          "2ms_dobj",
+          294
+        ],
+        [
+          "3fs_pron",
+          254
+        ]
+      ]
+    },
+    "h1_holds": false,
+    "top_50_patterns": [
+      {
+        "rank": 1,
+        "vowelled_pattern": "1َ2ْ3",
+        "unvowelled_pattern": "123",
+        "count": 27120,
+        "pct_of_real_root_tokens": 4.558,
+        "example_word": "غرب"
+      },
+      {
+        "rank": 2,
+        "vowelled_pattern": "1َ2َ3",
+        "unvowelled_pattern": "123",
+        "count": 24086,
+        "pct_of_real_root_tokens": 4.048,
+        "example_word": "ودفن"
+      },
+      {
+        "rank": 3,
+        "vowelled_pattern": "1ا3",
+        "unvowelled_pattern": "1ا3",
+        "count": 20745,
+        "pct_of_real_root_tokens": 3.486,
+        "example_word": "نَاكْ"
+      },
+      {
+        "rank": 4,
+        "vowelled_pattern": "1َ2ِي3",
+        "unvowelled_pattern": "12ي3",
+        "count": 19335,
+        "pct_of_real_root_tokens": 3.249,
+        "example_word": "نتيجة"
+      },
+      {
+        "rank": 5,
+        "vowelled_pattern": "1ا2ِ3",
+        "unvowelled_pattern": "1ا23",
+        "count": 17795,
+        "pct_of_real_root_tokens": 2.991,
+        "example_word": "عاصمة"
+      },
+      {
+        "rank": 6,
+        "vowelled_pattern": "1ِ2ا3",
+        "unvowelled_pattern": "12ا3",
+        "count": 11943,
+        "pct_of_real_root_tokens": 2.007,
+        "example_word": "سباق"
+      },
+      {
+        "rank": 7,
+        "vowelled_pattern": "1ِ2ْ3",
+        "unvowelled_pattern": "123",
+        "count": 10659,
+        "pct_of_real_root_tokens": 1.791,
+        "example_word": "عشر"
+      },
+      {
+        "rank": 8,
+        "vowelled_pattern": "1َ2ّ",
+        "unvowelled_pattern": "12",
+        "count": 10516,
+        "pct_of_real_root_tokens": 1.767,
+        "example_word": "حلّ"
+      },
+      {
+        "rank": 9,
+        "vowelled_pattern": "1ُ2ُو3",
+        "unvowelled_pattern": "12و3",
+        "count": 9673,
+        "pct_of_real_root_tokens": 1.626,
+        "example_word": "سقوط"
+      },
+      {
+        "rank": 10,
+        "vowelled_pattern": "1ُ2ْ3",
+        "unvowelled_pattern": "123",
+        "count": 9117,
+        "pct_of_real_root_tokens": 1.532,
+        "example_word": "وبعد"
+      },
+      {
+        "rank": 11,
+        "vowelled_pattern": "أَ1ْ2ا3",
+        "unvowelled_pattern": "أ12ا3",
+        "count": 8921,
+        "pct_of_real_root_tokens": 1.499,
+        "example_word": "أشخاص"
+      },
+      {
+        "rank": 12,
+        "vowelled_pattern": "تَ1ْ2ِي3",
+        "unvowelled_pattern": "ت12ي3",
+        "count": 8634,
+        "pct_of_real_root_tokens": 1.451,
+        "example_word": "وبالتحديد"
+      },
+      {
+        "rank": 13,
+        "vowelled_pattern": "1َ2ا3",
+        "unvowelled_pattern": "12ا3",
+        "count": 7029,
+        "pct_of_real_root_tokens": 1.181,
+        "example_word": "العلاقة"
+      },
+      {
+        "rank": 14,
+        "vowelled_pattern": "أَ1ْ2َ3",
+        "unvowelled_pattern": "أ123",
+        "count": 6948,
+        "pct_of_real_root_tokens": 1.168,
+        "example_word": "أحمد"
+      },
+      {
+        "rank": 15,
+        "vowelled_pattern": "1َوْ3",
+        "unvowelled_pattern": "1و3",
+        "count": 6483,
+        "pct_of_real_root_tokens": 1.089,
+        "example_word": "لًوًنْ"
+      },
+      {
+        "rank": 16,
+        "vowelled_pattern": "1ُو3",
+        "unvowelled_pattern": "1و3",
+        "count": 5969,
+        "pct_of_real_root_tokens": 1.003,
+        "example_word": "الصورة"
+      },
+      {
+        "rank": 17,
+        "vowelled_pattern": "مَ1ْ2َ3",
+        "unvowelled_pattern": "م123",
+        "count": 5787,
+        "pct_of_real_root_tokens": 0.973,
+        "example_word": "مقتل"
+      },
+      {
+        "rank": 18,
+        "vowelled_pattern": "1َيْ3",
+        "unvowelled_pattern": "1ي3",
+        "count": 5422,
+        "pct_of_real_root_tokens": 0.911,
+        "example_word": "وكيف"
+      },
+      {
+        "rank": 19,
+        "vowelled_pattern": "مَ1ْ2ُو3",
+        "unvowelled_pattern": "م12و3",
+        "count": 5203,
+        "pct_of_real_root_tokens": 0.874,
+        "example_word": "مبتورو"
+      },
+      {
+        "rank": 20,
+        "vowelled_pattern": "اِ1ْتِ2ا3",
+        "unvowelled_pattern": "ا1ت2ا3",
+        "count": 5106,
+        "pct_of_real_root_tokens": 0.858,
+        "example_word": "التقاط"
+      },
+      {
+        "rank": 21,
+        "vowelled_pattern": "1ْ2ِ3",
+        "unvowelled_pattern": "123",
+        "count": 4961,
+        "pct_of_real_root_tokens": 0.834,
+        "example_word": "يمكن"
+      },
+      {
+        "rank": 22,
+        "vowelled_pattern": "مُ1ا2َ3",
+        "unvowelled_pattern": "م1ا23",
+        "count": 4840,
+        "pct_of_real_root_tokens": 0.813,
+        "example_word": "المقاطعات"
+      },
+      {
+        "rank": 23,
+        "vowelled_pattern": "1َ2َ3ِيّ",
+        "unvowelled_pattern": "123ي",
+        "count": 4804,
+        "pct_of_real_root_tokens": 0.807,
+        "example_word": "مدني"
+      },
+      {
+        "rank": 24,
+        "vowelled_pattern": "1َ2ْ3ِيّ",
+        "unvowelled_pattern": "123ي",
+        "count": 4802,
+        "pct_of_real_root_tokens": 0.807,
+        "example_word": "الغربي"
+      },
+      {
+        "rank": 25,
+        "vowelled_pattern": "1ِ2ّ",
+        "unvowelled_pattern": "12",
+        "count": 4703,
+        "pct_of_real_root_tokens": 0.79,
+        "example_word": "ليتم"
+      },
+      {
+        "rank": 26,
+        "vowelled_pattern": "1ائِ3",
+        "unvowelled_pattern": "1ائ3",
+        "count": 4684,
+        "pct_of_real_root_tokens": 0.787,
+        "example_word": "جائزة"
+      },
+      {
+        "rank": 27,
+        "vowelled_pattern": "1ِي3",
+        "unvowelled_pattern": "1ي3",
+        "count": 4479,
+        "pct_of_real_root_tokens": 0.753,
+        "example_word": "قيمة"
+      },
+      {
+        "rank": 28,
+        "vowelled_pattern": "1ْ2َ3",
+        "unvowelled_pattern": "123",
+        "count": 4449,
+        "pct_of_real_root_tokens": 0.748,
+        "example_word": "تمنع"
+      },
+      {
+        "rank": 29,
+        "vowelled_pattern": "إِ1ْ2ا3",
+        "unvowelled_pattern": "إ12ا3",
+        "count": 4168,
+        "pct_of_real_root_tokens": 0.7,
+        "example_word": "بإطلاق"
+      },
+      {
+        "rank": 30,
+        "vowelled_pattern": "مُ1َ2َّ3",
+        "unvowelled_pattern": "م123",
+        "count": 4140,
+        "pct_of_real_root_tokens": 0.696,
+        "example_word": "المطبقة"
+      },
+      {
+        "rank": 31,
+        "vowelled_pattern": "1ُ2ّ",
+        "unvowelled_pattern": "12",
+        "count": 4119,
+        "pct_of_real_root_tokens": 0.692,
+        "example_word": "كل"
+      },
+      {
+        "rank": 32,
+        "vowelled_pattern": "1َيِّ3",
+        "unvowelled_pattern": "1ي3",
+        "count": 3929,
+        "pct_of_real_root_tokens": 0.66,
+        "example_word": "بين"
+      },
+      {
+        "rank": 33,
+        "vowelled_pattern": "1ا2ِي",
+        "unvowelled_pattern": "1ا2ي",
+        "count": 3893,
+        "pct_of_real_root_tokens": 0.654,
+        "example_word": "الثاني"
+      },
+      {
+        "rank": 34,
+        "vowelled_pattern": "1َ2ِ3",
+        "unvowelled_pattern": "123",
+        "count": 3610,
+        "pct_of_real_root_tokens": 0.607,
+        "example_word": "لعبت"
+      },
+      {
+        "rank": 35,
+        "vowelled_pattern": "1َ2َّ3",
+        "unvowelled_pattern": "123",
+        "count": 3370,
+        "pct_of_real_root_tokens": 0.566,
+        "example_word": "لشكلها"
+      },
+      {
+        "rank": 36,
+        "vowelled_pattern": "مَ1ا2ِ3",
+        "unvowelled_pattern": "م1ا23",
+        "count": 3328,
+        "pct_of_real_root_tokens": 0.559,
+        "example_word": "مراحل"
+      },
+      {
+        "rank": 37,
+        "vowelled_pattern": "1َ2",
+        "unvowelled_pattern": "12",
+        "count": 3173,
+        "pct_of_real_root_tokens": 0.533,
+        "example_word": "سنة"
+      },
+      {
+        "rank": 38,
+        "vowelled_pattern": "تَ1َ2َّ3",
+        "unvowelled_pattern": "ت123",
+        "count": 3160,
+        "pct_of_real_root_tokens": 0.531,
+        "example_word": "وتحدث"
+      },
+      {
+        "rank": 39,
+        "vowelled_pattern": "1ا2ّ",
+        "unvowelled_pattern": "1ا2",
+        "count": 3073,
+        "pct_of_real_root_tokens": 0.516,
+        "example_word": "خاص"
+      },
+      {
+        "rank": 40,
+        "vowelled_pattern": "1ْ2ُ3",
+        "unvowelled_pattern": "123",
+        "count": 2921,
+        "pct_of_real_root_tokens": 0.491,
+        "example_word": "يحدث"
+      },
+      {
+        "rank": 41,
+        "vowelled_pattern": "1ُ2",
+        "unvowelled_pattern": "12",
+        "count": 2829,
+        "pct_of_real_root_tokens": 0.475,
+        "example_word": "كرة"
+      },
+      {
+        "rank": 42,
+        "vowelled_pattern": "أَ2ْ3",
+        "unvowelled_pattern": "أ23",
+        "count": 2805,
+        "pct_of_real_root_tokens": 0.471,
+        "example_word": "أصل"
+      },
+      {
+        "rank": 43,
+        "vowelled_pattern": "1ا2َ3",
+        "unvowelled_pattern": "1ا23",
+        "count": 2752,
+        "pct_of_real_root_tokens": 0.462,
+        "example_word": "تابع"
+      },
+      {
+        "rank": 44,
+        "vowelled_pattern": "1َ2ِّ3",
+        "unvowelled_pattern": "123",
+        "count": 2661,
+        "pct_of_real_root_tokens": 0.447,
+        "example_word": "فأجهز"
+      },
+      {
+        "rank": 45,
+        "vowelled_pattern": "إِ1ا3",
+        "unvowelled_pattern": "إ1ا3",
+        "count": 2653,
+        "pct_of_real_root_tokens": 0.446,
+        "example_word": "الإعاقة"
+      },
+      {
+        "rank": 46,
+        "vowelled_pattern": "1ِ2ْ3ِيّ",
+        "unvowelled_pattern": "123ي",
+        "count": 2623,
+        "pct_of_real_root_tokens": 0.441,
+        "example_word": "جنسيات"
+      },
+      {
+        "rank": 47,
+        "vowelled_pattern": "وا2ِ3",
+        "unvowelled_pattern": "وا23",
+        "count": 2540,
+        "pct_of_real_root_tokens": 0.427,
+        "example_word": "واحد"
+      },
+      {
+        "rank": 48,
+        "vowelled_pattern": "1ْتَ2ِ3",
+        "unvowelled_pattern": "1ت23",
+        "count": 2458,
+        "pct_of_real_root_tokens": 0.413,
+        "example_word": "أنتقل"
+      },
+      {
+        "rank": 49,
+        "vowelled_pattern": "1ِيا3",
+        "unvowelled_pattern": "1يا3",
+        "count": 2402,
+        "pct_of_real_root_tokens": 0.404,
+        "example_word": "رياضة"
+      },
+      {
+        "rank": 50,
+        "vowelled_pattern": "وَ2ْ3",
+        "unvowelled_pattern": "و23",
+        "count": 2400,
+        "pct_of_real_root_tokens": 0.403,
+        "example_word": "وضع"
+      }
+    ],
+    "top_50_roots": [
+      {
+        "rank": 1,
+        "root": "ك.#.ن",
+        "count": 11713,
+        "pct_of_real_root_tokens": 1.968,
+        "example_word": "كان"
+      },
+      {
+        "rank": 2,
+        "root": "ج.م.ع",
+        "count": 5984,
+        "pct_of_real_root_tokens": 1.006,
+        "example_word": "المجموعات"
+      },
+      {
+        "rank": 3,
+        "root": "ع.ل.م",
+        "count": 5837,
+        "pct_of_real_root_tokens": 0.981,
+        "example_word": "العالم"
+      },
+      {
+        "rank": 4,
+        "root": "ع.#.م",
+        "count": 5397,
+        "pct_of_real_root_tokens": 0.907,
+        "example_word": "عام"
+      },
+      {
+        "rank": 5,
+        "root": "#.ح.د",
+        "count": 4790,
+        "pct_of_real_root_tokens": 0.805,
+        "example_word": "المتحدة"
+      },
+      {
+        "rank": 6,
+        "root": "ع.د.د",
+        "count": 4645,
+        "pct_of_real_root_tokens": 0.781,
+        "example_word": "عديدة"
+      },
+      {
+        "rank": 7,
+        "root": "ع.م.ل",
+        "count": 4623,
+        "pct_of_real_root_tokens": 0.777,
+        "example_word": "يعمل"
+      },
+      {
+        "rank": 8,
+        "root": "د.#.ر",
+        "count": 4426,
+        "pct_of_real_root_tokens": 0.744,
+        "example_word": "بدائرة"
+      },
+      {
+        "rank": 9,
+        "root": "ق.#.م",
+        "count": 4259,
+        "pct_of_real_root_tokens": 0.716,
+        "example_word": "وقام"
+      },
+      {
+        "rank": 10,
+        "root": "ل.ع.ب",
+        "count": 4071,
+        "pct_of_real_root_tokens": 0.684,
+        "example_word": "يلعب"
+      },
+      {
+        "rank": 11,
+        "root": "م.ث.ل",
+        "count": 3874,
+        "pct_of_real_root_tokens": 0.651,
+        "example_word": "ومثال"
+      },
+      {
+        "rank": 12,
+        "root": "ح.#.ل",
+        "count": 3865,
+        "pct_of_real_root_tokens": 0.65,
+        "example_word": "الحالات"
+      },
+      {
+        "rank": 13,
+        "root": "ب.ع.د",
+        "count": 3464,
+        "pct_of_real_root_tokens": 0.582,
+        "example_word": "وبعد"
+      },
+      {
+        "rank": 14,
+        "root": "ب.#.ن",
+        "count": 3348,
+        "pct_of_real_root_tokens": 0.563,
+        "example_word": "بين"
+      },
+      {
+        "rank": 15,
+        "root": "ت.م.م",
+        "count": 3264,
+        "pct_of_real_root_tokens": 0.549,
+        "example_word": "تم"
+      },
+      {
+        "rank": 16,
+        "root": "#.ل.#",
+        "count": 3243,
+        "pct_of_real_root_tokens": 0.545,
+        "example_word": "الولايات"
+      },
+      {
+        "rank": 17,
+        "root": "ق.ب.ل",
+        "count": 3103,
+        "pct_of_real_root_tokens": 0.521,
+        "example_word": "قبل"
+      },
+      {
+        "rank": 18,
+        "root": "#.ق.ع",
+        "count": 3060,
+        "pct_of_real_root_tokens": 0.514,
+        "example_word": "يقع"
+      },
+      {
+        "rank": 19,
+        "root": "ح.#.#",
+        "count": 2986,
+        "pct_of_real_root_tokens": 0.502,
+        "example_word": "الحيوية"
+      },
+      {
+        "rank": 20,
+        "root": "ب.ن.#",
+        "count": 2931,
+        "pct_of_real_root_tokens": 0.493,
+        "example_word": "بناء"
+      },
+      {
+        "rank": 21,
+        "root": "س.م.#",
+        "count": 2861,
+        "pct_of_real_root_tokens": 0.481,
+        "example_word": "تسمي"
+      },
+      {
+        "rank": 22,
+        "root": "س.ن.#",
+        "count": 2848,
+        "pct_of_real_root_tokens": 0.479,
+        "example_word": "سنة"
+      },
+      {
+        "rank": 23,
+        "root": "ق.د.م",
+        "count": 2802,
+        "pct_of_real_root_tokens": 0.471,
+        "example_word": "قادمين"
+      },
+      {
+        "rank": 24,
+        "root": "ش.ك.ل",
+        "count": 2798,
+        "pct_of_real_root_tokens": 0.47,
+        "example_word": "لشكلها"
+      },
+      {
+        "rank": 25,
+        "root": "ك.ت.ب",
+        "count": 2762,
+        "pct_of_real_root_tokens": 0.464,
+        "example_word": "مكتب"
+      },
+      {
+        "rank": 26,
+        "root": "ع.#.د",
+        "count": 2681,
+        "pct_of_real_root_tokens": 0.451,
+        "example_word": "عاد"
+      },
+      {
+        "rank": 27,
+        "root": "غ.#.ر",
+        "count": 2674,
+        "pct_of_real_root_tokens": 0.449,
+        "example_word": "وغيرها"
+      },
+      {
+        "rank": 28,
+        "root": "خ.د.م",
+        "count": 2669,
+        "pct_of_real_root_tokens": 0.449,
+        "example_word": "المستخدم"
+      },
+      {
+        "rank": 29,
+        "root": "#.ص.ل",
+        "count": 2658,
+        "pct_of_real_root_tokens": 0.447,
+        "example_word": "أصل"
+      },
+      {
+        "rank": 30,
+        "root": "ر.#.س",
+        "count": 2629,
+        "pct_of_real_root_tokens": 0.442,
+        "example_word": "رأسه"
+      },
+      {
+        "rank": 31,
+        "root": "ك.ل.ل",
+        "count": 2518,
+        "pct_of_real_root_tokens": 0.423,
+        "example_word": "كل"
+      },
+      {
+        "rank": 32,
+        "root": "#.#.ل",
+        "count": 2462,
+        "pct_of_real_root_tokens": 0.414,
+        "example_word": "الأول"
+      },
+      {
+        "rank": 33,
+        "root": "ح.د.ث",
+        "count": 2455,
+        "pct_of_real_root_tokens": 0.413,
+        "example_word": "أحداث"
+      },
+      {
+        "rank": 34,
+        "root": "#.خ.ر",
+        "count": 2434,
+        "pct_of_real_root_tokens": 0.409,
+        "example_word": "أخرى"
+      },
+      {
+        "rank": 35,
+        "root": "م.د.ن",
+        "count": 2404,
+        "pct_of_real_root_tokens": 0.404,
+        "example_word": "مدني"
+      },
+      {
+        "rank": 36,
+        "root": "ك.ث.ر",
+        "count": 2390,
+        "pct_of_real_root_tokens": 0.402,
+        "example_word": "أكثر"
+      },
+      {
+        "rank": 37,
+        "root": "#.ج.د",
+        "count": 2376,
+        "pct_of_real_root_tokens": 0.399,
+        "example_word": "وتوجد"
+      },
+      {
+        "rank": 38,
+        "root": "م.ل.ك",
+        "count": 2357,
+        "pct_of_real_root_tokens": 0.396,
+        "example_word": "المملكة"
+      },
+      {
+        "rank": 39,
+        "root": "ب.د.#",
+        "count": 2334,
+        "pct_of_real_root_tokens": 0.392,
+        "example_word": "تبدو"
+      },
+      {
+        "rank": 40,
+        "root": "ح.ك.م",
+        "count": 2321,
+        "pct_of_real_root_tokens": 0.39,
+        "example_word": "حكومة"
+      },
+      {
+        "rank": 41,
+        "root": "ن.ظ.م",
+        "count": 2279,
+        "pct_of_real_root_tokens": 0.383,
+        "example_word": "للنظام"
+      },
+      {
+        "rank": 42,
+        "root": "#.س.س",
+        "count": 2262,
+        "pct_of_real_root_tokens": 0.38,
+        "example_word": "تأسيسات"
+      },
+      {
+        "rank": 43,
+        "root": "ن.ط.ق",
+        "count": 2259,
+        "pct_of_real_root_tokens": 0.38,
+        "example_word": "منطقة"
+      },
+      {
+        "rank": 44,
+        "root": "ش.خ.ص",
+        "count": 2258,
+        "pct_of_real_root_tokens": 0.379,
+        "example_word": "أشخاص"
+      },
+      {
+        "rank": 45,
+        "root": "ث.ن.#",
+        "count": 2248,
+        "pct_of_real_root_tokens": 0.378,
+        "example_word": "الثاني"
+      },
+      {
+        "rank": 46,
+        "root": "ع.ب.ر",
+        "count": 2239,
+        "pct_of_real_root_tokens": 0.376,
+        "example_word": "عبارة"
+      },
+      {
+        "rank": 47,
+        "root": "د.ر.س",
+        "count": 2221,
+        "pct_of_real_root_tokens": 0.373,
+        "example_word": "الدراسية"
+      },
+      {
+        "rank": 48,
+        "root": "ش.ر.ك",
+        "count": 2175,
+        "pct_of_real_root_tokens": 0.366,
+        "example_word": "شركات"
+      },
+      {
+        "rank": 49,
+        "root": "ن.ت.ج",
+        "count": 2092,
+        "pct_of_real_root_tokens": 0.352,
+        "example_word": "الناتج"
+      },
+      {
+        "rank": 50,
+        "root": "ع.ر.ف",
+        "count": 2089,
+        "pct_of_real_root_tokens": 0.351,
+        "example_word": "يُعرف"
+      }
+    ]
+  }
+}

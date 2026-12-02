@@ -1,0 +1,404 @@
+[
+  {
+    "setting": "Unvowelled + MLE",
+    "filter_vowels": false,
+    "total_words_with_root": 49967,
+    "total_content_words": 46085,
+    "top1_acc": 89.1,
+    "oracle_acc": 92.79,
+    "top1_content_acc": 89.02,
+    "oracle_content_acc": 92.86,
+    "no_analysis_pct": 0.0,
+    "elapsed_seconds": 52.77,
+    "top_20_errors": [
+      {
+        "word": "بِاللَّهِ",
+        "gold_root": "اله",
+        "pred_root": "بللّه",
+        "count": 139
+      },
+      {
+        "word": "لِلَّهِ",
+        "gold_root": "اله",
+        "pred_root": "للّه",
+        "count": 102
+      },
+      {
+        "word": "يُْمِنُونَ",
+        "gold_root": "امن",
+        "pred_root": "م.ن.#",
+        "count": 86
+      },
+      {
+        "word": "رَبِّى",
+        "gold_root": "ربب",
+        "pred_root": "ر.ب.#",
+        "count": 82
+      },
+      {
+        "word": "الْمُْمِنِينَ",
+        "gold_root": "امن",
+        "pred_root": "O",
+        "count": 78
+      },
+      {
+        "word": "شَيْ#ًا",
+        "gold_root": "شيا",
+        "pred_root": "O",
+        "count": 77
+      },
+      {
+        "word": "بِ#َايَاتِنَا",
+        "gold_root": "ايي",
+        "pred_root": "O",
+        "count": 57
+      },
+      {
+        "word": "يَاقَوْمِ",
+        "gold_root": "قوم",
+        "pred_root": "O",
+        "count": 38
+      },
+      {
+        "word": "بَعْضٍ",
+        "gold_root": "بعض",
+        "pred_root": "ع.ض.ض",
+        "count": 37
+      },
+      {
+        "word": "إِلَاهَ",
+        "gold_root": "اله",
+        "pred_root": "#.#.ل",
+        "count": 37
+      },
+      {
+        "word": "بِ#َايَاتِ",
+        "gold_root": "ايي",
+        "pred_root": "O",
+        "count": 34
+      },
+      {
+        "word": "أُوتُوا",
+        "gold_root": "اتي",
+        "pred_root": "O",
+        "count": 32
+      },
+      {
+        "word": "الَّيْلِ",
+        "gold_root": "ليل",
+        "pred_root": "O",
+        "count": 30
+      },
+      {
+        "word": "أَبَدًا",
+        "gold_root": "ابد",
+        "pred_root": "ب.د.#",
+        "count": 28
+      },
+      {
+        "word": "وَلِلَّهِ",
+        "gold_root": "اله",
+        "pred_root": "للّه",
+        "count": 27
+      },
+      {
+        "word": "مَاءً",
+        "gold_root": "موه",
+        "pred_root": "م.#.#",
+        "count": 25
+      },
+      {
+        "word": "مُّْمِنِينَ",
+        "gold_root": "امن",
+        "pred_root": "O",
+        "count": 25
+      },
+      {
+        "word": "الَّيْلَ",
+        "gold_root": "ليل",
+        "pred_root": "O",
+        "count": 25
+      },
+      {
+        "word": "الْمُتَّقِينَ",
+        "gold_root": "وقي",
+        "pred_root": "ت.ق.#",
+        "count": 23
+      },
+      {
+        "word": "الْمُْمِنُونَ",
+        "gold_root": "امن",
+        "pred_root": "O",
+        "count": 22
+      }
+    ]
+  },
+  {
+    "setting": "Vowel-filtered + MLE",
+    "filter_vowels": true,
+    "total_words_with_root": 49967,
+    "total_content_words": 46085,
+    "top1_acc": 89.76,
+    "oracle_acc": 92.25,
+    "top1_content_acc": 89.77,
+    "oracle_content_acc": 92.37,
+    "no_analysis_pct": 0.0,
+    "elapsed_seconds": 52.5,
+    "top_20_errors": [
+      {
+        "word": "بِاللَّهِ",
+        "gold_root": "اله",
+        "pred_root": "بللّه",
+        "count": 139
+      },
+      {
+        "word": "لِلَّهِ",
+        "gold_root": "اله",
+        "pred_root": "للّه",
+        "count": 102
+      },
+      {
+        "word": "يُْمِنُونَ",
+        "gold_root": "امن",
+        "pred_root": "م.ن.#",
+        "count": 86
+      },
+      {
+        "word": "رَبِّى",
+        "gold_root": "ربب",
+        "pred_root": "ر.ب.#",
+        "count": 82
+      },
+      {
+        "word": "الْمُْمِنِينَ",
+        "gold_root": "امن",
+        "pred_root": "O",
+        "count": 78
+      },
+      {
+        "word": "شَيْ#ًا",
+        "gold_root": "شيا",
+        "pred_root": "O",
+        "count": 77
+      },
+      {
+        "word": "بِ#َايَاتِنَا",
+        "gold_root": "ايي",
+        "pred_root": "O",
+        "count": 57
+      },
+      {
+        "word": "يَاقَوْمِ",
+        "gold_root": "قوم",
+        "pred_root": "O",
+        "count": 38
+      },
+      {
+        "word": "لَيْسَ",
+        "gold_root": "ليس",
+        "pred_root": "لس",
+        "count": 38
+      },
+      {
+        "word": "الْيَوْمَ",
+        "gold_root": "يوم",
+        "pred_root": "لم",
+        "count": 38
+      },
+      {
+        "word": "إِلَاهَ",
+        "gold_root": "اله",
+        "pred_root": "#.#.ل",
+        "count": 37
+      },
+      {
+        "word": "بِ#َايَاتِ",
+        "gold_root": "ايي",
+        "pred_root": "O",
+        "count": 34
+      },
+      {
+        "word": "أُوتُوا",
+        "gold_root": "اتي",
+        "pred_root": "O",
+        "count": 32
+      },
+      {
+        "word": "الَّيْلِ",
+        "gold_root": "ليل",
+        "pred_root": "O",
+        "count": 30
+      },
+      {
+        "word": "قُلِ",
+        "gold_root": "قول",
+        "pred_root": "ق.ل.ل",
+        "count": 30
+      },
+      {
+        "word": "أَبَدًا",
+        "gold_root": "ابد",
+        "pred_root": "ب.د.#",
+        "count": 28
+      },
+      {
+        "word": "وَلِلَّهِ",
+        "gold_root": "اله",
+        "pred_root": "للّه",
+        "count": 27
+      },
+      {
+        "word": "مَاءً",
+        "gold_root": "موه",
+        "pred_root": "م.#.#",
+        "count": 25
+      },
+      {
+        "word": "مُّْمِنِينَ",
+        "gold_root": "امن",
+        "pred_root": "O",
+        "count": 25
+      },
+      {
+        "word": "الَّيْلَ",
+        "gold_root": "ليل",
+        "pred_root": "O",
+        "count": 25
+      }
+    ]
+  },
+  {
+    "setting": "Vowel-filtered + BERT (5k)",
+    "filter_vowels": true,
+    "total_words_with_root": 5000,
+    "total_content_words": 4477,
+    "top1_acc": 91.36,
+    "oracle_acc": 93.08,
+    "top1_content_acc": 91.36,
+    "oracle_content_acc": 93.19,
+    "no_analysis_pct": 0.0,
+    "elapsed_seconds": 50.33,
+    "top_20_errors": [
+      {
+        "word": "لِلَّهِ",
+        "gold_root": "اله",
+        "pred_root": "للّه",
+        "count": 10
+      },
+      {
+        "word": "شَيْ#ًا",
+        "gold_root": "شيا",
+        "pred_root": "O",
+        "count": 9
+      },
+      {
+        "word": "بِاللَّهِ",
+        "gold_root": "اله",
+        "pred_root": "O",
+        "count": 7
+      },
+      {
+        "word": "بِاللَّهِ",
+        "gold_root": "اله",
+        "pred_root": "بللّه",
+        "count": 7
+      },
+      {
+        "word": "أُوتُوا",
+        "gold_root": "اتي",
+        "pred_root": "O",
+        "count": 7
+      },
+      {
+        "word": "يُْمِنُونَ",
+        "gold_root": "امن",
+        "pred_root": "م.ن.#",
+        "count": 6
+      },
+      {
+        "word": "بِ#َايَاتِ",
+        "gold_root": "ايي",
+        "pred_root": "O",
+        "count": 6
+      },
+      {
+        "word": "أَنَّى",
+        "gold_root": "اني",
+        "pred_root": "نّ",
+        "count": 6
+      },
+      {
+        "word": "يَاأَهْلَ",
+        "gold_root": "اهل",
+        "pred_root": "O",
+        "count": 6
+      },
+      {
+        "word": "مُّْمِنِينَ",
+        "gold_root": "امن",
+        "pred_root": "O",
+        "count": 5
+      },
+      {
+        "word": "الرِّبَاا",
+        "gold_root": "ربو",
+        "pred_root": "O",
+        "count": 5
+      },
+      {
+        "word": "النَّبِيِّنَ",
+        "gold_root": "نبا",
+        "pred_root": "O",
+        "count": 4
+      },
+      {
+        "word": "لِّلَّهِ",
+        "gold_root": "اله",
+        "pred_root": "للّه",
+        "count": 4
+      },
+      {
+        "word": "أُوتِىَ",
+        "gold_root": "اتي",
+        "pred_root": "NTWS",
+        "count": 4
+      },
+      {
+        "word": "الْمُتَّقِينَ",
+        "gold_root": "وقي",
+        "pred_root": "ت.ق.#",
+        "count": 4
+      },
+      {
+        "word": "يَسْ#َلُونَكَ",
+        "gold_root": "سال",
+        "pred_root": "O",
+        "count": 4
+      },
+      {
+        "word": "كُلَّمَا",
+        "gold_root": "كلل",
+        "pred_root": "ك.ل.م",
+        "count": 3
+      },
+      {
+        "word": "اهْبِطُوا",
+        "gold_root": "هبط",
+        "pred_root": "O",
+        "count": 3
+      },
+      {
+        "word": "فَتَابَ",
+        "gold_root": "توب",
+        "pred_root": "#.ب.#",
+        "count": 3
+      },
+      {
+        "word": "يَابَنِى",
+        "gold_root": "بني",
+        "pred_root": "O",
+        "count": 3
+      }
+    ]
+  }
+]

@@ -1,0 +1,409 @@
+# Rules inventory: النواسخ (Abrogators of the Nominal Sentence: كان وأخواتها، إنّ وأخواتها، كاد وأخواتها)
+# Schema version: 1.0
+# References:
+#   - Ibn Hisham al-Ansari, قطر الندى وبل الصدى, باب كان وأخواتها وباب إن وأخواتها
+#   - Ibn Aqil, شرح ابن عقيل على ألفية ابن مالك, باب الأفعال الناسخة والأحرف المشبهة بالفعل
+#   - Mustafa al-Ghalayini, جامع الدروس العربية, الجزء الثالث, الأفعال الناقصة والأحرف المشبهة بالفعل
+#   - Abbas Hasan, النحو الوافي, الجزء الأول, مبحث النواسخ
+
+# ==============================================================================
+# القسم الأول: كان وأخواتها (الأفعال الناسخة / الأفعال الناقصة)
+# القاعدة العامة: تدخل على الجملة الاسمية، فترفع المبتدأ ويسمى اسمها، وتنصب الخبر ويسمى خبرها
+# ==============================================================================
+
+- id: nasikh_kana
+  name_ar: "كَانَ"
+  name_en: "kana (to be / past time)"
+  category: "verb_incomplete"
+  lemmas: ["كان", "كَان"]
+  forms: ["كان", "كانت", "كانوا", "كنت", "كنا", "يكون", "تكون", "يكونون", "نكون", "أكون", "كن", "كونوا"]
+  meaning: "اتصاف المبتدأ بالخبر في الماضي، أو الاستمرار والدوام في صفات الله تعالى"
+  governs:
+    subject: "اسم كان: مرفوع (بالضمة أو ما ينوب عنها) أو ضمير متصل/مستتر في محل رفع"
+    predicate: "خبر كان: منصوب (بالفتحة أو ما ينوب عنها) أو جملة/شبه جملة في محل نصب"
+  traps:
+    - trap: "كان التامة"
+      detection: "تكتفي بمرفوعها ويكون فاعلاً بمعنى وُجد أو حدث: 'وإن كان ذو عسرة فنظرة إلى ميسرة'"
+    - trap: "كان الزائدة"
+      detection: "تزاد بين الشيئين المتلازمين ولا عمل لها: 'ما كان أحسنَ زيدا'"
+  source: "Ibn Hisham, قطر الندى; Ibn Aqil §112-§130; al-Ghalayini ج3 ص286"
+  example: "كَانَ المَطَرُ غَزِيرًا"
+  reviewed_by_ismail: false
+
+- id: nasikh_asbaha
+  name_ar: "أَصْبَحَ"
+  name_en: "asbaha (to become / morning time)"
+  category: "verb_incomplete"
+  lemmas: ["أصبح", "اصبح", "أَصْبَحَ"]
+  forms: ["أصبح", "أصبحت", "أصبحوا", "يصبح", "تصبح", "يصبحون", "نصبح", "أصبح"]
+  meaning: "اتصاف الاسم بالخبر في وقت الصباح، أو التحول والصيرورة مطلقاً"
+  governs:
+    subject: "اسم أصبح: مرفوع"
+    predicate: "خبر أصبح: منصوب"
+  traps:
+    - trap: "أصبح التامة"
+      detection: "بمعنى دخل في وقت الصباح: 'فسبحان الله حين تمسون وحين تصبحون'"
+  source: "Ibn Aqil §113; al-Ghalayini ج3 ص287"
+  example: "أَصْبَحَ الجَوُّ بَارِدًا"
+  reviewed_by_ismail: false
+
+- id: nasikh_adhaha
+  name_ar: "أَضْحَى"
+  name_en: "adhaha (to become / forenoon time)"
+  category: "verb_incomplete"
+  lemmas: ["أضحى", "اضحى", "أَضْحَى"]
+  forms: ["أضحى", "أضحت", "أضحوا", "يضحي", "تضحي", "يضحون"]
+  meaning: "اتصاف الاسم بالخبر في وقت الضحى، أو الصيرورة والتحول"
+  governs:
+    subject: "اسم أضحى: مرفوع"
+    predicate: "خبر أضحى: منصوب"
+  source: "Ibn Aqil §113; al-Nahw al-Wafi ج1 ص520"
+  example: "أَضْحَى الطَّالِبُ مُسْتَعِدًّا"
+  reviewed_by_ismail: false
+
+- id: nasikh_amsa
+  name_ar: "أَمْسَى"
+  name_en: "amsa (to become / evening time)"
+  category: "verb_incomplete"
+  lemmas: ["أمسى", "امسى", "أَمْسَى"]
+  forms: ["أمسى", "أمست", "أمسوا", "يمسي", "تمسي", "يمسون"]
+  meaning: "اتصاف الاسم بالخبر في وقت المساء، أو الصيرورة"
+  governs:
+    subject: "اسم أمسى: مرفوع"
+    predicate: "خبر أمسى: منصوب"
+  source: "Ibn Aqil §113; al-Ghalayini ج3 ص287"
+  example: "أَمْسَى العَامِلُ مُتْعَبًا"
+  reviewed_by_ismail: false
+
+- id: nasikh_bata
+  name_ar: "بَاتَ"
+  name_en: "bata (to spend the night / become)"
+  category: "verb_incomplete"
+  lemmas: ["بات", "بَاتَ"]
+  forms: ["بات", "باتت", "باتوا", "يبيت", "تبيت", "يبيتون"]
+  meaning: "اتصاف الاسم بالخبر في وقت الليل والمبيت"
+  governs:
+    subject: "اسم بات: مرفوع"
+    predicate: "خبر بات: منصوب"
+  source: "Ibn Hisham, قطر الندى; Ibn Aqil §113"
+  example: "بَاتَ الحَارِسُ يَقِظًا"
+  reviewed_by_ismail: false
+
+- id: nasikh_zalla
+  name_ar: "ظَلَّ"
+  name_en: "zalla (to remain / stay / daytime)"
+  category: "verb_incomplete"
+  lemmas: ["ظل", "ظَلَّ"]
+  forms: ["ظل", "ظلت", "ظلوا", "يظل", "تظل", "يظلون", "نظل", "أظل"]
+  meaning: "اتصاف الاسم بالخبر نهاراً، أو الدوام والاستمرار مطلقاً"
+  governs:
+    subject: "اسم ظل: مرفوع"
+    predicate: "خبر ظل: منصوب"
+  source: "Ibn Aqil §113; al-Ghalayini ج3 ص288"
+  example: "ظَلَّ العِلْمُ نُورًا"
+  reviewed_by_ismail: false
+
+- id: nasikh_sara
+  name_ar: "صَارَ"
+  name_en: "sara (to become / transform)"
+  category: "verb_incomplete"
+  lemmas: ["صار", "صَارَ"]
+  forms: ["صار", "صارت", "صاروا", "يصير", "تصير", "يصيرون"]
+  meaning: "التحول والانتقال من صفة إلى أخرى أو من حال إلى حال"
+  governs:
+    subject: "اسم صار: مرفوع"
+    predicate: "خبر صار: منصوب"
+  source: "Ibn Hisham, شذور الذهب; Ibn Aqil §113"
+  example: "صَارَ المَاءُ ثَلْجًا"
+  reviewed_by_ismail: false
+
+- id: nasikh_laysa
+  name_ar: "لَيْسَ"
+  name_en: "laysa (not to be / negative)"
+  category: "verb_incomplete_rigid"
+  lemmas: ["ليس", "لَيْسَ"]
+  forms: ["ليس", "ليست", "ليسوا", "لست", "لستم", "لسنا"]
+  meaning: "فعل جامد يفيد نفي اتصاف المبتدأ بالخبر في الحال عند الإطلاق"
+  governs:
+    subject: "اسم ليس: مرفوع"
+    predicate: "خبر ليس: منصوب (ويكثر جره بباء الجر الزائدة: لستُ بعالمٍ)"
+  traps:
+    - trap: "دخول الباء الزائدة على خبر ليس"
+      detection: "الباء حرف جر زائد وخبرها مجرور لفظاً منصوب محلاً: 'أليس اللهُ بكافٍ عبدَه'"
+  source: "Ibn Malik, الألفية; Ibn Aqil §114; al-Ghalayini ج3 ص288"
+  example: "لَيْسَ النَّجَاحُ سَهْلًا"
+  reviewed_by_ismail: false
+
+- id: nasikh_ma_zala
+  name_ar: "مَا زَالَ / لَا يَزَالُ"
+  name_en: "ma zala / la yazalu (to continue / still)"
+  category: "verb_incomplete_continuity"
+  lemmas: ["زال", "ما زال", "لا يزال", "مازال"]
+  forms: ["ما زال", "ما زالت", "لا يزال", "لا تزال", "لا يزالون", "لم يزل", "لم تزل", "ما يزال", "ما زالوا"]
+  meaning: "ملازمة الخبر للمخبر عنه واستمرار اتصافه به؛ يشترط تقدم نفي أو شبه نفي"
+  governs:
+    subject: "اسم ما زال: مرفوع"
+    predicate: "خبر ما زال: منصوب"
+  traps:
+    - trap: "زال يزول التامة"
+      detection: "زال يزول مضارعه بالواو وهي تامة بمعنى تحول واختفى: 'زالت الشمس'"
+  source: "Ibn Aqil §115; al-Nahw al-Wafi ج1 ص526"
+  example: "مَا زَالَ السَّلَامُ مَطْلَبَ الشُّعُوبِ"
+  reviewed_by_ismail: false
+
+- id: nasikh_ma_bariha
+  name_ar: "مَا بَرِحَ"
+  name_en: "ma bariha (to continue / still)"
+  category: "verb_incomplete_continuity"
+  lemmas: ["برح", "ما برح", "ما يبرح"]
+  forms: ["ما برح", "ما برحت", "لا يبرح", "لن نبرح"]
+  meaning: "الاستمرار وملازمة الخبر للمخبر عنه مسبوقاً بنفي"
+  governs:
+    subject: "اسم ما برح: مرفوع"
+    predicate: "خبر ما برح: منصوب"
+  source: "Ibn Aqil §115; al-Ghalayini ج3 ص289"
+  example: "لَنْ نَبْرَحَ عَلَيْهِ عَاكِفِينَ"
+  reviewed_by_ismail: false
+
+- id: nasikh_ma_infakka
+  name_ar: "مَا انْفَكَّ"
+  name_en: "ma infakka (to continue / remain)"
+  category: "verb_incomplete_continuity"
+  lemmas: ["انفك", "ما انفك"]
+  forms: ["ما انفك", "ما انفكت", "لا ينفك", "لا تنفك"]
+  meaning: "ملازمة الخبر للمبتدأ مسبوقاً بنفي"
+  governs:
+    subject: "اسم ما انفك: مرفوع"
+    predicate: "خبر ما انفك: منصوب"
+  source: "Ibn Aqil §115"
+  example: "مَا انْفَكَّ الصَّدِيقُ مُخْلِصًا"
+  reviewed_by_ismail: false
+
+- id: nasikh_ma_fatia
+  name_ar: "مَا فَتِئَ"
+  name_en: "ma fati'a (to continue / still)"
+  category: "verb_incomplete_continuity"
+  lemmas: ["فتئ", "ما فتئ", "مافتئ"]
+  forms: ["ما فتئ", "ما فتئت", "لا يفتأ", "تفتأ"]
+  meaning: "الاستمرار وملازمة الخبر مسبوقاً بنفي أو شبه نفي"
+  governs:
+    subject: "اسم ما فتئ: مرفوع"
+    predicate: "خبر ما فتئ: منصوب"
+  source: "Ibn Aqil §115; al-Nahw al-Wafi ج1 ص527"
+  example: "قَالُوا تَاللهِ تَفْتَأُ تَذْكُرُ يُوسُفَ"
+  reviewed_by_ismail: false
+
+- id: nasikh_ma_dama
+  name_ar: "مَا دَامَ"
+  name_en: "ma dama (as long as / while)"
+  category: "verb_incomplete_duration"
+  lemmas: ["دام", "ما دام", "مادام"]
+  forms: ["ما دام", "ما دامت", "ما دمت", "ما دمتم", "ما داموا"]
+  meaning: "بيان مدة اتصاف الاسم بالخبر؛ يشترط أن تسبقها ما المصدرية الظرفية"
+  governs:
+    subject: "اسم ما دام: مرفوع"
+    predicate: "خبر ما دام: منصوب"
+  traps:
+    - trap: "دام التامة"
+      detection: "إذا لم تسبقها ما المصدرية الظرفية: 'دام المطرُ زمناً' فتكون تامة ترفع فاعلاً"
+  source: "Ibn Hisham, قطر الندى; Ibn Aqil §116; al-Ghalayini ج3 ص289"
+  example: "لَا أَعْصِي اللهَ مَا دُمْتُ حَيًّا"
+  reviewed_by_ismail: false
+
+
+# ==============================================================================
+# القسم الثاني: إنّ وأخواتها (الأحرف المشبهة بالفعل)
+# القاعدة العامة: تدخل على الجملة الاسمية، فتنصب المبتدأ ويسمى اسمها، وترفع الخبر ويسمى خبرها
+# ==============================================================================
+
+- id: nasikh_inna
+  name_ar: "إِنَّ"
+  name_en: "inna (truly / indeed - clause initial particle)"
+  category: "particle_intensifying"
+  lemmas: ["إن", "إِنَّ", "ان"]
+  forms: ["إن", "إِنَّ", "إني", "إنني", "إنك", "إنه", "إنها", "إنهم", "إننا", "إنا"]
+  meaning: "حرف توكيد ونصب ينفي الشك؛ يجب كسر همزتها في ابتداء الكلام، وبعد القول والقسم وألا الاستفتاحية وحيث وإذ"
+  governs:
+    subject: "اسم إن: منصوب (بالفتحة أو الياء أو الكسرة في جمع المؤنث السالم) أو ضمير متصل في محل نصب"
+    predicate: "خبر إن: مرفوع (بالضمة أو ما ينوب عنها) أو جملة/شبه جملة في محل رفع"
+  traps:
+    - trap: "دخول لام الابتداء (المزحلقة) على الخبر"
+      detection: "لا تغير إعراب الخبر: 'إنَّ رَبِّي لَسَمِيعُ الدُّعَاءِ' فالخبر مرفوع"
+    - trap: "اقتران ما الكافة بها (إنما)"
+      detection: "تكفها عن العمل ويعرب ما بعدها مبتدأ وخبراً مرفوعين: 'إِنَّمَا المُؤْمِنُونَ إِخْوَةٌ'"
+    - trap: "إنْ الشرطية المخففة الساكنة"
+      detection: "إنْ الشرطية تجزم فعلين، بينما إِنَّ مشددة تدخل على الأسماء"
+  source: "Ibn Malik: 'لإن أن ليت لكن لعل * كأن عكس ما لكان من عمل'; Ibn Aqil §131-§148; al-Ghalayini ج3 ص303"
+  example: "إِنَّ العِلْمَ نَافِعٌ"
+  reviewed_by_ismail: false
+
+- id: nasikh_anna
+  name_ar: "أَنَّ"
+  name_en: "anna (that - subordinated clause particle)"
+  category: "particle_intensifying"
+  lemmas: ["أن", "أَنَّ", "ان"]
+  forms: ["أن", "أَنَّ", "أني", "أنني", "أنك", "أنه", "أنها", "أنهم", "أننا", "أنا"]
+  meaning: "حرف توكيد ومصدري ونصب؛ يجب فتح همزتها إذا صح أن تسبك مع اسمها وخبرها بمصدر صريح (في محل رفع أو نصب أو جر)"
+  governs:
+    subject: "اسم أن: منصوب أو ضمير متصل في محل نصب"
+    predicate: "خبر أن: مرفوع أو في محل رفع، والمصدر المؤول له محل من الإعراب"
+  traps:
+    - trap: "أنْ المصدرية الناصبة للمضارع المخففة"
+      detection: "أَنْ الساكنة تنصب الفعل المضارع: 'يجب أن تجتهدَ'، بينما أَنَّ المشددة تدخل على الجمل الاسمية"
+    - trap: "اقتران ما الكافة بها (أنما)"
+      detection: "تكفها عن العمل: 'قُلْ إِنَّمَا يُوحَى إِلَيَّ أَنَّمَا إِلَهُكُمْ إِلَهٌ وَاحِدٌ'"
+  source: "Ibn Hisham, مغني اللبيب; Ibn Aqil §133; al-Ghalayini ج3 ص304"
+  example: "بَلَغَنِي أَنَّ الصَّادِقَ فَائِزٌ"
+  reviewed_by_ismail: false
+
+- id: nasikh_kaanna
+  name_ar: "كَأَنَّ"
+  name_en: "ka'anna (as if / as though)"
+  category: "particle_simile"
+  lemmas: ["كأن", "كَأَنَّ"]
+  forms: ["كأن", "كَأَنَّ", "كأنه", "كأنها", "كأنهم", "كأنك"]
+  meaning: "حرف تشبيه وتوكيد ونصب (وقد تفيد الشك أو الظن)"
+  governs:
+    subject: "اسم كأن: منصوب"
+    predicate: "خبر كأن: مرفوع"
+  traps:
+    - trap: "كأنما المكفوفة"
+      detection: "تكفها ما عن العمل: 'كَأَنَّمَا يُسَاقُونَ إِلَى المَوْتِ'"
+  source: "Ibn Aqil §131; al-Ghalayini ج3 ص305"
+  example: "كَأَنَّ الجُنْدِيَّ أَسَدٌ"
+  reviewed_by_ismail: false
+
+- id: nasikh_lakinna
+  name_ar: "لَكِنَّ"
+  name_en: "lakinna (but / however - intensifying adversative)"
+  category: "particle_adversative"
+  lemmas: ["لكن", "لَكِنَّ"]
+  forms: ["لكن", "لَكِنَّ", "لكنه", "لكنها", "لكنهم", "لكنك"]
+  meaning: "حرف استدراك وتوكيد ونصب؛ الاستدراك هو تعقيب الكلام برفع ما يتوهم ثبوته أو نفيه؛ لا تقع في صدر الكلام"
+  governs:
+    subject: "اسم لكن: منصوب"
+    predicate: "خبر لكن: مرفوع"
+  traps:
+    - trap: "لكنْ الساكنة العاطفة أو الابتدائية"
+      detection: "لَكِنْ الساكنة حرف عطف أو ابتداء لا ينصب المبتدأ: 'مَا جَاءَ زَيْدٌ لَكِنْ عَمْرٌو'"
+  source: "Ibn Hisham, قطر الندى; Ibn Aqil §131; al-Nahw al-Wafi ج1 ص628"
+  example: "الكِتَابُ صَغِيرٌ لَكِنَّ نَفْعَهُ كَبِيرٌ"
+  reviewed_by_ismail: false
+
+- id: nasikh_layta
+  name_ar: "لَيْتَ"
+  name_en: "layta (if only / would that - wish particle)"
+  category: "particle_optative"
+  lemmas: ["ليت", "لَيْتَ"]
+  forms: ["ليت", "لَيْتَ", "ليتني", "ليتك", "ليته", "ليتها", "ليتنا", "ليتهم"]
+  meaning: "حرف تمنٍّ ونصب؛ التمني طلب ما لا مطمع فيه أو ما فيه عسر ومحبة وقوعه"
+  governs:
+    subject: "اسم ليت: منصوب"
+    predicate: "خبر ليت: مرفوع"
+  source: "Ibn Aqil §131; al-Ghalayini ج3 ص306"
+  example: "يَا لَيْتَ الشَّبَابَ يَعُودُ يَوْمًا"
+  reviewed_by_ismail: false
+
+- id: nasikh_laalla
+  name_ar: "لَعَلَّ"
+  name_en: "la'alla (perhaps / hopefully - expectation particle)"
+  category: "particle_expectative"
+  lemmas: ["لعل", "لَعَلَّ"]
+  forms: ["لعل", "لَعَلَّ", "لعلي", "لعلني", "لعلك", "لعله", "لعلها", "لعلنا", "لعلهم"]
+  meaning: "حرف ترجٍّ وإشفاق ونصب؛ الترجي طلب الأمر المحبوب الممكن، والإشفاق الخوف من المكروه"
+  governs:
+    subject: "اسم لعل: منصوب"
+    predicate: "خبر لعل: مرفوع"
+  traps:
+    - trap: "لعل الجارة في لغة عقيل"
+      detection: "في لغة بني عقيل تجر الاسم لفظاً: 'لعلّ اللهِ يشفيني' (حرف جر شبيه بالزائد)"
+  source: "Ibn Malik; Ibn Aqil §131; al-Nahw al-Wafi ج1 ص633"
+  example: "لَعَلَّ الفَرَجَ قَرِيبٌ"
+  reviewed_by_ismail: false
+
+
+# ==============================================================================
+# القسم الثالث: لا النافية للجنس (المشبهة بإنّ)
+# ==============================================================================
+
+- id: nasikh_la_jins
+  name_ar: "لَا النَّافِيَةُ لِلْجِنْسِ"
+  name_en: "la al-nafiya li-l-jins (categorical negative particle)"
+  category: "particle_categorical_negation"
+  lemmas: ["لا"]
+  forms: ["لا"]
+  meaning: "نفي الخبر عن جميع أفراد جنس الاسم على سبيل التنصيص والعموم القطعي"
+  governs:
+    subject: "اسم لا: يبنى على ما ينصب به إذا كان مفرداً (لا رجلَ)، وينصب إذا كان مضافاً أو شبيهاً بالمضاف"
+    predicate: "خبر لا: مرفوع"
+  traps:
+    - trap: "شروط إعمالها"
+      detection: "يشترط: تنكير اسمها وخبرها، عدم الفصل بينها وبين اسمها، عدم دخول حرف جر عليها (فإن دخل جر الاسم بعدها: بلا شكٍّ)"
+  source: "Ibn Hisham, قطر الندى; Ibn Aqil §149-§165; al-Ghalayini ج3 ص317"
+  example: "لَا سَبِيلَ إِلَى النَّجَاحِ إِلَّا بِالجِدِّ"
+  reviewed_by_ismail: false
+
+
+# ==============================================================================
+# القسم الرابع: كاد وأخواتها (أفعال المقاربة والرجاء والشروع)
+# تعمل عمل كان فترفع الاسم وتنصب الخبر بشرط أن يكون خبرها جملة فعلية فعلها مضارع
+# ==============================================================================
+
+- id: nasikh_kada
+  name_ar: "كَادَ"
+  name_en: "kada (almost / on the verge of - verb of proximity)"
+  category: "verb_proximity"
+  lemmas: ["كاد", "كَادَ"]
+  forms: ["كاد", "كادت", "يكاد", "تكاد", "كادوا", "يكادون"]
+  meaning: "فعل مقاربة يفيد قرب وقوع الخبر؛ خبره جملة فعلية مضارعة يقل اقترانها بأن"
+  governs:
+    subject: "اسم كاد: مرفوع"
+    predicate: "خبر كاد: جملة فعلية مضارعة في محل نصب"
+  source: "Ibn Aqil §166; al-Ghalayini ج3 ص295"
+  example: "يَكَادُ البَرْقُ يَخْطَفُ أَبْصَارَهُمْ"
+  reviewed_by_ismail: false
+
+- id: nasikh_awshaka
+  name_ar: "أَوْشَكَ"
+  name_en: "awshaka (about to / verge of - verb of proximity)"
+  category: "verb_proximity"
+  lemmas: ["أوشك", "اوشك", "أَوْشَكَ"]
+  forms: ["أوشك", "أوشكت", "يوشك", "توشك"]
+  meaning: "فعل مقاربة يفيد قرب وقوع الخبر؛ يكثر اقتران خبره بأن المصدرية"
+  governs:
+    subject: "اسم أوشك: مرفوع"
+    predicate: "خبر أوشك: جملة فعلية مصدرة بأن في محل نصب"
+  source: "Ibn Aqil §166; al-Nahw al-Wafi ج1 ص587"
+  example: "أَوْشَكَ الوَقْتُ أَنْ يَنْتَهِيَ"
+  reviewed_by_ismail: false
+
+- id: nasikh_asa
+  name_ar: "عَسَى"
+  name_en: "'asa (may / hopefully - verb of hope)"
+  category: "verb_hope"
+  lemmas: ["عسى", "عَسَى"]
+  forms: ["عسى", "عست", "عسيتم"]
+  meaning: "فعل رجاء جامد يفيد رجاء وقوع الخبر؛ يكثر اقتران خبره بأن"
+  governs:
+    subject: "اسم عسى: مرفوع"
+    predicate: "خبر عسى: جملة فعلية مقترنة بأن في محل نصب"
+  source: "Ibn Hisham, قطر الندى; Ibn Aqil §166"
+  example: "عَسَى اللهُ أَنْ يَأْتِيَ بِالفَتْحِ"
+  reviewed_by_ismail: false
+
+- id: nasikh_sharaa
+  name_ar: "شَرَعَ / أَنْشَأَ / بَدَأَ / طَفِقَ"
+  name_en: "shara'a / bad'a (began to - verbs of inception)"
+  category: "verb_inception"
+  lemmas: ["شرع", "أنشأ", "بدأ", "طفق", "جعل", "أخذ"]
+  forms: ["شرع", "بدأ", "أخذ", "أنشأ", "طفق"]
+  meaning: "أفعال شروع تفيد البدء في الفعل؛ يمتنع اقتران خبرها بأن لأن الشروع للحال وأن للاستقبال"
+  governs:
+    subject: "اسم فعل الشروع: مرفوع"
+    predicate: "خبر فعل الشروع: جملة فعلية مضارعة مجردة من أن في محل نصب"
+  traps:
+    - trap: "أفعال الشروع التامة"
+      detection: "إذا لم يكن خبرها جملة فعلية مضارعة فهي أفعال تامة تأخذ فاعلاً ومفعولاً: 'أخذ الطالبُ الكتابَ'"
+  source: "Ibn Aqil §166-§170; al-Ghalayini ج3 ص297"
+  example: "شَرَعَ الخَطِيبُ يَتَكَلَّمُ"
+  reviewed_by_ismail: false

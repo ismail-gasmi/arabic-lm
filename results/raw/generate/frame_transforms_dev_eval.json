@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-11-18 21:30:25",
+  "task": "Task 13 Step W3: Frame Transformations",
+  "git_commit_hash": "80942065a026fd0ddfcaba40d45bb5179eeec7cb",
+  "macro_reparse_fidelity_pct": 99.42,
+  "target_met_overall": true,
+  "transformations": {
+    "verbal_to_nominal": {
+      "n_evaluated": 200,
+      "n_success": 199,
+      "fidelity_rate_pct": 99.5,
+      "target_met_ge_90": true
+    },
+    "active_to_passive": {
+      "n_evaluated": 200,
+      "n_success": 199,
+      "fidelity_rate_pct": 99.5,
+      "target_met_ge_90": true
+    },
+    "add_nawasikh": {
+      "n_evaluated": 200,
+      "n_success": 199,
+      "fidelity_rate_pct": 99.5,
+      "target_met_ge_90": true
+    },
+    "negate_clause": {
+      "n_evaluated": 200,
+      "n_success": 200,
+      "fidelity_rate_pct": 100.0,
+      "target_met_ge_90": true
+    },
+    "inflect_subject_number": {
+      "n_evaluated": 200,
+      "n_success": 196,
+      "fidelity_rate_pct": 98.0,
+      "target_met_ge_90": true
+    },
+    "generate_questions": {
+      "n_evaluated": 200,
+      "n_success": 200,
+      "fidelity_rate_pct": 100.0,
+      "target_met_ge_90": true
+    }
+  },
+  "resources": {
+    "elapsed_seconds": 17.33,
+    "peak_rss_mb": 1299.93,
+    "peak_rss_limit_mb": 3500.0,
+    "within_limit": true
+  }
+}

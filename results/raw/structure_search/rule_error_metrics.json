@@ -1,0 +1,381 @@
+{
+  "setting_g": {
+    "case_fail": {
+      "decided": 1585,
+      "correct": 655,
+      "disagrees": 681,
+      "no_case": 249,
+      "accuracy_pct": 49.03,
+      "confusion": {
+        "nom_vs_nom": 655,
+        "nom_vs_acc": 604,
+        "nom_vs_gen": 77
+      }
+    },
+    "case_majrur_harf": {
+      "decided": 3994,
+      "correct": 3628,
+      "disagrees": 1,
+      "no_case": 365,
+      "accuracy_pct": 99.97,
+      "confusion": {
+        "gen_vs_gen": 3628,
+        "gen_vs_nom": 1
+      }
+    },
+    "case_maful_bih": {
+      "decided": 904,
+      "correct": 418,
+      "disagrees": 270,
+      "no_case": 216,
+      "accuracy_pct": 60.76,
+      "confusion": {
+        "acc_vs_acc": 418,
+        "acc_vs_gen": 150,
+        "acc_vs_nom": 120
+      }
+    },
+    "case_mubtada": {
+      "decided": 373,
+      "correct": 197,
+      "disagrees": 93,
+      "no_case": 83,
+      "accuracy_pct": 67.93,
+      "confusion": {
+        "nom_vs_acc": 79,
+        "nom_vs_nom": 197,
+        "nom_vs_gen": 14
+      }
+    },
+    "case_khabar": {
+      "decided": 282,
+      "correct": 80,
+      "disagrees": 98,
+      "no_case": 104,
+      "accuracy_pct": 44.94,
+      "confusion": {
+        "nom_vs_acc": 66,
+        "nom_vs_gen": 32,
+        "nom_vs_nom": 80
+      }
+    },
+    "case_mudaf_ilayh": {
+      "decided": 3909,
+      "correct": 3046,
+      "disagrees": 164,
+      "no_case": 699,
+      "accuracy_pct": 94.89,
+      "confusion": {
+        "gen_vs_gen": 3046,
+        "gen_vs_nom": 60,
+        "gen_vs_acc": 104
+      }
+    },
+    "case_naat": {
+      "decided": 2010,
+      "correct": 1785,
+      "disagrees": 225,
+      "no_case": 0,
+      "accuracy_pct": 88.81,
+      "confusion": {
+        "gen_vs_gen": 1428,
+        "nom_vs_acc": 119,
+        "nom_vs_nom": 270,
+        "acc_vs_acc": 87,
+        "acc_vs_nom": 21,
+        "acc_vs_gen": 28,
+        "gen_vs_acc": 22,
+        "nom_vs_gen": 23,
+        "gen_vs_nom": 12
+      }
+    },
+    "case_matuf": {
+      "decided": 767,
+      "correct": 508,
+      "disagrees": 105,
+      "no_case": 154,
+      "accuracy_pct": 82.87,
+      "confusion": {
+        "gen_vs_gen": 407,
+        "nom_vs_acc": 41,
+        "nom_vs_nom": 74,
+        "gen_vs_nom": 19,
+        "acc_vs_nom": 9,
+        "acc_vs_acc": 27,
+        "nom_vs_gen": 12,
+        "acc_vs_gen": 8,
+        "gen_vs_acc": 16
+      }
+    },
+    "case_ism_inna": {
+      "decided": 91,
+      "correct": 78,
+      "disagrees": 5,
+      "no_case": 8,
+      "accuracy_pct": 93.98,
+      "confusion": {
+        "acc_vs_acc": 78,
+        "acc_vs_gen": 3,
+        "acc_vs_nom": 2
+      }
+    },
+    "case_khabar_inna": {
+      "decided": 51,
+      "correct": 22,
+      "disagrees": 16,
+      "no_case": 13,
+      "accuracy_pct": 57.89,
+      "confusion": {
+        "nom_vs_nom": 22,
+        "nom_vs_acc": 12,
+        "nom_vs_gen": 4
+      }
+    },
+    "case_naib_fail": {
+      "decided": 106,
+      "correct": 49,
+      "disagrees": 40,
+      "no_case": 17,
+      "accuracy_pct": 55.06,
+      "confusion": {
+        "nom_vs_nom": 49,
+        "nom_vs_acc": 21,
+        "nom_vs_gen": 19
+      }
+    },
+    "case_ism_kana": {
+      "decided": 53,
+      "correct": 34,
+      "disagrees": 6,
+      "no_case": 13,
+      "accuracy_pct": 85.0,
+      "confusion": {
+        "nom_vs_acc": 5,
+        "nom_vs_nom": 34,
+        "nom_vs_gen": 1
+      }
+    },
+    "case_khabar_kana": {
+      "decided": 11,
+      "correct": 2,
+      "disagrees": 3,
+      "no_case": 6,
+      "accuracy_pct": 40.0,
+      "confusion": {
+        "acc_vs_gen": 3,
+        "acc_vs_acc": 2
+      }
+    }
+  },
+  "setting_c": {
+    "case_fail": {
+      "decided": 1340,
+      "correct": 553,
+      "disagrees": 558,
+      "no_case": 229,
+      "accuracy_pct": 49.77,
+      "confusion": {
+        "nom_vs_nom": 553,
+        "nom_vs_gen": 159,
+        "nom_vs_acc": 399
+      }
+    },
+    "case_majrur_harf": {
+      "decided": 3624,
+      "correct": 3143,
+      "disagrees": 75,
+      "no_case": 406,
+      "accuracy_pct": 97.67,
+      "confusion": {
+        "gen_vs_gen": 3143,
+        "gen_vs_nom": 52,
+        "gen_vs_acc": 23
+      }
+    },
+    "case_mudaf_ilayh": {
+      "decided": 3760,
+      "correct": 3051,
+      "disagrees": 363,
+      "no_case": 346,
+      "accuracy_pct": 89.37,
+      "confusion": {
+        "gen_vs_gen": 3051,
+        "gen_vs_acc": 306,
+        "gen_vs_nom": 57
+      }
+    },
+    "case_maful_bih": {
+      "decided": 1202,
+      "correct": 564,
+      "disagrees": 422,
+      "no_case": 216,
+      "accuracy_pct": 57.2,
+      "confusion": {
+        "acc_vs_acc": 564,
+        "acc_vs_gen": 291,
+        "acc_vs_nom": 131
+      }
+    },
+    "case_mubtada": {
+      "decided": 357,
+      "correct": 165,
+      "disagrees": 91,
+      "no_case": 101,
+      "accuracy_pct": 64.45,
+      "confusion": {
+        "nom_vs_acc": 64,
+        "nom_vs_nom": 165,
+        "nom_vs_gen": 27
+      }
+    },
+    "case_khabar": {
+      "decided": 236,
+      "correct": 72,
+      "disagrees": 102,
+      "no_case": 62,
+      "accuracy_pct": 41.38,
+      "confusion": {
+        "nom_vs_gen": 55,
+        "nom_vs_acc": 47,
+        "nom_vs_nom": 72
+      }
+    },
+    "case_naat": {
+      "decided": 1720,
+      "correct": 1427,
+      "disagrees": 276,
+      "no_case": 17,
+      "accuracy_pct": 83.79,
+      "confusion": {
+        "gen_vs_gen": 1164,
+        "gen_vs_acc": 52,
+        "acc_vs_nom": 16,
+        "acc_vs_acc": 75,
+        "nom_vs_gen": 39,
+        "gen_vs_nom": 62,
+        "nom_vs_nom": 188,
+        "nom_vs_acc": 75,
+        "acc_vs_gen": 32
+      }
+    },
+    "case_matuf": {
+      "decided": 276,
+      "correct": 213,
+      "disagrees": 56,
+      "no_case": 7,
+      "accuracy_pct": 79.18,
+      "confusion": {
+        "gen_vs_gen": 207,
+        "gen_vs_acc": 21,
+        "gen_vs_nom": 18,
+        "nom_vs_acc": 4,
+        "nom_vs_nom": 3,
+        "acc_vs_nom": 2,
+        "acc_vs_acc": 3,
+        "acc_vs_gen": 7,
+        "nom_vs_gen": 4
+      }
+    },
+    "case_ism_inna": {
+      "decided": 108,
+      "correct": 76,
+      "disagrees": 18,
+      "no_case": 14,
+      "accuracy_pct": 80.85,
+      "confusion": {
+        "acc_vs_nom": 14,
+        "acc_vs_acc": 76,
+        "acc_vs_gen": 4
+      }
+    },
+    "case_khabar_inna": {
+      "decided": 64,
+      "correct": 20,
+      "disagrees": 38,
+      "no_case": 6,
+      "accuracy_pct": 34.48,
+      "confusion": {
+        "nom_vs_nom": 20,
+        "nom_vs_acc": 14,
+        "nom_vs_gen": 24
+      }
+    },
+    "case_naib_fail": {
+      "decided": 66,
+      "correct": 22,
+      "disagrees": 34,
+      "no_case": 10,
+      "accuracy_pct": 39.29,
+      "confusion": {
+        "nom_vs_nom": 22,
+        "nom_vs_gen": 11,
+        "nom_vs_acc": 23
+      }
+    },
+    "case_ism_kana": {
+      "decided": 59,
+      "correct": 38,
+      "disagrees": 8,
+      "no_case": 13,
+      "accuracy_pct": 82.61,
+      "confusion": {
+        "nom_vs_acc": 7,
+        "nom_vs_nom": 38,
+        "nom_vs_gen": 1
+      }
+    },
+    "case_khabar_kana": {
+      "decided": 23,
+      "correct": 7,
+      "disagrees": 9,
+      "no_case": 7,
+      "accuracy_pct": 43.75,
+      "confusion": {
+        "acc_vs_gen": 8,
+        "acc_vs_acc": 7,
+        "acc_vs_nom": 1
+      }
+    }
+  },
+  "error_analysis_top5_g": {
+    "case_fail": {
+      "total_errors": 681,
+      "sample_size": 50,
+      "category_counts": {
+        "gold_issue": 17,
+        "wrong_slot_p4": 33
+      }
+    },
+    "case_maful_bih": {
+      "total_errors": 270,
+      "sample_size": 50,
+      "category_counts": {
+        "wrong_slot_p4": 45,
+        "gold_issue": 5
+      }
+    },
+    "case_naat": {
+      "total_errors": 225,
+      "sample_size": 50,
+      "category_counts": {
+        "wrong_slot_p4": 44,
+        "gold_issue": 6
+      }
+    },
+    "case_mudaf_ilayh": {
+      "total_errors": 164,
+      "sample_size": 50,
+      "category_counts": {
+        "gold_issue": 50
+      }
+    },
+    "case_matuf": {
+      "total_errors": 105,
+      "sample_size": 50,
+      "category_counts": {
+        "wrong_slot_p4": 30,
+        "gold_issue": 20
+      }
+    }
+  }
+}

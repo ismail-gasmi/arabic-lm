@@ -1,0 +1,90 @@
+# Arabic Pronoun Linking Rules and Antecedent Resolution v1 (Task 20 Step L2)
+#
+# Formulates linguistic heuristics and scoring functions for linking Arabic pronouns
+# (attached, separate, mustatir) to antecedent nominal entities within paragraph stores.
+
+version: "1.0"
+date: "2026-11-24"
+author: "Antigravity Assistant (EZMO project)"
+
+sources:
+  - id: "sibawayh_kitab"
+    title: "Al-Kitab (الكتاب)"
+    author: "Sibawayh (سيبويه, d. 796 CE)"
+    reference: "Vol. 1, Bab al-Idmar"
+    rule_statement: "الأصل في الضمير أن يعود على متقدم في اللفظ والرتبة (Anaphora precedes cataphora)."
+
+  - id: "ibn_hisham_mughni"
+    title: "Mughni al-Labib 'an Kutub al-A'arib (مغني اللبيب عن كتب الأعاريب)"
+    author: "Ibn Hisham al-Ansari (ابن هشام, d. 1360 CE)"
+    reference: "Bab 5: Ahkam al-Damir (أحكام الضمير وتفسير عوده)"
+    rule_statement: >
+      الأصل عود الضمير على أقرب مذكور طلباً للإيجاز، إلا أن يكون المحدث عنه أولى
+      (The default is recency: returning to the nearest mention, unless the thematic subject/topic
+      of the clause is more salient).
+
+  - id: "al_suyuti_ashbah"
+    title: "Al-Ashbah wa al-Naza'ir fi al-Nahw (الأشباه والنظائر في النحو)"
+    author: "Jalal al-Din al-Suyuti (السيوطي, d. 1505 CE)"
+    reference: "Qawa'id al-Mutabaqah (قواعد المطابقة في الإفراد والجمع والتذكير)"
+    rule_statement: >
+      كل جمع لغير العاقل يجوز معاملته معاملة الواحدة المؤنثة
+      (Non-human plural takes feminine singular agreement).
+
+  - id: "wright_arabic_grammar"
+    title: "A Grammar of the Arabic Language"
+    author: "W. Wright (1896)"
+    reference: "Vol. II, §160-164"
+    rule_statement: "Irrational plurals are treated syntactically as feminine singular."
+
+candidate_filtering:
+  scope: "same_paragraph_antecedents"
+  direction: "left_to_right" # only entities appearing before the pronoun in token/clause sequence
+  max_sentence_lookback: 3   # candidates beyond 3 sentences have heavily discounted salience
+
+agreement_rules:
+  exact_agreement:
+    description: "Exact match on gender (m/f) and number (s/d/p)."
+    score: 1.0
+
+  non_human_plural_agreement:
+    description: >
+      If pronoun is 3fs (ـها، هي، [هي]) and candidate is plural ('p') of non-human noun
+      (or broken plural), agreement is satisfied.
+    condition:
+      pronoun_gender: "f"
+      pronoun_number: "s"
+      candidate_number: "p"
+      candidate_human: false
+    score: 0.95
+
+  underspecified_agreement:
+    description: "Neutral dual or 1st person pronouns matching any gender."
+    condition:
+      pronoun_gender: "any"
+    score: 0.85
+
+salience_weights:
+  # Structural role of candidate mention
+  role_weights:
+    doer: 0.35        # فاعل (agent of preceding verbal clause)
+    topic: 0.30       # مبتدأ / اسم إن / اسم كان (thematic subject)
+    receiver: 0.15    # مفعول به (direct patient)
+    possessor: 0.10   # مضاف إليه
+    object_prep: 0.05 # مجرور بحرف
+    other: 0.02
+
+  # Clause distance decay
+  clause_distance:
+    same_clause: 0.10      # e.g. reflexives or secondary arguments within clause
+    previous_clause: 0.40  # immediately preceding clause (highest expected antecedent site)
+    two_clauses_ago: 0.20
+    further: 0.05
+
+  # Word distance decay (Gaussian/recency weight)
+  recency:
+    decay_per_word: 0.02   # exp(-0.02 * delta_words)
+
+decision_thresholds:
+  unambiguous_margin: 0.30 # if top candidate leads second by >= 0.30, flag as high-confidence
+  min_link_confidence: 0.40

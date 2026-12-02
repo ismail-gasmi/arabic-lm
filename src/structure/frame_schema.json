@@ -1,0 +1,215 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ArabicSentenceClauseFrame",
+  "description": "Schema for a single Arabic clause or sentence frame (Task 12 P0)",
+  "$ref": "#/$defs/frame",
+  "$defs": {
+    "frame": {
+      "type": "object",
+      "required": ["type", "opener", "connector", "slots", "murakkabat", "words", "embedded", "undecided"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the clause frame"
+        },
+        "text": {
+          "type": "string",
+          "description": "Full surface text of this clause"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["فعلية", "اسمية"],
+          "description": "Sentence/clause type: verbal (فعلية) or nominal (اسمية)"
+        },
+        "opener": {
+          "description": "Clause opener tool (أداة / حرف) and its grammatical class, or null",
+          "anyOf": [
+            {
+              "type": "object",
+              "required": ["word", "class"],
+              "properties": {
+                "word": { "type": "string" },
+                "class": { "type": "string" }
+              },
+              "additionalProperties": false
+            },
+            { "type": "null" }
+          ]
+        },
+        "connector": {
+          "description": "Connecting tool (حرف ربط) and its syntactic relation, or null",
+          "anyOf": [
+            {
+              "type": "object",
+              "required": ["word", "relation"],
+              "properties": {
+                "word": { "type": "string" },
+                "relation": { "type": "string" }
+              },
+              "additionalProperties": false
+            },
+            { "type": "null" }
+          ]
+        },
+        "slots": {
+          "type": "object",
+          "description": "Grammatical core and peripheral argument slots",
+          "properties": {
+            "فعل": {
+              "description": "Main verb span or descriptor",
+              "anyOf": [{ "type": "string" }, { "type": "object" }, { "type": "null" }]
+            },
+            "فاعل": {
+              "description": "Subject span or descriptor (e.g. noun phrase or ضمير مستتر)",
+              "anyOf": [{ "type": "string" }, { "type": "object" }, { "type": "null" }]
+            },
+            "نائب فاعل": {
+              "description": "Pro-agent / passive subject span if passive verb",
+              "anyOf": [{ "type": "string" }, { "type": "object" }, { "type": "null" }]
+            },
+            "مفعول به": {
+              "type": "array",
+              "description": "List of direct object spans",
+              "items": { "anyOf": [{ "type": "string" }, { "type": "object" }] }
+            },
+            "مبتدأ": {
+              "description": "Topic / subject of nominal sentence",
+              "anyOf": [{ "type": "string" }, { "type": "object" }, { "type": "null" }]
+            },
+            "خبر": {
+              "description": "Predicate of nominal sentence: word span, phrase, or nested frame",
+              "anyOf": [
+                { "type": "string" },
+                { "type": "object" },
+                { "$ref": "#/$defs/frame" },
+                { "type": "null" }
+              ]
+            },
+            "جار ومجرور": {
+              "type": "array",
+              "description": "List of prepositional phrases (شبه جملة جر ومجرور)",
+              "items": { "anyOf": [{ "type": "string" }, { "type": "object" }] }
+            },
+            "ظرف": {
+              "type": "array",
+              "description": "List of adverbial / locative / temporal phrases (شبه جملة ظرف)",
+              "items": { "anyOf": [{ "type": "string" }, { "type": "object" }] }
+            },
+            "other": {
+              "type": "array",
+              "description": "Other peripheral complements (حال، تمييز، مفعول مطلق، استثناء)",
+              "items": { "anyOf": [{ "type": "string" }, { "type": "object" }] }
+            }
+          },
+          "additionalProperties": false
+        },
+        "murakkabat": {
+          "type": "array",
+          "description": "Phrasal compounds inside slots with internal links and case",
+          "items": { "$ref": "#/$defs/murakkab" }
+        },
+        "words": {
+          "type": "array",
+          "description": "Sequential word-level analysis and role assignment",
+          "items": { "$ref": "#/$defs/word" }
+        },
+        "embedded": {
+          "type": "array",
+          "description": "Frames embedded within this clause (as خبر، صلة، or مصدر مؤول)",
+          "items": {
+            "anyOf": [
+              {
+                "type": "object",
+                "required": ["relation", "frame"],
+                "properties": {
+                  "relation": { "type": "string" },
+                  "frame": { "$ref": "#/$defs/frame" }
+                },
+                "additionalProperties": false
+              },
+              { "$ref": "#/$defs/frame" }
+            ]
+          }
+        },
+        "undecided": {
+          "type": "array",
+          "description": "Spans with unresolved or ambiguous attachments and reasons",
+          "items": {
+            "type": "object",
+            "required": ["span", "reason"],
+            "properties": {
+              "span": { "type": "string" },
+              "reason": { "type": "string" }
+            },
+            "additionalProperties": false
+          }
+        },
+        "embedded_relation": {
+          "type": "string",
+          "description": "Optional relation if this frame itself is embedded in a parent frame (e.g. خبر, صلة, أن/أنّ)"
+        }
+      },
+      "additionalProperties": false
+    },
+    "murakkab": {
+      "type": "object",
+      "required": ["type", "head", "members", "links", "case", "certainty"],
+      "properties": {
+        "id": { "type": "string" },
+        "type": {
+          "type": "string",
+          "enum": ["إضافي", "نعتي", "جري", "عطفي"],
+          "description": "Compound type: genitive annexion (إضافي), adjectival (نعتي), prepositional (جري), or coordinate (عطفي)"
+        },
+        "head": {
+          "description": "Head word surface or token index",
+          "anyOf": [{ "type": "string" }, { "type": "integer" }]
+        },
+        "members": {
+          "type": "array",
+          "description": "List of surface words or token indices belonging to this compound",
+          "items": { "anyOf": [{ "type": "string" }, { "type": "integer" }] }
+        },
+        "links": {
+          "type": "array",
+          "description": "Internal dependency or syntactic links among members",
+          "items": { "anyOf": [{ "type": "string" }, { "type": "object" }] }
+        },
+        "case": {
+          "description": "Case assigned to the compound or its head",
+          "anyOf": [{ "type": "string" }, { "type": "null" }]
+        },
+        "certainty": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "description": "Confidence certainty score between 0.0 and 1.0"
+        }
+      },
+      "additionalProperties": false
+    },
+    "word": {
+      "type": "object",
+      "required": ["surface", "root", "pattern", "clitics", "role", "case", "certainty", "rule_ids"],
+      "properties": {
+        "id": { "type": "integer" },
+        "surface": { "type": "string" },
+        "root": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+        "pattern": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+        "clitics": {
+          "description": "Proclitics, enclitics, or affix analysis",
+          "anyOf": [{ "type": "object" }, { "type": "array" }, { "type": "string" }, { "type": "null" }]
+        },
+        "role": { "type": "string", "description": "Syntactic role in the clause" },
+        "case": { "anyOf": [{ "type": "string" }, { "type": "null" }], "description": "Grammatical case" },
+        "certainty": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "rule_ids": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Identifiers of YAML rules that justified this assignment"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

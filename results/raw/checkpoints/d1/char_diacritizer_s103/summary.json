@@ -1,0 +1,12 @@
+{
+  "step": "17-D1",
+  "date": "2026-11-23",
+  "seed": 103,
+  "epochs_completed": 2,
+  "global_steps": 4432,
+  "cum_elapsed_hours": 9.367,
+  "best_val_loss": 0.1083,
+  "peak_ram_mb": 1512.13,
+  "early_exit_reason": "Reached total budget of 8.5 hours",
+  "is_fully_done": true
+}

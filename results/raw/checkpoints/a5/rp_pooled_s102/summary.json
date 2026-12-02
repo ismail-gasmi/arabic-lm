@@ -1,0 +1,15 @@
+{
+  "arm": "rp_pooled_s102",
+  "total_params": 2228992,
+  "non_embedding_params": 1066624,
+  "words_seen": 5001216,
+  "wall_time_sec": 8707.88,
+  "peak_ram_mb": 2899.9,
+  "words_per_sec": 574.3,
+  "initial_dev_bpc": 8.0383,
+  "final_dev_bpc": 2.1945,
+  "bpc_decreased": "YES",
+  "unseen_dev_bpw": 31.7913,
+  "unseen_dev_bpw_method": "in_context_v2 (audit fix; see AUDIT.md)",
+  "seed": 102
+}

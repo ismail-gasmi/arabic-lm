@@ -1,0 +1,14 @@
+{"step": 1, "words_seen": 2048, "train_loss": 9.0094, "dev_bpc": 3.7726, "unseen_bpw": 43.7336, "words_per_sec": 51.7, "peak_ram_mb": 2119.6, "elapsed_sec": 39.6}
+{"step": 200, "words_seen": 409600, "train_loss": 7.3947, "dev_bpc": 3.115, "unseen_bpw": 37.014, "words_per_sec": 1552.1, "peak_ram_mb": 2390.6, "elapsed_sec": 263.9}
+{"step": 400, "words_seen": 819200, "train_loss": 6.5162, "dev_bpc": 2.7535, "unseen_bpw": 40.4252, "words_per_sec": 1687.8, "peak_ram_mb": 2481.4, "elapsed_sec": 485.4}
+{"step": 600, "words_seen": 1228800, "train_loss": 6.0092, "dev_bpc": 2.5527, "unseen_bpw": 39.2377, "words_per_sec": 1741.4, "peak_ram_mb": 2481.4, "elapsed_sec": 705.6}
+{"step": 800, "words_seen": 1638400, "train_loss": 5.7159, "dev_bpc": 2.4424, "unseen_bpw": 37.9648, "words_per_sec": 1761.4, "peak_ram_mb": 2802.5, "elapsed_sec": 930.1}
+{"step": 1000, "words_seen": 2048000, "train_loss": 5.5042, "dev_bpc": 2.3658, "unseen_bpw": 38.8339, "words_per_sec": 1774.6, "peak_ram_mb": 2802.5, "elapsed_sec": 1154.1}
+{"step": 1200, "words_seen": 2457600, "train_loss": 5.7462, "dev_bpc": 2.316, "unseen_bpw": 38.0278, "words_per_sec": 1780.1, "peak_ram_mb": 2802.5, "elapsed_sec": 1380.6}
+{"step": 1400, "words_seen": 2867200, "train_loss": 5.2418, "dev_bpc": 2.2774, "unseen_bpw": 39.552, "words_per_sec": 1788.9, "peak_ram_mb": 2802.5, "elapsed_sec": 1602.8}
+{"step": 1600, "words_seen": 3276800, "train_loss": 5.1896, "dev_bpc": 2.2497, "unseen_bpw": 38.0545, "words_per_sec": 1795.2, "peak_ram_mb": 2802.5, "elapsed_sec": 1825.4}
+{"step": 1800, "words_seen": 3686400, "train_loss": 5.1632, "dev_bpc": 2.2249, "unseen_bpw": 38.164, "words_per_sec": 1798.5, "peak_ram_mb": 2802.5, "elapsed_sec": 2049.7}
+{"step": 2000, "words_seen": 4096000, "train_loss": 5.0349, "dev_bpc": 2.2103, "unseen_bpw": 37.844, "words_per_sec": 1801.3, "peak_ram_mb": 2802.5, "elapsed_sec": 2273.9}
+{"step": 2200, "words_seen": 4505600, "train_loss": 5.1174, "dev_bpc": 2.2025, "unseen_bpw": 38.5859, "words_per_sec": 1804.1, "peak_ram_mb": 2802.5, "elapsed_sec": 2497.4}
+{"step": 2400, "words_seen": 4915200, "train_loss": 4.8863, "dev_bpc": 2.1998, "unseen_bpw": 38.2648, "words_per_sec": 1806.0, "peak_ram_mb": 2802.5, "elapsed_sec": 2721.5}
+{"step": 2442, "words_seen": 5001216, "train_loss": 5.2583, "dev_bpc": 2.1996, "unseen_bpw": 38.2733, "words_per_sec": 1788.7, "peak_ram_mb": 2802.5, "elapsed_sec": 2796.0}

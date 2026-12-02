@@ -1,0 +1,13 @@
+{
+  "arm": "rp_flat",
+  "total_params": 2014336,
+  "non_embedding_params": 853120,
+  "words_seen": 1703936,
+  "wall_time_sec": 2400.67,
+  "peak_ram_mb": 3510.7,
+  "words_per_sec": 709.8,
+  "initial_dev_bpc": 8.046,
+  "final_dev_bpc": 2.4564,
+  "bpc_decreased": "YES",
+  "unseen_dev_bpw": 36.6511
+}

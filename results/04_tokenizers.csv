@@ -1,0 +1,3 @@
+Tokenizer,Vocabulary,Tokens per word,Fallback (%),Round trip (%)
+bpe8k_v3,8192,2.01,0.0,100.0
+rp_v3,9231,2.351,8.84,100.0

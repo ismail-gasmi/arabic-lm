@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-11-16 03:26:55",
+  "model_metadata": {
+    "model_id": "aubmindlab/aragpt2-base",
+    "architecture": "GPT-2 Decoder (12 layers, 12 heads, 768 d_model)",
+    "total_params": 134994432,
+    "embedding_params": 49152000,
+    "non_embedding_params": 85842432,
+    "vocab_size": 64000,
+    "training_data": "Arabic Wikipedia + OSCAR + news corpora (~77 GB uncompressed text, ~8.5B tokens)",
+    "context_length": 1024,
+    "training_overlap_note": "Trained on Arabic Wikipedia, which may include or overlap with our dev split text."
+  },
+  "windowing": "sentence_aware_v2",
+  "dev_wiki_bpc_eval": {
+    "model": "aubmindlab/aragpt2-base",
+    "num_windows": 5991,
+    "total_words": 200000,
+    "total_chars": 1067421,
+    "total_tokens": 227724,
+    "total_bits": 1540769.84,
+    "dev_bpc": 1.4435,
+    "dev_bpw": 7.7038,
+    "dev_bpt": 6.766,
+    "elapsed_sec": 1678.41
+  }
+}

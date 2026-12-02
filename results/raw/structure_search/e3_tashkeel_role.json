@@ -1,0 +1,325 @@
+{
+  "metadata": {
+    "task": "10-E3",
+    "title": "Tashkīl ↔ Role Information Analysis",
+    "date": "2026-11-13",
+    "ud_padt_tokens_evaluated": 254120,
+    "fadel_val_words_evaluated": 119958,
+    "test_split_touched": false,
+    "bootstrap_resamples": 1000,
+    "bootstrap_seed": 7
+  },
+  "summary_verdict": "Knowing the case ending removes 29.92% of the uncertainty about the role, and the reverse removes 53.89%.",
+  "entropy_all_tokens": {
+    "total_tokens": 254120,
+    "H_role_bits": 2.9576,
+    "H_role_given_case_bits": 2.0728,
+    "H_case_bits": 1.6418,
+    "H_case_given_role_bits": 0.757,
+    "mutual_information_bits": 0.8848,
+    "uncertainty_role_removed_by_case_pct": 29.92,
+    "uncertainty_case_removed_by_role_pct": 53.89,
+    "P_role_given_case_table": {
+      "فعل": {
+        "nom": 0.0,
+        "acc": 0.0,
+        "gen": 0.0
+      },
+      "فاعل": {
+        "nom": 35.32,
+        "acc": 9.11,
+        "gen": 0.06
+      },
+      "نائب فاعل": {
+        "nom": 1.5,
+        "acc": 0.54,
+        "gen": 0.0
+      },
+      "مفعول به": {
+        "nom": 2.33,
+        "acc": 23.83,
+        "gen": 0.0
+      },
+      "مبتدأ": {
+        "nom": 7.48,
+        "acc": 3.47,
+        "gen": 0.12
+      },
+      "خبر": {
+        "nom": 6.33,
+        "acc": 0.88,
+        "gen": 0.06
+      },
+      "مجرور بحرف": {
+        "nom": 1.0,
+        "acc": 0.52,
+        "gen": 35.27
+      },
+      "مضاف إليه": {
+        "nom": 0.0,
+        "acc": 0.0,
+        "gen": 36.32
+      },
+      "نعت": {
+        "nom": 17.98,
+        "acc": 11.0,
+        "gen": 16.41
+      },
+      "معطوف": {
+        "nom": 9.09,
+        "acc": 3.51,
+        "gen": 5.51
+      },
+      "أداة": {
+        "nom": 4.72,
+        "acc": 20.94,
+        "gen": 3.74
+      },
+      "other": {
+        "nom": 14.26,
+        "acc": 26.18,
+        "gen": 2.51
+      }
+    }
+  },
+  "entropy_case_bearing_tokens": {
+    "total_tokens": 131823,
+    "H_role_bits": 2.8951,
+    "H_role_given_case_bits": 2.2544,
+    "H_case_bits": 1.2392,
+    "H_case_given_role_bits": 0.5985,
+    "mutual_information_bits": 0.6407,
+    "uncertainty_role_removed_by_case_pct": 22.13,
+    "uncertainty_case_removed_by_role_pct": 51.71,
+    "P_role_given_case_table": {
+      "فعل": {
+        "nom": 0.0,
+        "acc": 0.0,
+        "gen": 0.0
+      },
+      "فاعل": {
+        "nom": 35.32,
+        "acc": 9.11,
+        "gen": 0.06
+      },
+      "نائب فاعل": {
+        "nom": 1.5,
+        "acc": 0.54,
+        "gen": 0.0
+      },
+      "مفعول به": {
+        "nom": 2.33,
+        "acc": 23.83,
+        "gen": 0.0
+      },
+      "مبتدأ": {
+        "nom": 7.48,
+        "acc": 3.47,
+        "gen": 0.12
+      },
+      "خبر": {
+        "nom": 6.33,
+        "acc": 0.88,
+        "gen": 0.06
+      },
+      "مجرور بحرف": {
+        "nom": 1.0,
+        "acc": 0.52,
+        "gen": 35.27
+      },
+      "مضاف إليه": {
+        "nom": 0.0,
+        "acc": 0.0,
+        "gen": 36.32
+      },
+      "نعت": {
+        "nom": 17.98,
+        "acc": 11.0,
+        "gen": 16.41
+      },
+      "معطوف": {
+        "nom": 9.09,
+        "acc": 3.51,
+        "gen": 5.51
+      },
+      "أداة": {
+        "nom": 4.72,
+        "acc": 20.94,
+        "gen": 3.74
+      },
+      "other": {
+        "nom": 14.26,
+        "acc": 26.18,
+        "gen": 2.51
+      }
+    }
+  },
+  "upper_bound_classifiers": {
+    "role_baseline_w5": {
+      "accuracy": 91.34,
+      "ci95": [
+        90.97,
+        91.68
+      ]
+    },
+    "role_upper_bound_w5_plus_gold_case": {
+      "accuracy": 93.11,
+      "ci95": [
+        92.75,
+        93.45
+      ],
+      "gain_over_baseline_pp": 1.77,
+      "per_role_accuracy": {
+        "فعل": {
+          "count": 2318,
+          "accuracy": 100.0
+        },
+        "فاعل": {
+          "count": 1241,
+          "accuracy": 77.84
+        },
+        "نائب فاعل": {
+          "count": 81,
+          "accuracy": 0.0
+        },
+        "مفعول به": {
+          "count": 880,
+          "accuracy": 69.2
+        },
+        "مبتدأ": {
+          "count": 306,
+          "accuracy": 35.62
+        },
+        "خبر": {
+          "count": 254,
+          "accuracy": 61.42
+        },
+        "مجرور بحرف": {
+          "count": 3989,
+          "accuracy": 96.74
+        },
+        "مضاف إليه": {
+          "count": 3590,
+          "accuracy": 97.38
+        },
+        "نعت": {
+          "count": 2223,
+          "accuracy": 98.11
+        },
+        "معطوف": {
+          "count": 984,
+          "accuracy": 79.17
+        },
+        "أداة": {
+          "count": 7883,
+          "accuracy": 100.0
+        },
+        "other": {
+          "count": 6490,
+          "accuracy": 89.35
+        }
+      }
+    },
+    "case_baseline_w5": {
+      "accuracy": 91.34,
+      "ci95": [
+        90.98,
+        91.7
+      ]
+    },
+    "case_upper_bound_w5_plus_gold_role": {
+      "accuracy": 94.09,
+      "ci95": [
+        93.77,
+        94.4
+      ],
+      "gain_over_baseline_pp": 2.75
+    }
+  },
+  "fadel_val_consistency": {
+    "n_sentences": 2500,
+    "total_words_evaluated": 119958,
+    "mark_family_totals": {
+      "damma_family": 21688,
+      "fatha_family": 19595,
+      "kasra_family": 25466,
+      "other_or_none": 53209
+    },
+    "consistency_matrix_counts": {
+      "damma_family": {
+        "jar_genitive": 1429,
+        "idafa_genitive": 1479,
+        "naat_genitive": 10,
+        "zarf_idafa": 14,
+        "clausal_predicate": 5668,
+        "clausal_connector": 71,
+        "undecided_by_rules": 13017
+      },
+      "fatha_family": {
+        "jar_genitive": 787,
+        "idafa_genitive": 712,
+        "naat_genitive": 24,
+        "zarf_idafa": 64,
+        "clausal_predicate": 7125,
+        "clausal_connector": 79,
+        "undecided_by_rules": 10804
+      },
+      "kasra_family": {
+        "jar_genitive": 11860,
+        "idafa_genitive": 6302,
+        "naat_genitive": 205,
+        "zarf_idafa": 668,
+        "clausal_predicate": 776,
+        "clausal_connector": 0,
+        "undecided_by_rules": 5655
+      },
+      "other_or_none": {
+        "jar_genitive": 2799,
+        "idafa_genitive": 1492,
+        "naat_genitive": 24,
+        "zarf_idafa": 196,
+        "clausal_predicate": 4666,
+        "clausal_connector": 1279,
+        "undecided_by_rules": 42753
+      }
+    },
+    "consistency_matrix_percentages": {
+      "damma_family": {
+        "jar_genitive": 6.59,
+        "idafa_genitive": 6.82,
+        "naat_genitive": 0.05,
+        "zarf_idafa": 0.06,
+        "clausal_predicate": 26.13,
+        "clausal_connector": 0.33,
+        "undecided_by_rules": 60.02
+      },
+      "fatha_family": {
+        "jar_genitive": 4.02,
+        "idafa_genitive": 3.63,
+        "naat_genitive": 0.12,
+        "zarf_idafa": 0.33,
+        "clausal_predicate": 36.36,
+        "clausal_connector": 0.4,
+        "undecided_by_rules": 55.14
+      },
+      "kasra_family": {
+        "jar_genitive": 46.57,
+        "idafa_genitive": 24.75,
+        "naat_genitive": 0.8,
+        "zarf_idafa": 2.62,
+        "clausal_predicate": 3.05,
+        "clausal_connector": 0.0,
+        "undecided_by_rules": 22.21
+      },
+      "other_or_none": {
+        "jar_genitive": 5.26,
+        "idafa_genitive": 2.8,
+        "naat_genitive": 0.05,
+        "zarf_idafa": 0.37,
+        "clausal_predicate": 8.77,
+        "clausal_connector": 2.4,
+        "undecided_by_rules": 80.35
+      }
+    }
+  }
+}

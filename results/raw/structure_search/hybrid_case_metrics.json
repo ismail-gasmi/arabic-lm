@@ -1,0 +1,269 @@
+{
+  "timestamp": "2026-11-20 22:26:09",
+  "task": "Task 14 Step Q2: Hybrid Case Classifier for Nominative and Accusative",
+  "git_commit_hash": "8eaa989bb6ab1adb69a38267f56e13c9d5c771cd",
+  "error_analysis_200_items": {
+    "nominative_causes": {
+      "wrong_verb_pos": 4,
+      "unknown_transitivity": 24,
+      "clause_boundary": 20,
+      "agreement_mismatch": 27,
+      "attached_pronoun_object": 3,
+      "camel_analysis": 22
+    },
+    "accusative_causes": {
+      "camel_analysis": 22,
+      "unknown_transitivity": 12,
+      "agreement_mismatch": 14,
+      "mustatir_subject": 24,
+      "clause_boundary": 22,
+      "attached_pronoun_object": 3,
+      "wrong_verb_pos": 3
+    },
+    "sheet_path": "/home/smello/ezmo/projects/arabic-lm/data/gold/hybrid_case_errors_ismail.tsv"
+  },
+  "dev_evaluation": {
+    "total_gold": {
+      "nom": 2019,
+      "acc": 3105,
+      "gen": 9958,
+      "all": 15082
+    },
+    "rules_only": {
+      "coverage_pct": 74.85,
+      "accuracy_decided_pct": 82.59,
+      "nom_accuracy_pct": 53.02,
+      "acc_accuracy_pct": 61.68,
+      "gen_accuracy_pct": 92.75,
+      "counts": {
+        "decided": {
+          "nom": 2003,
+          "acc": 1130,
+          "gen": 8156,
+          "all": 11289
+        },
+        "correct": {
+          "nom": 1062,
+          "acc": 697,
+          "gen": 7565,
+          "all": 9324
+        }
+      }
+    },
+    "hybrid": {
+      "coverage_pct": 100.0,
+      "accuracy_decided_pct": 82.4,
+      "nom_accuracy_pct": 71.76,
+      "acc_accuracy_pct": 71.51,
+      "gen_accuracy_pct": 86.6,
+      "counts": {
+        "decided": {
+          "nom": 1558,
+          "acc": 2664,
+          "gen": 10860,
+          "all": 15082
+        },
+        "correct": {
+          "nom": 1118,
+          "acc": 1905,
+          "gen": 9405,
+          "all": 12428
+        }
+      }
+    },
+    "confidence_curve": {
+      "0.5": {
+        "threshold": 0.5,
+        "coverage_pct": 93.68,
+        "accuracy_pct": 84.95,
+        "decided_count": 14129,
+        "correct_count": 12003
+      },
+      "0.7": {
+        "threshold": 0.7,
+        "coverage_pct": 74.84,
+        "accuracy_pct": 90.27,
+        "decided_count": 11288,
+        "correct_count": 10190
+      },
+      "0.9": {
+        "threshold": 0.9,
+        "coverage_pct": 53.46,
+        "accuracy_pct": 93.27,
+        "decided_count": 8063,
+        "correct_count": 7520
+      }
+    }
+  },
+  "heldout5_evaluation": {
+    "total_gold": {
+      "nom": 3250,
+      "acc": 4646,
+      "gen": 16039,
+      "all": 23935
+    },
+    "rules_only": {
+      "coverage_pct": 75.78,
+      "accuracy_decided_pct": 82.7,
+      "nom_accuracy_pct": 49.19,
+      "acc_accuracy_pct": 59.73,
+      "gen_accuracy_pct": 93.1,
+      "counts": {
+        "decided": {
+          "nom": 2893,
+          "acc": 1845,
+          "gen": 13399,
+          "all": 18137
+        },
+        "correct": {
+          "nom": 1423,
+          "acc": 1102,
+          "gen": 12475,
+          "all": 15000
+        }
+      }
+    },
+    "hybrid": {
+      "coverage_pct": 100.0,
+      "accuracy_decided_pct": 82.15,
+      "nom_accuracy_pct": 69.76,
+      "acc_accuracy_pct": 70.0,
+      "gen_accuracy_pct": 86.63,
+      "counts": {
+        "decided": {
+          "nom": 2239,
+          "acc": 4177,
+          "gen": 17519,
+          "all": 23935
+        },
+        "correct": {
+          "nom": 1562,
+          "acc": 2924,
+          "gen": 15177,
+          "all": 19663
+        }
+      }
+    },
+    "confidence_curve": {
+      "0.5": {
+        "threshold": 0.5,
+        "coverage_pct": 94.28,
+        "accuracy_pct": 84.6,
+        "decided_count": 22567,
+        "correct_count": 19092
+      },
+      "0.7": {
+        "threshold": 0.7,
+        "coverage_pct": 75.69,
+        "accuracy_pct": 90.11,
+        "decided_count": 18117,
+        "correct_count": 16325
+      },
+      "0.9": {
+        "threshold": 0.9,
+        "coverage_pct": 53.7,
+        "accuracy_pct": 93.71,
+        "decided_count": 12853,
+        "correct_count": 12045
+      }
+    }
+  },
+  "heldout4_reference_rules_only": {
+    "baseline": {
+      "total_case_bearing": 20510,
+      "total_decided": 15602,
+      "total_correct": 13097,
+      "coverage_pct": 76.07,
+      "coverage_ci95": [
+        75.39,
+        76.71
+      ],
+      "accuracy_pct": 83.94,
+      "accuracy_ci95": [
+        83.23,
+        84.59
+      ],
+      "nom_acc": 51.04,
+      "acc_acc": 60.66,
+      "gen_acc": 93.92
+    },
+    "fix1a_drop_fail": {
+      "total_case_bearing": 20510,
+      "total_decided": 14236,
+      "total_correct": 12406,
+      "coverage_pct": 69.41,
+      "coverage_ci95": [
+        68.67,
+        70.08
+      ],
+      "accuracy_pct": 87.15,
+      "accuracy_ci95": [
+        86.47,
+        87.77
+      ],
+      "nom_acc": 51.63,
+      "acc_acc": 60.66,
+      "gen_acc": 93.92
+    },
+    "fix2_naat_gating": {
+      "total_case_bearing": 20510,
+      "total_decided": 15030,
+      "total_correct": 12766,
+      "coverage_pct": 73.28,
+      "coverage_ci95": [
+        72.61,
+        73.94
+      ],
+      "accuracy_pct": 84.94,
+      "accuracy_ci95": [
+        84.29,
+        85.56
+      ],
+      "nom_acc": 49.61,
+      "acc_acc": 61.54,
+      "gen_acc": 93.92
+    },
+    "combined_repaired": {
+      "total_case_bearing": 20510,
+      "total_decided": 13664,
+      "total_correct": 12075,
+      "coverage_pct": 66.62,
+      "coverage_ci95": [
+        65.89,
+        67.34
+      ],
+      "accuracy_pct": 88.37,
+      "accuracy_ci95": [
+        87.72,
+        88.96
+      ],
+      "nom_acc": 47.71,
+      "acc_acc": 61.54,
+      "gen_acc": 93.92
+    },
+    "tier_85pct": {
+      "total_case_bearing": 20510,
+      "total_decided": 9028,
+      "total_correct": 8521,
+      "coverage_pct": 44.02,
+      "coverage_ci95": [
+        43.36,
+        44.58
+      ],
+      "accuracy_pct": 94.38,
+      "accuracy_ci95": [
+        93.87,
+        94.93
+      ],
+      "nom_acc": 0.0,
+      "acc_acc": 0.0,
+      "gen_acc": 94.38
+    }
+  },
+  "resources": {
+    "elapsed_sec": 58.31,
+    "peak_rss_mb": 1250.82,
+    "memory_ceiling_mb": 3500.0,
+    "compliant": true
+  }
+}

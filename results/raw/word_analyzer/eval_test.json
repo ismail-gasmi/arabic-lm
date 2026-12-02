@@ -1,0 +1,149 @@
+{
+  "metadata": {
+    "task": "Task 22 Step A3",
+    "date": "2026-11-25",
+    "checkpoint": "projects/arabic-lm/results/checkpoints/word_analyzer/word_analyzer_s101/checkpoint_latest.pt",
+    "epoch": 16,
+    "runtime_s": 41.02,
+    "peak_ram_mb": 1513.6,
+    "epoch_1indexed": 17,
+    "checkpoint_selection_rule": "latest (selected on dev before test: root 89.98%, pattern 89.04%; best val loss was epoch 11 / 1-indexed 12 at 0.8041)",
+    "wall_clock_runtime_s": 44.86,
+    "internal_script_runtime_s": 41.02
+  },
+  "dev_metrics": {
+    "total_words": 12744,
+    "root_exact_acc": 89.9795982423101,
+    "r1_acc": 92.83584431889517,
+    "r2_acc": 92.54551161330824,
+    "r3_acc": 92.87507846829881,
+    "pattern_acc": 89.03797865662273,
+    "clitic_token_acc": 98.01788032072977,
+    "clitic_seq_acc": 91.13308223477715
+  },
+  "test_overall": {
+    "total_words": 12745,
+    "root_exact_acc": 89.71361318163986,
+    "r1_acc": 92.60886622204787,
+    "r2_acc": 92.21655551196548,
+    "r3_acc": 92.60102000784622,
+    "pattern_acc": 89.28991761475088,
+    "clitic_token_acc": 98.10816068475829,
+    "clitic_seq_acc": 91.51039623381718
+  },
+  "test_subsets": {
+    "unseen_root": {
+      "total": 10,
+      "root_exact_correct": 2,
+      "root_exact_acc": 20.0,
+      "r1_acc": 40.0,
+      "r2_acc": 50.0,
+      "r3_acc": 70.0,
+      "pattern_correct": 5,
+      "pattern_acc": 50.0,
+      "clitic_seq_correct": 6,
+      "clitic_seq_acc": 60.0
+    },
+    "unseen_stem": {
+      "total": 5808,
+      "root_exact_correct": 4920,
+      "root_exact_acc": 84.71074380165288,
+      "r1_acc": 88.01652892561982,
+      "r2_acc": 87.39669421487604,
+      "r3_acc": 87.91322314049587,
+      "pattern_correct": 4906,
+      "pattern_acc": 84.46969696969697,
+      "clitic_seq_correct": 5145,
+      "clitic_seq_acc": 88.58471074380165
+    }
+  },
+  "qac_gold_benchmark": {
+    "all": {
+      "total": 7156,
+      "model_correct": 5484,
+      "model_acc": 76.63499161542762,
+      "camel_correct": 5571,
+      "camel_acc": 77.85075461151482
+    },
+    "overlap": {
+      "total": 3884,
+      "model_correct": 3371,
+      "model_acc": 86.79196704428425,
+      "camel_correct": 3409,
+      "camel_acc": 87.77033985581875
+    },
+    "non_overlap": {
+      "total": 3272,
+      "model_correct": 2113,
+      "model_acc": 64.57823960880195,
+      "camel_correct": 2162,
+      "camel_acc": 66.0757946210269
+    },
+    "paired": {
+      "all": {
+        "total": 7156,
+        "both_right": 5161,
+        "model_right_camel_wrong": 323,
+        "model_wrong_camel_right": 410,
+        "both_wrong": 1262,
+        "contingency_table": {
+          "b": 323,
+          "c": 410,
+          "discordant_pairs": 733
+        },
+        "mcnemar_exact_p_value": 0.001473862063711313,
+        "mcnemar_statistically_significant_005": true,
+        "model_camel_root_agreement_count": 6067,
+        "model_camel_root_agreement_pct": 84.78,
+        "disagreement_count": 733,
+        "model_acc_on_disagreements_pct": 44.07,
+        "camel_acc_on_disagreements_pct": 55.93
+      },
+      "overlap": {
+        "total": 3884,
+        "both_right": 3359,
+        "model_right_camel_wrong": 12,
+        "model_wrong_camel_right": 50,
+        "both_wrong": 463,
+        "contingency_table": {
+          "b": 12,
+          "c": 50,
+          "discordant_pairs": 62
+        },
+        "mcnemar_exact_p_value": 1.2143807700186297e-06,
+        "mcnemar_statistically_significant_005": true,
+        "model_camel_root_agreement_count": 3791,
+        "model_camel_root_agreement_pct": 97.61,
+        "disagreement_count": 62,
+        "model_acc_on_disagreements_pct": 19.35,
+        "camel_acc_on_disagreements_pct": 80.65
+      },
+      "non_overlap": {
+        "total": 3272,
+        "both_right": 1802,
+        "model_right_camel_wrong": 311,
+        "model_wrong_camel_right": 360,
+        "both_wrong": 799,
+        "contingency_table": {
+          "b": 311,
+          "c": 360,
+          "discordant_pairs": 671
+        },
+        "mcnemar_exact_p_value": 0.06379924238883107,
+        "mcnemar_statistically_significant_005": false,
+        "model_camel_root_agreement_count": 2276,
+        "model_camel_root_agreement_pct": 69.56,
+        "disagreement_count": 671,
+        "model_acc_on_disagreements_pct": 46.35,
+        "camel_acc_on_disagreements_pct": 53.65
+      }
+    }
+  },
+  "throughput": {
+    "model_batched_wps": 1991.869543369151,
+    "model_single_wps": 194.7683641089004,
+    "camel_single_wps": 1581.5512633959258,
+    "speedup_batched_vs_camel": 1.2594403921452313,
+    "speedup_single_vs_camel": 0.1231502061404519
+  }
+}

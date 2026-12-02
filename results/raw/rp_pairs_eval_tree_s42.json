@@ -1,0 +1,12 @@
+[
+  {
+    "arm": "rp_pooled_tree_s42",
+    "checkpoint": "projects/arabic-lm/results/checkpoints/tree5m/rp_pooled_tree_s42/checkpoint_latest.pt",
+    "total_items": 1000,
+    "acc_a_same_root": 91.7,
+    "acc_b_same_pattern": 86.9,
+    "acc_c_fake_root": 100.0,
+    "acc_overall": 92.87,
+    "status": "not checked by Ismail yet"
+  }
+]

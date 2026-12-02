@@ -1,0 +1,2972 @@
+{
+  "dataset_total_roots": 1877,
+  "h2_permutation_families": {
+    "task05_exact_letters": {
+      "n_families": 448,
+      "n_pairs": 1449,
+      "observed_mean": 0.15462,
+      "null_mean": 0.15637,
+      "null_std": 0.0066,
+      "effect_d": -0.26,
+      "p_value": 0.7956
+    },
+    "place_classes": {
+      "n_families": 74,
+      "n_pairs": 57052,
+      "observed_mean": 0.15859761834144592,
+      "null_mean": 0.1558023989200592,
+      "null_std": 0.0030558276921510696,
+      "effect_d": 0.9147176159723513,
+      "p_value": 0.3565,
+      "top_10": [
+        {
+          "key": "coronal_stops-palatal-uvular_velar",
+          "count": 3,
+          "mean_sim": 0.5159812569618225,
+          "sample_roots": [
+            "ق.ش.د",
+            "ق.ش.ط",
+            "ك.ش.ط"
+          ],
+          "sample_glosses": [
+            "ق.ش.د (cream, cream-colored)",
+            "ق.ش.ط (abrade, belt)",
+            "ك.ش.ط (erasing_knife, erasing_knives)"
+          ]
+        },
+        {
+          "key": "palatal-palatal-uvular_velar",
+          "count": 2,
+          "mean_sim": 0.4548165798187256,
+          "sample_roots": [
+            "ق.ش.ش",
+            "ك.ش.ش"
+          ],
+          "sample_glosses": [
+            "ق.ش.ش (broom, brush)",
+            "ك.ش.ش (lock_of_hair, recoil)"
+          ]
+        },
+        {
+          "key": "lips-palatal-sibilants",
+          "count": 10,
+          "mean_sim": 0.3035372495651245,
+          "sample_roots": [
+            "ج.ب.س",
+            "ج.ز.ف",
+            "ج.ز.م",
+            "ج.س.م",
+            "ج.م.س",
+            "س.ج.م"
+          ],
+          "sample_glosses": [
+            "ج.ب.س (gypsum, gypsum_quarry)",
+            "ج.ز.ف (act_randomly, be_reckless)",
+            "ج.ز.م (apocopating_(gram.), be_certain)",
+            "ج.س.م (be_bulky, be_large)"
+          ]
+        },
+        {
+          "key": "palatal-sibilants-sibilants",
+          "count": 3,
+          "mean_sim": 0.2998031675815582,
+          "sample_roots": [
+            "ج.ز.ز",
+            "ج.س.س",
+            "ج.ص.ص"
+          ],
+          "sample_glosses": [
+            "ج.ز.ز (clip, fleece)",
+            "ج.س.س (espionage, feel)",
+            "ج.ص.ص (bleach, gypsum)"
+          ]
+        },
+        {
+          "key": "coronal_stops-palatal-throat",
+          "count": 16,
+          "mean_sim": 0.2697693109512329,
+          "sample_roots": [
+            "ج.ح.ظ",
+            "ج.د.ع",
+            "ج.ذ.ع",
+            "ج.ع.د",
+            "ج.ه.د",
+            "ج.ه.ض"
+          ],
+          "sample_glosses": [
+            "ج.ح.ظ (jahiz, protrude)",
+            "ج.د.ع (amputate, macho)",
+            "ج.ذ.ع (again, once_more)",
+            "ج.ع.د (be_curly, be_wavy)"
+          ]
+        },
+        {
+          "key": "lips-lips-palatal",
+          "count": 8,
+          "mean_sim": 0.26068711280822754,
+          "sample_roots": [
+            "ب.ش.م",
+            "ج.ب.ب",
+            "ج.ف.ف",
+            "ج.م.م",
+            "ش.ب.ب",
+            "ش.ب.م"
+          ],
+          "sample_glosses": [
+            "ب.ش.م (be_nauseated, give_indigestion)",
+            "ج.ب.ب (cistern, cisterns)",
+            "ج.ف.ف (be_dehydrated, be_dried)",
+            "ج.م.م (ample, concentrate)"
+          ]
+        },
+        {
+          "key": "palatal-palatal-throat",
+          "count": 11,
+          "mean_sim": 0.24627453088760376,
+          "sample_roots": [
+            "ج.ح.ش",
+            "ج.ش.ع",
+            "ح.ج.ج",
+            "ح.ش.ش",
+            "خ.ش.ش",
+            "ش.ج.ع"
+          ],
+          "sample_glosses": [
+            "ج.ح.ش (horses, young_donkey)",
+            "ج.ش.ع (be_covetous, be_greedy)",
+            "ح.ج.ج (argue, argumentation)",
+            "ح.ش.ش (cut, dope)"
+          ]
+        },
+        {
+          "key": "lips-uvular_velar-uvular_velar",
+          "count": 3,
+          "mean_sim": 0.24081452190876007,
+          "sample_roots": [
+            "ب.ق.ق",
+            "ف.ك.ك",
+            "م.ك.ك"
+          ],
+          "sample_glosses": [
+            "ب.ق.ق (be_bounteous, bedbug)",
+            "ف.ك.ك (be_disengaged, be_extricated)",
+            "م.ك.ك (mecca, meccan)"
+          ]
+        },
+        {
+          "key": "sibilants-throat-uvular_velar",
+          "count": 10,
+          "mean_sim": 0.23920263350009918,
+          "sample_roots": [
+            "ح.س.ك",
+            "س.ح.ق",
+            "ص.ع.ق",
+            "ص.ق.ع",
+            "ع.ك.س",
+            "غ.س.ق"
+          ],
+          "sample_glosses": [
+            "ح.س.ك (spikes, thorns)",
+            "س.ح.ق (annihilate, be_crushed)",
+            "ص.ع.ق (be_struck, be_stunned)",
+            "ص.ق.ع (be_eloquent, be_frozen)"
+          ]
+        },
+        {
+          "key": "lips-palatal-throat",
+          "count": 42,
+          "mean_sim": 0.22609062492847443,
+          "sample_roots": [
+            "ب.ج.ع",
+            "ب.ش.ع",
+            "ب.ه.ج",
+            "ج.ب.ه",
+            "ج.ح.م",
+            "ج.ع.ب"
+          ],
+          "sample_glosses": [
+            "ب.ج.ع (pelican)",
+            "ب.ش.ع (be_disfigured, be_loathsome)",
+            "ب.ه.ج (bahjat, be_beautiful)",
+            "ج.ب.ه (confront, confrontation)"
+          ]
+        }
+      ]
+    },
+    "skeleton_classes": {
+      "n_families": 166,
+      "n_pairs": 16230,
+      "observed_mean": 0.15875409543514252,
+      "null_mean": 0.15579621493816376,
+      "null_std": 0.0028503122739493847,
+      "effect_d": 1.0377391010846433,
+      "p_value": 0.2981,
+      "top_10": [
+        {
+          "key": "daal-daal-saad",
+          "count": 2,
+          "mean_sim": 0.4965381622314453,
+          "sample_roots": [
+            "ص.د.د",
+            "ض.د.د"
+          ],
+          "sample_glosses": [
+            "ص.د.د (barrier, bumper)",
+            "ض.د.د (against, ambivalence)"
+          ]
+        },
+        {
+          "key": "ayn-daal-haa",
+          "count": 4,
+          "mean_sim": 0.44126734137535095,
+          "sample_roots": [
+            "ج.د.ع",
+            "ج.ذ.ع",
+            "ج.ع.د",
+            "خ.د.ع"
+          ],
+          "sample_glosses": [
+            "ج.د.ع (amputate, macho)",
+            "ج.ذ.ع (again, once_more)",
+            "ج.ع.د (be_curly, be_wavy)",
+            "خ.د.ع (be_deceived, chamber)"
+          ]
+        },
+        {
+          "key": "haa-haa-seen",
+          "count": 2,
+          "mean_sim": 0.33836066722869873,
+          "sample_roots": [
+            "ج.ح.ش",
+            "ش.ح.ح"
+          ],
+          "sample_glosses": [
+            "ج.ح.ش (horses, young_donkey)",
+            "ش.ح.ح (avarice, be_covetous)"
+          ]
+        },
+        {
+          "key": "baa-daal-saad",
+          "count": 2,
+          "mean_sim": 0.32702040672302246,
+          "sample_roots": [
+            "ص.ن.د",
+            "ن.ض.د"
+          ],
+          "sample_glosses": [
+            "ص.ن.د (brave, courageous)",
+            "ن.ض.د (arrange, arranged_in_layers)"
+          ]
+        },
+        {
+          "key": "ayn-daal-saad",
+          "count": 5,
+          "mean_sim": 0.3053298592567444,
+          "sample_roots": [
+            "ص.د.ع",
+            "ص.د.غ",
+            "ص.ع.د",
+            "ع.ص.د",
+            "ع.ض.د"
+          ],
+          "sample_glosses": [
+            "ص.د.ع (be_cracked, breach)",
+            "ص.د.غ (temple_(anat), temples_(anat))",
+            "ص.ع.د (anode, anodes)",
+            "ع.ص.د (asidi, porridge)"
+          ]
+        },
+        {
+          "key": "raa-seen-seen",
+          "count": 2,
+          "mean_sim": 0.30461931228637695,
+          "sample_roots": [
+            "ر.ش.ش",
+            "ش.ر.س"
+          ],
+          "sample_glosses": [
+            "ر.ش.ش (drizzle, machine_gun)",
+            "ش.ر.س (be_vicious, glue)"
+          ]
+        },
+        {
+          "key": "haa-haa-haa",
+          "count": 2,
+          "mean_sim": 0.30265069007873535,
+          "sample_roots": [
+            "ج.ح.ح",
+            "ح.ج.ج"
+          ],
+          "sample_glosses": [
+            "ج.ح.ح (juha)",
+            "ح.ج.ج (argue, argumentation)"
+          ]
+        },
+        {
+          "key": "ayn-seen-taa",
+          "count": 4,
+          "mean_sim": 0.3017031252384186,
+          "sample_roots": [
+            "س.ط.ع",
+            "ع.ط.س",
+            "ع.ط.ش",
+            "غ.ط.س"
+          ],
+          "sample_glosses": [
+            "س.ط.ع (be_obvious, be_radiant)",
+            "ع.ط.س (causing_sneezing, make_sneeze)",
+            "ع.ط.ش (be_made_thirsty, be_thirsty)",
+            "غ.ط.س (baptism, bathtub)"
+          ]
+        },
+        {
+          "key": "daal-daal-seen",
+          "count": 3,
+          "mean_sim": 0.29470095038414,
+          "sample_roots": [
+            "س.د.د",
+            "ش.د.د",
+            "ش.ذ.ذ"
+          ],
+          "sample_glosses": [
+            "س.د.د (aim, aiming)",
+            "ش.د.د (adversity, aggravating)",
+            "ش.ذ.ذ (abnormality, be_separate)"
+          ]
+        },
+        {
+          "key": "daal-haa-seen",
+          "count": 8,
+          "mean_sim": 0.2939596474170685,
+          "sample_roots": [
+            "ج.س.د",
+            "ح.د.س",
+            "ح.س.د",
+            "ح.ش.د",
+            "خ.د.ش",
+            "س.ج.د"
+          ],
+          "sample_glosses": [
+            "ج.س.د (be_embodied, bodies)",
+            "ح.د.س (conjecture, guess)",
+            "ح.س.د (envied, envious)",
+            "ح.ش.د (accumulate, accumulator)"
+          ]
+        }
+      ]
+    }
+  },
+  "h3_nuclei": {
+    "task05_exact_letters": {
+      "initial_C1C2": {
+        "observed_mean": 0.15264,
+        "null_mean": 0.15623,
+        "effect_d": -0.54,
+        "p_value": 0.5808
+      },
+      "final_C2C3": {
+        "observed_mean": 0.15022,
+        "null_mean": 0.15623,
+        "effect_d": -0.91,
+        "p_value": 0.3628
+      },
+      "discontinuous_C1C3": {
+        "observed_mean": 0.15738,
+        "null_mean": 0.15623,
+        "effect_d": 0.17,
+        "p_value": 0.8616
+      }
+    },
+    "place_classes": {
+      "initial_1_2": {
+        "n_nuclei": 47,
+        "n_pairs": 54676,
+        "observed_mean": 0.15567699074745178,
+        "null_mean": 0.15583691000938416,
+        "null_std": 0.0019299262203276157,
+        "effect_d": -0.0828628888752161,
+        "p_value": 0.9346,
+        "top_5": [
+          {
+            "key": "uvular_velar-palatal",
+            "count": 12,
+            "mean_sim": 0.31303122639656067,
+            "sample_glosses": [
+              "ق.ش.د (cream, cream-colored)",
+              "ق.ش.ر (be_peeled_off, be_shaved_off)",
+              "ق.ش.ش (broom, brush)"
+            ]
+          },
+          {
+            "key": "liquids-liquids",
+            "count": 4,
+            "mean_sim": 0.2571508586406708,
+            "sample_glosses": [
+              "ر.ن.ق (blur, clouded)",
+              "ر.ن.م (anthem, anthems)",
+              "ر.ن.ن (resonance, resonating)"
+            ]
+          },
+          {
+            "key": "throat-throat",
+            "count": 4,
+            "mean_sim": 0.25480207800865173,
+            "sample_glosses": [
+              "ع.ه.د ((crown)_prince, (heir_to)_the_throne)",
+              "ع.ه.ر (adulterer, adulterers)",
+              "ع.ه.ل (monarch, monarchs)"
+            ]
+          },
+          {
+            "key": "coronal_stops-sibilants",
+            "count": 7,
+            "mean_sim": 0.21092796325683594,
+            "sample_glosses": [
+              "ت.ز.ه (fresh, tender)",
+              "ت.س.ع (nineties, ninety)",
+              "د.س.ر (airscrew, dawasir)"
+            ]
+          },
+          {
+            "key": "lips-lips",
+            "count": 3,
+            "mean_sim": 0.20860521495342255,
+            "sample_glosses": [
+              "ب.ب.ر (tiger, tigers)",
+              "ب.ب.ل (babel, babylon)",
+              "ف.م.م (mouth, mouths)"
+            ]
+          }
+        ]
+      },
+      "final_2_3": {
+        "n_nuclei": 49,
+        "n_pairs": 55020,
+        "observed_mean": 0.1556176096200943,
+        "null_mean": 0.155843585729599,
+        "null_std": 0.0021285302937030792,
+        "effect_d": -0.10616532457781519,
+        "p_value": 0.9196,
+        "top_5": [
+          {
+            "key": "palatal-uvular_velar",
+            "count": 6,
+            "mean_sim": 0.42294007539749146,
+            "sample_glosses": [
+              "ر.ش.ق (be_elegant, be_shapely)",
+              "س.ج.ق (sausage)",
+              "ع.ش.ق (be_fond_of, be_in_love_with)"
+            ]
+          },
+          {
+            "key": "sibilants-palatal",
+            "count": 5,
+            "mean_sim": 0.40648311376571655,
+            "sample_glosses": [
+              "ط.ز.ج (fresh)",
+              "ل.ز.ج (adhesive, adhesiveness)",
+              "م.ز.ج (be_blended, be_mixed)"
+            ]
+          },
+          {
+            "key": "lips-palatal",
+            "count": 14,
+            "mean_sim": 0.28288331627845764,
+            "sample_glosses": [
+              "ح.ب.ش (abyssinia, abyssinian)",
+              "خ.ف.ش (bat, bats)",
+              "خ.م.ج (decay, rot)"
+            ]
+          },
+          {
+            "key": "palatal-sibilants",
+            "count": 8,
+            "mean_sim": 0.25382646918296814,
+            "sample_glosses": [
+              "ح.ج.ز (block, blockade)",
+              "ر.ج.ز (declaim_rajaz_poetry, filth)",
+              "ر.ج.س (atrocities, atrocity)"
+            ]
+          },
+          {
+            "key": "throat-uvular_velar",
+            "count": 12,
+            "mean_sim": 0.24416784942150116,
+            "sample_glosses": [
+              "د.ه.ق (brimful, important_man)",
+              "ر.ح.ق (delicious, exquisite)",
+              "ر.ه.ق (adolescence, adolescent)"
+            ]
+          }
+        ]
+      },
+      "discontinuous_1_3": {
+        "n_nuclei": 49,
+        "n_pairs": 53794,
+        "observed_mean": 0.15183819830417633,
+        "null_mean": 0.15583935379981995,
+        "null_std": 0.0023333383724093437,
+        "effect_d": -1.7147772234646481,
+        "p_value": 0.0876,
+        "top_5": [
+          {
+            "key": "sibilants-palatal",
+            "count": 8,
+            "mean_sim": 0.35969027876853943,
+            "sample_glosses": [
+              "ز.ج.ج (arrowhead, arrowheads)",
+              "ز.ع.ج (anger, angry)",
+              "ز.ل.ج (glide, ornamental_tile)"
+            ]
+          },
+          {
+            "key": "uvular_velar-palatal",
+            "count": 10,
+            "mean_sim": 0.329071581363678,
+            "sample_glosses": [
+              "ق.ر.ج (garage)",
+              "ق.ر.ش (chew, grind)",
+              "ق.ش.ش (broom, brush)"
+            ]
+          },
+          {
+            "key": "palatal-palatal",
+            "count": 5,
+            "mean_sim": 0.24438485503196716,
+            "sample_glosses": [
+              "ج.ح.ش (horses, young_donkey)",
+              "ج.ر.ج (garage)",
+              "ج.ر.ش (crush, crushed)"
+            ]
+          },
+          {
+            "key": "throat-throat",
+            "count": 8,
+            "mean_sim": 0.2307029813528061,
+            "sample_glosses": [
+              "خ.د.ع (be_deceived, chamber)",
+              "خ.ر.ع (be_limp, be_slack)",
+              "خ.ز.ع (cut, sever)"
+            ]
+          },
+          {
+            "key": "throat-palatal",
+            "count": 33,
+            "mean_sim": 0.21949617564678192,
+            "sample_glosses": [
+              "ح.ب.ش (abyssinia, abyssinian)",
+              "ح.ج.ج (argue, argumentation)",
+              "ح.ر.ج (annoyed, auction)"
+            ]
+          }
+        ]
+      }
+    },
+    "skeleton_classes": {
+      "initial_1_2": {
+        "n_nuclei": 87,
+        "n_pairs": 28746,
+        "observed_mean": 0.15243220329284668,
+        "null_mean": 0.15584871172904968,
+        "null_std": 0.002397397067397833,
+        "effect_d": -1.4250907714304195,
+        "p_value": 0.1546,
+        "top_5": [
+          {
+            "key": "raa-taa",
+            "count": 3,
+            "mean_sim": 0.4498584270477295,
+            "sample_glosses": [
+              "ر.ط.ب (be_damp, be_moist)",
+              "ر.ط.ل (ratl_(weight_measure_=_3_kg), ratls_(weight_measure_=_3_kg))",
+              "ر.ط.م (be_implicated, be_involved)"
+            ]
+          },
+          {
+            "key": "taa-haa",
+            "count": 2,
+            "mean_sim": 0.40495312213897705,
+            "sample_glosses": [
+              "ط.ح.ل (dregs, inflammation_of_the_spleen)",
+              "ط.ح.ن (be_in_conflict, farinaceous)"
+            ]
+          },
+          {
+            "key": "daal-seen",
+            "count": 8,
+            "mean_sim": 0.3622117042541504,
+            "sample_glosses": [
+              "د.س.ر (airscrew, dawasir)",
+              "د.س.س (be_hidden, conspirator)",
+              "د.س.ق (dasouki, dasouqi)"
+            ]
+          },
+          {
+            "key": "haa-haa",
+            "count": 12,
+            "mean_sim": 0.3233300745487213,
+            "sample_glosses": [
+              "ج.ح.ح (juha)",
+              "ج.ح.ر (burrow, burrows)",
+              "ج.ح.ش (horses, young_donkey)"
+            ]
+          },
+          {
+            "key": "raa-raa",
+            "count": 11,
+            "mean_sim": 0.3164291977882385,
+            "sample_glosses": [
+              "ر.ز.ح (be_burdened, fatigue)",
+              "ر.ز.ز (burnish, drive_in)",
+              "ر.ز.ق (abdel_raziq, abdel_razzaq)"
+            ]
+          }
+        ]
+      },
+      "final_2_3": {
+        "n_nuclei": 93,
+        "n_pairs": 33655,
+        "observed_mean": 0.14956052601337433,
+        "null_mean": 0.1558099389076233,
+        "null_std": 0.0034121545031666756,
+        "effect_d": -1.8315152166905537,
+        "p_value": 0.0674,
+        "top_5": [
+          {
+            "key": "ayn-seen",
+            "count": 4,
+            "mean_sim": 0.36948680877685547,
+            "sample_glosses": [
+              "ر.ع.ش (be_made_to_shake, be_made_to_tremble)",
+              "ق.ع.س (be_negligent, be_pigeon-breasted)",
+              "ن.ع.س (asleep, be_dull)"
+            ]
+          },
+          {
+            "key": "daal-ayn",
+            "count": 9,
+            "mean_sim": 0.3072396516799927,
+            "sample_glosses": [
+              "ب.د.ع (abdel_badii, badie)",
+              "ج.د.ع (amputate, macho)",
+              "ج.ذ.ع (again, once_more)"
+            ]
+          },
+          {
+            "key": "haa-seen",
+            "count": 11,
+            "mean_sim": 0.2945009768009186,
+            "sample_glosses": [
+              "ب.خ.س (depreciate, depreciation)",
+              "ج.ح.ش (horses, young_donkey)",
+              "ر.ج.س (atrocities, atrocity)"
+            ]
+          },
+          {
+            "key": "saad-haa",
+            "count": 5,
+            "mean_sim": 0.2911471426486969,
+            "sample_glosses": [
+              "ر.ض.خ (compliance, crack)",
+              "ف.ص.ح (be_eloquent, be_expressed_clearly)",
+              "ف.ض.ح (affront, be_disgraced)"
+            ]
+          },
+          {
+            "key": "daal-haa",
+            "count": 9,
+            "mean_sim": 0.28623807430267334,
+            "sample_glosses": [
+              "ب.ذ.خ (be_haughty, be_proud)",
+              "خ.د.ج (abortion, miscarriage)",
+              "ر.د.ح (long_period)"
+            ]
+          }
+        ]
+      },
+      "discontinuous_1_3": {
+        "n_nuclei": 90,
+        "n_pairs": 29437,
+        "observed_mean": 0.15382120013237,
+        "null_mean": 0.1558256894350052,
+        "null_std": 0.0027031581848859787,
+        "effect_d": -0.7415360720814582,
+        "p_value": 0.4682,
+        "top_5": [
+          {
+            "key": "raa-seen",
+            "count": 6,
+            "mean_sim": 0.4651876986026764,
+            "sample_glosses": [
+              "ر.ج.س (atrocities, atrocity)",
+              "ر.ش.ش (drizzle, machine_gun)",
+              "ر.ع.ش (be_made_to_shake, be_made_to_tremble)"
+            ]
+          },
+          {
+            "key": "raa-faa",
+            "count": 22,
+            "mean_sim": 0.3258165717124939,
+            "sample_glosses": [
+              "ر.ت.ق (patch_up, patching_up)",
+              "ر.ح.ق (delicious, exquisite)",
+              "ر.د.ف (add, analogous)"
+            ]
+          },
+          {
+            "key": "isolated-taa",
+            "count": 14,
+            "mean_sim": 0.31607192754745483,
+            "sample_glosses": [
+              "ك.ش.ط (erasing_knife, erasing_knives)",
+              "ك.ظ.ظ (be_overcrowded, be_overstuffed)",
+              "ل.ب.ط (gallop_about, kick)"
+            ]
+          },
+          {
+            "key": "saad-ayn",
+            "count": 14,
+            "mean_sim": 0.3037736415863037,
+            "sample_glosses": [
+              "ص.ب.ع (digital, digitigrades_(walking_on_the_toes))",
+              "ص.ب.غ (baptist, be_colored)",
+              "ص.د.ع (be_cracked, breach)"
+            ]
+          },
+          {
+            "key": "daal-seen",
+            "count": 9,
+            "mean_sim": 0.29210251569747925,
+            "sample_glosses": [
+              "د.ب.س (molasses, pin)",
+              "د.ر.س (be_effaced, be_wiped_out)",
+              "د.س.س (be_hidden, conspirator)"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "trees": {
+    "place_L1": {
+      "total_branches": 7,
+      "fdr_10_sig": 0,
+      "mean_z": 0.020574526094560733,
+      "branches": [
+        {
+          "branch": "coronal_stops",
+          "n_roots": 232,
+          "obs_sim": 0.1500501036643982,
+          "null_mean": 0.15616434812545776,
+          "null_std": 0.011414102278649807,
+          "z_score": -0.5356745814777152,
+          "p_value": 0.6991,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ت.ب.ب (be_destroyed, be_established)",
+            "ت.ب.ت (box, boxes)",
+            "ت.ب.ر (annihilate, dandruff)",
+            "ت.ب.ع (according, according_to)"
+          ]
+        },
+        {
+          "branch": "lips",
+          "n_roots": 305,
+          "obs_sim": 0.1482032686471939,
+          "null_mean": 0.15626104176044464,
+          "null_std": 0.009827787056565285,
+          "z_score": -0.8198969988740116,
+          "p_value": 0.7907,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ب.ب.ر (tiger, tigers)",
+            "ب.ب.ل (babel, babylon)",
+            "ب.ت.ت (absolutely, accomplish)",
+            "ب.ت.ر (amputate, amputation)"
+          ]
+        },
+        {
+          "branch": "liquids",
+          "n_roots": 347,
+          "obs_sim": 0.1607999950647354,
+          "null_mean": 0.15635815262794495,
+          "null_std": 0.009232670068740845,
+          "z_score": 0.48110052711937173,
+          "p_value": 0.3146,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ر.ب.ب ((so)_many, abdel_rabb)",
+            "ر.ب.ح (beneficiary, dividends)",
+            "ر.ب.د (become_ashen, become_clouded)",
+            "ر.ب.ص (apprentice, candidate)"
+          ]
+        },
+        {
+          "branch": "palatal",
+          "n_roots": 173,
+          "obs_sim": 0.15647244453430176,
+          "null_mean": 0.15618066489696503,
+          "null_std": 0.01314520463347435,
+          "z_score": 0.02219665995869796,
+          "p_value": 0.4818,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ج.ب.ب (cistern, cisterns)",
+            "ج.ب.ر (abdel_jabbar, abdel_jabir)",
+            "ج.ب.س (gypsum, gypsum_quarry)",
+            "ج.ب.ل (cave, create)"
+          ]
+        },
+        {
+          "branch": "sibilants",
+          "n_roots": 210,
+          "obs_sim": 0.16524288058280945,
+          "null_mean": 0.1563878357410431,
+          "null_std": 0.011858080513775349,
+          "z_score": 0.7467519579985639,
+          "p_value": 0.22,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ز.ب.ب (hirsute, penis)",
+            "ز.ب.د (become_foamy, best_part)",
+            "ز.ب.ر (penis, piece_of_iron)",
+            "ز.ب.ع (hurricane, hurricanes)"
+          ]
+        },
+        {
+          "branch": "throat",
+          "n_roots": 422,
+          "obs_sim": 0.15917468070983887,
+          "null_mean": 0.15638871490955353,
+          "null_std": 0.00852811150252819,
+          "z_score": 0.3266802737580799,
+          "p_value": 0.3623,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ح.ب.ب (abdel_habib, affection)",
+            "ح.ب.ذ (acclaim, applaud)",
+            "ح.ب.ر (be_happy, bustard)",
+            "ح.ب.س (aphasia, barrage)"
+          ]
+        },
+        {
+          "branch": "uvular_velar",
+          "n_roots": 188,
+          "obs_sim": 0.15544700622558594,
+          "null_mean": 0.15643110871315002,
+          "null_std": 0.012757992371916771,
+          "z_score": -0.07713615582106156,
+          "p_value": 0.5192,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ق.ب.ب (beam, beams)",
+            "ق.ب.ح (be_disgusting, be_repulsive)",
+            "ق.ب.ر (be_buried, bury)",
+            "ق.ب.س (acquired, acquisition)"
+          ]
+        }
+      ]
+    },
+    "place_L2": {
+      "total_branches": 41,
+      "fdr_10_sig": 0,
+      "mean_z": 0.062109664988719594,
+      "branches": [
+        {
+          "branch": "coronal_stops.lips",
+          "n_roots": 71,
+          "obs_sim": 0.1587361991405487,
+          "null_mean": 0.15619076788425446,
+          "null_std": 0.02117418684065342,
+          "z_score": 0.12021388473852251,
+          "p_value": 0.4294,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ت.ب.ب (be_destroyed, be_established)",
+            "ت.ب.ت (box, boxes)",
+            "ت.ب.ر (annihilate, dandruff)",
+            "ت.ب.ع (according, according_to)"
+          ]
+        },
+        {
+          "branch": "coronal_stops.liquids",
+          "n_roots": 77,
+          "obs_sim": 0.1245008334517479,
+          "null_mean": 0.1561155766248703,
+          "null_std": 0.019982237368822098,
+          "z_score": -1.5821423091715587,
+          "p_value": 0.949,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ت.ر.ب (accompany, be_dusty)",
+            "ت.ر.ث (heritage, heritage-based)",
+            "ت.ر.س (armor, barricade)",
+            "ت.ر.ع (be_filled, be_full)"
+          ]
+        },
+        {
+          "branch": "coronal_stops.palatal",
+          "n_roots": 9,
+          "obs_sim": 0.16378767788410187,
+          "null_mean": 0.15663212537765503,
+          "null_std": 0.06482455879449844,
+          "z_score": 0.1103833583986401,
+          "p_value": 0.4143,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ت.ج.ر (business, businesses)",
+            "د.ج.ج (arm, be_armed)",
+            "د.ج.ل (coat, deceit)",
+            "د.ج.ن (be_dark, be_domesticated)"
+          ]
+        },
+        {
+          "branch": "coronal_stops.throat",
+          "n_roots": 51,
+          "obs_sim": 0.18320271372795105,
+          "null_mean": 0.15619386732578278,
+          "null_std": 0.025134308263659477,
+          "z_score": 1.0745808525480331,
+          "p_value": 0.1448,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ت.ح.ت (base, infra-)",
+            "ت.ح.ف (be_presented, gift)",
+            "ت.خ.ت (bed, beds)",
+            "ت.خ.خ (become_sour, ferment)"
+          ]
+        },
+        {
+          "branch": "coronal_stops.uvular_velar",
+          "n_roots": 15,
+          "obs_sim": 0.11470486223697662,
+          "null_mean": 0.15652313828468323,
+          "null_std": 0.04808856174349785,
+          "z_score": -0.8696096229860927,
+          "p_value": 0.8033,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ت.ق.ن (be_mastered, be_perfected)",
+            "ت.ك.ك (intoxicate, tick)",
+            "ث.ق.ب (be_kindled, be_lit)",
+            "ث.ق.ف (be_clever, be_instructed)"
+          ]
+        },
+        {
+          "branch": "lips.coronal_stops",
+          "n_roots": 64,
+          "obs_sim": 0.12781848013401031,
+          "null_mean": 0.15624552965164185,
+          "null_std": 0.021793724969029427,
+          "z_score": -1.304368553701975,
+          "p_value": 0.9118,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ب.ت.ت (absolutely, accomplish)",
+            "ب.ت.ر (amputate, amputation)",
+            "ب.ت.ل (ascetic, batil_??)",
+            "ب.ث.ث (be_disseminated, be_transmitted)"
+          ]
+        },
+        {
+          "branch": "lips.liquids",
+          "n_roots": 85,
+          "obs_sim": 0.1320609599351883,
+          "null_mean": 0.1562766134738922,
+          "null_std": 0.018903540447354317,
+          "z_score": -1.2810115441678054,
+          "p_value": 0.9049,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ب.ر.ج (adorn, barge)",
+            "ب.ر.ح (afflict, afflicted)",
+            "ب.ر.د (ague, baroudi)",
+            "ب.ر.ر (acquit, as_a_pretext)"
+          ]
+        },
+        {
+          "branch": "lips.palatal",
+          "n_roots": 25,
+          "obs_sim": 0.1440393626689911,
+          "null_mean": 0.15563158690929413,
+          "null_std": 0.035963233560323715,
+          "z_score": -0.32233542684248817,
+          "p_value": 0.5959,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ب.ج.د (essence, garnet)",
+            "ب.ج.ر (corpulent, obese)",
+            "ب.ج.ع (pelican)",
+            "ب.ج.ل (be_honored, be_respected)"
+          ]
+        },
+        {
+          "branch": "lips.sibilants",
+          "n_roots": 42,
+          "obs_sim": 0.19446581602096558,
+          "null_mean": 0.15600670874118805,
+          "null_std": 0.027209753170609474,
+          "z_score": 1.413430950241732,
+          "p_value": 0.0848,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ب.ز.ر (be_sown, be_spiced)",
+            "ب.ز.ز (baby's_bottle, bud)",
+            "ب.ز.غ (appear, appearance)",
+            "ب.ز.ل (faucet, faucets)"
+          ]
+        },
+        {
+          "branch": "lips.throat",
+          "n_roots": 62,
+          "obs_sim": 0.18006187677383423,
+          "null_mean": 0.15647616982460022,
+          "null_std": 0.022222338244318962,
+          "z_score": 1.0613512714065356,
+          "p_value": 0.1431,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ب.ح.ت (exclusive, exclusively)",
+            "ب.ح.ث (confer, conferring)",
+            "ب.ح.ح (be_harsh, be_hoarse)",
+            "ب.ح.ر (bahrain, bahraini)"
+          ]
+        },
+        {
+          "branch": "lips.uvular_velar",
+          "n_roots": 24,
+          "obs_sim": 0.12368887662887573,
+          "null_mean": 0.15629121661186218,
+          "null_std": 0.03694100305438042,
+          "z_score": -0.8825515629608901,
+          "p_value": 0.8064,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ب.ق.ر (bagheri, baqir)",
+            "ب.ق.ع (be_soiled, be_spotted)",
+            "ب.ق.ق (be_bounteous, bedbug)",
+            "ب.ق.ل (green-grocer, grocer)"
+          ]
+        },
+        {
+          "branch": "liquids.coronal_stops",
+          "n_roots": 57,
+          "obs_sim": 0.20777830481529236,
+          "null_mean": 0.1566190868616104,
+          "null_std": 0.023479916155338287,
+          "z_score": 2.1788501123778765,
+          "p_value": 0.0203,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ر.ت.ب (arrange, arranged)",
+            "ر.ت.ت (having_a_speech_defect, speech-defective)",
+            "ر.ت.ج (be_speechless, bolt)",
+            "ر.ت.ق (patch_up, patching_up)"
+          ]
+        },
+        {
+          "branch": "liquids.lips",
+          "n_roots": 78,
+          "obs_sim": 0.16280017793178558,
+          "null_mean": 0.1560959666967392,
+          "null_std": 0.01981496624648571,
+          "z_score": 0.33834078502331105,
+          "p_value": 0.358,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ر.ب.ب ((so)_many, abdel_rabb)",
+            "ر.ب.ح (beneficiary, dividends)",
+            "ر.ب.د (become_ashen, become_clouded)",
+            "ر.ب.ص (apprentice, candidate)"
+          ]
+        },
+        {
+          "branch": "liquids.palatal",
+          "n_roots": 36,
+          "obs_sim": 0.1404491364955902,
+          "null_mean": 0.15617497265338898,
+          "null_std": 0.029681863263249397,
+          "z_score": -0.5298129709151282,
+          "p_value": 0.6858,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ر.ج.ب (be_afraid, be_awed)",
+            "ر.ج.ج (be_blurred, concussion)",
+            "ر.ج.ح (be_expected, be_in_suspense)",
+            "ر.ج.ز (declaim_rajaz_poetry, filth)"
+          ]
+        },
+        {
+          "branch": "liquids.sibilants",
+          "n_roots": 49,
+          "obs_sim": 0.15041586756706238,
+          "null_mean": 0.1564331352710724,
+          "null_std": 0.024960152804851532,
+          "z_score": -0.24107495459083997,
+          "p_value": 0.5789,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ر.ز.ح (be_burdened, fatigue)",
+            "ر.ز.ز (burnish, drive_in)",
+            "ر.ز.ق (abdel_raziq, abdel_razzaq)",
+            "ر.ز.م (bundle, bundles)"
+          ]
+        },
+        {
+          "branch": "liquids.throat",
+          "n_roots": 73,
+          "obs_sim": 0.16686725616455078,
+          "null_mean": 0.15630590915679932,
+          "null_std": 0.02046893909573555,
+          "z_score": 0.5159694382964768,
+          "p_value": 0.2948,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ر.ح.ب (be_spacious, campus)",
+            "ر.ح.ض (lavatories, lavatory)",
+            "ر.ح.ق (delicious, exquisite)",
+            "ر.ح.ل (baggage, career)"
+          ]
+        },
+        {
+          "branch": "liquids.uvular_velar",
+          "n_roots": 50,
+          "obs_sim": 0.1252719610929489,
+          "null_mean": 0.15673339366912842,
+          "null_std": 0.024947887286543846,
+          "z_score": -1.2610860476810344,
+          "p_value": 0.9058,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ر.ق.ب (abdel_raqeeb, anticipate)",
+            "ر.ق.د (abate, abatement)",
+            "ر.ق.ص (be_made_to_dance, be_made_to_tremble)",
+            "ر.ق.ع (be_doltish, cobbler)"
+          ]
+        },
+        {
+          "branch": "palatal.coronal_stops",
+          "n_roots": 24,
+          "obs_sim": 0.14844505488872528,
+          "null_mean": 0.15595082938671112,
+          "null_std": 0.03667379915714264,
+          "z_score": -0.20466312927724056,
+          "p_value": 0.5505,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ج.ث.ث (be_genuflected, be_knelt)",
+            "ج.ث.م (beset, bodily)",
+            "ج.د.د (again, ancestors)",
+            "ج.د.ر (appropriate, aptitude)"
+          ]
+        },
+        {
+          "branch": "palatal.lips",
+          "n_roots": 42,
+          "obs_sim": 0.19640757143497467,
+          "null_mean": 0.1561899185180664,
+          "null_std": 0.02717224322259426,
+          "z_score": 1.4801005786473487,
+          "p_value": 0.079,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ج.ب.ب (cistern, cisterns)",
+            "ج.ب.ر (abdel_jabbar, abdel_jabir)",
+            "ج.ب.س (gypsum, gypsum_quarry)",
+            "ج.ب.ل (cave, create)"
+          ]
+        },
+        {
+          "branch": "palatal.liquids",
+          "n_roots": 45,
+          "obs_sim": 0.10813211649656296,
+          "null_mean": 0.15643996000289917,
+          "null_std": 0.02675878256559372,
+          "z_score": -1.805307972734535,
+          "p_value": 0.9741,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ج.ر.ب (attempt, be_mangy)",
+            "ج.ر.ج (garage)",
+            "ج.ر.ح (be_injured, be_wounded)",
+            "ج.ر.د (abstract, abstraction)"
+          ]
+        },
+        {
+          "branch": "palatal.sibilants",
+          "n_roots": 11,
+          "obs_sim": 0.1671442687511444,
+          "null_mean": 0.15599343180656433,
+          "null_std": 0.056978702545166016,
+          "z_score": 0.19570184027516258,
+          "p_value": 0.3869,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ج.ز.ر (algeria, algerian)",
+            "ج.ز.ز (clip, fleece)",
+            "ج.ز.ع (anxiety, anxious)",
+            "ج.ز.ف (act_randomly, be_reckless)"
+          ]
+        },
+        {
+          "branch": "palatal.throat",
+          "n_roots": 37,
+          "obs_sim": 0.18334637582302094,
+          "null_mean": 0.15617133677005768,
+          "null_std": 0.02918230928480625,
+          "z_score": 0.9312161963519426,
+          "p_value": 0.1734,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ج.ح.ح (juha)",
+            "ج.ح.ر (burrow, burrows)",
+            "ج.ح.ش (horses, young_donkey)",
+            "ج.ح.ظ (jahiz, protrude)"
+          ]
+        },
+        {
+          "branch": "palatal.uvular_velar",
+          "n_roots": 9,
+          "obs_sim": 0.18253962695598602,
+          "null_mean": 0.155636265873909,
+          "null_std": 0.06510747969150543,
+          "z_score": 0.41321459853079073,
+          "p_value": 0.3099,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ج.ك.ر (fool, tease)",
+            "ش.ق.ر (be_blond, be_of_fair_complexion)",
+            "ش.ق.ف (potsherds)",
+            "ش.ق.ق (apartment, apartments)"
+          ]
+        },
+        {
+          "branch": "sibilants.coronal_stops",
+          "n_roots": 22,
+          "obs_sim": 0.18011276423931122,
+          "null_mean": 0.15600968897342682,
+          "null_std": 0.037810470908880234,
+          "z_score": 0.6374709091555776,
+          "p_value": 0.2511,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "س.ت.ت (ladies, lady)",
+            "س.ت.ر (abdel_satir, abdel_sattar)",
+            "س.ت.ه (anus, backside)",
+            "س.د.د (aim, aiming)"
+          ]
+        },
+        {
+          "branch": "sibilants.lips",
+          "n_roots": 56,
+          "obs_sim": 0.15124326944351196,
+          "null_mean": 0.15650023519992828,
+          "null_std": 0.023514360189437866,
+          "z_score": -0.22356405677487387,
+          "p_value": 0.5726,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ز.ب.ب (hirsute, penis)",
+            "ز.ب.د (become_foamy, best_part)",
+            "ز.ب.ر (penis, piece_of_iron)",
+            "ز.ب.ع (hurricane, hurricanes)"
+          ]
+        },
+        {
+          "branch": "sibilants.liquids",
+          "n_roots": 62,
+          "obs_sim": 0.16443824768066406,
+          "null_mean": 0.1560889631509781,
+          "null_std": 0.022327039390802383,
+          "z_score": 0.37395394810498067,
+          "p_value": 0.3376,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ز.ر.ب (carpet, carpets)",
+            "ز.ر.د (chain_link, choke)",
+            "ز.ر.ر (button, button_up)",
+            "ز.ر.ع (agricultural, agriculturalization_(vis-a-vis_industrialization))"
+          ]
+        },
+        {
+          "branch": "sibilants.palatal",
+          "n_roots": 8,
+          "obs_sim": 0.16186097264289856,
+          "null_mean": 0.15522970259189606,
+          "null_std": 0.0690031498670578,
+          "z_score": 0.0961009760246942,
+          "p_value": 0.4221,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ز.ج.ج (arrowhead, arrowheads)",
+            "ز.ج.ل (carrier, homing)",
+            "س.ج.د (adoration, bow_down)",
+            "س.ج.ع (composed_in_rhymed_prose, composer_of_rhymed_prose)"
+          ]
+        },
+        {
+          "branch": "sibilants.throat",
+          "n_roots": 45,
+          "obs_sim": 0.16757360100746155,
+          "null_mean": 0.15648674964904785,
+          "null_std": 0.026719318702816963,
+          "z_score": 0.4149376517315478,
+          "p_value": 0.3236,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ز.ح.ف (advance, advancing)",
+            "ز.ح.ل (from_zahle_(leb.), of)",
+            "ز.ح.م (be_crowded, competition)",
+            "ز.خ.خ (downpour, hail)"
+          ]
+        },
+        {
+          "branch": "sibilants.uvular_velar",
+          "n_roots": 17,
+          "obs_sim": 0.18264195322990417,
+          "null_mean": 0.15676936507225037,
+          "null_std": 0.04449881613254547,
+          "z_score": 0.5814219434644949,
+          "p_value": 0.2613,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ز.ق.ق (alley, alley_dweller)",
+            "ز.ك.ر (small_wineskin, small_wineskins)",
+            "ز.ك.م (catch_a_cold, common_cold)",
+            "س.ق.ر (cigarette, cigarettes)"
+          ]
+        },
+        {
+          "branch": "throat.coronal_stops",
+          "n_roots": 91,
+          "obs_sim": 0.14308477938175201,
+          "null_mean": 0.15654021501541138,
+          "null_std": 0.018246471881866455,
+          "z_score": -0.7374267047774602,
+          "p_value": 0.7668,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ح.ت.ت (although, corrode)",
+            "ح.ت.ف (death, deaths)",
+            "ح.ت.م (absolutely_necessary, be_incumbent)",
+            "ح.ث.ث (incite, quick)"
+          ]
+        },
+        {
+          "branch": "throat.lips",
+          "n_roots": 87,
+          "obs_sim": 0.18906861543655396,
+          "null_mean": 0.15632261335849762,
+          "null_std": 0.018854597583413124,
+          "z_score": 1.7367648359073884,
+          "p_value": 0.0457,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ح.ب.ب (abdel_habib, affection)",
+            "ح.ب.ذ (acclaim, applaud)",
+            "ح.ب.ر (be_happy, bustard)",
+            "ح.ب.س (aphasia, barrage)"
+          ]
+        },
+        {
+          "branch": "throat.liquids",
+          "n_roots": 115,
+          "obs_sim": 0.14832660555839539,
+          "null_mean": 0.15627005696296692,
+          "null_std": 0.016420578584074974,
+          "z_score": -0.4837497877373981,
+          "p_value": 0.6763,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ح.ر.ب (bayonet, bayonets)",
+            "ح.ر.ث (abdel_harith, arable)",
+            "ح.ر.ج (annoyed, auction)",
+            "ح.ر.ر (be_heated, be_hot)"
+          ]
+        },
+        {
+          "branch": "throat.palatal",
+          "n_roots": 37,
+          "obs_sim": 0.2052483707666397,
+          "null_mean": 0.15652190148830414,
+          "null_std": 0.029077105224132538,
+          "z_score": 1.6757675464163828,
+          "p_value": 0.0571,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ح.ج.ب (be_hidden, be_obscured)",
+            "ح.ج.ج (argue, argumentation)",
+            "ح.ج.ر (ban, barring)",
+            "ح.ج.ز (block, blockade)"
+          ]
+        },
+        {
+          "branch": "throat.sibilants",
+          "n_roots": 63,
+          "obs_sim": 0.15612179040908813,
+          "null_mean": 0.15610559284687042,
+          "null_std": 0.022506149485707283,
+          "z_score": 0.0007196949539501992,
+          "p_value": 0.4775,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ح.ز.ب (adhere_to, band)",
+            "ح.ز.ز (cut, eruption)",
+            "ح.ز.م (be_determined, be_girded)",
+            "ح.ز.ن (be_sad, be_saddened)"
+          ]
+        },
+        {
+          "branch": "throat.uvular_velar",
+          "n_roots": 25,
+          "obs_sim": 0.10551245510578156,
+          "null_mean": 0.15702807903289795,
+          "null_std": 0.03594859316945076,
+          "z_score": -1.4330358822190168,
+          "p_value": 0.9387,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ح.ق.ب (briefcase, long_period)",
+            "ح.ق.د (be_embittered, embitter)",
+            "ح.ق.ر (be_contemptible, be_despised)",
+            "ح.ق.ق (abdel_haqq, accepted)"
+          ]
+        },
+        {
+          "branch": "uvular_velar.coronal_stops",
+          "n_roots": 41,
+          "obs_sim": 0.15149733424186707,
+          "null_mean": 0.15647445619106293,
+          "null_std": 0.027817118912935257,
+          "z_score": -0.17892298497100817,
+          "p_value": 0.5494,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ق.ت.د (bed_of_thorns, tragacanth)",
+            "ق.ت.ر (aroma, be_parsimonious)",
+            "ق.ت.ل (assassin, assassins)",
+            "ق.ت.م (be_blackish, be_dark-colored)"
+          ]
+        },
+        {
+          "branch": "uvular_velar.lips",
+          "n_roots": 40,
+          "obs_sim": 0.1582927256822586,
+          "null_mean": 0.15649625658988953,
+          "null_std": 0.027830522507429123,
+          "z_score": 0.06455031851771835,
+          "p_value": 0.451,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ق.ب.ب (beam, beams)",
+            "ق.ب.ح (be_disgusting, be_repulsive)",
+            "ق.ب.ر (be_buried, bury)",
+            "ق.ب.س (acquired, acquisition)"
+          ]
+        },
+        {
+          "branch": "uvular_velar.liquids",
+          "n_roots": 57,
+          "obs_sim": 0.13066431879997253,
+          "null_mean": 0.15619662404060364,
+          "null_std": 0.023335158824920654,
+          "z_score": -1.0941560514841673,
+          "p_value": 0.8664,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ق.ر.ب (affinity, almost)",
+            "ق.ر.ج (garage)",
+            "ق.ر.ح (abscess, abscesses)",
+            "ق.ر.د (exhausted, monkey)"
+          ]
+        },
+        {
+          "branch": "uvular_velar.palatal",
+          "n_roots": 12,
+          "obs_sim": 0.31303122639656067,
+          "null_mean": 0.15723946690559387,
+          "null_std": 0.05458410829305649,
+          "z_score": 2.8541596512768295,
+          "p_value": 0.0088,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ق.ش.د (cream, cream-colored)",
+            "ق.ش.ر (be_peeled_off, be_shaved_off)",
+            "ق.ش.ش (broom, brush)",
+            "ق.ش.ط (abrade, belt)"
+          ]
+        },
+        {
+          "branch": "uvular_velar.sibilants",
+          "n_roots": 23,
+          "obs_sim": 0.14283978939056396,
+          "null_mean": 0.1569923460483551,
+          "null_std": 0.03811313211917877,
+          "z_score": -0.3713301917443169,
+          "p_value": 0.6183,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ق.ز.ح (be_iridescent, embellish)",
+            "ق.ز.ز (abhorrence, be_disgusted)",
+            "ق.ز.ل (limping)",
+            "ق.ز.م (dwarf, dwarfed)"
+          ]
+        },
+        {
+          "branch": "uvular_velar.throat",
+          "n_roots": 15,
+          "obs_sim": 0.11239098757505417,
+          "null_mean": 0.1553511619567871,
+          "null_std": 0.04687133803963661,
+          "z_score": -0.9165553231146035,
+          "p_value": 0.8144,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ق.ح.ط (be_rainless, be_withheld)",
+            "ق.ح.ف (cart, crania)",
+            "ق.ح.ل (arid, aridity)",
+            "ق.ح.م (assault, be_crammed)"
+          ]
+        }
+      ]
+    },
+    "skeleton_L1": {
+      "total_branches": 10,
+      "fdr_10_sig": 1,
+      "mean_z": 0.09133618335661886,
+      "branches": [
+        {
+          "branch": "ayn",
+          "n_roots": 166,
+          "obs_sim": 0.14947572350502014,
+          "null_mean": 0.156178280711174,
+          "null_std": 0.01349471602588892,
+          "z_score": -0.49668012230085895,
+          "p_value": 0.6841,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ع.ب.ب (drink, drinking)",
+            "ع.ب.ث (amuse_oneself, banter)",
+            "ع.ب.د (abbad, abbadi)",
+            "ع.ب.ر (abbar, abeer)"
+          ]
+        },
+        {
+          "branch": "baa",
+          "n_roots": 340,
+          "obs_sim": 0.1444503366947174,
+          "null_mean": 0.15624399483203888,
+          "null_std": 0.009306147694587708,
+          "z_score": -1.2672975461350626,
+          "p_value": 0.9003,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ب.ب.ر (tiger, tigers)",
+            "ب.ب.ل (babel, babylon)",
+            "ب.ت.ت (absolutely, accomplish)",
+            "ب.ت.ر (amputate, amputation)"
+          ]
+        },
+        {
+          "branch": "daal",
+          "n_roots": 92,
+          "obs_sim": 0.1829899549484253,
+          "null_mean": 0.15634150803089142,
+          "null_std": 0.018137887120246887,
+          "z_score": 1.469214508882176,
+          "p_value": 0.0752,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "د.ب.ب (advance, bear)",
+            "د.ب.ج (brocade, compose)",
+            "د.ب.ر (arrange, arrangement)",
+            "د.ب.س (molasses, pin)"
+          ]
+        },
+        {
+          "branch": "faa",
+          "n_roots": 200,
+          "obs_sim": 0.14663931727409363,
+          "null_mean": 0.15624289214611053,
+          "null_std": 0.012213066220283508,
+          "z_score": -0.786336100926666,
+          "p_value": 0.7806,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ف.ت.ت (be_fragmented, be_torn_apart)",
+            "ف.ت.ح (abdel_fattah, achievements)",
+            "ف.ت.ر (be_mitigated, be_weakened)",
+            "ف.ت.ش (check, fattash)"
+          ]
+        },
+        {
+          "branch": "haa",
+          "n_roots": 275,
+          "obs_sim": 0.16279594600200653,
+          "null_mean": 0.15630435943603516,
+          "null_std": 0.010484580881893635,
+          "z_score": 0.6191555617813995,
+          "p_value": 0.2632,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ج.ب.ب (cistern, cisterns)",
+            "ج.ب.ر (abdel_jabbar, abdel_jabir)",
+            "ج.ب.س (gypsum, gypsum_quarry)",
+            "ج.ب.ل (cave, create)"
+          ]
+        },
+        {
+          "branch": "isolated",
+          "n_roots": 307,
+          "obs_sim": 0.15560217201709747,
+          "null_mean": 0.15644650161266327,
+          "null_std": 0.009950809180736542,
+          "z_score": -0.08485034535686876,
+          "p_value": 0.5258,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ك.ب.ب (ball_of_thread, balls_of_thread)",
+            "ك.ب.ت (hood, hoods)",
+            "ك.ب.ح (brake, checking)",
+            "ك.ب.د (afflict, citrus)"
+          ]
+        },
+        {
+          "branch": "raa",
+          "n_roots": 162,
+          "obs_sim": 0.19438931345939636,
+          "null_mean": 0.15625806152820587,
+          "null_std": 0.01370693277567625,
+          "z_score": 2.781895304750937,
+          "p_value": 0.0046,
+          "fdr_10_significant": true,
+          "sample_roots_and_glosses": [
+            "ر.ب.ب ((so)_many, abdel_rabb)",
+            "ر.ب.ح (beneficiary, dividends)",
+            "ر.ب.د (become_ashen, become_clouded)",
+            "ر.ب.ص (apprentice, candidate)"
+          ]
+        },
+        {
+          "branch": "saad",
+          "n_roots": 92,
+          "obs_sim": 0.15615323185920715,
+          "null_mean": 0.15619413554668427,
+          "null_std": 0.018220357596874237,
+          "z_score": -0.0022449442750854124,
+          "p_value": 0.4771,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ص.ب.ب (be_poured_out, cast-metal_goods)",
+            "ص.ب.ح (attractive, beauty)",
+            "ص.ب.ر (abdel_sabour, ballast)",
+            "ص.ب.ع (digital, digitigrades_(walking_on_the_toes))"
+          ]
+        },
+        {
+          "branch": "seen",
+          "n_roots": 194,
+          "obs_sim": 0.1541920304298401,
+          "null_mean": 0.15654753148555756,
+          "null_std": 0.012516042217612267,
+          "z_score": -0.1881985546839132,
+          "p_value": 0.5638,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "س.ب.ب (abuse, be_caused)",
+            "س.ب.ت (basket, baskets)",
+            "س.ب.ح (glider, glorification_of_god)",
+            "س.ب.خ (be_sound_asleep, bog)"
+          ]
+        },
+        {
+          "branch": "taa",
+          "n_roots": 49,
+          "obs_sim": 0.1280820071697235,
+          "null_mean": 0.15634118020534515,
+          "null_std": 0.024979470297694206,
+          "z_score": -1.1312959281698691,
+          "p_value": 0.8766,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ط.ب.ب (air_pocket, consult)",
+            "ط.ب.خ (chef, cook)",
+            "ط.ب.ر (ax, battalion)",
+            "ط.ب.ع (be_impressed, be_imprinted)"
+          ]
+        }
+      ]
+    },
+    "skeleton_L2": {
+      "total_branches": 79,
+      "fdr_10_sig": 0,
+      "mean_z": 0.09218312859738266,
+      "branches": [
+        {
+          "branch": "ayn.baa",
+          "n_roots": 29,
+          "obs_sim": 0.18163444101810455,
+          "null_mean": 0.15626971423625946,
+          "null_std": 0.03367367014288902,
+          "z_score": 0.753251031865959,
+          "p_value": 0.2187,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ع.ب.ب (drink, drinking)",
+            "ع.ب.ث (amuse_oneself, banter)",
+            "ع.ب.د (abbad, abbadi)",
+            "ع.ب.ر (abbar, abeer)"
+          ]
+        },
+        {
+          "branch": "ayn.daal",
+          "n_roots": 11,
+          "obs_sim": 0.07715922594070435,
+          "null_mean": 0.15585634112358093,
+          "null_std": 0.05679666996002197,
+          "z_score": -1.3855938251004838,
+          "p_value": 0.9381,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ع.د.د (abacus, abacuses)",
+            "ع.د.س (lens, lens-related)",
+            "ع.د.ل (abstention, act_justly)",
+            "ع.د.م (absence_of, absent)"
+          ]
+        },
+        {
+          "branch": "ayn.faa",
+          "n_roots": 12,
+          "obs_sim": 0.22472338378429413,
+          "null_mean": 0.15629751980304718,
+          "null_std": 0.0534733310341835,
+          "z_score": 1.2796259865970356,
+          "p_value": 0.1087,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ع.ف.ر (atomizer, cover_with_dust)",
+            "ع.ف.ف (abstain, abstinence)",
+            "ع.ف.ن (be_infected, can_be_infected)",
+            "ع.ق.ب (aftermath, alternate)"
+          ]
+        },
+        {
+          "branch": "ayn.haa",
+          "n_roots": 8,
+          "obs_sim": 0.12826646864414215,
+          "null_mean": 0.15560564398765564,
+          "null_std": 0.06872846931219101,
+          "z_score": -0.39778530814251795,
+          "p_value": 0.6177,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ع.ج.ب (admirable, admiration)",
+            "ع.ج.ج (be_swirled, billow_of_smoke)",
+            "ع.ج.ر (ajjouri, be_veiled)",
+            "ع.ج.ز (backside, be_immobilized)"
+          ]
+        },
+        {
+          "branch": "ayn.isolated",
+          "n_roots": 38,
+          "obs_sim": 0.12630951404571533,
+          "null_mean": 0.15623585879802704,
+          "null_std": 0.02878638356924057,
+          "z_score": -1.0396007084505479,
+          "p_value": 0.8514,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ع.ك.ر (become_muddy, become_turbid)",
+            "ع.ك.س (be_contradicted, be_harassed)",
+            "ع.ك.ش (clumsiness, spider)",
+            "ع.ك.ظ (okaz, ukaz)"
+          ]
+        },
+        {
+          "branch": "ayn.raa",
+          "n_roots": 31,
+          "obs_sim": 0.13203810155391693,
+          "null_mean": 0.15587817132472992,
+          "null_std": 0.03174572065472603,
+          "z_score": -0.7509695568137587,
+          "p_value": 0.7645,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ع.ر.ب (arab, arabic)",
+            "ع.ر.ج (araj, ascend)",
+            "ع.ر.ر (arar, disgrace)",
+            "ع.ر.س (be_given_a_wedding_feast, bride)"
+          ]
+        },
+        {
+          "branch": "ayn.saad",
+          "n_roots": 15,
+          "obs_sim": 0.10711552202701569,
+          "null_mean": 0.15657709538936615,
+          "null_std": 0.04784049093723297,
+          "z_score": -1.0338851544655836,
+          "p_value": 0.8531,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ع.ص.ب (band, bandage)",
+            "ع.ص.د (asidi, porridge)",
+            "ع.ص.ر (afternoon, afternoon_prayer)",
+            "ع.ص.ص (coccyx, harden)"
+          ]
+        },
+        {
+          "branch": "ayn.seen",
+          "n_roots": 13,
+          "obs_sim": 0.20952221751213074,
+          "null_mean": 0.15635181963443756,
+          "null_std": 0.05236978828907013,
+          "z_score": 1.015287623165552,
+          "p_value": 0.1556,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ع.س.ر (adverse, asir_(saudi_arabia))",
+            "ع.س.س (bodyguards, guards)",
+            "ع.س.ف (abusively, arbitrarily)",
+            "ع.س.ل (assal, beehive)"
+          ]
+        },
+        {
+          "branch": "ayn.taa",
+          "n_roots": 9,
+          "obs_sim": 0.19601686298847198,
+          "null_mean": 0.15660320222377777,
+          "null_std": 0.0653039813041687,
+          "z_score": 0.6035414683389024,
+          "p_value": 0.2517,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ع.ط.ب (be_damaged, be_destroyed)",
+            "ع.ط.ر (apply_perfume_to, aromatic)",
+            "ع.ط.س (causing_sneezing, make_sneeze)",
+            "ع.ط.ش (be_made_thirsty, be_thirsty)"
+          ]
+        },
+        {
+          "branch": "baa.ayn",
+          "n_roots": 20,
+          "obs_sim": 0.19518794119358063,
+          "null_mean": 0.15645860135555267,
+          "null_std": 0.04132799059152603,
+          "z_score": 0.9371212895593596,
+          "p_value": 0.1742,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ب.ع.ث (awakening, baath)",
+            "ب.ع.د ((not)_yet, after)",
+            "ب.ع.ر (camel, camels)",
+            "ب.ع.ض (be_apportioned, be_divided)"
+          ]
+        },
+        {
+          "branch": "baa.baa",
+          "n_roots": 44,
+          "obs_sim": 0.1353374421596527,
+          "null_mean": 0.1561255156993866,
+          "null_std": 0.026530349627137184,
+          "z_score": -0.7835582203737836,
+          "p_value": 0.7746,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ب.ب.ر (tiger, tigers)",
+            "ب.ب.ل (babel, babylon)",
+            "ب.ت.ت (absolutely, accomplish)",
+            "ب.ت.ر (amputate, amputation)"
+          ]
+        },
+        {
+          "branch": "baa.daal",
+          "n_roots": 18,
+          "obs_sim": 0.139507457613945,
+          "null_mean": 0.15677766501903534,
+          "null_std": 0.043284736573696136,
+          "z_score": -0.39899070139161547,
+          "p_value": 0.6261,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ب.د.د (arbitrary, authoritarian)",
+            "ب.د.ر (bader, badran)",
+            "ب.د.ع (abdel_badii, badie)",
+            "ب.د.ل (alternate, alternates)"
+          ]
+        },
+        {
+          "branch": "baa.faa",
+          "n_roots": 43,
+          "obs_sim": 0.13865545392036438,
+          "null_mean": 0.15592831373214722,
+          "null_std": 0.026831641793251038,
+          "z_score": -0.6437496424884249,
+          "p_value": 0.7229,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ب.ق.ر (bagheri, baqir)",
+            "ب.ق.ع (be_soiled, be_spotted)",
+            "ب.ق.ق (be_bounteous, bedbug)",
+            "ب.ق.ل (green-grocer, grocer)"
+          ]
+        },
+        {
+          "branch": "baa.haa",
+          "n_roots": 45,
+          "obs_sim": 0.15689273178577423,
+          "null_mean": 0.1564415842294693,
+          "null_std": 0.026372030377388,
+          "z_score": 0.01710704674038887,
+          "p_value": 0.4671,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ب.ج.د (essence, garnet)",
+            "ب.ج.ر (corpulent, obese)",
+            "ب.ج.ع (pelican)",
+            "ب.ج.ل (be_honored, be_respected)"
+          ]
+        },
+        {
+          "branch": "baa.isolated",
+          "n_roots": 66,
+          "obs_sim": 0.14151644706726074,
+          "null_mean": 0.1560285985469818,
+          "null_std": 0.02166607230901718,
+          "z_score": -0.6698099809110889,
+          "p_value": 0.7397,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ب.ك.ر (abu_bakr, anticipate)",
+            "ب.ك.ل (be_buckled, be_folded)",
+            "ب.ك.م (be_mute, be_muted)",
+            "ب.ل.ج (be_happy, be_serene)"
+          ]
+        },
+        {
+          "branch": "baa.raa",
+          "n_roots": 36,
+          "obs_sim": 0.1476384550333023,
+          "null_mean": 0.15596306324005127,
+          "null_std": 0.02964247390627861,
+          "z_score": -0.2808337871214493,
+          "p_value": 0.5893,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ب.ر.ج (adorn, barge)",
+            "ب.ر.ح (afflict, afflicted)",
+            "ب.ر.د (ague, baroudi)",
+            "ب.ر.ر (acquit, as_a_pretext)"
+          ]
+        },
+        {
+          "branch": "baa.saad",
+          "n_roots": 19,
+          "obs_sim": 0.16400066018104553,
+          "null_mean": 0.1572217345237732,
+          "null_std": 0.04183212295174599,
+          "z_score": 0.16205072033020979,
+          "p_value": 0.3995,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ب.ص.ر (all-seeing_(god), basir)",
+            "ب.ص.ص (detective, embers)",
+            "ب.ص.ل (bulb, bulbous)",
+            "ب.ص.م (fingerprint, fingerprints)"
+          ]
+        },
+        {
+          "branch": "baa.seen",
+          "n_roots": 31,
+          "obs_sim": 0.10028156638145447,
+          "null_mean": 0.15614880621433258,
+          "null_std": 0.03183746710419655,
+          "z_score": -1.7547639593953177,
+          "p_value": 0.9737,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ب.س.ت (boustani, garden)",
+            "ب.س.ر (be_premature, be_rash)",
+            "ب.س.س (cat, cats)",
+            "ب.س.ط (abdel_basit, basic_facts)"
+          ]
+        },
+        {
+          "branch": "baa.taa",
+          "n_roots": 18,
+          "obs_sim": 0.13862690329551697,
+          "null_mean": 0.15653428435325623,
+          "null_std": 0.04293806105852127,
+          "z_score": -0.4170514600864924,
+          "p_value": 0.6321,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ب.ط.ح (be_floored, flat)",
+            "ب.ط.خ (watermelon)",
+            "ب.ط.ر (arrogance, arrogant)",
+            "ب.ط.ش (attack, force)"
+          ]
+        },
+        {
+          "branch": "daal.ayn",
+          "n_roots": 8,
+          "obs_sim": 0.20806333422660828,
+          "null_mean": 0.15611939132213593,
+          "null_std": 0.06928679347038269,
+          "z_score": 0.7496947152948605,
+          "p_value": 0.2161,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "د.ع.ب (caress, fondle)",
+            "د.ع.ر (be_immoral, immoral)",
+            "د.ع.ع (da'ii, rebuff)",
+            "د.ع.م (assistance, be_based_on)"
+          ]
+        },
+        {
+          "branch": "daal.baa",
+          "n_roots": 14,
+          "obs_sim": 0.15554732084274292,
+          "null_mean": 0.15614809095859528,
+          "null_std": 0.04985567927360535,
+          "z_score": -0.01205018414362306,
+          "p_value": 0.4698,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "د.ب.ب (advance, bear)",
+            "د.ب.ج (brocade, compose)",
+            "د.ب.ر (arrange, arrangement)",
+            "د.ب.س (molasses, pin)"
+          ]
+        },
+        {
+          "branch": "daal.faa",
+          "n_roots": 9,
+          "obs_sim": 0.15671205520629883,
+          "null_mean": 0.15650302171707153,
+          "null_std": 0.0646778792142868,
+          "z_score": 0.0032319162558614193,
+          "p_value": 0.4529,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "د.ف.ع (abdel_dafi, advocate)",
+            "د.ف.ف (cover, flank)",
+            "د.ف.ق (burst_out, bursting_forth)",
+            "د.ف.ل (oleander)"
+          ]
+        },
+        {
+          "branch": "daal.haa",
+          "n_roots": 10,
+          "obs_sim": 0.14845898747444153,
+          "null_mean": 0.1580796092748642,
+          "null_std": 0.06130101531744003,
+          "z_score": -0.15694065996465834,
+          "p_value": 0.5154,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "د.ج.ج (arm, be_armed)",
+            "د.ج.ل (coat, deceit)",
+            "د.ج.ن (be_dark, be_domesticated)",
+            "د.ح.ر (abandoning, banished)"
+          ]
+        },
+        {
+          "branch": "daal.isolated",
+          "n_roots": 29,
+          "obs_sim": 0.19349008798599243,
+          "null_mean": 0.15627041459083557,
+          "null_std": 0.033461470156908035,
+          "z_score": 1.1123143490296692,
+          "p_value": 0.1378,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "د.ك.ك (be_crushed, be_leveled)",
+            "د.ك.ن (blackish, dark)",
+            "د.ل.ب (gear, gears)",
+            "د.ل.س (counterfeit, deceit)"
+          ]
+        },
+        {
+          "branch": "daal.raa",
+          "n_roots": 14,
+          "obs_sim": 0.16009429097175598,
+          "null_mean": 0.15597213804721832,
+          "null_std": 0.0490734726190567,
+          "z_score": 0.08399961740096834,
+          "p_value": 0.4324,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "د.ر.ب (be_accustomed, be_skilled)",
+            "د.ر.ج (advance_gradually, amphitheater)",
+            "د.ر.ر (accomplishment, accrue)",
+            "د.ر.ز (druse, druses)"
+          ]
+        },
+        {
+          "branch": "daal.seen",
+          "n_roots": 8,
+          "obs_sim": 0.3622117042541504,
+          "null_mean": 0.15650072693824768,
+          "null_std": 0.06950414180755615,
+          "z_score": 2.959693796169408,
+          "p_value": 0.0075,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "د.س.ر (airscrew, dawasir)",
+            "د.س.س (be_hidden, conspirator)",
+            "د.س.ق (dasouki, dasouqi)",
+            "د.س.م (amaranth, fat)"
+          ]
+        },
+        {
+          "branch": "faa.baa",
+          "n_roots": 32,
+          "obs_sim": 0.1746748387813568,
+          "null_mean": 0.15609225630760193,
+          "null_std": 0.03152086213231087,
+          "z_score": 0.5895328114996755,
+          "p_value": 0.2656,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ف.ت.ت (be_fragmented, be_torn_apart)",
+            "ف.ت.ح (abdel_fattah, achievements)",
+            "ف.ت.ر (be_mitigated, be_weakened)",
+            "ف.ت.ش (check, fattash)"
+          ]
+        },
+        {
+          "branch": "faa.daal",
+          "n_roots": 11,
+          "obs_sim": 0.09146495908498764,
+          "null_mean": 0.15584270656108856,
+          "null_std": 0.057004962116479874,
+          "z_score": -1.1293358522817019,
+          "p_value": 0.882,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ف.د.ح (burden, burdening)",
+            "ف.د.ن (_5.7_sq.m_lev.), feddan_(4.2_sq.m.,_ar.eg.sud.)",
+            "ف.ذ.ذ (peerless, unique)",
+            "ق.د.ح (arrow, arrows)"
+          ]
+        },
+        {
+          "branch": "faa.faa",
+          "n_roots": 12,
+          "obs_sim": 0.19417086243629456,
+          "null_mean": 0.1563129872083664,
+          "null_std": 0.05382705107331276,
+          "z_score": 0.7033243410709146,
+          "p_value": 0.2268,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ف.ق.د (absent, be_dispossessed)",
+            "ف.ق.ر (be_destitute, be_impoverished)",
+            "ف.ق.س (be_hatched, be_incubated)",
+            "ف.ق.ط (only, tally_up)"
+          ]
+        },
+        {
+          "branch": "faa.haa",
+          "n_roots": 17,
+          "obs_sim": 0.18847936391830444,
+          "null_mean": 0.1565505415201187,
+          "null_std": 0.04473896697163582,
+          "z_score": 0.7136691917457185,
+          "p_value": 0.2238,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ف.ج.ج (bitter, hasten)",
+            "ف.ج.ر (blasting, blowing_up)",
+            "ف.ج.ع (afflict, afflicted)",
+            "ف.ج.ل (radish)"
+          ]
+        },
+        {
+          "branch": "faa.isolated",
+          "n_roots": 33,
+          "obs_sim": 0.1010051965713501,
+          "null_mean": 0.15604831278324127,
+          "null_std": 0.03069860115647316,
+          "z_score": -1.7930170802028447,
+          "p_value": 0.9763,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ف.ك.ر (concept, concepts)",
+            "ف.ك.ك (be_disengaged, be_extricated)",
+            "ف.ك.ه (amusement, amusing)",
+            "ف.ل.ت (at_large, be_released)"
+          ]
+        },
+        {
+          "branch": "faa.raa",
+          "n_roots": 39,
+          "obs_sim": 0.14706012606620789,
+          "null_mean": 0.1564214527606964,
+          "null_std": 0.02813994139432907,
+          "z_score": -0.33267044032917126,
+          "p_value": 0.6125,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ف.ر.ت (euphrates, sweet_water)",
+            "ف.ر.ج (alleviating, ameliorating)",
+            "ف.ر.ح (amusement, be_glad)",
+            "ف.ر.خ (be_germinated, be_hatched)"
+          ]
+        },
+        {
+          "branch": "faa.saad",
+          "n_roots": 19,
+          "obs_sim": 0.12484386563301086,
+          "null_mean": 0.157120481133461,
+          "null_std": 0.042412590235471725,
+          "z_score": -0.7610149562017464,
+          "p_value": 0.7664,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ف.ص.ح (be_eloquent, be_expressed_clearly)",
+            "ف.ص.ص (alfalfa, be_divided)",
+            "ف.ص.ل (arbiter, articular)",
+            "ف.ص.م (be_dissolved, be_split)"
+          ]
+        },
+        {
+          "branch": "faa.seen",
+          "n_roots": 19,
+          "obs_sim": 0.13391004502773285,
+          "null_mean": 0.15547427535057068,
+          "null_std": 0.0419640876352787,
+          "z_score": -0.5138734460345813,
+          "p_value": 0.6746,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ف.س.ح (ample, ample_opportunity)",
+            "ف.س.خ (abrogating, abrogation)",
+            "ف.س.د (be_corrupted, be_spoiled)",
+            "ف.س.ر (commentaries, commentary)"
+          ]
+        },
+        {
+          "branch": "faa.taa",
+          "n_roots": 12,
+          "obs_sim": 0.15761369466781616,
+          "null_mean": 0.15598388016223907,
+          "null_std": 0.05393989011645317,
+          "z_score": 0.03021538423712785,
+          "p_value": 0.4467,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ف.ط.ر (be_broken_(fast), be_broken_apart)",
+            "ف.ط.س (be_flattened, carcass)",
+            "ف.ط.م (ablactation, abstain_from)",
+            "ف.ط.ن (acumen, be_astute)"
+          ]
+        },
+        {
+          "branch": "haa.baa",
+          "n_roots": 48,
+          "obs_sim": 0.1892940104007721,
+          "null_mean": 0.1563214659690857,
+          "null_std": 0.025511227548122406,
+          "z_score": 1.2924718878967916,
+          "p_value": 0.1057,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ج.ب.ب (cistern, cisterns)",
+            "ج.ب.ر (abdel_jabbar, abdel_jabir)",
+            "ج.ب.س (gypsum, gypsum_quarry)",
+            "ج.ب.ل (cave, create)"
+          ]
+        },
+        {
+          "branch": "haa.daal",
+          "n_roots": 24,
+          "obs_sim": 0.20781603455543518,
+          "null_mean": 0.1573866456747055,
+          "null_std": 0.037185974419116974,
+          "z_score": 1.3561400411980165,
+          "p_value": 0.0935,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ج.د.د (again, ancestors)",
+            "ج.د.ر (appropriate, aptitude)",
+            "ج.د.ع (amputate, macho)",
+            "ج.د.ف (blaspheme, blasphemer)"
+          ]
+        },
+        {
+          "branch": "haa.faa",
+          "n_roots": 23,
+          "obs_sim": 0.14728277921676636,
+          "null_mean": 0.15640856325626373,
+          "null_std": 0.03788130730390549,
+          "z_score": -0.24090467539267119,
+          "p_value": 0.5682,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ج.ف.ر (divination, fortunetelling)",
+            "ج.ف.ف (be_dehydrated, be_dried)",
+            "ج.ف.ن (bowl, bowls)",
+            "ح.ف.د (descendants, grandchildren)"
+          ]
+        },
+        {
+          "branch": "haa.haa",
+          "n_roots": 12,
+          "obs_sim": 0.3233300745487213,
+          "null_mean": 0.15542005002498627,
+          "null_std": 0.05414452776312828,
+          "z_score": 3.1011448702315505,
+          "p_value": 0.0051,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ج.ح.ح (juha)",
+            "ج.ح.ر (burrow, burrows)",
+            "ج.ح.ش (horses, young_donkey)",
+            "ج.ح.ظ (jahiz, protrude)"
+          ]
+        },
+        {
+          "branch": "haa.isolated",
+          "n_roots": 56,
+          "obs_sim": 0.1222473531961441,
+          "null_mean": 0.15627717971801758,
+          "null_std": 0.023327365517616272,
+          "z_score": -1.458794243017925,
+          "p_value": 0.937,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ج.ك.ر (fool, tease)",
+            "ج.ل.ب (acquire, acquisition)",
+            "ج.ل.د (battle, be_frozen)",
+            "ج.ل.س (be_made_to_sit, be_seated)"
+          ]
+        },
+        {
+          "branch": "haa.raa",
+          "n_roots": 53,
+          "obs_sim": 0.16070371866226196,
+          "null_mean": 0.15641118586063385,
+          "null_std": 0.024434151127934456,
+          "z_score": 0.17567759072753933,
+          "p_value": 0.413,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ج.ر.ب (attempt, be_mangy)",
+            "ج.ر.ج (garage)",
+            "ج.ر.ح (be_injured, be_wounded)",
+            "ج.ر.د (abstract, abstraction)"
+          ]
+        },
+        {
+          "branch": "haa.saad",
+          "n_roots": 20,
+          "obs_sim": 0.11544258892536163,
+          "null_mean": 0.1556839644908905,
+          "null_std": 0.040096912533044815,
+          "z_score": -1.003602846786894,
+          "p_value": 0.8433,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ج.ص.ص (bleach, gypsum)",
+            "ح.ص.ب (ballast, gravel)",
+            "ح.ص.د (be_ripe, combine)",
+            "ح.ص.ر (be_besieged, be_blockaded)"
+          ]
+        },
+        {
+          "branch": "haa.seen",
+          "n_roots": 25,
+          "obs_sim": 0.19353808462619781,
+          "null_mean": 0.1559096723794937,
+          "null_std": 0.035752397030591965,
+          "z_score": 1.0524724318346237,
+          "p_value": 0.1473,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ج.س.د (be_embodied, bodies)",
+            "ج.س.ر ((reinforcement)_beam_or_bar, (reinforcement)_beams_or_bars)",
+            "ج.س.س (espionage, feel)",
+            "ج.س.م (be_bulky, be_large)"
+          ]
+        },
+        {
+          "branch": "haa.taa",
+          "n_roots": 10,
+          "obs_sim": 0.08263956755399704,
+          "null_mean": 0.15566034615039825,
+          "null_std": 0.059862978756427765,
+          "z_score": -1.2197986153263487,
+          "p_value": 0.9056,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ح.ط.ب (back, firewood)",
+            "ح.ط.ط (base, decline)",
+            "ح.ط.م (break, breaker)",
+            "ح.ظ.ر (ban, banned)"
+          ]
+        },
+        {
+          "branch": "isolated.ayn",
+          "n_roots": 20,
+          "obs_sim": 0.25846633315086365,
+          "null_mean": 0.15652614831924438,
+          "null_std": 0.04105512797832489,
+          "z_score": 2.4830073574594316,
+          "p_value": 0.0147,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ك.ع.ب (arbor, buxom)",
+            "ك.ع.ك (cake, pastry)",
+            "ل.ع.ب (act_fraudulently, athlete)",
+            "ل.ع.ق (electuary, lick)"
+          ]
+        },
+        {
+          "branch": "isolated.baa",
+          "n_roots": 52,
+          "obs_sim": 0.13997536897659302,
+          "null_mean": 0.1566789597272873,
+          "null_std": 0.024408934637904167,
+          "z_score": -0.6843228104169523,
+          "p_value": 0.7445,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ك.ب.ب (ball_of_thread, balls_of_thread)",
+            "ك.ب.ت (hood, hoods)",
+            "ك.ب.ح (brake, checking)",
+            "ك.ب.د (afflict, citrus)"
+          ]
+        },
+        {
+          "branch": "isolated.daal",
+          "n_roots": 27,
+          "obs_sim": 0.16480450332164764,
+          "null_mean": 0.15567491948604584,
+          "null_std": 0.03421780467033386,
+          "z_score": 0.26680799436315006,
+          "p_value": 0.3645,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ك.د.ح (earn_a_living, exertion)",
+            "ك.د.د (diligent, drive_away)",
+            "ك.د.ر (affront, angry)",
+            "ك.د.س (accumulate, accumulation)"
+          ]
+        },
+        {
+          "branch": "isolated.faa",
+          "n_roots": 19,
+          "obs_sim": 0.12716197967529297,
+          "null_mean": 0.1559702455997467,
+          "null_std": 0.04198203235864639,
+          "z_score": -0.6862046524653431,
+          "p_value": 0.7405,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ك.ف.ح (battle, confrontation)",
+            "ك.ف.ر (accuse_of_infidelity, atheism)",
+            "ك.ف.ف (abstain, balance_scale)",
+            "ك.ف.ل (appoint_as_security, backed)"
+          ]
+        },
+        {
+          "branch": "isolated.haa",
+          "n_roots": 35,
+          "obs_sim": 0.088255375623703,
+          "null_mean": 0.15671826899051666,
+          "null_std": 0.030186662450432777,
+          "z_score": -2.2679848585192675,
+          "p_value": 0.9969,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ك.ح.ح (cough)",
+            "ك.ح.ل (alcohol, alcoholic)",
+            "ل.ج.ج (abyss, argue_with)",
+            "ل.ج.م (be_bridled, be_harnessed)"
+          ]
+        },
+        {
+          "branch": "isolated.isolated",
+          "n_roots": 64,
+          "obs_sim": 0.14261463284492493,
+          "null_mean": 0.15665625035762787,
+          "null_std": 0.02203877829015255,
+          "z_score": -0.6371323005221696,
+          "p_value": 0.7286,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ك.ل.ب (agitation, arouse)",
+            "ك.ل.ح (be_frowned, be_scowled)",
+            "ك.ل.د (astrologer, chaldean)",
+            "ك.ل.س (be_calcified, calcareous_degeneration)"
+          ]
+        },
+        {
+          "branch": "isolated.raa",
+          "n_roots": 43,
+          "obs_sim": 0.1488051861524582,
+          "null_mean": 0.156409353017807,
+          "null_std": 0.027118967846035957,
+          "z_score": -0.2804003053700414,
+          "p_value": 0.5945,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ك.ر.ب (alarmed, be_hastened)",
+            "ك.ر.ت (card)",
+            "ك.ر.ث (attention, attentive)",
+            "ك.ر.ج (garage, georgians)"
+          ]
+        },
+        {
+          "branch": "isolated.saad",
+          "n_roots": 10,
+          "obs_sim": 0.17939679324626923,
+          "null_mean": 0.1565801203250885,
+          "null_std": 0.05981354042887688,
+          "z_score": 0.3814633401998932,
+          "p_value": 0.3258,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ل.ص.ص (become_a_thief, do_secretly)",
+            "ل.ص.ق (adhere, adherent)",
+            "م.ص.ر (be_egyptianized, become_populated)",
+            "م.ص.ص (absorb, absorbent)"
+          ]
+        },
+        {
+          "branch": "isolated.seen",
+          "n_roots": 27,
+          "obs_sim": 0.2327962964773178,
+          "null_mean": 0.1561046689748764,
+          "null_std": 0.03397512808442116,
+          "z_score": 2.2572873695097955,
+          "p_value": 0.0185,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ك.س.ب (accomplishments, achievements)",
+            "ك.س.ح (be_lame, bend)",
+            "ك.س.د (be_paralyzed, be_stagnant)",
+            "ك.س.ر (almonds_and_nuts, bankrupt)"
+          ]
+        },
+        {
+          "branch": "isolated.taa",
+          "n_roots": 10,
+          "obs_sim": 0.18863849341869354,
+          "null_mean": 0.1574399769306183,
+          "null_std": 0.06048237532377243,
+          "z_score": 0.5158282279931021,
+          "p_value": 0.2793,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ك.ظ.ر (adrenal, kidney_fat)",
+            "ك.ظ.ظ (be_overcrowded, be_overstuffed)",
+            "ك.ظ.م (conceal, kazim)",
+            "ل.ط.خ (be_soiled, be_stained)"
+          ]
+        },
+        {
+          "branch": "raa.ayn",
+          "n_roots": 13,
+          "obs_sim": 0.2017497569322586,
+          "null_mean": 0.15658079087734222,
+          "null_std": 0.05250190198421478,
+          "z_score": 0.8603300899174449,
+          "p_value": 0.1891,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ر.ع.ب (be_alarmed, be_frighten)",
+            "ر.ع.د (be_made_to_tremble, coward)",
+            "ر.ع.ش (be_made_to_shake, be_made_to_tremble)",
+            "ر.ع.ل (flock, flocks)"
+          ]
+        },
+        {
+          "branch": "raa.baa",
+          "n_roots": 28,
+          "obs_sim": 0.20570887625217438,
+          "null_mean": 0.15595032274723053,
+          "null_std": 0.03375692293047905,
+          "z_score": 1.4740251535194566,
+          "p_value": 0.0829,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ر.ب.ب ((so)_many, abdel_rabb)",
+            "ر.ب.ح (beneficiary, dividends)",
+            "ر.ب.د (become_ashen, become_clouded)",
+            "ر.ب.ص (apprentice, candidate)"
+          ]
+        },
+        {
+          "branch": "raa.daal",
+          "n_roots": 8,
+          "obs_sim": 0.17463326454162598,
+          "null_mean": 0.15653666853904724,
+          "null_std": 0.06897814571857452,
+          "z_score": 0.26235260188656623,
+          "p_value": 0.3598,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ر.د.ح (long_period)",
+            "ر.د.د (answer, apostate)",
+            "ر.د.ع (be_prevented, deter)",
+            "ر.د.ف (add, analogous)"
+          ]
+        },
+        {
+          "branch": "raa.faa",
+          "n_roots": 18,
+          "obs_sim": 0.13861484825611115,
+          "null_mean": 0.15626496076583862,
+          "null_std": 0.043373849242925644,
+          "z_score": -0.40692981641711784,
+          "p_value": 0.6312,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ر.ف.ت (body, clearance_papers)",
+            "ر.ف.ح (rafah)",
+            "ر.ف.د (aid, appeal)",
+            "ر.ف.س (kick, kick_each_other)"
+          ]
+        },
+        {
+          "branch": "raa.haa",
+          "n_roots": 24,
+          "obs_sim": 0.208423912525177,
+          "null_mean": 0.1557435542345047,
+          "null_std": 0.03676478564739227,
+          "z_score": 1.43290263666773,
+          "p_value": 0.0882,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ر.ج.ب (be_afraid, be_awed)",
+            "ر.ج.ج (be_blurred, concussion)",
+            "ر.ج.ح (be_expected, be_in_suspense)",
+            "ر.ج.ز (declaim_rajaz_poetry, filth)"
+          ]
+        },
+        {
+          "branch": "raa.isolated",
+          "n_roots": 39,
+          "obs_sim": 0.16564838588237762,
+          "null_mean": 0.15634942054748535,
+          "null_std": 0.02841532602906227,
+          "z_score": 0.3272517558088756,
+          "p_value": 0.3483,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ر.ك.ب (assemblage, assemble)",
+            "ر.ك.د (be_motionless, sluggish)",
+            "ر.ك.ز (basis, be_centered)",
+            "ر.ك.س (be_thrown_back, decline)"
+          ]
+        },
+        {
+          "branch": "raa.raa",
+          "n_roots": 11,
+          "obs_sim": 0.3164291977882385,
+          "null_mean": 0.158000648021698,
+          "null_std": 0.05778006836771965,
+          "z_score": 2.7419238890179436,
+          "p_value": 0.0109,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ر.ز.ح (be_burdened, fatigue)",
+            "ر.ز.ز (burnish, drive_in)",
+            "ر.ز.ق (abdel_raziq, abdel_razzaq)",
+            "ر.ز.م (bundle, bundles)"
+          ]
+        },
+        {
+          "branch": "raa.seen",
+          "n_roots": 11,
+          "obs_sim": 0.18625517189502716,
+          "null_mean": 0.15614797174930573,
+          "null_std": 0.05723731964826584,
+          "z_score": 0.5260064645014106,
+          "p_value": 0.2768,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ر.س.ب (deposit, fail)",
+            "ر.س.خ (anchoring, be_anchored)",
+            "ر.س.غ (wrist, wrists)",
+            "ر.س.ل ((art_of)_letter_writing, abdel_rasoul)"
+          ]
+        },
+        {
+          "branch": "saad.baa",
+          "n_roots": 16,
+          "obs_sim": 0.18316523730754852,
+          "null_mean": 0.1558174341917038,
+          "null_std": 0.04578568786382675,
+          "z_score": 0.5973002567348348,
+          "p_value": 0.2564,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ص.ب.ب (be_poured_out, cast-metal_goods)",
+            "ص.ب.ح (attractive, beauty)",
+            "ص.ب.ر (abdel_sabour, ballast)",
+            "ص.ب.ع (digital, digitigrades_(walking_on_the_toes))"
+          ]
+        },
+        {
+          "branch": "saad.daal",
+          "n_roots": 8,
+          "obs_sim": 0.17482693493366241,
+          "null_mean": 0.15653900802135468,
+          "null_std": 0.06903527677059174,
+          "z_score": 0.2649069833250555,
+          "p_value": 0.3573,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ص.د.د (barrier, bumper)",
+            "ص.د.ر (appearance, be_confiscated)",
+            "ص.د.ع (be_cracked, breach)",
+            "ص.د.غ (temple_(anat), temples_(anat))"
+          ]
+        },
+        {
+          "branch": "saad.faa",
+          "n_roots": 12,
+          "obs_sim": 0.13438434898853302,
+          "null_mean": 0.1570166051387787,
+          "null_std": 0.05410148575901985,
+          "z_score": -0.41832966013271444,
+          "p_value": 0.6288,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ص.ف.ح (apologize, armored)",
+            "ص.ف.د (be_handcuffed, be_shackled)",
+            "ص.ف.ر (be_emptied, be_empty-handed)",
+            "ص.ف.ع (blow, blows)"
+          ]
+        },
+        {
+          "branch": "saad.haa",
+          "n_roots": 12,
+          "obs_sim": 0.15121743083000183,
+          "null_mean": 0.15568110346794128,
+          "null_std": 0.054601315408945084,
+          "z_score": -0.0817502766097864,
+          "p_value": 0.491,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ص.ح.ب (abdel_sahib, accompanied)",
+            "ص.ح.ح (be_confirmed, be_correct)",
+            "ص.ح.ر (box, boxes)",
+            "ص.ح.ف (be_mispronounced, be_misrepresented)"
+          ]
+        },
+        {
+          "branch": "saad.isolated",
+          "n_roots": 22,
+          "obs_sim": 0.20668059587478638,
+          "null_mean": 0.15601912140846252,
+          "null_std": 0.03824017196893692,
+          "z_score": 1.3248233953413429,
+          "p_value": 0.0974,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ص.ك.ك (deed, deeds)",
+            "ص.ل.ب (be_crucified, campaign)",
+            "ص.ل.ج (cocoon, golf_club)",
+            "ص.ل.ح (administrational, advantage)"
+          ]
+        },
+        {
+          "branch": "saad.raa",
+          "n_roots": 14,
+          "obs_sim": 0.09046216309070587,
+          "null_mean": 0.1564151793718338,
+          "null_std": 0.049091268330812454,
+          "z_score": -1.3434775373227033,
+          "p_value": 0.9257,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ص.ر.ح (announce, be_candid)",
+            "ص.ر.خ (call_for_help, cry_for_help)",
+            "ص.ر.د (drifting_clouds, plateau)",
+            "ص.ر.ر (assert, be_asserted)"
+          ]
+        },
+        {
+          "branch": "seen.ayn",
+          "n_roots": 14,
+          "obs_sim": 0.1177549883723259,
+          "null_mean": 0.15561455488204956,
+          "null_std": 0.04930974543094635,
+          "z_score": -0.7677907516829998,
+          "p_value": 0.7641,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "س.ع.د (ape, apes)",
+            "س.ع.ر (appraise, bargain)",
+            "س.ع.ف (assist, assistance)",
+            "س.ع.ل (cough, female_demon)"
+          ]
+        },
+        {
+          "branch": "seen.baa",
+          "n_roots": 40,
+          "obs_sim": 0.13438409566879272,
+          "null_mean": 0.1568252146244049,
+          "null_std": 0.028346890583634377,
+          "z_score": -0.7916606898877369,
+          "p_value": 0.7804,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "س.ب.ب (abuse, be_caused)",
+            "س.ب.ت (basket, baskets)",
+            "س.ب.ح (glider, glorification_of_god)",
+            "س.ب.خ (be_sound_asleep, bog)"
+          ]
+        },
+        {
+          "branch": "seen.daal",
+          "n_roots": 9,
+          "obs_sim": 0.14589087665081024,
+          "null_mean": 0.1567799597978592,
+          "null_std": 0.06425812095403671,
+          "z_score": -0.16945847443683917,
+          "p_value": 0.5201,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "س.د.د (aim, aiming)",
+            "س.د.ر (achievement, achievements)",
+            "س.د.س (hexagonal, make_hexagonal)",
+            "س.د.م (affliction, dry_up)"
+          ]
+        },
+        {
+          "branch": "seen.faa",
+          "n_roots": 18,
+          "obs_sim": 0.1984853595495224,
+          "null_mean": 0.15678170323371887,
+          "null_std": 0.04297882318496704,
+          "z_score": 0.9703303446984668,
+          "p_value": 0.1676,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "س.ف.ح (butcher, fornicate)",
+            "س.ف.ر (ambassador, ambassadors)",
+            "س.ف.ك (be_shed, bloodshed)",
+            "س.ف.ل (abase, base)"
+          ]
+        },
+        {
+          "branch": "seen.haa",
+          "n_roots": 26,
+          "obs_sim": 0.18184028565883636,
+          "null_mean": 0.15626029670238495,
+          "null_std": 0.03537667170166969,
+          "z_score": 0.7230750583934695,
+          "p_value": 0.2271,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "س.ج.د (adoration, bow_down)",
+            "س.ج.ع (composed_in_rhymed_prose, composer_of_rhymed_prose)",
+            "س.ج.ق (sausage)",
+            "س.ج.ل (archive, be_inscribed)"
+          ]
+        },
+        {
+          "branch": "seen.isolated",
+          "n_roots": 53,
+          "obs_sim": 0.1628687083721161,
+          "null_mean": 0.15639685094356537,
+          "null_std": 0.024259690195322037,
+          "z_score": 0.2667741169175639,
+          "p_value": 0.3752,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "س.ك.ب (anemone, be_shed)",
+            "س.ك.ت (apoplexy, be_muted)",
+            "س.ك.ر (alcoholic_beverage, be_inebriated)",
+            "س.ك.ف (cobbler, cobblers)"
+          ]
+        },
+        {
+          "branch": "seen.raa",
+          "n_roots": 22,
+          "obs_sim": 0.11149372905492783,
+          "null_mean": 0.15647314488887787,
+          "null_std": 0.03848281502723694,
+          "z_score": -1.168818232297066,
+          "p_value": 0.8833,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "س.ر.ب (absenteeism, attrition)",
+            "س.ر.ج (be_braided, be_saddled)",
+            "س.ر.ح (authorization, be_distracted)",
+            "س.ر.د (account, continue)"
+          ]
+        },
+        {
+          "branch": "seen.taa",
+          "n_roots": 11,
+          "obs_sim": 0.20606939494609833,
+          "null_mean": 0.15562988817691803,
+          "null_std": 0.057099927216768265,
+          "z_score": 0.8833550098531118,
+          "p_value": 0.1812,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "س.ط.ب (bench, benches)",
+            "س.ط.ح (be_leveled, be_spread)",
+            "س.ط.ر (cleaver, cleavers)",
+            "س.ط.ع (be_obvious, be_radiant)"
+          ]
+        },
+        {
+          "branch": "taa.baa",
+          "n_roots": 11,
+          "obs_sim": 0.0947202667593956,
+          "null_mean": 0.15734460949897766,
+          "null_std": 0.057211797684431076,
+          "z_score": -1.0946054008826205,
+          "p_value": 0.8711,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ط.ب.ب (air_pocket, consult)",
+            "ط.ب.خ (chef, cook)",
+            "ط.ب.ر (ax, battalion)",
+            "ط.ب.ع (be_impressed, be_imprinted)"
+          ]
+        },
+        {
+          "branch": "taa.isolated",
+          "n_roots": 16,
+          "obs_sim": 0.18397559225559235,
+          "null_mean": 0.15678702294826508,
+          "null_std": 0.04610064625740051,
+          "z_score": 0.5897654700006012,
+          "p_value": 0.2586,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ط.ل.ب (abdel_muttalib, accountable)",
+            "ط.ل.ح (acacia, banana)",
+            "ط.ل.ع (appear, appearance)",
+            "ط.ل.ق (absolute, absolutely)"
+          ]
+        },
+        {
+          "branch": "taa.raa",
+          "n_roots": 11,
+          "obs_sim": 0.0671938806772232,
+          "null_mean": 0.15672512352466583,
+          "null_std": 0.05662386491894722,
+          "z_score": -1.5811573967195605,
+          "p_value": 0.9665,
+          "fdr_10_significant": false,
+          "sample_roots_and_glosses": [
+            "ط.ر.ب (be_delighted, be_moved_with_emotion)",
+            "ط.ر.ح (assignment, be_proposed)",
+            "ط.ر.د (be_consecutive, be_dismissed)",
+            "ط.ر.ر (altogether, forelock)"
+          ]
+        }
+      ]
+    }
+  }
+}

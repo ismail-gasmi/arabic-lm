@@ -1,0 +1,378 @@
+{
+  "baseline": {
+    "setting_g": {
+      "total_case_bearing": 15082,
+      "total_decided": 12181,
+      "total_correct": 10639,
+      "coverage_pct": 80.77,
+      "coverage_ci95": [
+        79.94,
+        81.58
+      ],
+      "accuracy_pct": 87.34,
+      "accuracy_ci95": [
+        86.61,
+        88.07
+      ],
+      "nom_acc": 57.87,
+      "acc_acc": 72.57,
+      "gen_acc": 97.32
+    },
+    "setting_c": {
+      "total_case_bearing": 15082,
+      "total_decided": 11289,
+      "total_correct": 9324,
+      "coverage_pct": 74.85,
+      "coverage_ci95": [
+        73.95,
+        75.65
+      ],
+      "accuracy_pct": 82.59,
+      "accuracy_ci95": [
+        81.84,
+        83.39
+      ],
+      "nom_acc": 53.02,
+      "acc_acc": 61.68,
+      "gen_acc": 92.75
+    }
+  },
+  "fix1a_drop_fail": {
+    "setting_g": {
+      "total_case_bearing": 15082,
+      "total_decided": 10886,
+      "total_correct": 9943,
+      "coverage_pct": 72.18,
+      "coverage_ci95": [
+        71.33,
+        73.04
+      ],
+      "accuracy_pct": 91.34,
+      "accuracy_ci95": [
+        90.67,
+        91.93
+      ],
+      "nom_acc": 62.37,
+      "acc_acc": 72.57,
+      "gen_acc": 97.32
+    },
+    "setting_c": {
+      "total_case_bearing": 15082,
+      "total_decided": 10187,
+      "total_correct": 8770,
+      "coverage_pct": 67.54,
+      "coverage_ci95": [
+        66.61,
+        68.33
+      ],
+      "accuracy_pct": 86.09,
+      "accuracy_ci95": [
+        85.29,
+        86.83
+      ],
+      "nom_acc": 56.38,
+      "acc_acc": 61.68,
+      "gen_acc": 92.75
+    }
+  },
+  "fix1b_drop_below_85": {
+    "setting_g": {
+      "total_case_bearing": 15082,
+      "total_decided": 6839,
+      "total_correct": 6674,
+      "coverage_pct": 45.35,
+      "coverage_ci95": [
+        44.49,
+        46.21
+      ],
+      "accuracy_pct": 97.59,
+      "accuracy_ci95": [
+        97.19,
+        97.98
+      ],
+      "nom_acc": 0.0,
+      "acc_acc": 0.0,
+      "gen_acc": 97.59
+    },
+    "setting_c": {
+      "total_case_bearing": 15082,
+      "total_decided": 6632,
+      "total_correct": 6194,
+      "coverage_pct": 43.97,
+      "coverage_ci95": [
+        43.25,
+        44.71
+      ],
+      "accuracy_pct": 93.4,
+      "accuracy_ci95": [
+        92.78,
+        94.0
+      ],
+      "nom_acc": 0.0,
+      "acc_acc": 0.0,
+      "gen_acc": 93.4
+    }
+  },
+  "fix2_naat_gating": {
+    "setting_g": {
+      "total_case_bearing": 15082,
+      "total_decided": 11635,
+      "total_correct": 10270,
+      "coverage_pct": 77.14,
+      "coverage_ci95": [
+        76.29,
+        78.02
+      ],
+      "accuracy_pct": 88.27,
+      "accuracy_ci95": [
+        87.65,
+        88.91
+      ],
+      "nom_acc": 56.1,
+      "acc_acc": 72.75,
+      "gen_acc": 97.32
+    },
+    "setting_c": {
+      "total_case_bearing": 15082,
+      "total_decided": 10876,
+      "total_correct": 9064,
+      "coverage_pct": 72.11,
+      "coverage_ci95": [
+        71.26,
+        72.91
+      ],
+      "accuracy_pct": 83.34,
+      "accuracy_ci95": [
+        82.6,
+        84.07
+      ],
+      "nom_acc": 51.32,
+      "acc_acc": 61.46,
+      "gen_acc": 92.75
+    }
+  },
+  "combined_fix1a_and_fix2": {
+    "setting_g": {
+      "total_case_bearing": 15082,
+      "total_decided": 10340,
+      "total_correct": 9574,
+      "coverage_pct": 68.56,
+      "coverage_ci95": [
+        67.63,
+        69.5
+      ],
+      "accuracy_pct": 92.59,
+      "accuracy_ci95": [
+        92.0,
+        93.12
+      ],
+      "nom_acc": 60.08,
+      "acc_acc": 72.75,
+      "gen_acc": 97.32
+    },
+    "setting_c": {
+      "total_case_bearing": 15082,
+      "total_decided": 9774,
+      "total_correct": 8510,
+      "coverage_pct": 64.81,
+      "coverage_ci95": [
+        63.94,
+        65.64
+      ],
+      "accuracy_pct": 87.07,
+      "accuracy_ci95": [
+        86.32,
+        87.77
+      ],
+      "nom_acc": 53.24,
+      "acc_acc": 61.46,
+      "gen_acc": 92.75
+    }
+  },
+  "coverage_accuracy_curve": {
+    "setting_g": {
+      "thresh_0": {
+        "total_case_bearing": 15082,
+        "total_decided": 12181,
+        "total_correct": 10639,
+        "coverage_pct": 80.77,
+        "coverage_ci95": [
+          79.94,
+          81.58
+        ],
+        "accuracy_pct": 87.34,
+        "accuracy_ci95": [
+          86.61,
+          88.07
+        ],
+        "nom_acc": 57.87,
+        "acc_acc": 72.57,
+        "gen_acc": 97.32
+      },
+      "thresh_80": {
+        "total_case_bearing": 15082,
+        "total_decided": 9583,
+        "total_correct": 9095,
+        "coverage_pct": 63.54,
+        "coverage_ci95": [
+          62.54,
+          64.49
+        ],
+        "accuracy_pct": 94.91,
+        "accuracy_ci95": [
+          94.36,
+          95.43
+        ],
+        "nom_acc": 66.27,
+        "acc_acc": 78.14,
+        "gen_acc": 97.32
+      },
+      "thresh_85": {
+        "total_case_bearing": 15082,
+        "total_decided": 8970,
+        "total_correct": 8583,
+        "coverage_pct": 59.47,
+        "coverage_ci95": [
+          58.54,
+          60.36
+        ],
+        "accuracy_pct": 95.69,
+        "accuracy_ci95": [
+          95.22,
+          96.17
+        ],
+        "nom_acc": 68.1,
+        "acc_acc": 80.49,
+        "gen_acc": 97.6
+      },
+      "thresh_90": {
+        "total_case_bearing": 15082,
+        "total_decided": 6922,
+        "total_correct": 6752,
+        "coverage_pct": 45.9,
+        "coverage_ci95": [
+          45.06,
+          46.76
+        ],
+        "accuracy_pct": 97.54,
+        "accuracy_ci95": [
+          97.16,
+          97.91
+        ],
+        "nom_acc": 0.0,
+        "acc_acc": 93.98,
+        "gen_acc": 97.59
+      },
+      "thresh_95": {
+        "total_case_bearing": 15082,
+        "total_decided": 3629,
+        "total_correct": 3628,
+        "coverage_pct": 24.06,
+        "coverage_ci95": [
+          23.45,
+          24.67
+        ],
+        "accuracy_pct": 99.97,
+        "accuracy_ci95": [
+          99.91,
+          100.0
+        ],
+        "nom_acc": 0.0,
+        "acc_acc": 0.0,
+        "gen_acc": 99.97
+      }
+    },
+    "setting_c": {
+      "thresh_0": {
+        "total_case_bearing": 15082,
+        "total_decided": 11289,
+        "total_correct": 9324,
+        "coverage_pct": 74.85,
+        "coverage_ci95": [
+          73.95,
+          75.65
+        ],
+        "accuracy_pct": 82.59,
+        "accuracy_ci95": [
+          81.84,
+          83.39
+        ],
+        "nom_acc": 53.02,
+        "acc_acc": 61.68,
+        "gen_acc": 92.75
+      },
+      "thresh_80": {
+        "total_case_bearing": 15082,
+        "total_decided": 8463,
+        "total_correct": 7732,
+        "coverage_pct": 56.11,
+        "coverage_ci95": [
+          55.19,
+          56.93
+        ],
+        "accuracy_pct": 91.36,
+        "accuracy_ci95": [
+          90.69,
+          92.06
+        ],
+        "nom_acc": 65.32,
+        "acc_acc": 71.5,
+        "gen_acc": 93.02
+      },
+      "thresh_85": {
+        "total_case_bearing": 15082,
+        "total_decided": 6632,
+        "total_correct": 6194,
+        "coverage_pct": 43.97,
+        "coverage_ci95": [
+          43.25,
+          44.71
+        ],
+        "accuracy_pct": 93.4,
+        "accuracy_ci95": [
+          92.78,
+          94.0
+        ],
+        "nom_acc": 0.0,
+        "acc_acc": 0.0,
+        "gen_acc": 93.4
+      },
+      "thresh_90": {
+        "total_case_bearing": 15082,
+        "total_decided": 3218,
+        "total_correct": 3143,
+        "coverage_pct": 21.34,
+        "coverage_ci95": [
+          20.7,
+          21.98
+        ],
+        "accuracy_pct": 97.67,
+        "accuracy_ci95": [
+          97.15,
+          98.16
+        ],
+        "nom_acc": 0.0,
+        "acc_acc": 0.0,
+        "gen_acc": 97.67
+      },
+      "thresh_95": {
+        "total_case_bearing": 15082,
+        "total_decided": 3218,
+        "total_correct": 3143,
+        "coverage_pct": 21.34,
+        "coverage_ci95": [
+          20.7,
+          21.98
+        ],
+        "accuracy_pct": 97.67,
+        "accuracy_ci95": [
+          97.15,
+          98.16
+        ],
+        "nom_acc": 0.0,
+        "acc_acc": 0.0,
+        "gen_acc": 97.67
+      }
+    }
+  }
+}

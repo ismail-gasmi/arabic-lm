@@ -1,0 +1,13 @@
+{
+  "arm": "bpe8k_flat",
+  "total_params": 1877120,
+  "non_embedding_params": 853120,
+  "words_seen": 2000896,
+  "wall_time_sec": 1151.26,
+  "peak_ram_mb": 2442.9,
+  "words_per_sec": 1738.0,
+  "initial_dev_bpc": 3.7727,
+  "final_dev_bpc": 2.4774,
+  "bpc_decreased": "YES",
+  "unseen_dev_bpw": 42.2545
+}

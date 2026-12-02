@@ -1,0 +1,251 @@
+{
+  "ArmA": {
+    "arm": "ArmA",
+    "pattern_mode": "free",
+    "total_params": 2228992,
+    "non_embedding_params": 1066624,
+    "dev_bpc": 2.4672,
+    "unseen_group_i_bpw": 30.2203,
+    "minimal_pairs_overall_acc": 89.17,
+    "minimal_pairs_by_type": {
+      "same_root": 88.0,
+      "same_pattern": 79.6,
+      "fake_root": 99.9
+    },
+    "analogy_top1_acc": 84.86,
+    "analogy_top5_acc": 86.35,
+    "analogy_mrr": 0.8601,
+    "analogy_mean_cos": 0.845,
+    "analogy_by_relation": {
+      "verb_to_place": {
+        "count": 45,
+        "top1_acc": 100.0,
+        "top5_acc": 100.0,
+        "mrr": 1.0,
+        "mean_cos": 0.9938
+      },
+      "verb_to_act_part": {
+        "count": 190,
+        "top1_acc": 80.0,
+        "top5_acc": 80.53,
+        "mrr": 0.8066,
+        "mean_cos": 0.7856
+      },
+      "verb_to_pass_part": {
+        "count": 66,
+        "top1_acc": 72.73,
+        "top5_acc": 74.24,
+        "mrr": 0.7446,
+        "mean_cos": 0.7273
+      },
+      "verb_to_masdar_ii": {
+        "count": 28,
+        "top1_acc": 100.0,
+        "top5_acc": 100.0,
+        "mrr": 1.0,
+        "mean_cos": 0.9976
+      },
+      "adj_to_comparative": {
+        "count": 28,
+        "top1_acc": 92.86,
+        "top5_acc": 100.0,
+        "mrr": 0.9643,
+        "mean_cos": 0.8712
+      },
+      "verb_to_masdar_iv": {
+        "count": 28,
+        "top1_acc": 100.0,
+        "top5_acc": 100.0,
+        "mrr": 1.0,
+        "mean_cos": 0.9968
+      },
+      "verb_to_form10": {
+        "count": 28,
+        "top1_acc": 75.0,
+        "top5_acc": 85.71,
+        "mrr": 0.8094,
+        "mean_cos": 0.8214
+      },
+      "act_to_pass_part": {
+        "count": 28,
+        "top1_acc": 78.57,
+        "top5_acc": 78.57,
+        "mrr": 0.7967,
+        "mean_cos": 0.8276
+      },
+      "verb_to_faeel": {
+        "count": 28,
+        "top1_acc": 100.0,
+        "top5_acc": 100.0,
+        "mrr": 1.0,
+        "mean_cos": 0.9973
+      }
+    }
+  },
+  "ArmB": {
+    "arm": "ArmB",
+    "pattern_mode": "features",
+    "total_params": 2588160,
+    "non_embedding_params": 1422464,
+    "dev_bpc": 2.6293,
+    "unseen_group_i_bpw": 30.596,
+    "minimal_pairs_overall_acc": 88.03,
+    "minimal_pairs_by_type": {
+      "same_root": 85.9,
+      "same_pattern": 78.2,
+      "fake_root": 100.0
+    },
+    "analogy_top1_acc": 83.8,
+    "analogy_top5_acc": 85.29,
+    "analogy_mrr": 0.8494,
+    "analogy_mean_cos": 0.8433,
+    "analogy_by_relation": {
+      "verb_to_place": {
+        "count": 45,
+        "top1_acc": 100.0,
+        "top5_acc": 100.0,
+        "mrr": 1.0,
+        "mean_cos": 0.9977
+      },
+      "verb_to_act_part": {
+        "count": 190,
+        "top1_acc": 80.0,
+        "top5_acc": 80.53,
+        "mrr": 0.8071,
+        "mean_cos": 0.7646
+      },
+      "verb_to_pass_part": {
+        "count": 66,
+        "top1_acc": 68.18,
+        "top5_acc": 68.18,
+        "mrr": 0.6949,
+        "mean_cos": 0.7467
+      },
+      "verb_to_masdar_ii": {
+        "count": 28,
+        "top1_acc": 100.0,
+        "top5_acc": 100.0,
+        "mrr": 1.0,
+        "mean_cos": 0.9997
+      },
+      "adj_to_comparative": {
+        "count": 28,
+        "top1_acc": 92.86,
+        "top5_acc": 100.0,
+        "mrr": 0.9643,
+        "mean_cos": 0.8833
+      },
+      "verb_to_masdar_iv": {
+        "count": 28,
+        "top1_acc": 100.0,
+        "top5_acc": 100.0,
+        "mrr": 1.0,
+        "mean_cos": 0.9994
+      },
+      "verb_to_form10": {
+        "count": 28,
+        "top1_acc": 67.86,
+        "top5_acc": 82.14,
+        "mrr": 0.7519,
+        "mean_cos": 0.8869
+      },
+      "act_to_pass_part": {
+        "count": 28,
+        "top1_acc": 78.57,
+        "top5_acc": 78.57,
+        "mrr": 0.7891,
+        "mean_cos": 0.8051
+      },
+      "verb_to_faeel": {
+        "count": 28,
+        "top1_acc": 100.0,
+        "top5_acc": 100.0,
+        "mrr": 1.0,
+        "mean_cos": 0.9985
+      }
+    }
+  },
+  "ArmC": {
+    "arm": "ArmC",
+    "pattern_mode": "operator",
+    "total_params": 2866816,
+    "non_embedding_params": 1701120,
+    "dev_bpc": 2.6175,
+    "unseen_group_i_bpw": 31.0256,
+    "minimal_pairs_overall_acc": 87.47,
+    "minimal_pairs_by_type": {
+      "same_root": 84.3,
+      "same_pattern": 78.2,
+      "fake_root": 99.9
+    },
+    "analogy_top1_acc": 80.17,
+    "analogy_top5_acc": 88.27,
+    "analogy_mrr": 0.8394,
+    "analogy_mean_cos": 0.7687,
+    "analogy_by_relation": {
+      "verb_to_place": {
+        "count": 45,
+        "top1_acc": 84.44,
+        "top5_acc": 97.78,
+        "mrr": 0.9106,
+        "mean_cos": 0.8342
+      },
+      "verb_to_act_part": {
+        "count": 190,
+        "top1_acc": 77.37,
+        "top5_acc": 84.74,
+        "mrr": 0.8044,
+        "mean_cos": 0.7456
+      },
+      "verb_to_pass_part": {
+        "count": 66,
+        "top1_acc": 72.73,
+        "top5_acc": 80.3,
+        "mrr": 0.7663,
+        "mean_cos": 0.7357
+      },
+      "verb_to_masdar_ii": {
+        "count": 28,
+        "top1_acc": 96.43,
+        "top5_acc": 100.0,
+        "mrr": 0.9821,
+        "mean_cos": 0.8123
+      },
+      "adj_to_comparative": {
+        "count": 28,
+        "top1_acc": 71.43,
+        "top5_acc": 89.29,
+        "mrr": 0.7948,
+        "mean_cos": 0.7059
+      },
+      "verb_to_masdar_iv": {
+        "count": 28,
+        "top1_acc": 85.71,
+        "top5_acc": 100.0,
+        "mrr": 0.9107,
+        "mean_cos": 0.7892
+      },
+      "verb_to_form10": {
+        "count": 28,
+        "top1_acc": 82.14,
+        "top5_acc": 85.71,
+        "mrr": 0.8527,
+        "mean_cos": 0.7812
+      },
+      "act_to_pass_part": {
+        "count": 28,
+        "top1_acc": 78.57,
+        "top5_acc": 82.14,
+        "mrr": 0.8085,
+        "mean_cos": 0.8084
+      },
+      "verb_to_faeel": {
+        "count": 28,
+        "top1_acc": 96.43,
+        "top5_acc": 100.0,
+        "mrr": 0.9821,
+        "mean_cos": 0.8452
+      }
+    }
+  }
+}

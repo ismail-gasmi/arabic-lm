@@ -1,0 +1,254 @@
+{
+  "task": "24-T2",
+  "seed": 101,
+  "use_reader_features": true,
+  "total_parameters": 750164,
+  "wall_clock_runtime_s": 741.92,
+  "peak_ram_mb": 917.9,
+  "memory_ceiling_mb": 3500.0,
+  "best_epoch": 10,
+  "best_val_metrics": {
+    "val_loss": 0.633,
+    "val_role_loss": 0.4056,
+    "val_case_loss": 0.2275,
+    "role_accuracy_pct": 88.23,
+    "case_accuracy_pct": 92.71,
+    "per_role_accuracy": {
+      "فاعل": {
+        "count": 1241,
+        "correct": 946,
+        "accuracy": 76.23
+      },
+      "أداة": {
+        "count": 5060,
+        "correct": 4942,
+        "accuracy": 97.67
+      },
+      "مجرور": {
+        "count": 3984,
+        "correct": 3829,
+        "accuracy": 96.11
+      },
+      "مضاف إليه": {
+        "count": 3012,
+        "correct": 2574,
+        "accuracy": 85.46
+      },
+      "فعل": {
+        "count": 1887,
+        "correct": 1790,
+        "accuracy": 94.86
+      },
+      "مفعول به": {
+        "count": 721,
+        "correct": 434,
+        "accuracy": 60.19
+      },
+      "نعت": {
+        "count": 2222,
+        "correct": 2026,
+        "accuracy": 91.18
+      },
+      "خبر": {
+        "count": 253,
+        "correct": 151,
+        "accuracy": 59.68
+      },
+      "other": {
+        "count": 6242,
+        "correct": 5380,
+        "accuracy": 86.19
+      },
+      "مبتدأ": {
+        "count": 299,
+        "correct": 116,
+        "accuracy": 38.8
+      },
+      "معطوف": {
+        "count": 984,
+        "correct": 739,
+        "accuracy": 75.1
+      },
+      "نائب فاعل": {
+        "count": 81,
+        "correct": 0,
+        "accuracy": 0.0
+      }
+    },
+    "per_case_accuracy": {
+      "Nom": {
+        "count": 2018,
+        "correct": 1429,
+        "accuracy": 70.81
+      },
+      "NO_CASE": {
+        "count": 11530,
+        "correct": 11037,
+        "accuracy": 95.72
+      },
+      "Gen": {
+        "count": 9368,
+        "correct": 8971,
+        "accuracy": 95.76
+      },
+      "Acc": {
+        "count": 3070,
+        "correct": 2654,
+        "accuracy": 86.45
+      }
+    },
+    "total_words_evaluated": 25986
+  },
+  "training_history": [
+    {
+      "epoch": 1,
+      "epoch_time_s": 43.98,
+      "lr": 0.001,
+      "train_loss": 1.892,
+      "val_loss": 1.1143,
+      "role_accuracy_pct": 79.36,
+      "case_accuracy_pct": 86.23,
+      "is_best": true
+    },
+    {
+      "epoch": 2,
+      "epoch_time_s": 42.45,
+      "lr": 0.001,
+      "train_loss": 0.9739,
+      "val_loss": 0.8421,
+      "role_accuracy_pct": 84.37,
+      "case_accuracy_pct": 89.17,
+      "is_best": true
+    },
+    {
+      "epoch": 3,
+      "epoch_time_s": 43.54,
+      "lr": 0.001,
+      "train_loss": 0.7931,
+      "val_loss": 0.7422,
+      "role_accuracy_pct": 85.65,
+      "case_accuracy_pct": 90.71,
+      "is_best": true
+    },
+    {
+      "epoch": 4,
+      "epoch_time_s": 43.01,
+      "lr": 0.001,
+      "train_loss": 0.6956,
+      "val_loss": 0.6881,
+      "role_accuracy_pct": 86.78,
+      "case_accuracy_pct": 91.43,
+      "is_best": true
+    },
+    {
+      "epoch": 5,
+      "epoch_time_s": 42.69,
+      "lr": 0.001,
+      "train_loss": 0.6315,
+      "val_loss": 0.6725,
+      "role_accuracy_pct": 86.89,
+      "case_accuracy_pct": 91.78,
+      "is_best": true
+    },
+    {
+      "epoch": 6,
+      "epoch_time_s": 44.51,
+      "lr": 0.001,
+      "train_loss": 0.5777,
+      "val_loss": 0.6462,
+      "role_accuracy_pct": 87.38,
+      "case_accuracy_pct": 91.97,
+      "is_best": true
+    },
+    {
+      "epoch": 7,
+      "epoch_time_s": 43.26,
+      "lr": 0.001,
+      "train_loss": 0.5314,
+      "val_loss": 0.6223,
+      "role_accuracy_pct": 88.03,
+      "case_accuracy_pct": 92.5,
+      "is_best": true
+    },
+    {
+      "epoch": 8,
+      "epoch_time_s": 43.27,
+      "lr": 0.001,
+      "train_loss": 0.4868,
+      "val_loss": 0.6263,
+      "role_accuracy_pct": 87.72,
+      "case_accuracy_pct": 92.48,
+      "is_best": false
+    },
+    {
+      "epoch": 9,
+      "epoch_time_s": 43.43,
+      "lr": 0.001,
+      "train_loss": 0.4471,
+      "val_loss": 0.6434,
+      "role_accuracy_pct": 88.14,
+      "case_accuracy_pct": 92.31,
+      "is_best": true
+    },
+    {
+      "epoch": 10,
+      "epoch_time_s": 43.13,
+      "lr": 0.001,
+      "train_loss": 0.4102,
+      "val_loss": 0.633,
+      "role_accuracy_pct": 88.23,
+      "case_accuracy_pct": 92.71,
+      "is_best": true
+    },
+    {
+      "epoch": 11,
+      "epoch_time_s": 43.05,
+      "lr": 0.001,
+      "train_loss": 0.3722,
+      "val_loss": 0.6461,
+      "role_accuracy_pct": 87.89,
+      "case_accuracy_pct": 92.64,
+      "is_best": false
+    },
+    {
+      "epoch": 12,
+      "epoch_time_s": 42.88,
+      "lr": 0.001,
+      "train_loss": 0.3364,
+      "val_loss": 0.6558,
+      "role_accuracy_pct": 88.02,
+      "case_accuracy_pct": 92.52,
+      "is_best": false
+    },
+    {
+      "epoch": 13,
+      "epoch_time_s": 43.11,
+      "lr": 0.0005,
+      "train_loss": 0.3024,
+      "val_loss": 0.6814,
+      "role_accuracy_pct": 88.05,
+      "case_accuracy_pct": 92.65,
+      "is_best": false
+    },
+    {
+      "epoch": 14,
+      "epoch_time_s": 42.61,
+      "lr": 0.0005,
+      "train_loss": 0.2446,
+      "val_loss": 0.7135,
+      "role_accuracy_pct": 88.09,
+      "case_accuracy_pct": 92.55,
+      "is_best": false
+    },
+    {
+      "epoch": 15,
+      "epoch_time_s": 43.08,
+      "lr": 0.0005,
+      "train_loss": 0.2185,
+      "val_loss": 0.7379,
+      "role_accuracy_pct": 88.18,
+      "case_accuracy_pct": 92.58,
+      "is_best": false
+    }
+  ]
+}

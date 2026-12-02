@@ -1,0 +1,355 @@
+{
+  "metadata": {
+    "task": "12-P4",
+    "dataset": "UD_Arabic-PADT_dev",
+    "num_sentences": 909,
+    "date": "2026-11-16"
+  },
+  "lexicon_transitivity": {
+    "total_unique_dev_verbs": 1084,
+    "verbs_with_explicit_transitivity_marker": 86,
+    "intransitive_share_pct": 7.93,
+    "transitive_share_pct": 92.07
+  },
+  "roles": {
+    "setting_G": {
+      "overall_accuracy": 87.1,
+      "overall_ci_95": [
+        86.61,
+        87.52
+      ],
+      "roles": {
+        "فعل": {
+          "count": 2318,
+          "correct": 2318,
+          "accuracy": 100.0,
+          "ci_95": [
+            100.0,
+            100.0
+          ]
+        },
+        "فاعل": {
+          "count": 1241,
+          "correct": 895,
+          "accuracy": 72.12,
+          "ci_95": [
+            69.58,
+            74.46
+          ]
+        },
+        "نائب فاعل": {
+          "count": 81,
+          "correct": 45,
+          "accuracy": 55.56,
+          "ci_95": [
+            45.35,
+            65.34
+          ]
+        },
+        "مفعول به": {
+          "count": 880,
+          "correct": 502,
+          "accuracy": 57.05,
+          "ci_95": [
+            53.4,
+            60.47
+          ]
+        },
+        "مبتدأ": {
+          "count": 306,
+          "correct": 154,
+          "accuracy": 50.33,
+          "ci_95": [
+            44.63,
+            56.25
+          ]
+        },
+        "خبر": {
+          "count": 254,
+          "correct": 61,
+          "accuracy": 24.02,
+          "ci_95": [
+            19.35,
+            29.29
+          ]
+        },
+        "مجرور بحرف": {
+          "count": 3989,
+          "correct": 3766,
+          "accuracy": 94.41,
+          "ci_95": [
+            93.7,
+            95.08
+          ]
+        },
+        "مضاف إليه": {
+          "count": 3590,
+          "correct": 2955,
+          "accuracy": 82.31,
+          "ci_95": [
+            80.69,
+            83.92
+          ]
+        },
+        "نعت": {
+          "count": 2223,
+          "correct": 2223,
+          "accuracy": 100.0,
+          "ci_95": [
+            100.0,
+            100.0
+          ]
+        },
+        "معطوف": {
+          "count": 984,
+          "correct": 984,
+          "accuracy": 100.0,
+          "ci_95": [
+            100.0,
+            100.0
+          ]
+        },
+        "أداة": {
+          "count": 7883,
+          "correct": 7883,
+          "accuracy": 100.0,
+          "ci_95": [
+            100.0,
+            100.0
+          ]
+        },
+        "other": {
+          "count": 6490,
+          "correct": 4551,
+          "accuracy": 70.12,
+          "ci_95": [
+            68.73,
+            71.46
+          ]
+        }
+      }
+    },
+    "setting_C": {
+      "overall_accuracy": 72.59,
+      "overall_ci_95": [
+        72.08,
+        73.09
+      ],
+      "roles": {
+        "فعل": {
+          "count": 2318,
+          "correct": 2236,
+          "accuracy": 96.46,
+          "ci_95": [
+            95.75,
+            97.16
+          ]
+        },
+        "فاعل": {
+          "count": 1241,
+          "correct": 681,
+          "accuracy": 54.88,
+          "ci_95": [
+            52.06,
+            57.67
+          ]
+        },
+        "نائب فاعل": {
+          "count": 81,
+          "correct": 14,
+          "accuracy": 17.28,
+          "ci_95": [
+            9.09,
+            26.32
+          ]
+        },
+        "مفعول به": {
+          "count": 880,
+          "correct": 348,
+          "accuracy": 39.55,
+          "ci_95": [
+            36.35,
+            42.89
+          ]
+        },
+        "مبتدأ": {
+          "count": 306,
+          "correct": 86,
+          "accuracy": 28.1,
+          "ci_95": [
+            22.86,
+            33.0
+          ]
+        },
+        "خبر": {
+          "count": 254,
+          "correct": 46,
+          "accuracy": 18.11,
+          "ci_95": [
+            13.45,
+            23.08
+          ]
+        },
+        "مجرور بحرف": {
+          "count": 3989,
+          "correct": 3107,
+          "accuracy": 77.89,
+          "ci_95": [
+            76.7,
+            79.28
+          ]
+        },
+        "مضاف إليه": {
+          "count": 3590,
+          "correct": 2482,
+          "accuracy": 69.14,
+          "ci_95": [
+            67.63,
+            70.51
+          ]
+        },
+        "نعت": {
+          "count": 2223,
+          "correct": 1771,
+          "accuracy": 79.67,
+          "ci_95": [
+            77.98,
+            81.33
+          ]
+        },
+        "معطوف": {
+          "count": 984,
+          "correct": 241,
+          "accuracy": 24.49,
+          "ci_95": [
+            21.18,
+            27.9
+          ]
+        },
+        "أداة": {
+          "count": 7883,
+          "correct": 6234,
+          "accuracy": 79.08,
+          "ci_95": [
+            78.09,
+            80.0
+          ]
+        },
+        "other": {
+          "count": 6490,
+          "correct": 4704,
+          "accuracy": 72.48,
+          "ci_95": [
+            71.02,
+            73.98
+          ]
+        }
+      }
+    }
+  },
+  "comparison_with_e2": {
+    "فعل": {
+      "gold_count": 2318,
+      "e2_classifier_acc": 100.0,
+      "setting_G_reader_acc": 100.0,
+      "setting_C_reader_acc": 96.46,
+      "delta_G_vs_E2": 0.0,
+      "delta_C_vs_E2": -3.54
+    },
+    "فاعل": {
+      "gold_count": 1241,
+      "e2_classifier_acc": 71.72,
+      "setting_G_reader_acc": 72.12,
+      "setting_C_reader_acc": 54.88,
+      "delta_G_vs_E2": 0.4,
+      "delta_C_vs_E2": -16.84
+    },
+    "نائب فاعل": {
+      "gold_count": 81,
+      "e2_classifier_acc": 0.0,
+      "setting_G_reader_acc": 55.56,
+      "setting_C_reader_acc": 17.28,
+      "delta_G_vs_E2": 55.56,
+      "delta_C_vs_E2": 17.28
+    },
+    "مفعول به": {
+      "gold_count": 880,
+      "e2_classifier_acc": 50.11,
+      "setting_G_reader_acc": 57.05,
+      "setting_C_reader_acc": 39.55,
+      "delta_G_vs_E2": 6.94,
+      "delta_C_vs_E2": -10.56
+    },
+    "مبتدأ": {
+      "gold_count": 306,
+      "e2_classifier_acc": 30.07,
+      "setting_G_reader_acc": 50.33,
+      "setting_C_reader_acc": 28.1,
+      "delta_G_vs_E2": 20.26,
+      "delta_C_vs_E2": -1.97
+    },
+    "خبر": {
+      "gold_count": 254,
+      "e2_classifier_acc": 59.06,
+      "setting_G_reader_acc": 24.02,
+      "setting_C_reader_acc": 18.11,
+      "delta_G_vs_E2": -35.04,
+      "delta_C_vs_E2": -40.95
+    },
+    "مجرور بحرف": {
+      "gold_count": 3989,
+      "e2_classifier_acc": 96.79,
+      "setting_G_reader_acc": 94.41,
+      "setting_C_reader_acc": 77.89,
+      "delta_G_vs_E2": -2.38,
+      "delta_C_vs_E2": -18.9
+    },
+    "مضاف إليه": {
+      "gold_count": 3590,
+      "e2_classifier_acc": 92.79,
+      "setting_G_reader_acc": 82.31,
+      "setting_C_reader_acc": 69.14,
+      "delta_G_vs_E2": -10.48,
+      "delta_C_vs_E2": -23.65
+    },
+    "نعت": {
+      "gold_count": 2223,
+      "e2_classifier_acc": 98.11,
+      "setting_G_reader_acc": 100.0,
+      "setting_C_reader_acc": 79.67,
+      "delta_G_vs_E2": 1.89,
+      "delta_C_vs_E2": -18.44
+    },
+    "معطوف": {
+      "gold_count": 984,
+      "e2_classifier_acc": 79.17,
+      "setting_G_reader_acc": 100.0,
+      "setting_C_reader_acc": 24.49,
+      "delta_G_vs_E2": 20.83,
+      "delta_C_vs_E2": -54.68
+    },
+    "أداة": {
+      "gold_count": 7883,
+      "e2_classifier_acc": 100.0,
+      "setting_G_reader_acc": 100.0,
+      "setting_C_reader_acc": 79.08,
+      "delta_G_vs_E2": 0.0,
+      "delta_C_vs_E2": -20.92
+    },
+    "other": {
+      "gold_count": 6490,
+      "e2_classifier_acc": 87.75,
+      "setting_G_reader_acc": 70.12,
+      "setting_C_reader_acc": 72.48,
+      "delta_G_vs_E2": -17.63,
+      "delta_C_vs_E2": -15.27
+    }
+  },
+  "resources": {
+    "elapsed_seconds": 2.16,
+    "sentences_per_second": 843.4,
+    "peak_ram_mb": 1015.76,
+    "ram_budget_mb": 3584.0,
+    "under_budget": true
+  }
+}

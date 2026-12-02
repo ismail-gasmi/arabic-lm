@@ -1,0 +1,20 @@
+[
+  {
+    "arm": "rp_pooled",
+    "checkpoint": "projects/arabic-lm/results/checkpoints/smoke5m/rp_pooled/checkpoint_latest.pt",
+    "results": {
+      "group_i_root_and_pattern_seen": {
+        "bpw": 25.1937,
+        "count": 105
+      },
+      "group_ii_root_unseen": {
+        "bpw": 27.3411,
+        "count": 8
+      },
+      "group_iii_fallback": {
+        "bpw": 35.8391,
+        "count": 751
+      }
+    }
+  }
+]

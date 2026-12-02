@@ -1,0 +1,1089 @@
+{
+  "task": "23R",
+  "description": "Writing v2 re-run with length control, held-out rule leave-one-out tests, and real complete frame parsing.",
+  "wall_clock_runtime_s": 2237.59,
+  "peak_ram_mb": 2040.2,
+  "memory_ceiling_mb": 3500.0,
+  "n_prompts": 1000,
+  "hard_rules": [
+    "prep_verb",
+    "lam_lan_non_imp",
+    "naat_disagreement",
+    "idafa_al_first"
+  ],
+  "human_baseline": {
+    "n_continuations": 1000,
+    "total_words": 10821,
+    "words_per_continuation": 10.82,
+    "total_violations": 441,
+    "violations_per_1000_words": 40.75,
+    "violations_by_rule": {
+      "prep_verb": 45,
+      "lam_lan_non_imp": 0,
+      "naat_disagreement": 216,
+      "idafa_al_first": 180
+    },
+    "violations_per_1000_by_rule": {
+      "prep_verb": 4.16,
+      "lam_lan_non_imp": 0.0,
+      "naat_disagreement": 19.96,
+      "idafa_al_first": 16.63
+    },
+    "total_clauses": 1540,
+    "complete_clauses": 1132,
+    "clause_completion_share_pct": 73.51,
+    "legacy_any_role_share_pct": 98.3
+  },
+  "models": {
+    "bpe8k_flat_v2_10m": {
+      "seeds": {
+        "101": {
+          "teacher_forced_human_bpc": 2.4138,
+          "first_sample": {
+            "n_continuations": 1000,
+            "total_words": 9563,
+            "words_per_continuation": 9.56,
+            "total_violations": 328,
+            "violations_per_1000_words": 34.3,
+            "violations_by_rule": {
+              "prep_verb": 53,
+              "lam_lan_non_imp": 3,
+              "naat_disagreement": 175,
+              "idafa_al_first": 97
+            },
+            "violations_per_1000_by_rule": {
+              "prep_verb": 5.54,
+              "lam_lan_non_imp": 0.31,
+              "naat_disagreement": 18.3,
+              "idafa_al_first": 10.14
+            },
+            "total_clauses": 1447,
+            "complete_clauses": 1047,
+            "clause_completion_share_pct": 72.36,
+            "legacy_any_role_share_pct": 95.7,
+            "mean_bpc": 3.6486
+          },
+          "model_pick": {
+            "n_continuations": 1000,
+            "total_words": 12483,
+            "words_per_continuation": 12.48,
+            "total_violations": 411,
+            "violations_per_1000_words": 32.92,
+            "violations_by_rule": {
+              "prep_verb": 68,
+              "lam_lan_non_imp": 2,
+              "naat_disagreement": 209,
+              "idafa_al_first": 132
+            },
+            "violations_per_1000_by_rule": {
+              "prep_verb": 5.45,
+              "lam_lan_non_imp": 0.16,
+              "naat_disagreement": 16.74,
+              "idafa_al_first": 10.57
+            },
+            "total_clauses": 1664,
+            "complete_clauses": 1260,
+            "clause_completion_share_pct": 75.72,
+            "legacy_any_role_share_pct": 99.5,
+            "mean_bpc": 2.6433
+          },
+          "reader_pick_full": {
+            "n_continuations": 1000,
+            "total_words": 12339,
+            "words_per_continuation": 12.34,
+            "total_violations": 129,
+            "violations_per_1000_words": 10.45,
+            "violations_by_rule": {
+              "prep_verb": 18,
+              "lam_lan_non_imp": 0,
+              "naat_disagreement": 67,
+              "idafa_al_first": 44
+            },
+            "violations_per_1000_by_rule": {
+              "prep_verb": 1.46,
+              "lam_lan_non_imp": 0.0,
+              "naat_disagreement": 5.43,
+              "idafa_al_first": 3.57
+            },
+            "total_clauses": 1670,
+            "complete_clauses": 1256,
+            "clause_completion_share_pct": 75.21,
+            "legacy_any_role_share_pct": 99.5,
+            "mean_bpc": 2.7737
+          },
+          "heldout_rule_eval": {
+            "prep_verb": {
+              "reader_pick_heldout_r": {
+                "violations": 66,
+                "words": 12336,
+                "rate_per_1000": 5.35
+              },
+              "model_pick": {
+                "violations": 68,
+                "words": 12483,
+                "rate_per_1000": 5.45
+              },
+              "delta_r": -0.1
+            },
+            "lam_lan_non_imp": {
+              "reader_pick_heldout_r": {
+                "violations": 4,
+                "words": 12335,
+                "rate_per_1000": 0.32
+              },
+              "model_pick": {
+                "violations": 2,
+                "words": 12483,
+                "rate_per_1000": 0.16
+              },
+              "delta_r": 0.16
+            },
+            "naat_disagreement": {
+              "reader_pick_heldout_r": {
+                "violations": 222,
+                "words": 12448,
+                "rate_per_1000": 17.83
+              },
+              "model_pick": {
+                "violations": 209,
+                "words": 12483,
+                "rate_per_1000": 16.74
+              },
+              "delta_r": 1.09
+            },
+            "idafa_al_first": {
+              "reader_pick_heldout_r": {
+                "violations": 141,
+                "words": 12390,
+                "rate_per_1000": 11.38
+              },
+              "model_pick": {
+                "violations": 132,
+                "words": 12483,
+                "rate_per_1000": 10.57
+              },
+              "delta_r": 0.81
+            }
+          }
+        },
+        "102": {
+          "teacher_forced_human_bpc": 2.4252,
+          "first_sample": {
+            "n_continuations": 1000,
+            "total_words": 9186,
+            "words_per_continuation": 9.19,
+            "total_violations": 317,
+            "violations_per_1000_words": 34.51,
+            "violations_by_rule": {
+              "prep_verb": 38,
+              "lam_lan_non_imp": 3,
+              "naat_disagreement": 171,
+              "idafa_al_first": 105
+            },
+            "violations_per_1000_by_rule": {
+              "prep_verb": 4.14,
+              "lam_lan_non_imp": 0.33,
+              "naat_disagreement": 18.62,
+              "idafa_al_first": 11.43
+            },
+            "total_clauses": 1394,
+            "complete_clauses": 1019,
+            "clause_completion_share_pct": 73.1,
+            "legacy_any_role_share_pct": 95.1,
+            "mean_bpc": 3.9082
+          },
+          "model_pick": {
+            "n_continuations": 1000,
+            "total_words": 12448,
+            "words_per_continuation": 12.45,
+            "total_violations": 420,
+            "violations_per_1000_words": 33.74,
+            "violations_by_rule": {
+              "prep_verb": 38,
+              "lam_lan_non_imp": 6,
+              "naat_disagreement": 231,
+              "idafa_al_first": 145
+            },
+            "violations_per_1000_by_rule": {
+              "prep_verb": 3.05,
+              "lam_lan_non_imp": 0.48,
+              "naat_disagreement": 18.56,
+              "idafa_al_first": 11.65
+            },
+            "total_clauses": 1644,
+            "complete_clauses": 1288,
+            "clause_completion_share_pct": 78.35,
+            "legacy_any_role_share_pct": 99.9,
+            "mean_bpc": 2.7368
+          },
+          "reader_pick_full": {
+            "n_continuations": 1000,
+            "total_words": 12337,
+            "words_per_continuation": 12.34,
+            "total_violations": 132,
+            "violations_per_1000_words": 10.7,
+            "violations_by_rule": {
+              "prep_verb": 15,
+              "lam_lan_non_imp": 1,
+              "naat_disagreement": 80,
+              "idafa_al_first": 36
+            },
+            "violations_per_1000_by_rule": {
+              "prep_verb": 1.22,
+              "lam_lan_non_imp": 0.08,
+              "naat_disagreement": 6.48,
+              "idafa_al_first": 2.92
+            },
+            "total_clauses": 1660,
+            "complete_clauses": 1306,
+            "clause_completion_share_pct": 78.67,
+            "legacy_any_role_share_pct": 99.9,
+            "mean_bpc": 2.8668
+          },
+          "heldout_rule_eval": {
+            "prep_verb": {
+              "reader_pick_heldout_r": {
+                "violations": 47,
+                "words": 12334,
+                "rate_per_1000": 3.81
+              },
+              "model_pick": {
+                "violations": 38,
+                "words": 12448,
+                "rate_per_1000": 3.05
+              },
+              "delta_r": 0.76
+            },
+            "lam_lan_non_imp": {
+              "reader_pick_heldout_r": {
+                "violations": 5,
+                "words": 12336,
+                "rate_per_1000": 0.41
+              },
+              "model_pick": {
+                "violations": 6,
+                "words": 12448,
+                "rate_per_1000": 0.48
+              },
+              "delta_r": -0.07
+            },
+            "naat_disagreement": {
+              "reader_pick_heldout_r": {
+                "violations": 235,
+                "words": 12410,
+                "rate_per_1000": 18.94
+              },
+              "model_pick": {
+                "violations": 231,
+                "words": 12448,
+                "rate_per_1000": 18.56
+              },
+              "delta_r": 0.38
+            },
+            "idafa_al_first": {
+              "reader_pick_heldout_r": {
+                "violations": 160,
+                "words": 12371,
+                "rate_per_1000": 12.93
+              },
+              "model_pick": {
+                "violations": 145,
+                "words": 12448,
+                "rate_per_1000": 11.65
+              },
+              "delta_r": 1.28
+            }
+          }
+        },
+        "103": {
+          "teacher_forced_human_bpc": 2.4178,
+          "first_sample": {
+            "n_continuations": 1000,
+            "total_words": 9408,
+            "words_per_continuation": 9.41,
+            "total_violations": 289,
+            "violations_per_1000_words": 30.72,
+            "violations_by_rule": {
+              "prep_verb": 37,
+              "lam_lan_non_imp": 1,
+              "naat_disagreement": 148,
+              "idafa_al_first": 103
+            },
+            "violations_per_1000_by_rule": {
+              "prep_verb": 3.93,
+              "lam_lan_non_imp": 0.11,
+              "naat_disagreement": 15.73,
+              "idafa_al_first": 10.95
+            },
+            "total_clauses": 1449,
+            "complete_clauses": 1042,
+            "clause_completion_share_pct": 71.91,
+            "legacy_any_role_share_pct": 94.7,
+            "mean_bpc": 3.8944
+          },
+          "model_pick": {
+            "n_continuations": 1000,
+            "total_words": 12518,
+            "words_per_continuation": 12.52,
+            "total_violations": 402,
+            "violations_per_1000_words": 32.11,
+            "violations_by_rule": {
+              "prep_verb": 48,
+              "lam_lan_non_imp": 0,
+              "naat_disagreement": 224,
+              "idafa_al_first": 130
+            },
+            "violations_per_1000_by_rule": {
+              "prep_verb": 3.83,
+              "lam_lan_non_imp": 0.0,
+              "naat_disagreement": 17.89,
+              "idafa_al_first": 10.39
+            },
+            "total_clauses": 1696,
+            "complete_clauses": 1318,
+            "clause_completion_share_pct": 77.71,
+            "legacy_any_role_share_pct": 99.8,
+            "mean_bpc": 2.7612
+          },
+          "reader_pick_full": {
+            "n_continuations": 1000,
+            "total_words": 12462,
+            "words_per_continuation": 12.46,
+            "total_violations": 136,
+            "violations_per_1000_words": 10.91,
+            "violations_by_rule": {
+              "prep_verb": 18,
+              "lam_lan_non_imp": 0,
+              "naat_disagreement": 69,
+              "idafa_al_first": 49
+            },
+            "violations_per_1000_by_rule": {
+              "prep_verb": 1.44,
+              "lam_lan_non_imp": 0.0,
+              "naat_disagreement": 5.54,
+              "idafa_al_first": 3.93
+            },
+            "total_clauses": 1729,
+            "complete_clauses": 1336,
+            "clause_completion_share_pct": 77.27,
+            "legacy_any_role_share_pct": 99.8,
+            "mean_bpc": 2.8715
+          },
+          "heldout_rule_eval": {
+            "prep_verb": {
+              "reader_pick_heldout_r": {
+                "violations": 49,
+                "words": 12500,
+                "rate_per_1000": 3.92
+              },
+              "model_pick": {
+                "violations": 48,
+                "words": 12518,
+                "rate_per_1000": 3.83
+              },
+              "delta_r": 0.09
+            },
+            "lam_lan_non_imp": {
+              "reader_pick_heldout_r": {
+                "violations": 0,
+                "words": 12462,
+                "rate_per_1000": 0.0
+              },
+              "model_pick": {
+                "violations": 0,
+                "words": 12518,
+                "rate_per_1000": 0.0
+              },
+              "delta_r": 0.0
+            },
+            "naat_disagreement": {
+              "reader_pick_heldout_r": {
+                "violations": 219,
+                "words": 12427,
+                "rate_per_1000": 17.62
+              },
+              "model_pick": {
+                "violations": 224,
+                "words": 12518,
+                "rate_per_1000": 17.89
+              },
+              "delta_r": -0.27
+            },
+            "idafa_al_first": {
+              "reader_pick_heldout_r": {
+                "violations": 148,
+                "words": 12501,
+                "rate_per_1000": 11.84
+              },
+              "model_pick": {
+                "violations": 130,
+                "words": 12518,
+                "rate_per_1000": 10.39
+              },
+              "delta_r": 1.45
+            }
+          }
+        }
+      },
+      "summary": {
+        "teacher_forced_human_bpc": {
+          "mean": 2.4189,
+          "sd": 0.0058
+        },
+        "first_sample": {
+          "words_per_continuation": {
+            "mean": 9.39,
+            "sd": 0.19
+          },
+          "violations_per_1000_words": {
+            "mean": 33.18,
+            "sd": 2.13
+          },
+          "clause_completion_share_pct": {
+            "mean": 72.46,
+            "sd": 0.6
+          },
+          "legacy_any_role_share_pct": {
+            "mean": 95.17,
+            "sd": 0.5
+          },
+          "mean_bpc": {
+            "mean": 3.8171,
+            "sd": 0.1461
+          }
+        },
+        "model_pick": {
+          "words_per_continuation": {
+            "mean": 12.48,
+            "sd": 0.04
+          },
+          "violations_per_1000_words": {
+            "mean": 32.92,
+            "sd": 0.82
+          },
+          "clause_completion_share_pct": {
+            "mean": 77.26,
+            "sd": 1.37
+          },
+          "legacy_any_role_share_pct": {
+            "mean": 99.73,
+            "sd": 0.21
+          },
+          "mean_bpc": {
+            "mean": 2.7138,
+            "sd": 0.0622
+          }
+        },
+        "reader_pick_full": {
+          "words_per_continuation": {
+            "mean": 12.38,
+            "sd": 0.07
+          },
+          "violations_per_1000_words": {
+            "mean": 10.69,
+            "sd": 0.23
+          },
+          "clause_completion_share_pct": {
+            "mean": 77.05,
+            "sd": 1.74
+          },
+          "legacy_any_role_share_pct": {
+            "mean": 99.73,
+            "sd": 0.21
+          },
+          "mean_bpc": {
+            "mean": 2.8373,
+            "sd": 0.0552
+          }
+        },
+        "heldout_rule_summary": {
+          "prep_verb": {
+            "reader_pick_heldout_rate_mean": 4.36,
+            "reader_pick_heldout_rate_sd": 0.86,
+            "model_pick_rate_mean": 4.11,
+            "model_pick_rate_sd": 1.22,
+            "delta_mean": 0.25,
+            "delta_sd": 0.45,
+            "threshold_2x_max_sd": 2.45,
+            "same_sign_all_seeds": false,
+            "passed": false,
+            "verdict": "FAIL"
+          },
+          "lam_lan_non_imp": {
+            "reader_pick_heldout_rate_mean": 0.24,
+            "reader_pick_heldout_rate_sd": 0.22,
+            "model_pick_rate_mean": 0.21,
+            "model_pick_rate_sd": 0.24,
+            "delta_mean": 0.03,
+            "delta_sd": 0.12,
+            "threshold_2x_max_sd": 0.49,
+            "same_sign_all_seeds": false,
+            "passed": false,
+            "verdict": "FAIL"
+          },
+          "naat_disagreement": {
+            "reader_pick_heldout_rate_mean": 18.13,
+            "reader_pick_heldout_rate_sd": 0.71,
+            "model_pick_rate_mean": 17.73,
+            "model_pick_rate_sd": 0.92,
+            "delta_mean": 0.4,
+            "delta_sd": 0.68,
+            "threshold_2x_max_sd": 1.84,
+            "same_sign_all_seeds": false,
+            "passed": false,
+            "verdict": "FAIL"
+          },
+          "idafa_al_first": {
+            "reader_pick_heldout_rate_mean": 12.05,
+            "reader_pick_heldout_rate_sd": 0.8,
+            "model_pick_rate_mean": 10.87,
+            "model_pick_rate_sd": 0.68,
+            "delta_mean": 1.18,
+            "delta_sd": 0.33,
+            "threshold_2x_max_sd": 1.59,
+            "same_sign_all_seeds": true,
+            "passed": false,
+            "verdict": "FAIL"
+          }
+        }
+      }
+    },
+    "rp_flat_v2_10m": {
+      "seeds": {
+        "101": {
+          "teacher_forced_human_bpc": 2.3459,
+          "first_sample": {
+            "n_continuations": 1000,
+            "total_words": 5656,
+            "words_per_continuation": 5.66,
+            "total_violations": 212,
+            "violations_per_1000_words": 37.48,
+            "violations_by_rule": {
+              "prep_verb": 18,
+              "lam_lan_non_imp": 1,
+              "naat_disagreement": 104,
+              "idafa_al_first": 89
+            },
+            "violations_per_1000_by_rule": {
+              "prep_verb": 3.18,
+              "lam_lan_non_imp": 0.18,
+              "naat_disagreement": 18.39,
+              "idafa_al_first": 15.74
+            },
+            "total_clauses": 1208,
+            "complete_clauses": 781,
+            "clause_completion_share_pct": 64.65,
+            "legacy_any_role_share_pct": 94.3,
+            "mean_bpc": 2.1476
+          },
+          "model_pick": {
+            "n_continuations": 1000,
+            "total_words": 7490,
+            "words_per_continuation": 7.49,
+            "total_violations": 226,
+            "violations_per_1000_words": 30.17,
+            "violations_by_rule": {
+              "prep_verb": 30,
+              "lam_lan_non_imp": 0,
+              "naat_disagreement": 121,
+              "idafa_al_first": 75
+            },
+            "violations_per_1000_by_rule": {
+              "prep_verb": 4.01,
+              "lam_lan_non_imp": 0.0,
+              "naat_disagreement": 16.15,
+              "idafa_al_first": 10.01
+            },
+            "total_clauses": 1455,
+            "complete_clauses": 914,
+            "clause_completion_share_pct": 62.82,
+            "legacy_any_role_share_pct": 99.7,
+            "mean_bpc": 2.0407
+          },
+          "reader_pick_full": {
+            "n_continuations": 1000,
+            "total_words": 7494,
+            "words_per_continuation": 7.49,
+            "total_violations": 141,
+            "violations_per_1000_words": 18.82,
+            "violations_by_rule": {
+              "prep_verb": 22,
+              "lam_lan_non_imp": 0,
+              "naat_disagreement": 75,
+              "idafa_al_first": 44
+            },
+            "violations_per_1000_by_rule": {
+              "prep_verb": 2.94,
+              "lam_lan_non_imp": 0.0,
+              "naat_disagreement": 10.01,
+              "idafa_al_first": 5.87
+            },
+            "total_clauses": 1460,
+            "complete_clauses": 909,
+            "clause_completion_share_pct": 62.26,
+            "legacy_any_role_share_pct": 99.7,
+            "mean_bpc": 2.0823
+          },
+          "heldout_rule_eval": {
+            "prep_verb": {
+              "reader_pick_heldout_r": {
+                "violations": 33,
+                "words": 7494,
+                "rate_per_1000": 4.4
+              },
+              "model_pick": {
+                "violations": 30,
+                "words": 7490,
+                "rate_per_1000": 4.01
+              },
+              "delta_r": 0.39
+            },
+            "lam_lan_non_imp": {
+              "reader_pick_heldout_r": {
+                "violations": 0,
+                "words": 7494,
+                "rate_per_1000": 0.0
+              },
+              "model_pick": {
+                "violations": 0,
+                "words": 7490,
+                "rate_per_1000": 0.0
+              },
+              "delta_r": 0.0
+            },
+            "naat_disagreement": {
+              "reader_pick_heldout_r": {
+                "violations": 123,
+                "words": 7493,
+                "rate_per_1000": 16.42
+              },
+              "model_pick": {
+                "violations": 121,
+                "words": 7490,
+                "rate_per_1000": 16.15
+              },
+              "delta_r": 0.27
+            },
+            "idafa_al_first": {
+              "reader_pick_heldout_r": {
+                "violations": 78,
+                "words": 7495,
+                "rate_per_1000": 10.41
+              },
+              "model_pick": {
+                "violations": 75,
+                "words": 7490,
+                "rate_per_1000": 10.01
+              },
+              "delta_r": 0.4
+            }
+          }
+        },
+        "102": {
+          "teacher_forced_human_bpc": 2.3375,
+          "first_sample": {
+            "n_continuations": 1000,
+            "total_words": 5770,
+            "words_per_continuation": 5.77,
+            "total_violations": 190,
+            "violations_per_1000_words": 32.93,
+            "violations_by_rule": {
+              "prep_verb": 18,
+              "lam_lan_non_imp": 2,
+              "naat_disagreement": 110,
+              "idafa_al_first": 60
+            },
+            "violations_per_1000_by_rule": {
+              "prep_verb": 3.12,
+              "lam_lan_non_imp": 0.35,
+              "naat_disagreement": 19.06,
+              "idafa_al_first": 10.4
+            },
+            "total_clauses": 1239,
+            "complete_clauses": 768,
+            "clause_completion_share_pct": 61.99,
+            "legacy_any_role_share_pct": 95.2,
+            "mean_bpc": 2.1566
+          },
+          "model_pick": {
+            "n_continuations": 1000,
+            "total_words": 7507,
+            "words_per_continuation": 7.51,
+            "total_violations": 206,
+            "violations_per_1000_words": 27.44,
+            "violations_by_rule": {
+              "prep_verb": 33,
+              "lam_lan_non_imp": 2,
+              "naat_disagreement": 105,
+              "idafa_al_first": 66
+            },
+            "violations_per_1000_by_rule": {
+              "prep_verb": 4.4,
+              "lam_lan_non_imp": 0.27,
+              "naat_disagreement": 13.99,
+              "idafa_al_first": 8.79
+            },
+            "total_clauses": 1458,
+            "complete_clauses": 892,
+            "clause_completion_share_pct": 61.18,
+            "legacy_any_role_share_pct": 99.9,
+            "mean_bpc": 2.0645
+          },
+          "reader_pick_full": {
+            "n_continuations": 1000,
+            "total_words": 7510,
+            "words_per_continuation": 7.51,
+            "total_violations": 133,
+            "violations_per_1000_words": 17.71,
+            "violations_by_rule": {
+              "prep_verb": 24,
+              "lam_lan_non_imp": 1,
+              "naat_disagreement": 61,
+              "idafa_al_first": 47
+            },
+            "violations_per_1000_by_rule": {
+              "prep_verb": 3.2,
+              "lam_lan_non_imp": 0.13,
+              "naat_disagreement": 8.12,
+              "idafa_al_first": 6.26
+            },
+            "total_clauses": 1467,
+            "complete_clauses": 889,
+            "clause_completion_share_pct": 60.6,
+            "legacy_any_role_share_pct": 99.9,
+            "mean_bpc": 2.0887
+          },
+          "heldout_rule_eval": {
+            "prep_verb": {
+              "reader_pick_heldout_r": {
+                "violations": 36,
+                "words": 7509,
+                "rate_per_1000": 4.79
+              },
+              "model_pick": {
+                "violations": 33,
+                "words": 7507,
+                "rate_per_1000": 4.4
+              },
+              "delta_r": 0.39
+            },
+            "lam_lan_non_imp": {
+              "reader_pick_heldout_r": {
+                "violations": 2,
+                "words": 7510,
+                "rate_per_1000": 0.27
+              },
+              "model_pick": {
+                "violations": 2,
+                "words": 7507,
+                "rate_per_1000": 0.27
+              },
+              "delta_r": 0.0
+            },
+            "naat_disagreement": {
+              "reader_pick_heldout_r": {
+                "violations": 106,
+                "words": 7509,
+                "rate_per_1000": 14.12
+              },
+              "model_pick": {
+                "violations": 105,
+                "words": 7507,
+                "rate_per_1000": 13.99
+              },
+              "delta_r": 0.13
+            },
+            "idafa_al_first": {
+              "reader_pick_heldout_r": {
+                "violations": 70,
+                "words": 7509,
+                "rate_per_1000": 9.32
+              },
+              "model_pick": {
+                "violations": 66,
+                "words": 7507,
+                "rate_per_1000": 8.79
+              },
+              "delta_r": 0.53
+            }
+          }
+        },
+        "103": {
+          "teacher_forced_human_bpc": 2.3329,
+          "first_sample": {
+            "n_continuations": 1000,
+            "total_words": 5451,
+            "words_per_continuation": 5.45,
+            "total_violations": 191,
+            "violations_per_1000_words": 35.04,
+            "violations_by_rule": {
+              "prep_verb": 22,
+              "lam_lan_non_imp": 0,
+              "naat_disagreement": 117,
+              "idafa_al_first": 52
+            },
+            "violations_per_1000_by_rule": {
+              "prep_verb": 4.04,
+              "lam_lan_non_imp": 0.0,
+              "naat_disagreement": 21.46,
+              "idafa_al_first": 9.54
+            },
+            "total_clauses": 1196,
+            "complete_clauses": 749,
+            "clause_completion_share_pct": 62.63,
+            "legacy_any_role_share_pct": 93.2,
+            "mean_bpc": 2.1934
+          },
+          "model_pick": {
+            "n_continuations": 1000,
+            "total_words": 7441,
+            "words_per_continuation": 7.44,
+            "total_violations": 186,
+            "violations_per_1000_words": 25.0,
+            "violations_by_rule": {
+              "prep_verb": 35,
+              "lam_lan_non_imp": 2,
+              "naat_disagreement": 99,
+              "idafa_al_first": 50
+            },
+            "violations_per_1000_by_rule": {
+              "prep_verb": 4.7,
+              "lam_lan_non_imp": 0.27,
+              "naat_disagreement": 13.3,
+              "idafa_al_first": 6.72
+            },
+            "total_clauses": 1393,
+            "complete_clauses": 919,
+            "clause_completion_share_pct": 65.97,
+            "legacy_any_role_share_pct": 99.8,
+            "mean_bpc": 2.0591
+          },
+          "reader_pick_full": {
+            "n_continuations": 1000,
+            "total_words": 7446,
+            "words_per_continuation": 7.45,
+            "total_violations": 120,
+            "violations_per_1000_words": 16.12,
+            "violations_by_rule": {
+              "prep_verb": 23,
+              "lam_lan_non_imp": 0,
+              "naat_disagreement": 66,
+              "idafa_al_first": 31
+            },
+            "violations_per_1000_by_rule": {
+              "prep_verb": 3.09,
+              "lam_lan_non_imp": 0.0,
+              "naat_disagreement": 8.86,
+              "idafa_al_first": 4.16
+            },
+            "total_clauses": 1394,
+            "complete_clauses": 914,
+            "clause_completion_share_pct": 65.57,
+            "legacy_any_role_share_pct": 99.8,
+            "mean_bpc": 2.0889
+          },
+          "heldout_rule_eval": {
+            "prep_verb": {
+              "reader_pick_heldout_r": {
+                "violations": 35,
+                "words": 7446,
+                "rate_per_1000": 4.7
+              },
+              "model_pick": {
+                "violations": 35,
+                "words": 7441,
+                "rate_per_1000": 4.7
+              },
+              "delta_r": 0.0
+            },
+            "lam_lan_non_imp": {
+              "reader_pick_heldout_r": {
+                "violations": 2,
+                "words": 7447,
+                "rate_per_1000": 0.27
+              },
+              "model_pick": {
+                "violations": 2,
+                "words": 7441,
+                "rate_per_1000": 0.27
+              },
+              "delta_r": 0.0
+            },
+            "naat_disagreement": {
+              "reader_pick_heldout_r": {
+                "violations": 99,
+                "words": 7442,
+                "rate_per_1000": 13.3
+              },
+              "model_pick": {
+                "violations": 99,
+                "words": 7441,
+                "rate_per_1000": 13.3
+              },
+              "delta_r": 0.0
+            },
+            "idafa_al_first": {
+              "reader_pick_heldout_r": {
+                "violations": 55,
+                "words": 7444,
+                "rate_per_1000": 7.39
+              },
+              "model_pick": {
+                "violations": 50,
+                "words": 7441,
+                "rate_per_1000": 6.72
+              },
+              "delta_r": 0.67
+            }
+          }
+        }
+      },
+      "summary": {
+        "teacher_forced_human_bpc": {
+          "mean": 2.3388,
+          "sd": 0.0066
+        },
+        "first_sample": {
+          "words_per_continuation": {
+            "mean": 5.63,
+            "sd": 0.16
+          },
+          "violations_per_1000_words": {
+            "mean": 35.15,
+            "sd": 2.28
+          },
+          "clause_completion_share_pct": {
+            "mean": 63.09,
+            "sd": 1.39
+          },
+          "legacy_any_role_share_pct": {
+            "mean": 94.23,
+            "sd": 1.0
+          },
+          "mean_bpc": {
+            "mean": 2.1659,
+            "sd": 0.0243
+          }
+        },
+        "model_pick": {
+          "words_per_continuation": {
+            "mean": 7.48,
+            "sd": 0.04
+          },
+          "violations_per_1000_words": {
+            "mean": 27.54,
+            "sd": 2.59
+          },
+          "clause_completion_share_pct": {
+            "mean": 63.32,
+            "sd": 2.43
+          },
+          "legacy_any_role_share_pct": {
+            "mean": 99.8,
+            "sd": 0.1
+          },
+          "mean_bpc": {
+            "mean": 2.0548,
+            "sd": 0.0125
+          }
+        },
+        "reader_pick_full": {
+          "words_per_continuation": {
+            "mean": 7.48,
+            "sd": 0.03
+          },
+          "violations_per_1000_words": {
+            "mean": 17.55,
+            "sd": 1.36
+          },
+          "clause_completion_share_pct": {
+            "mean": 62.81,
+            "sd": 2.53
+          },
+          "legacy_any_role_share_pct": {
+            "mean": 99.8,
+            "sd": 0.1
+          },
+          "mean_bpc": {
+            "mean": 2.0866,
+            "sd": 0.0038
+          }
+        },
+        "heldout_rule_summary": {
+          "prep_verb": {
+            "reader_pick_heldout_rate_mean": 4.63,
+            "reader_pick_heldout_rate_sd": 0.2,
+            "model_pick_rate_mean": 4.37,
+            "model_pick_rate_sd": 0.35,
+            "delta_mean": 0.26,
+            "delta_sd": 0.23,
+            "threshold_2x_max_sd": 0.69,
+            "same_sign_all_seeds": false,
+            "passed": false,
+            "verdict": "FAIL"
+          },
+          "lam_lan_non_imp": {
+            "reader_pick_heldout_rate_mean": 0.18,
+            "reader_pick_heldout_rate_sd": 0.16,
+            "model_pick_rate_mean": 0.18,
+            "model_pick_rate_sd": 0.16,
+            "delta_mean": 0.0,
+            "delta_sd": 0.0,
+            "threshold_2x_max_sd": 0.31,
+            "same_sign_all_seeds": false,
+            "passed": false,
+            "verdict": "FAIL"
+          },
+          "naat_disagreement": {
+            "reader_pick_heldout_rate_mean": 14.61,
+            "reader_pick_heldout_rate_sd": 1.62,
+            "model_pick_rate_mean": 14.48,
+            "model_pick_rate_sd": 1.49,
+            "delta_mean": 0.13,
+            "delta_sd": 0.14,
+            "threshold_2x_max_sd": 3.23,
+            "same_sign_all_seeds": false,
+            "passed": false,
+            "verdict": "FAIL"
+          },
+          "idafa_al_first": {
+            "reader_pick_heldout_rate_mean": 9.04,
+            "reader_pick_heldout_rate_sd": 1.53,
+            "model_pick_rate_mean": 8.51,
+            "model_pick_rate_sd": 1.66,
+            "delta_mean": 0.53,
+            "delta_sd": 0.14,
+            "threshold_2x_max_sd": 3.33,
+            "same_sign_all_seeds": true,
+            "passed": false,
+            "verdict": "FAIL"
+          }
+        }
+      }
+    }
+  },
+  "rp_vs_bpe_comparison": {
+    "teacher_forced_human_bpc": {
+      "bpe_mean": 2.4189,
+      "rp_mean": 2.3388,
+      "diff_rp_minus_bpe": -0.0801,
+      "note": "Teacher-forced cross-model comparison on shared human text."
+    },
+    "residual_violations": {
+      "bpe_mean": 10.69,
+      "rp_mean": 17.55,
+      "diff_rp_minus_bpe": 6.86,
+      "threshold_2x_max_sd": 2.72,
+      "passed": true,
+      "verdict": "PASS"
+    },
+    "clause_completion_share": {
+      "bpe_mean": 77.05,
+      "rp_mean": 62.81,
+      "diff_rp_minus_bpe": -14.24,
+      "threshold_2x_max_sd": 5.06,
+      "passed": true,
+      "verdict": "PASS"
+    }
+  }
+}

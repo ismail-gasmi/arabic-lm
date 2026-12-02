@@ -1,0 +1,16 @@
+{
+  "arm": "bpe8k_flat_05m",
+  "model_type": "flat",
+  "tokenizer_type": "bpe",
+  "tokenizer_path": "projects/arabic-lm/data/tokenizers/bpe_8000.json",
+  "d_model": 96,
+  "n_layers": 4,
+  "n_heads": 4,
+  "vocab_size": 8000,
+  "max_seq_len": 512,
+  "dropout": 0.0,
+  "learning_rate": 0.001,
+  "batch_size": 16,
+  "warmup_steps": 200,
+  "seed": 13
+}

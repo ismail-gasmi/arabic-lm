@@ -1,0 +1,891 @@
+{
+  "metadata": {
+    "task": "10-E5",
+    "title": "Cost Model: What Does Each Way of Cutting the Text Cost?",
+    "timestamp": "2026-11-13 18:25:28",
+    "padt_dev_sents": 909,
+    "padt_dev_words": 30239,
+    "dev_wiki_sample_words": 200018,
+    "bpe_tokenizer": "bpe_8000.json"
+  },
+  "table_summary": [
+    {
+      "key": "a_flat_bpe",
+      "name": "(a) Flat BPE tokens",
+      "units_per_100_padt": 143.74,
+      "units_per_100_wiki": 154.11,
+      "unit_len_mean_padt": 0.7,
+      "unit_len_p95_padt": 0.84,
+      "unit_len_mean_wiki": 0.65,
+      "unit_len_p95_wiki": 0.76,
+      "rel_cost_n2_padt": 2.0573,
+      "rel_cost_n2_padt_ci95": [
+        2.0159,
+        2.1003
+      ],
+      "rel_cost_t2_padt": 1.0,
+      "rel_cost_n2_wiki": 2.3713,
+      "rel_cost_t2_wiki": 1.0,
+      "links_kept": 0.0,
+      "links_kept_ci95": [
+        0.0,
+        0.0
+      ],
+      "case_acc_g": null,
+      "role_acc_g": null,
+      "case_acc_c": null,
+      "role_acc_c": null
+    },
+    {
+      "key": "b_flat_words",
+      "name": "(b) Flat words",
+      "units_per_100_padt": 100.0,
+      "units_per_100_wiki": 100.0,
+      "unit_len_mean_padt": 1.0,
+      "unit_len_p95_padt": 1.0,
+      "unit_len_mean_wiki": 1.0,
+      "unit_len_p95_wiki": 1.0,
+      "rel_cost_n2_padt": 1.0,
+      "rel_cost_n2_padt_ci95": [
+        1.0,
+        1.0
+      ],
+      "rel_cost_t2_padt": 0.4861,
+      "rel_cost_n2_wiki": 1.0,
+      "rel_cost_t2_wiki": 0.4217,
+      "links_kept": 0.0,
+      "links_kept_ci95": [
+        0.0,
+        0.0
+      ],
+      "case_acc_g": 82.8,
+      "role_acc_g": 71.8,
+      "case_acc_c": 73.89,
+      "role_acc_c": 59.57
+    },
+    {
+      "key": "c_fixed_2word",
+      "name": "(c) Fixed 2-word chunks",
+      "units_per_100_padt": 50.75,
+      "units_per_100_wiki": 50.73,
+      "unit_len_mean_padt": 1.97,
+      "unit_len_p95_padt": 2.0,
+      "unit_len_mean_wiki": 1.97,
+      "unit_len_p95_wiki": 2.0,
+      "rel_cost_n2_padt": 0.3003,
+      "rel_cost_n2_padt_ci95": [
+        0.2983,
+        0.3024
+      ],
+      "rel_cost_t2_padt": 0.146,
+      "rel_cost_n2_wiki": 0.2764,
+      "rel_cost_t2_wiki": 0.1166,
+      "links_kept": 36.06,
+      "links_kept_ci95": [
+        35.4,
+        36.72
+      ],
+      "case_acc_g": 89.66,
+      "role_acc_g": 89.75,
+      "case_acc_c": 79.03,
+      "role_acc_c": 70.94
+    },
+    {
+      "key": "d_fixed_3word",
+      "name": "(d) Fixed 3-word chunks",
+      "units_per_100_padt": 34.32,
+      "units_per_100_wiki": 34.3,
+      "unit_len_mean_padt": 2.91,
+      "unit_len_p95_padt": 3.0,
+      "unit_len_mean_wiki": 2.92,
+      "unit_len_p95_wiki": 3.0,
+      "rel_cost_n2_padt": 0.1828,
+      "rel_cost_n2_padt_ci95": [
+        0.1799,
+        0.1858
+      ],
+      "rel_cost_t2_padt": 0.0888,
+      "rel_cost_n2_wiki": 0.1488,
+      "rel_cost_t2_wiki": 0.0627,
+      "links_kept": 53.75,
+      "links_kept_ci95": [
+        52.99,
+        54.43
+      ],
+      "case_acc_g": 89.58,
+      "role_acc_g": 90.34,
+      "case_acc_c": 79.21,
+      "role_acc_c": 71.4
+    },
+    {
+      "key": "e_task09_segments",
+      "name": "(e) Task 09 segments (+ single words)",
+      "units_per_100_padt": 77.83,
+      "units_per_100_wiki": 77.26,
+      "unit_len_mean_padt": 1.29,
+      "unit_len_p95_padt": 3.0,
+      "unit_len_mean_wiki": 1.31,
+      "unit_len_p95_wiki": 3.0,
+      "rel_cost_n2_padt": 0.6433,
+      "rel_cost_n2_padt_ci95": [
+        0.6324,
+        0.6539
+      ],
+      "rel_cost_t2_padt": 0.3127,
+      "rel_cost_n2_wiki": 0.621,
+      "rel_cost_t2_wiki": 0.2619,
+      "links_kept": 38.91,
+      "links_kept_ci95": [
+        38.03,
+        39.86
+      ],
+      "case_acc_g": 91.84,
+      "role_acc_g": 90.46,
+      "case_acc_c": 79.8,
+      "role_acc_c": 72.72
+    },
+    {
+      "key": "f_e4_clauses",
+      "name": "(f) Clauses from E4",
+      "units_per_100_padt": 10.64,
+      "units_per_100_wiki": 12.42,
+      "unit_len_mean_padt": 9.4,
+      "unit_len_p95_padt": 24.25,
+      "unit_len_mean_wiki": 8.05,
+      "unit_len_p95_wiki": 20.0,
+      "rel_cost_n2_padt": 0.3688,
+      "rel_cost_n2_padt_ci95": [
+        0.3513,
+        0.3873
+      ],
+      "rel_cost_t2_padt": 0.1793,
+      "rel_cost_n2_wiki": 0.1687,
+      "rel_cost_t2_wiki": 0.0712,
+      "links_kept": 89.46,
+      "links_kept_ci95": [
+        88.87,
+        90.07
+      ],
+      "case_acc_g": 92.31,
+      "role_acc_g": 90.66,
+      "case_acc_c": 79.85,
+      "role_acc_c": 71.86
+    },
+    {
+      "key": "g_segments_in_clauses",
+      "name": "(g) Segments inside clauses (3 levels)",
+      "units_per_100_padt": 78.08,
+      "units_per_100_wiki": 77.47,
+      "unit_len_mean_padt": 1.28,
+      "unit_len_p95_padt": 3.0,
+      "unit_len_mean_wiki": 1.31,
+      "unit_len_p95_wiki": 3.0,
+      "rel_cost_n2_padt": 0.2568,
+      "rel_cost_n2_padt_ci95": [
+        0.2446,
+        0.2696
+      ],
+      "rel_cost_t2_padt": 0.1248,
+      "rel_cost_n2_wiki": 0.124,
+      "rel_cost_t2_wiki": 0.0523,
+      "links_kept": 38.91,
+      "links_kept_ci95": [
+        38.03,
+        39.86
+      ],
+      "case_acc_g": 92.31,
+      "role_acc_g": 90.66,
+      "case_acc_c": 79.85,
+      "role_acc_c": 71.86,
+      "links_kept_clause_level": 89.46,
+      "links_kept_clause_level_ci95": [
+        88.87,
+        90.07
+      ]
+    }
+  ],
+  "pareto_frontier": {
+    "optimal_setups": [
+      "d_fixed_3word",
+      "g_segments_in_clauses"
+    ],
+    "optimal_setup_names": [
+      "(d) Fixed 3-word chunks",
+      "(g) Segments inside clauses (3 levels)"
+    ],
+    "explanation": "No other setup achieves both lower relative cost and higher links kept."
+  },
+  "padt_dev_details": {
+    "total_sentences": 909,
+    "total_words": 30239,
+    "total_bpe": 43467,
+    "total_links": 15592,
+    "setups": {
+      "a_flat_bpe": {
+        "units_per_100_words": 143.74,
+        "unit_length": {
+          "mean": 0.7,
+          "p95": 0.84
+        },
+        "attention_cost": {
+          "total_ops": 2768093,
+          "rel_cost_vs_n2": 2.0573,
+          "rel_cost_vs_n2_ci95": [
+            2.0159,
+            2.1003
+          ],
+          "rel_cost_vs_t2": 1.0,
+          "rel_cost_vs_t2_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "links_kept": {
+          "total_kept": 0,
+          "total_links": 15592,
+          "share": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "by_class": {
+            "جر": {
+              "total": 4156,
+              "kept": 0,
+              "share": 0.0
+            },
+            "إضافة": {
+              "total": 3590,
+              "kept": 0,
+              "share": 0.0
+            },
+            "نعت": {
+              "total": 2223,
+              "kept": 0,
+              "share": 0.0
+            },
+            "فعل→فاعل": {
+              "total": 1598,
+              "kept": 0,
+              "share": 0.0
+            },
+            "فعل→مفعول": {
+              "total": 830,
+              "kept": 0,
+              "share": 0.0
+            },
+            "مبتدأ→خبر": {
+              "total": 327,
+              "kept": 0,
+              "share": 0.0
+            },
+            "عطف": {
+              "total": 1303,
+              "kept": 0,
+              "share": 0.0
+            },
+            "ناسخ": {
+              "total": 1565,
+              "kept": 0,
+              "share": 0.0
+            }
+          }
+        }
+      },
+      "b_flat_words": {
+        "units_per_100_words": 100.0,
+        "unit_length": {
+          "mean": 1.0,
+          "p95": 1.0
+        },
+        "attention_cost": {
+          "total_ops": 1345519,
+          "rel_cost_vs_n2": 1.0,
+          "rel_cost_vs_n2_ci95": [
+            1.0,
+            1.0
+          ],
+          "rel_cost_vs_t2": 0.4861,
+          "rel_cost_vs_t2_ci95": [
+            0.4761,
+            0.4961
+          ]
+        },
+        "links_kept": {
+          "total_kept": 0,
+          "total_links": 15592,
+          "share": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "by_class": {
+            "جر": {
+              "total": 4156,
+              "kept": 0,
+              "share": 0.0
+            },
+            "إضافة": {
+              "total": 3590,
+              "kept": 0,
+              "share": 0.0
+            },
+            "نعت": {
+              "total": 2223,
+              "kept": 0,
+              "share": 0.0
+            },
+            "فعل→فاعل": {
+              "total": 1598,
+              "kept": 0,
+              "share": 0.0
+            },
+            "فعل→مفعول": {
+              "total": 830,
+              "kept": 0,
+              "share": 0.0
+            },
+            "مبتدأ→خبر": {
+              "total": 327,
+              "kept": 0,
+              "share": 0.0
+            },
+            "عطف": {
+              "total": 1303,
+              "kept": 0,
+              "share": 0.0
+            },
+            "ناسخ": {
+              "total": 1565,
+              "kept": 0,
+              "share": 0.0
+            }
+          }
+        }
+      },
+      "c_fixed_2word": {
+        "units_per_100_words": 50.75,
+        "unit_length": {
+          "mean": 1.97,
+          "p95": 2.0
+        },
+        "attention_cost": {
+          "total_ops": 404054,
+          "rel_cost_vs_n2": 0.3003,
+          "rel_cost_vs_n2_ci95": [
+            0.2983,
+            0.3024
+          ],
+          "rel_cost_vs_t2": 0.146,
+          "rel_cost_vs_t2_ci95": [
+            0.1431,
+            0.149
+          ]
+        },
+        "links_kept": {
+          "total_kept": 5623,
+          "total_links": 15592,
+          "share": 36.06,
+          "ci95": [
+            35.4,
+            36.72
+          ],
+          "by_class": {
+            "جر": {
+              "total": 4156,
+              "kept": 1906,
+              "share": 0.458614051973051
+            },
+            "إضافة": {
+              "total": 3590,
+              "kept": 1690,
+              "share": 0.47075208913649025
+            },
+            "نعت": {
+              "total": 2223,
+              "kept": 906,
+              "share": 0.407557354925776
+            },
+            "فعل→فاعل": {
+              "total": 1598,
+              "kept": 436,
+              "share": 0.27284105131414266
+            },
+            "فعل→مفعول": {
+              "total": 830,
+              "kept": 239,
+              "share": 0.28795180722891567
+            },
+            "مبتدأ→خبر": {
+              "total": 327,
+              "kept": 93,
+              "share": 0.28440366972477066
+            },
+            "عطف": {
+              "total": 1303,
+              "kept": 0,
+              "share": 0.0
+            },
+            "ناسخ": {
+              "total": 1565,
+              "kept": 353,
+              "share": 0.22555910543130991
+            }
+          }
+        }
+      },
+      "d_fixed_3word": {
+        "units_per_100_words": 34.32,
+        "unit_length": {
+          "mean": 2.91,
+          "p95": 3.0
+        },
+        "attention_cost": {
+          "total_ops": 245924,
+          "rel_cost_vs_n2": 0.1828,
+          "rel_cost_vs_n2_ci95": [
+            0.1799,
+            0.1858
+          ],
+          "rel_cost_vs_t2": 0.0888,
+          "rel_cost_vs_t2_ci95": [
+            0.0869,
+            0.0909
+          ]
+        },
+        "links_kept": {
+          "total_kept": 8380,
+          "total_links": 15592,
+          "share": 53.75,
+          "ci95": [
+            52.99,
+            54.43
+          ],
+          "by_class": {
+            "جر": {
+              "total": 4156,
+              "kept": 2696,
+              "share": 0.6487006737247353
+            },
+            "إضافة": {
+              "total": 3590,
+              "kept": 2265,
+              "share": 0.6309192200557103
+            },
+            "نعت": {
+              "total": 2223,
+              "kept": 1257,
+              "share": 0.5654520917678812
+            },
+            "فعل→فاعل": {
+              "total": 1598,
+              "kept": 896,
+              "share": 0.5607008760951189
+            },
+            "فعل→مفعول": {
+              "total": 830,
+              "kept": 344,
+              "share": 0.41445783132530123
+            },
+            "مبتدأ→خبر": {
+              "total": 327,
+              "kept": 150,
+              "share": 0.45871559633027525
+            },
+            "عطف": {
+              "total": 1303,
+              "kept": 131,
+              "share": 0.10053722179585571
+            },
+            "ناسخ": {
+              "total": 1565,
+              "kept": 641,
+              "share": 0.4095846645367412
+            }
+          }
+        }
+      },
+      "e_task09_segments": {
+        "units_per_100_words": 77.83,
+        "unit_length": {
+          "mean": 1.29,
+          "p95": 3.0
+        },
+        "attention_cost": {
+          "total_ops": 865534,
+          "rel_cost_vs_n2": 0.6433,
+          "rel_cost_vs_n2_ci95": [
+            0.6324,
+            0.6539
+          ],
+          "rel_cost_vs_t2": 0.3127,
+          "rel_cost_vs_t2_ci95": [
+            0.3051,
+            0.3207
+          ]
+        },
+        "links_kept": {
+          "total_kept": 6067,
+          "total_links": 15592,
+          "share": 38.91,
+          "ci95": [
+            38.03,
+            39.86
+          ],
+          "by_class": {
+            "جر": {
+              "total": 4156,
+              "kept": 3822,
+              "share": 0.9196342637151107
+            },
+            "إضافة": {
+              "total": 3590,
+              "kept": 1353,
+              "share": 0.37688022284122563
+            },
+            "نعت": {
+              "total": 2223,
+              "kept": 884,
+              "share": 0.39766081871345027
+            },
+            "فعل→فاعل": {
+              "total": 1598,
+              "kept": 0,
+              "share": 0.0
+            },
+            "فعل→مفعول": {
+              "total": 830,
+              "kept": 0,
+              "share": 0.0
+            },
+            "مبتدأ→خبر": {
+              "total": 327,
+              "kept": 3,
+              "share": 0.009174311926605505
+            },
+            "عطف": {
+              "total": 1303,
+              "kept": 0,
+              "share": 0.0
+            },
+            "ناسخ": {
+              "total": 1565,
+              "kept": 5,
+              "share": 0.003194888178913738
+            }
+          }
+        }
+      },
+      "f_e4_clauses": {
+        "units_per_100_words": 10.64,
+        "unit_length": {
+          "mean": 9.4,
+          "p95": 24.25
+        },
+        "attention_cost": {
+          "total_ops": 496243,
+          "rel_cost_vs_n2": 0.3688,
+          "rel_cost_vs_n2_ci95": [
+            0.3513,
+            0.3873
+          ],
+          "rel_cost_vs_t2": 0.1793,
+          "rel_cost_vs_t2_ci95": [
+            0.1709,
+            0.1882
+          ]
+        },
+        "links_kept": {
+          "total_kept": 13948,
+          "total_links": 15592,
+          "share": 89.46,
+          "ci95": [
+            88.87,
+            90.07
+          ],
+          "by_class": {
+            "جر": {
+              "total": 4156,
+              "kept": 4135,
+              "share": 0.9949470644850819
+            },
+            "إضافة": {
+              "total": 3590,
+              "kept": 3577,
+              "share": 0.9963788300835654
+            },
+            "نعت": {
+              "total": 2223,
+              "kept": 2220,
+              "share": 0.9986504723346828
+            },
+            "فعل→فاعل": {
+              "total": 1598,
+              "kept": 1034,
+              "share": 0.6470588235294118
+            },
+            "فعل→مفعول": {
+              "total": 830,
+              "kept": 771,
+              "share": 0.9289156626506024
+            },
+            "مبتدأ→خبر": {
+              "total": 327,
+              "kept": 314,
+              "share": 0.9602446483180428
+            },
+            "عطف": {
+              "total": 1303,
+              "kept": 754,
+              "share": 0.5786646201074443
+            },
+            "ناسخ": {
+              "total": 1565,
+              "kept": 1143,
+              "share": 0.7303514376996805
+            }
+          }
+        }
+      },
+      "g_segments_in_clauses": {
+        "units_per_100_words": 78.08,
+        "unit_length": {
+          "mean": 1.28,
+          "p95": 3.0
+        },
+        "attention_cost": {
+          "total_ops": 345584,
+          "rel_cost_vs_n2": 0.2568,
+          "rel_cost_vs_n2_ci95": [
+            0.2446,
+            0.2696
+          ],
+          "rel_cost_vs_t2": 0.1248,
+          "rel_cost_vs_t2_ci95": [
+            0.1192,
+            0.1312
+          ]
+        },
+        "links_kept": {
+          "total_kept": 6067,
+          "total_links": 15592,
+          "share": 38.91,
+          "ci95": [
+            38.03,
+            39.86
+          ],
+          "by_class": {
+            "جر": {
+              "total": 4156,
+              "kept": 3822,
+              "share": 0.9196342637151107
+            },
+            "إضافة": {
+              "total": 3590,
+              "kept": 1353,
+              "share": 0.37688022284122563
+            },
+            "نعت": {
+              "total": 2223,
+              "kept": 884,
+              "share": 0.39766081871345027
+            },
+            "فعل→فاعل": {
+              "total": 1598,
+              "kept": 0,
+              "share": 0.0
+            },
+            "فعل→مفعول": {
+              "total": 830,
+              "kept": 0,
+              "share": 0.0
+            },
+            "مبتدأ→خبر": {
+              "total": 327,
+              "kept": 3,
+              "share": 0.009174311926605505
+            },
+            "عطف": {
+              "total": 1303,
+              "kept": 0,
+              "share": 0.0
+            },
+            "ناسخ": {
+              "total": 1565,
+              "kept": 5,
+              "share": 0.003194888178913738
+            }
+          },
+          "clause_level_share": 89.46,
+          "clause_level_ci95": [
+            88.87,
+            90.07
+          ]
+        }
+      }
+    }
+  },
+  "dev_wiki_details": {
+    "total_lines": 5773,
+    "total_words": 200018,
+    "total_bpe": 308241,
+    "setups": {
+      "a_flat_bpe": {
+        "units_per_100_words": 154.11,
+        "unit_length": {
+          "mean": 0.65,
+          "p95": 0.76
+        },
+        "attention_cost": {
+          "total_ops": 40143433,
+          "rel_cost_vs_n2": 2.3713,
+          "rel_cost_vs_t2": 1.0
+        }
+      },
+      "b_flat_words": {
+        "units_per_100_words": 100.0,
+        "unit_length": {
+          "mean": 1.0,
+          "p95": 1.0
+        },
+        "attention_cost": {
+          "total_ops": 16928566,
+          "rel_cost_vs_n2": 1.0,
+          "rel_cost_vs_t2": 0.4217
+        }
+      },
+      "c_fixed_2word": {
+        "units_per_100_words": 50.73,
+        "unit_length": {
+          "mean": 1.97,
+          "p95": 2.0
+        },
+        "attention_cost": {
+          "total_ops": 4679608,
+          "rel_cost_vs_n2": 0.2764,
+          "rel_cost_vs_t2": 0.1166
+        }
+      },
+      "d_fixed_3word": {
+        "units_per_100_words": 34.3,
+        "unit_length": {
+          "mean": 2.92,
+          "p95": 3.0
+        },
+        "attention_cost": {
+          "total_ops": 2518400,
+          "rel_cost_vs_n2": 0.1488,
+          "rel_cost_vs_t2": 0.0627
+        }
+      },
+      "e_task09_segments": {
+        "units_per_100_words": 77.26,
+        "unit_length": {
+          "mean": 1.31,
+          "p95": 3.0
+        },
+        "attention_cost": {
+          "total_ops": 10512244,
+          "rel_cost_vs_n2": 0.621,
+          "rel_cost_vs_t2": 0.2619
+        }
+      },
+      "f_e4_clauses": {
+        "units_per_100_words": 12.42,
+        "unit_length": {
+          "mean": 8.05,
+          "p95": 20.0
+        },
+        "attention_cost": {
+          "total_ops": 2856619,
+          "rel_cost_vs_n2": 0.1687,
+          "rel_cost_vs_t2": 0.0712
+        }
+      },
+      "g_segments_in_clauses": {
+        "units_per_100_words": 77.47,
+        "unit_length": {
+          "mean": 1.31,
+          "p95": 3.0
+        },
+        "attention_cost": {
+          "total_ops": 2099415,
+          "rel_cost_vs_n2": 0.124,
+          "rel_cost_vs_t2": 0.0523
+        }
+      }
+    }
+  },
+  "e2_accuracies": {
+    "a_flat_bpe": {
+      "setting_G": {
+        "case_acc": null,
+        "role_acc": null
+      },
+      "setting_C": {
+        "case_acc": null,
+        "role_acc": null
+      }
+    },
+    "b_flat_words": {
+      "setting_G": {
+        "case_acc": 82.8,
+        "role_acc": 71.8
+      },
+      "setting_C": {
+        "case_acc": 73.89,
+        "role_acc": 59.57
+      }
+    },
+    "c_fixed_2word": {
+      "setting_G": {
+        "case_acc": 89.66,
+        "role_acc": 89.75
+      },
+      "setting_C": {
+        "case_acc": 79.03,
+        "role_acc": 70.94
+      }
+    },
+    "d_fixed_3word": {
+      "setting_G": {
+        "case_acc": 89.58,
+        "role_acc": 90.34
+      },
+      "setting_C": {
+        "case_acc": 79.21,
+        "role_acc": 71.4
+      }
+    },
+    "e_task09_segments": {
+      "setting_G": {
+        "case_acc": 91.84,
+        "role_acc": 90.46
+      },
+      "setting_C": {
+        "case_acc": 79.8,
+        "role_acc": 72.72
+      }
+    },
+    "f_e4_clauses": {
+      "setting_G": {
+        "case_acc": 92.31,
+        "role_acc": 90.66
+      },
+      "setting_C": {
+        "case_acc": 79.85,
+        "role_acc": 71.86
+      }
+    },
+    "g_segments_in_clauses": {
+      "setting_G": {
+        "case_acc": 92.31,
+        "role_acc": 90.66
+      },
+      "setting_C": {
+        "case_acc": 79.85,
+        "role_acc": 71.86
+      }
+    }
+  }
+}

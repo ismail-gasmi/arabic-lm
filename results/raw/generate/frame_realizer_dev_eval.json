@@ -1,0 +1,1103 @@
+{
+  "timestamp": "2026-11-20 21:40:18",
+  "task": "Task 13 Step W2R: Sentence Realizer and Round Trip (Leak Fixed)",
+  "git_commit_hash": "cd4925675ce1e86be738b60a4f0de51da7d3ab35",
+  "round_trip_a_gold_frames": {
+    "num_sentences": 909,
+    "total_tokens": 30237,
+    "total_case_bearing_tokens": 19331,
+    "total_case_decided_tokens": 17031,
+    "total_gram_bearing_tokens": 15082,
+    "total_gram_decided_tokens": 12305,
+    "unvowelled_exact_match_pct": 90.43,
+    "unvowelled_exact_match_ci95": [
+      90.04,
+      90.83
+    ],
+    "unvowelled_matches_count": 27342,
+    "vowelled_exact_match_normalized_pct": 69.7,
+    "vowelled_exact_match_normalized_ci95": [
+      69.09,
+      70.32
+    ],
+    "vowelled_matches_normalized_count": 21076,
+    "vowelled_exact_match_strict_pct": 63.31,
+    "vowelled_matches_strict_count": 19143,
+    "case_ending_coverage_pct": 88.1,
+    "case_ending_coverage_ci95": [
+      87.56,
+      88.57
+    ],
+    "case_ending_accuracy_decided_pct": 74.71,
+    "case_ending_accuracy_decided_ci95": [
+      73.97,
+      75.45
+    ],
+    "case_ending_accuracy_all_pct": 65.82,
+    "case_ending_accuracy_all_ci95": [
+      65.11,
+      66.57
+    ],
+    "case_ending_matches_count": 12724,
+    "grammatical_case_coverage_pct": 81.59,
+    "grammatical_case_coverage_ci95": [
+      80.83,
+      82.26
+    ],
+    "grammatical_case_accuracy_decided_pct": 73.08,
+    "grammatical_case_accuracy_decided_ci95": [
+      72.19,
+      74.03
+    ],
+    "grammatical_case_accuracy_all_pct": 59.63,
+    "grammatical_case_accuracy_all_ci95": [
+      58.75,
+      60.48
+    ],
+    "grammatical_case_matches_count": 8993,
+    "sentence_unvowelled_exact_match_pct": 0.66,
+    "sentence_unvowelled_exact_count": 6,
+    "by_source_breakdown": {
+      "reader_word": {
+        "total_tokens": 0,
+        "case_bearing_tokens": 0,
+        "case_decided_tokens": 0,
+        "case_matches": 0,
+        "coverage_pct": 0.0,
+        "accuracy_decided_pct": 0.0,
+        "accuracy_all_pct": 0.0,
+        "share_of_decisions_pct": 0.0,
+        "gram_bearing_tokens": 0,
+        "gram_decided_tokens": 0,
+        "gram_matches": 0,
+        "gram_coverage_pct": 0.0,
+        "gram_accuracy_decided_pct": 0.0,
+        "gram_accuracy_all_pct": 0.0
+      },
+      "slot_rule": {
+        "total_tokens": 13926,
+        "case_bearing_tokens": 11351,
+        "case_decided_tokens": 10376,
+        "case_matches": 6502,
+        "coverage_pct": 91.41,
+        "accuracy_decided_pct": 62.66,
+        "accuracy_all_pct": 57.28,
+        "share_of_decisions_pct": 60.92,
+        "gram_bearing_tokens": 12305,
+        "gram_decided_tokens": 12305,
+        "gram_matches": 8993,
+        "gram_coverage_pct": 100.0,
+        "gram_accuracy_decided_pct": 73.08,
+        "gram_accuracy_all_pct": 73.08
+      },
+      "none": {
+        "total_tokens": 16311,
+        "case_bearing_tokens": 7980,
+        "case_decided_tokens": 6655,
+        "case_matches": 6222,
+        "coverage_pct": 83.4,
+        "accuracy_decided_pct": 93.49,
+        "accuracy_all_pct": 77.97,
+        "share_of_decisions_pct": 39.08,
+        "gram_bearing_tokens": 2777,
+        "gram_decided_tokens": 0,
+        "gram_matches": 0,
+        "gram_coverage_pct": 0.0,
+        "gram_accuracy_decided_pct": 0.0,
+        "gram_accuracy_all_pct": 0.0
+      }
+    },
+    "top_20_errors": [
+      {
+        "setting": "A",
+        "sent_idx": 0,
+        "token_id": 4,
+        "form": "الف",
+        "gold_vform": "أَلفِ",
+        "realized_vowelled": "الف",
+        "realized_unvowelled": "الف",
+        "gold_case_ending": "ِ",
+        "realized_case_ending": "",
+        "gold_grammatical_case": "Gen",
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "A",
+        "sent_idx": 0,
+        "token_id": 5,
+        "form": "دولار",
+        "gold_vform": "دُولَارٍ",
+        "realized_vowelled": "دُولَار",
+        "realized_unvowelled": "دولار",
+        "gold_case_ending": "ٍ",
+        "realized_case_ending": "",
+        "gold_grammatical_case": "Gen",
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "A",
+        "sent_idx": 0,
+        "token_id": 8,
+        "form": "متشرد",
+        "gold_vform": "مُتَشَرِّدٍ",
+        "realized_vowelled": "مُتَشَرِّد",
+        "realized_unvowelled": "متشرد",
+        "gold_case_ending": "ٍ",
+        "realized_case_ending": "",
+        "gold_grammatical_case": "Gen",
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "A",
+        "sent_idx": 0,
+        "token_id": 9,
+        "form": "اميركي",
+        "gold_vform": "أَمِيرِكِيٍّ",
+        "realized_vowelled": "أَمِيرِكٍِ",
+        "realized_unvowelled": "أميرك",
+        "gold_case_ending": "ٍ",
+        "realized_case_ending": "ٍِ",
+        "gold_grammatical_case": "Gen",
+        "assigned_case": "Nom",
+        "assigned_role": "نعت",
+        "case_source": "slot_rule",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "A",
+        "sent_idx": 1,
+        "token_id": 4,
+        "form": "الولايات",
+        "gold_vform": "اَلوِلَايَاتُ",
+        "realized_vowelled": "اَلوِلَايَةِينَ",
+        "realized_unvowelled": "الولايةين",
+        "gold_case_ending": "ُ",
+        "realized_case_ending": "َ",
+        "gold_grammatical_case": "Nom",
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "A",
+        "sent_idx": 1,
+        "token_id": 20,
+        "form": "المتشرد",
+        "gold_vform": "اَلمُتَشَرِّدِ",
+        "realized_vowelled": "اَلمُتَشَرِّدُ",
+        "realized_unvowelled": "المتشرد",
+        "gold_case_ending": "ِ",
+        "realized_case_ending": "ُ",
+        "gold_grammatical_case": "Gen",
+        "assigned_case": "Nom",
+        "assigned_role": "نعت",
+        "case_source": "slot_rule",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "A",
+        "sent_idx": 1,
+        "token_id": 28,
+        "form": "ه",
+        "gold_vform": "هُ",
+        "realized_vowelled": "هِ",
+        "realized_unvowelled": "ه",
+        "gold_case_ending": "ُ",
+        "realized_case_ending": "ِ",
+        "gold_grammatical_case": "Gen",
+        "assigned_case": "Gen",
+        "assigned_role": "مضاف إليه",
+        "case_source": "slot_rule",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "A",
+        "sent_idx": 1,
+        "token_id": 31,
+        "form": "طويل",
+        "gold_vform": "طَوِيلٍ",
+        "realized_vowelled": "طَوِيلٌ",
+        "realized_unvowelled": "طويل",
+        "gold_case_ending": "ٍ",
+        "realized_case_ending": "ٌ",
+        "gold_grammatical_case": "Gen",
+        "assigned_case": "Nom",
+        "assigned_role": "نعت",
+        "case_source": "slot_rule",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "A",
+        "sent_idx": 1,
+        "token_id": 33,
+        "form": "تبلغ",
+        "gold_vform": "تُبلِغَ",
+        "realized_vowelled": "أَبلَغُ",
+        "realized_unvowelled": "أبلغ",
+        "gold_case_ending": "َ",
+        "realized_case_ending": "ُ",
+        "gold_grammatical_case": null,
+        "assigned_case": null,
+        "assigned_role": "فعل",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "A",
+        "sent_idx": 1,
+        "token_id": 40,
+        "form": "الف",
+        "gold_vform": "أَلفِ",
+        "realized_vowelled": "الف",
+        "realized_unvowelled": "الف",
+        "gold_case_ending": "ِ",
+        "realized_case_ending": "",
+        "gold_grammatical_case": "Gen",
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "A",
+        "sent_idx": 1,
+        "token_id": 41,
+        "form": "دولار",
+        "gold_vform": "دُولَارٍ",
+        "realized_vowelled": "دُولَار",
+        "realized_unvowelled": "دولار",
+        "gold_case_ending": "ٍ",
+        "realized_case_ending": "",
+        "gold_grammatical_case": "Gen",
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "A",
+        "sent_idx": 1,
+        "token_id": 47,
+        "form": "قادرا",
+        "gold_vform": "قَادِرًا",
+        "realized_vowelled": "قَادِرٌ",
+        "realized_unvowelled": "قادر",
+        "gold_case_ending": "ًا",
+        "realized_case_ending": "ٌ",
+        "gold_grammatical_case": "Acc",
+        "assigned_case": "Nom",
+        "assigned_role": "خبر",
+        "case_source": "slot_rule",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "A",
+        "sent_idx": 1,
+        "token_id": 52,
+        "form": "عشرين",
+        "gold_vform": "عِشرِينَ",
+        "realized_vowelled": "عشرين",
+        "realized_unvowelled": "عشرين",
+        "gold_case_ending": "َ",
+        "realized_case_ending": "",
+        "gold_grammatical_case": "Gen",
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "A",
+        "sent_idx": 1,
+        "token_id": 53,
+        "form": "سنة",
+        "gold_vform": "سَنَةً",
+        "realized_vowelled": "سَنَة",
+        "realized_unvowelled": "سنة",
+        "gold_case_ending": "ً",
+        "realized_case_ending": "",
+        "gold_grammatical_case": "Acc",
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "A",
+        "sent_idx": 1,
+        "token_id": 58,
+        "form": "شوارع",
+        "gold_vform": "شَوَارِعِ",
+        "realized_vowelled": "شَارِعِي",
+        "realized_unvowelled": "شارعي",
+        "gold_case_ending": "ِ",
+        "realized_case_ending": "",
+        "gold_grammatical_case": "Gen",
+        "assigned_case": "Gen",
+        "assigned_role": "مجرور بحرف",
+        "case_source": "slot_rule",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "A",
+        "sent_idx": 2,
+        "token_id": 8,
+        "form": "مساء",
+        "gold_vform": "مَسَاءَ",
+        "realized_vowelled": "مَسَاء",
+        "realized_unvowelled": "مساء",
+        "gold_case_ending": "َ",
+        "realized_case_ending": "",
+        "gold_grammatical_case": "Acc",
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "A",
+        "sent_idx": 2,
+        "token_id": 10,
+        "form": "المدينة",
+        "gold_vform": "اَلمَدِينَةَ",
+        "realized_vowelled": "اَلمَدِينَة",
+        "realized_unvowelled": "المدينة",
+        "gold_case_ending": "َ",
+        "realized_case_ending": "",
+        "gold_grammatical_case": "Acc",
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "A",
+        "sent_idx": 2,
+        "token_id": 11,
+        "form": "متوجها",
+        "gold_vform": "مُتَوَجِّهًا",
+        "realized_vowelled": "مُتَوَجِّه",
+        "realized_unvowelled": "متوجه",
+        "gold_case_ending": "ًا",
+        "realized_case_ending": "",
+        "gold_grammatical_case": "Acc",
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "A",
+        "sent_idx": 2,
+        "token_id": 16,
+        "form": "شمال",
+        "gold_vform": "شَمَالُ",
+        "realized_vowelled": "شَمَال",
+        "realized_unvowelled": "شمال",
+        "gold_case_ending": "ُ",
+        "realized_case_ending": "",
+        "gold_grammatical_case": "Nom",
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "A",
+        "sent_idx": 2,
+        "token_id": 22,
+        "form": "احد",
+        "gold_vform": "أَحَدَ",
+        "realized_vowelled": "أَحَدِ",
+        "realized_unvowelled": "أحد",
+        "gold_case_ending": "َ",
+        "realized_case_ending": "ِ",
+        "gold_grammatical_case": "Acc",
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      }
+    ]
+  },
+  "round_trip_b_reader_frames": {
+    "num_sentences": 909,
+    "total_tokens": 30237,
+    "total_case_bearing_tokens": 19331,
+    "total_case_decided_tokens": 11824,
+    "total_gram_bearing_tokens": 15082,
+    "total_gram_decided_tokens": 11289,
+    "unvowelled_exact_match_pct": 76.58,
+    "unvowelled_exact_match_ci95": [
+      75.99,
+      77.19
+    ],
+    "unvowelled_matches_count": 23157,
+    "vowelled_exact_match_normalized_pct": 18.33,
+    "vowelled_exact_match_normalized_ci95": [
+      17.61,
+      19.1
+    ],
+    "vowelled_matches_normalized_count": 5541,
+    "vowelled_exact_match_strict_pct": 15.89,
+    "vowelled_matches_strict_count": 4805,
+    "case_ending_coverage_pct": 61.17,
+    "case_ending_coverage_ci95": [
+      60.44,
+      61.85
+    ],
+    "case_ending_accuracy_decided_pct": 56.99,
+    "case_ending_accuracy_decided_ci95": [
+      56.1,
+      57.9
+    ],
+    "case_ending_accuracy_all_pct": 34.86,
+    "case_ending_accuracy_all_ci95": [
+      34.15,
+      35.57
+    ],
+    "case_ending_matches_count": 6739,
+    "grammatical_case_coverage_pct": 74.85,
+    "grammatical_case_coverage_ci95": [
+      74.05,
+      75.64
+    ],
+    "grammatical_case_accuracy_decided_pct": 82.59,
+    "grammatical_case_accuracy_decided_ci95": [
+      81.75,
+      83.37
+    ],
+    "grammatical_case_accuracy_all_pct": 61.82,
+    "grammatical_case_accuracy_all_ci95": [
+      60.92,
+      62.62
+    ],
+    "grammatical_case_matches_count": 9324,
+    "sentence_unvowelled_exact_match_pct": 0.22,
+    "sentence_unvowelled_exact_count": 2,
+    "by_source_breakdown": {
+      "reader_word": {
+        "total_tokens": 12574,
+        "case_bearing_tokens": 10524,
+        "case_decided_tokens": 9133,
+        "case_matches": 4859,
+        "coverage_pct": 86.78,
+        "accuracy_decided_pct": 53.2,
+        "accuracy_all_pct": 46.17,
+        "share_of_decisions_pct": 77.24,
+        "gram_bearing_tokens": 11289,
+        "gram_decided_tokens": 11289,
+        "gram_matches": 9324,
+        "gram_coverage_pct": 100.0,
+        "gram_accuracy_decided_pct": 82.59,
+        "gram_accuracy_all_pct": 82.59
+      },
+      "slot_rule": {
+        "total_tokens": 0,
+        "case_bearing_tokens": 0,
+        "case_decided_tokens": 0,
+        "case_matches": 0,
+        "coverage_pct": 0.0,
+        "accuracy_decided_pct": 0.0,
+        "accuracy_all_pct": 0.0,
+        "share_of_decisions_pct": 0.0,
+        "gram_bearing_tokens": 0,
+        "gram_decided_tokens": 0,
+        "gram_matches": 0,
+        "gram_coverage_pct": 0.0,
+        "gram_accuracy_decided_pct": 0.0,
+        "gram_accuracy_all_pct": 0.0
+      },
+      "none": {
+        "total_tokens": 17663,
+        "case_bearing_tokens": 8807,
+        "case_decided_tokens": 2691,
+        "case_matches": 1880,
+        "coverage_pct": 30.56,
+        "accuracy_decided_pct": 69.86,
+        "accuracy_all_pct": 21.35,
+        "share_of_decisions_pct": 22.76,
+        "gram_bearing_tokens": 3793,
+        "gram_decided_tokens": 0,
+        "gram_matches": 0,
+        "gram_coverage_pct": 0.0,
+        "gram_accuracy_decided_pct": 0.0,
+        "gram_accuracy_all_pct": 0.0
+      }
+    },
+    "top_20_errors": [
+      {
+        "setting": "B",
+        "sent_idx": 0,
+        "token_id": 2,
+        "form": "ب",
+        "gold_vform": "بِ",
+        "realized_vowelled": "ب",
+        "realized_unvowelled": "ب",
+        "gold_case_ending": "ِ",
+        "realized_case_ending": "",
+        "gold_grammatical_case": null,
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "B",
+        "sent_idx": 0,
+        "token_id": 4,
+        "form": "الف",
+        "gold_vform": "أَلفِ",
+        "realized_vowelled": "اَلالف",
+        "realized_unvowelled": "الالف",
+        "gold_case_ending": "ِ",
+        "realized_case_ending": "",
+        "gold_grammatical_case": "Gen",
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "B",
+        "sent_idx": 0,
+        "token_id": 7,
+        "form": "حياة",
+        "gold_vform": "حَيَاةَ",
+        "realized_vowelled": "حياةً",
+        "realized_unvowelled": "حياة",
+        "gold_case_ending": "َ",
+        "realized_case_ending": "ً",
+        "gold_grammatical_case": "Acc",
+        "assigned_case": "Acc",
+        "assigned_role": "مفعول به",
+        "case_source": "reader_word",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "B",
+        "sent_idx": 0,
+        "token_id": 8,
+        "form": "متشرد",
+        "gold_vform": "مُتَشَرِّدٍ",
+        "realized_vowelled": "متشرد",
+        "realized_unvowelled": "متشرد",
+        "gold_case_ending": "ٍ",
+        "realized_case_ending": "",
+        "gold_grammatical_case": "Gen",
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "B",
+        "sent_idx": 0,
+        "token_id": 9,
+        "form": "اميركي",
+        "gold_vform": "أَمِيرِكِيٍّ",
+        "realized_vowelled": "اميركيَاً",
+        "realized_unvowelled": "اميركيا",
+        "gold_case_ending": "ٍ",
+        "realized_case_ending": "ًا",
+        "gold_grammatical_case": "Gen",
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "B",
+        "sent_idx": 1,
+        "token_id": 4,
+        "form": "الولايات",
+        "gold_vform": "اَلوِلَايَاتُ",
+        "realized_vowelled": "اَلالولاياتِ",
+        "realized_unvowelled": "الالولايات",
+        "gold_case_ending": "ُ",
+        "realized_case_ending": "ِ",
+        "gold_grammatical_case": "Nom",
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "B",
+        "sent_idx": 1,
+        "token_id": 5,
+        "form": "المتحدة",
+        "gold_vform": "اَلمُتَّحِدَةُ",
+        "realized_vowelled": "اَلالمتحدة",
+        "realized_unvowelled": "الالمتحدة",
+        "gold_case_ending": "ُ",
+        "realized_case_ending": "",
+        "gold_grammatical_case": "Nom",
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "B",
+        "sent_idx": 1,
+        "token_id": 15,
+        "form": "كل",
+        "gold_vform": "كُلُّ",
+        "realized_vowelled": "كلٌ",
+        "realized_unvowelled": "كل",
+        "gold_case_ending": "ُ",
+        "realized_case_ending": "ٌ",
+        "gold_grammatical_case": "Nom",
+        "assigned_case": "Nom",
+        "assigned_role": "فاعل",
+        "case_source": "reader_word",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "B",
+        "sent_idx": 1,
+        "token_id": 17,
+        "form": "تغير",
+        "gold_vform": "تَغَيَّرَ",
+        "realized_vowelled": "تغيرُ",
+        "realized_unvowelled": "تغير",
+        "gold_case_ending": "َ",
+        "realized_case_ending": "ُ",
+        "gold_grammatical_case": null,
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "B",
+        "sent_idx": 1,
+        "token_id": 19,
+        "form": "حياة",
+        "gold_vform": "حَيَاةِ",
+        "realized_vowelled": "حياةٍ",
+        "realized_unvowelled": "حياة",
+        "gold_case_ending": "ِ",
+        "realized_case_ending": "ٍ",
+        "gold_grammatical_case": "Gen",
+        "assigned_case": "Gen",
+        "assigned_role": "مجرور بحرف",
+        "case_source": "reader_word",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "B",
+        "sent_idx": 1,
+        "token_id": 20,
+        "form": "المتشرد",
+        "gold_vform": "اَلمُتَشَرِّدِ",
+        "realized_vowelled": "اَلالمتشردِ",
+        "realized_unvowelled": "الالمتشرد",
+        "error_type": "unvowelled_mismatch"
+      },
+      {
+        "setting": "B",
+        "sent_idx": 1,
+        "token_id": 27,
+        "form": "شقيقة",
+        "gold_vform": "شَقِيقَةُ",
+        "realized_vowelled": "شقيقة",
+        "realized_unvowelled": "شقيقة",
+        "gold_case_ending": "ُ",
+        "realized_case_ending": "",
+        "gold_grammatical_case": "Nom",
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "B",
+        "sent_idx": 1,
+        "token_id": 28,
+        "form": "ه",
+        "gold_vform": "هُ",
+        "realized_vowelled": "هِ",
+        "realized_unvowelled": "ه",
+        "gold_case_ending": "ُ",
+        "realized_case_ending": "ِ",
+        "gold_grammatical_case": "Gen",
+        "assigned_case": "Gen",
+        "assigned_role": "مضاف إليه",
+        "case_source": "reader_word",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "B",
+        "sent_idx": 1,
+        "token_id": 29,
+        "form": "بعد",
+        "gold_vform": "بَعدَ",
+        "realized_vowelled": "بعد",
+        "realized_unvowelled": "بعد",
+        "gold_case_ending": "َ",
+        "realized_case_ending": "",
+        "gold_grammatical_case": "Acc",
+        "assigned_case": "Acc",
+        "assigned_role": "مفعول به",
+        "case_source": "reader_word",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "B",
+        "sent_idx": 1,
+        "token_id": 32,
+        "form": "ل",
+        "gold_vform": "لِ",
+        "realized_vowelled": "ل",
+        "realized_unvowelled": "ل",
+        "gold_case_ending": "ِ",
+        "realized_case_ending": "",
+        "gold_grammatical_case": null,
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "B",
+        "sent_idx": 1,
+        "token_id": 33,
+        "form": "تبلغ",
+        "gold_vform": "تُبلِغَ",
+        "realized_vowelled": "تبلغُ",
+        "realized_unvowelled": "تبلغ",
+        "gold_case_ending": "َ",
+        "realized_case_ending": "ُ",
+        "gold_grammatical_case": null,
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "B",
+        "sent_idx": 1,
+        "token_id": 35,
+        "form": "ب",
+        "gold_vform": "بِ",
+        "realized_vowelled": "ب",
+        "realized_unvowelled": "ب",
+        "gold_case_ending": "ِ",
+        "realized_case_ending": "",
+        "gold_grammatical_case": null,
+        "assigned_case": null,
+        "assigned_role": "other",
+        "case_source": "none",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "B",
+        "sent_idx": 1,
+        "token_id": 36,
+        "form": "أن",
+        "gold_vform": "أَنَّ",
+        "realized_vowelled": "أن",
+        "realized_unvowelled": "أن",
+        "gold_case_ending": "َ",
+        "realized_case_ending": "",
+        "gold_grammatical_case": null,
+        "assigned_case": "Gen",
+        "assigned_role": "مجرور بحرف",
+        "case_source": "reader_word",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "B",
+        "sent_idx": 1,
+        "token_id": 37,
+        "form": "ه",
+        "gold_vform": "هُ",
+        "realized_vowelled": "هِ",
+        "realized_unvowelled": "ه",
+        "gold_case_ending": "ُ",
+        "realized_case_ending": "ِ",
+        "gold_grammatical_case": "Acc",
+        "assigned_case": "Gen",
+        "assigned_role": "مضاف إليه",
+        "case_source": "reader_word",
+        "error_type": "case_ending_mismatch"
+      },
+      {
+        "setting": "B",
+        "sent_idx": 1,
+        "token_id": 40,
+        "form": "الف",
+        "gold_vform": "أَلفِ",
+        "realized_vowelled": "اَلالفُ",
+        "realized_unvowelled": "الالف",
+        "gold_case_ending": "ِ",
+        "realized_case_ending": "ُ",
+        "gold_grammatical_case": "Gen",
+        "assigned_case": "Nom",
+        "assigned_role": "فاعل",
+        "case_source": "reader_word",
+        "error_type": "case_ending_mismatch"
+      }
+    ]
+  },
+  "gap_a_minus_b": {
+    "unvowelled_exact_match_gap_pct": 13.85,
+    "vowelled_exact_match_normalized_gap_pct": 51.37,
+    "case_ending_accuracy_all_gap_pct": 30.96,
+    "case_ending_accuracy_decided_gap_pct": 17.72,
+    "sentence_unvowelled_exact_gap_pct": 0.44
+  },
+  "diacritizer_benchmark_fadel_val": {
+    "dataset": "Fadel et al. (2019) Tashkeela Benchmark (dataset/val.txt)",
+    "total_sentences": 2500,
+    "total_words": 204792,
+    "words_vowelled": 87884,
+    "coverage_pct": 42.91,
+    "on_words_we_vowel": {
+      "words_evaluated": 44140,
+      "der_with_case_pct": 97.06,
+      "der_without_case_pct": 93.98,
+      "wer_with_case_pct": 99.97,
+      "wer_without_case_pct": 99.76
+    },
+    "all_words_standard_fadel": {
+      "words_evaluated": 204792,
+      "words_vowelled": 87884,
+      "coverage_pct": 42.91,
+      "der_with_case_inc_no_diac_pct": 82.7,
+      "der_without_case_inc_no_diac_pct": 83.78,
+      "der_with_case_exc_no_diac_pct": 98.23,
+      "der_without_case_exc_no_diac_pct": 92.18,
+      "wer_with_case_inc_no_diac_pct": 99.98,
+      "wer_without_case_inc_no_diac_pct": 99.79,
+      "wer_with_case_exc_no_diac_pct": 99.73,
+      "wer_without_case_exc_no_diac_pct": 99.01
+    },
+    "benchmark_context": "Published systems vowel 100% of words using statistical/neural sequence models. EZMO vowels only words where grammatical syntax and morphology are verified by classical rules.",
+    "published_baselines_reference": {
+      "Shakkala": {
+        "coverage_pct": 100.0,
+        "der_with_case_inc": 3.73,
+        "der_without_case_inc": 2.88,
+        "wer_with_case_inc": 11.19,
+        "wer_without_case_inc": 6.53
+      },
+      "Mishkal": {
+        "coverage_pct": 100.0,
+        "der_with_case_inc": 16.09,
+        "der_without_case_inc": 13.78,
+        "wer_with_case_inc": 39.78,
+        "wer_without_case_inc": 26.42
+      },
+      "Harakat": {
+        "coverage_pct": 100.0,
+        "der_with_case_inc": 18.37,
+        "der_without_case_inc": 17.03,
+        "wer_with_case_inc": 41.83,
+        "wer_without_case_inc": 32.03
+      },
+      "Farasa": {
+        "coverage_pct": 100.0,
+        "der_with_case_inc": 21.43,
+        "der_without_case_inc": 23.93,
+        "wer_with_case_inc": 58.88,
+        "wer_without_case_inc": 53.13
+      },
+      "Madamira": {
+        "coverage_pct": 100.0,
+        "der_with_case_inc": 34.38,
+        "der_without_case_inc": 29.94,
+        "wer_with_case_inc": 76.58,
+        "wer_without_case_inc": 59.07
+      }
+    },
+    "elapsed_sec": 42.07,
+    "words_per_sec": 4867.8,
+    "top_20_errors": [
+      {
+        "line_idx": 0,
+        "gold_word": "الشَّهَادَةِ",
+        "pred_word": "الشهادةُ",
+        "raw_word": "الشهادة"
+      },
+      {
+        "line_idx": 0,
+        "gold_word": "تَضْعُفُ",
+        "pred_word": "وبحقِ",
+        "raw_word": "تضعف"
+      },
+      {
+        "line_idx": 0,
+        "gold_word": "وَهُوَ",
+        "pred_word": "بينُ",
+        "raw_word": "وهو"
+      },
+      {
+        "line_idx": 0,
+        "gold_word": "بَيْنَهُ",
+        "pred_word": "تضعف",
+        "raw_word": "بينه"
+      },
+      {
+        "line_idx": 0,
+        "gold_word": "وَبَيْنَ",
+        "pred_word": "تضعف",
+        "raw_word": "وبين"
+      },
+      {
+        "line_idx": 0,
+        "gold_word": "الْوَلَدِ",
+        "pred_word": "الفرقُ",
+        "raw_word": "الولد"
+      },
+      {
+        "line_idx": 0,
+        "gold_word": "كَانَ",
+        "pred_word": "وعن",
+        "raw_word": "كان"
+      },
+      {
+        "line_idx": 0,
+        "gold_word": "مِنْ",
+        "pred_word": "إن",
+        "raw_word": "من"
+      },
+      {
+        "line_idx": 0,
+        "gold_word": "وَإِنْ",
+        "pred_word": "كان",
+        "raw_word": "وإن"
+      },
+      {
+        "line_idx": 0,
+        "gold_word": "أَجْنَبِيٍّ",
+        "pred_word": "بالحقُ",
+        "raw_word": "أجنبي"
+      },
+      {
+        "line_idx": 0,
+        "gold_word": "ذَلِكَ",
+        "pred_word": "وصح",
+        "raw_word": "ذلك"
+      },
+      {
+        "line_idx": 0,
+        "gold_word": "وَبَيْنَ",
+        "pred_word": "يحكم",
+        "raw_word": "وبين"
+      },
+      {
+        "line_idx": 0,
+        "gold_word": "غَيْرِهِ",
+        "pred_word": "يحكم",
+        "raw_word": "غيره"
+      },
+      {
+        "line_idx": 0,
+        "gold_word": "رِضَاهُ",
+        "pred_word": "أقوى",
+        "raw_word": "رضاه"
+      },
+      {
+        "line_idx": 0,
+        "gold_word": "أَوْ",
+        "pred_word": "له",
+        "raw_word": "أو"
+      },
+      {
+        "line_idx": 0,
+        "gold_word": "وَشَهَادَةَ",
+        "pred_word": "عشيرتهِ",
+        "raw_word": "وشهادة"
+      },
+      {
+        "line_idx": 1,
+        "gold_word": "وَقَوْلُهُ",
+        "pred_word": "وقولهُ",
+        "raw_word": "وقوله"
+      },
+      {
+        "line_idx": 1,
+        "gold_word": "حَلَفَ",
+        "pred_word": "ولو",
+        "raw_word": "حلف"
+      },
+      {
+        "line_idx": 1,
+        "gold_word": "عَلَى",
+        "pred_word": "حلفُ",
+        "raw_word": "على"
+      },
+      {
+        "line_idx": 1,
+        "gold_word": "تَقَدَّمَ",
+        "pred_word": "يجلس",
+        "raw_word": "تقدم"
+      }
+    ]
+  },
+  "side_by_side_w2_vs_w2r": {
+    "round_trip_a_gold_frames": {
+      "unvowelled_exact_match_pct": {
+        "old_w2": 89.95,
+        "new_w2r": 90.43
+      },
+      "vowelled_exact_match_normalized_pct": {
+        "old_w2": 69.36,
+        "new_w2r": 69.7
+      },
+      "case_ending_accuracy_all_pct": {
+        "old_w2": 65.33,
+        "new_w2r": 65.82
+      },
+      "case_ending_accuracy_decided_pct": {
+        "old_w2": 74.58,
+        "new_w2r": 74.71
+      },
+      "case_ending_coverage_pct": {
+        "old_w2": 87.6,
+        "new_w2r": 88.1
+      }
+    },
+    "round_trip_b_reader_frames": {
+      "unvowelled_exact_match_pct": {
+        "old_w2": 86.68,
+        "new_w2r": 76.58
+      },
+      "vowelled_exact_match_normalized_pct": {
+        "old_w2": 16.88,
+        "new_w2r": 18.33
+      },
+      "case_ending_accuracy_all_pct": {
+        "old_w2": 19.69,
+        "new_w2r": 34.86
+      },
+      "case_ending_accuracy_decided_pct": {
+        "old_w2": 28.32,
+        "new_w2r": 56.99
+      },
+      "case_ending_coverage_pct": {
+        "old_w2": 69.55,
+        "new_w2r": 61.17
+      }
+    }
+  },
+  "resources": {
+    "elapsed_seconds": 84.43,
+    "peak_rss_mb": 1292.93,
+    "peak_rss_limit_mb": 3500.0,
+    "within_limit": true
+  }
+}

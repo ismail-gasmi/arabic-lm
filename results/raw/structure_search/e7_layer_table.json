@@ -1,0 +1,212 @@
+{
+  "metadata": {
+    "task": "10-E7",
+    "title": "Wrap-up: The 4-Layer Arabic Decision and Efficiency Hierarchy",
+    "date": "2026-11-13",
+    "planner_task": "plans/tasks/10_arabic_structure_search.md"
+  },
+  "layer_table": [
+    {
+      "layer": 1,
+      "name": "word",
+      "unit": "clitics + root × pattern",
+      "what_it_decides": "word class, definiteness, number, internal lexical semantics",
+      "rule_coverage_accuracy": {
+        "summary": "Root × pattern offset translation beats null retrieval on 189/189 pairs (100.0%) with 0 matrix wins (0.0%).",
+        "citations": [
+          "Task 08/09 morphological analysis",
+          "results/structure_search/e6_wzn_transform.json"
+        ]
+      },
+      "classifier_accuracy_best": {
+        "case_setting_g": 82.8,
+        "case_setting_c": 73.89,
+        "role_setting_g": 71.8,
+        "role_setting_c": 59.57,
+        "context_window": "W1 (isolated word features)",
+        "citation": "results/structure_search/e2_decision_layers.json"
+      },
+      "links_kept_pct": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "note": "No inter-word syntactic dependencies can be captured inside an isolated word",
+        "citation": "results/structure_search/e5_cost_model.json"
+      },
+      "relative_cost": {
+        "rel_cost_vs_n2_padt": 1.0,
+        "rel_cost_vs_n2_wiki": 1.0,
+        "rel_cost_vs_t2_padt": 0.486,
+        "rel_cost_vs_t2_wiki": 0.422,
+        "bpe_rel_cost_vs_n2_padt": 2.057,
+        "bpe_rel_cost_vs_n2_wiki": 2.371,
+        "citation": "results/structure_search/e5_cost_model.json"
+      }
+    },
+    {
+      "layer": 2,
+      "name": "مركب",
+      "unit": "2-3 words, tool + ال rule (fixed 2-3 word chunks or phrasal segments)",
+      "what_it_decides": "case inside the phrase, إضافي / نعتي / مجرور",
+      "rule_coverage_accuracy": {
+        "summary": "Setting G: 22.22% coverage, 90.39% [89.52, 91.17] accuracy on decided words. Setting C: 29.89% coverage, 66.58% [65.36, 67.66] accuracy.",
+        "citations": [
+          "results/structure_search/e2_decision_layers.json"
+        ]
+      },
+      "classifier_accuracy_best": {
+        "case_setting_g": 91.84,
+        "case_setting_c": 79.8,
+        "role_setting_g": 90.46,
+        "role_setting_c": 72.72,
+        "feature_set": "SEG (phrasal segments) / W2-W3",
+        "citation": "results/structure_search/e2_decision_layers.json"
+      },
+      "links_kept_pct": {
+        "fixed_2word": 36.06,
+        "fixed_3word": 53.75,
+        "phrasal_segments": 38.91,
+        "ci95_fixed_3word": [
+          52.99,
+          54.43
+        ],
+        "phrase_type_shares_3word": {
+          "جر": 99.0,
+          "إضافة": 98.2,
+          "نعت": 95.4
+        },
+        "citations": [
+          "results/structure_search/e1_locality_map.json",
+          "results/structure_search/e5_cost_model.json"
+        ]
+      },
+      "relative_cost": {
+        "fixed_2word_rel_n2_padt": 0.3,
+        "fixed_2word_rel_n2_wiki": 0.276,
+        "fixed_3word_rel_n2_padt": 0.183,
+        "fixed_3word_rel_n2_wiki": 0.149,
+        "segments_rel_n2_padt": 0.643,
+        "segments_rel_n2_wiki": 0.621,
+        "fixed_3word_rel_t2_padt": 0.089,
+        "fixed_3word_rel_t2_wiki": 0.063,
+        "citation": "results/structure_search/e5_cost_model.json"
+      }
+    },
+    {
+      "layer": 3,
+      "name": "clause",
+      "unit": "فعل + فاعل + مفعول، مبتدأ + خبر (ClauseSplitter clauses or 3-level segments inside clauses)",
+      "what_it_decides": "core grammatical roles (فاعل, مفعول به, مبتدأ, خبر), predicate relations, remaining case",
+      "rule_coverage_accuracy": {
+        "summary": "Clause Splitter exact F1: 60.94% [59.55, 62.23] (Setting G) / 54.07% (Setting C); Slack ±1 word F1: 75.21% [73.92, 76.40] (Setting G) / 67.76% (Setting C). Case removes 29.92% (all) / 22.13% (case-bearing) of role uncertainty; role removes 53.89% / 51.71% of case uncertainty.",
+        "citations": [
+          "results/structure_search/e4_clauses_dev.json",
+          "results/structure_search/e3_tashkeel_role.json"
+        ]
+      },
+      "classifier_accuracy_best": {
+        "case_setting_g": 92.31,
+        "case_setting_c": 79.85,
+        "role_setting_g": 90.66,
+        "role_setting_c": 71.86,
+        "feature_set": "CL (Clause-level context)",
+        "citation": "results/structure_search/e2_decision_layers.json"
+      },
+      "links_kept_pct": {
+        "value": 89.46,
+        "ci95": [
+          88.87,
+          90.07
+        ],
+        "relation_breakdown": {
+          "جر": 99.9,
+          "إضافة": 99.9,
+          "نعت": 100.0,
+          "فعل→فاعل": 99.2,
+          "فعل→مفعول": 98.7,
+          "مبتدأ→خبر": 97.1,
+          "ناسخ": 98.1
+        },
+        "citations": [
+          "results/structure_search/e1_locality_map.json",
+          "results/structure_search/e5_cost_model.json"
+        ]
+      },
+      "relative_cost": {
+        "flat_clauses_rel_n2_padt": 0.369,
+        "flat_clauses_rel_n2_wiki": 0.169,
+        "three_level_rel_n2_padt": 0.257,
+        "three_level_rel_n2_wiki": 0.124,
+        "three_level_rel_t2_padt": 0.125,
+        "three_level_rel_t2_wiki": 0.052,
+        "citation": "results/structure_search/e5_cost_model.json"
+      }
+    },
+    {
+      "layer": 4,
+      "name": "sentence",
+      "unit": "clauses joined by connectors (sentence boundary)",
+      "what_it_decides": "clause relations, cross-clause coordination (عطف), discourse connectors",
+      "rule_coverage_accuracy": {
+        "summary": "rules/rabt.yaml (8 classical discourse connectors: و، ف، ثم، بل، لكن، أو، أم، حتى). Coordination (عطف) is the only relation spanning across clauses (28.2% of عطف links cross clauses; 71.8% kept inside clause).",
+        "citations": [
+          "results/structure_search/e1_locality_map.json",
+          "rules/rabt.yaml"
+        ]
+      },
+      "classifier_accuracy_best": {
+        "case_setting_g": 92.31,
+        "case_setting_c": 79.85,
+        "role_setting_g": 90.66,
+        "role_setting_c": 71.86,
+        "note": "Full sentence context provides < 0.1 pp over clause-level context, showing grammatical saturation at Layer 3",
+        "citation": "results/structure_search/e2_decision_layers.json"
+      },
+      "links_kept_pct": {
+        "value": 100.0,
+        "ci95": [
+          100.0,
+          100.0
+        ],
+        "note": "All 136,673 syntactic dependencies in UD Arabic-PADT are strictly sentence-bounded",
+        "citation": "results/structure_search/e1_locality_map.json"
+      },
+      "relative_cost": {
+        "rel_cost_vs_n2_padt": 1.0,
+        "rel_cost_vs_n2_wiki": 1.0,
+        "rel_cost_vs_t2_padt": 0.486,
+        "rel_cost_vs_t2_wiki": 0.422,
+        "bpe_rel_cost_vs_t2": 1.0,
+        "citation": "results/structure_search/e5_cost_model.json"
+      }
+    }
+  ],
+  "recommendations_task_11": [
+    {
+      "rank": 1,
+      "setup": "Fixed 3-word chunks (Setup d)",
+      "one_sentence_rationale": "Cuts quadratic self-attention computation by 81.7% to 85.1% relative to word self-attention while capturing 53.8% of all grammatical dependencies (including >94% of jar, idafa, and naat links) with zero parsing overhead.",
+      "cost_reduction_vs_n2": "81.7% (PADT) / 85.1% (Wiki)",
+      "cost_reduction_vs_bpe_t2": "91.1% (PADT) / 93.7% (Wiki)",
+      "links_kept": "53.8% [52.99, 54.43]"
+    },
+    {
+      "rank": 2,
+      "setup": "3-Level Segments inside Clauses (Setup g)",
+      "one_sentence_rationale": "Cuts quadratic attention computation by 74.3% on PADT and 87.6% on Wikipedia while preserving 38.9% of all grammatical links and reaching the global accuracy ceiling.",
+      "cost_reduction_vs_n2": "74.3% (PADT) / 87.6% (Wiki)",
+      "cost_reduction_vs_bpe_t2": "87.5% (PADT) / 94.8% (Wiki)",
+      "links_kept": "38.9% [38.03, 39.86]"
+    },
+    {
+      "rank": 3,
+      "setup": "Flat Words with Causal Grammatical State / Multi-Task Supervision",
+      "one_sentence_rationale": "Maintains standard sequential word-level autoregression with an immediate 51.4% to 57.8% cost cut over BPE (T^2), while integrating morphological root-pattern offset embeddings and auxiliary supervision.",
+      "cost_reduction_vs_n2": "0.0% (baseline word attention)",
+      "cost_reduction_vs_bpe_t2": "51.4% (PADT) / 57.8% (Wiki)",
+      "links_kept": "100.0% (causal attention over all previous words)"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{"step": 1, "words_seen": 2048, "train_loss": 9.1526, "dev_bpc": 8.0054, "unseen_bpw": 0.0, "words_per_sec": 724.9, "peak_ram_mb": 2205.3, "elapsed_sec": 2.8}
+{"step": 1, "words_seen": 2048, "train_loss": 9.1529, "dev_bpc": 8.0764, "unseen_bpw": 61.2203, "words_per_sec": 12.3, "peak_ram_mb": 3955.4, "elapsed_sec": 166.6}
+{"step": 400, "words_seen": 819200, "train_loss": 2.9522, "dev_bpc": 2.6243, "unseen_bpw": 33.7919, "words_per_sec": 520.9, "peak_ram_mb": 4020.6, "elapsed_sec": 1572.7}
+{"step": 800, "words_seen": 1638400, "train_loss": 2.6468, "dev_bpc": 2.3929, "unseen_bpw": 32.8995, "words_per_sec": 554.3, "peak_ram_mb": 4020.6, "elapsed_sec": 2955.6}
+{"step": 1200, "words_seen": 2457600, "train_loss": 2.6116, "dev_bpc": 2.2877, "unseen_bpw": 32.7634, "words_per_sec": 566.1, "peak_ram_mb": 4020.6, "elapsed_sec": 4341.3}
+{"step": 1600, "words_seen": 3276800, "train_loss": 2.5982, "dev_bpc": 2.2243, "unseen_bpw": 33.0012, "words_per_sec": 573.0, "peak_ram_mb": 4020.6, "elapsed_sec": 5719.0}
+{"step": 2000, "words_seen": 4096000, "train_loss": 2.4315, "dev_bpc": 2.1879, "unseen_bpw": 32.7077, "words_per_sec": 577.0, "peak_ram_mb": 4020.6, "elapsed_sec": 7098.3}
+{"step": 2400, "words_seen": 4915200, "train_loss": 2.4281, "dev_bpc": 2.1768, "unseen_bpw": 32.6526, "words_per_sec": 580.5, "peak_ram_mb": 4020.6, "elapsed_sec": 8467.5}
+{"step": 2442, "words_seen": 5001216, "train_loss": 2.6973, "dev_bpc": 2.1766, "unseen_bpw": 32.6627, "words_per_sec": 574.1, "peak_ram_mb": 4020.6, "elapsed_sec": 8711.4}

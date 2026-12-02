@@ -1,0 +1,14 @@
+{
+  "arm": "bpe8k_flat_v2_10m_s103",
+  "total_params": 1901696,
+  "non_embedding_params": 853120,
+  "words_seen": 10000000,
+  "wall_time_sec": 9149.46,
+  "peak_ram_mb": 1789.2,
+  "words_per_sec": 1093.0,
+  "initial_dev_bpc": 3.6353,
+  "final_dev_bpc": 1.9998,
+  "bpc_decreased": "YES",
+  "unseen_bpw_monitor": 31.6253,
+  "seed": 103
+}

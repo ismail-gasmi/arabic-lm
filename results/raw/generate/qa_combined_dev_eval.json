@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-11-22 11:45:31",
+  "task": "Task 15 Step V3: Why the simple QA baseline won, and a combined retriever",
+  "git_commit_hash": "83e79d0ffb4f0798bd2b351b6006269fd0f4c9a1",
+  "store_summary": {
+    "total_frames_indexed": 909,
+    "distractor_frames_count": 609,
+    "total_questions": 1000
+  },
+  "comparative_table": {
+    "surface_baseline": {
+      "method": "surface",
+      "total_questions": 1000,
+      "retrieval_accuracy_pct": 96.9,
+      "retrieval_correct_count": 969,
+      "slot_accuracy_pct": 69.8,
+      "slot_correct_count": 698,
+      "elapsed_sec": 3.84,
+      "latency_ms_per_question": 3.84
+    },
+    "frames_alone": {
+      "method": "frame",
+      "total_questions": 1000,
+      "retrieval_accuracy_pct": 90.1,
+      "retrieval_correct_count": 901,
+      "slot_accuracy_pct": 64.9,
+      "slot_correct_count": 649,
+      "elapsed_sec": 4.87,
+      "latency_ms_per_question": 4.87
+    },
+    "combined_retriever": {
+      "method": "combined",
+      "total_questions": 1000,
+      "retrieval_accuracy_pct": 96.5,
+      "retrieval_correct_count": 965,
+      "slot_accuracy_pct": 69.6,
+      "slot_correct_count": 696,
+      "elapsed_sec": 5.93,
+      "latency_ms_per_question": 5.93
+    }
+  },
+  "failure_analysis_50": {
+    "total_diff_cases": 79,
+    "analyzed_count": 50,
+    "cause_counts": {
+      "root mismatch": 33,
+      "question generation artefact": 13,
+      "reader error in the question": 2,
+      "slot mismatch": 2
+    },
+    "cause_percentages": {
+      "root mismatch": 66.0,
+      "question generation artefact": 26.0,
+      "reader error in the question": 4.0,
+      "slot mismatch": 4.0
+    }
+  },
+  "resources": {
+    "peak_rss_mb": 974.66,
+    "memory_ceiling_mb": 3500.0,
+    "compliant": true
+  }
+}

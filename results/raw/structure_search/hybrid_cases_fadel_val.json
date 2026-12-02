@@ -1,0 +1,120 @@
+{
+  "timestamp": "2026-11-20 22:30:25",
+  "task": "Task 14 Step Q3: Case Endings on Tashkeela (Fadel val Benchmark)",
+  "git_commit_hash": "4b540e88dd93d7beec5978cd57997924973034ce",
+  "dataset": "Fadel et al. (2019) Tashkeela Benchmark (dataset/val.txt)",
+  "total_sentences": 2500,
+  "total_words": 121126,
+  "total_case_bearing_words": 50679,
+  "total_checkable_words": 52122,
+  "rules_only": {
+    "coverage_all_pct": 39.1,
+    "coverage_case_pct": 93.44,
+    "accuracy_checkable_pct": 55.47,
+    "nom_accuracy_pct": 37.86,
+    "acc_accuracy_pct": 0.0,
+    "gen_accuracy_pct": 80.27,
+    "counts": {
+      "decided": {
+        "nom": 28398,
+        "acc": 0,
+        "gen": 18958,
+        "all": 47356
+      },
+      "correct": {
+        "nom": 7746,
+        "acc": 0,
+        "gen": 11661,
+        "all": 19407
+      },
+      "checkable": {
+        "nom": 20460,
+        "acc": 0,
+        "gen": 14527,
+        "all": 34987
+      }
+    }
+  },
+  "hybrid": {
+    "coverage_all_pct": 41.84,
+    "coverage_case_pct": 100.0,
+    "accuracy_checkable_pct": 65.61,
+    "nom_accuracy_pct": 50.91,
+    "acc_accuracy_pct": 55.24,
+    "gen_accuracy_pct": 77.61,
+    "counts": {
+      "decided": {
+        "nom": 16532,
+        "acc": 8565,
+        "gen": 25582,
+        "all": 50679
+      },
+      "correct": {
+        "nom": 5805,
+        "acc": 3569,
+        "gen": 15172,
+        "all": 24546
+      },
+      "checkable": {
+        "nom": 11402,
+        "acc": 6461,
+        "gen": 19549,
+        "all": 37412
+      }
+    }
+  },
+  "confidence_curve": {
+    "0.5": {
+      "threshold": 0.5,
+      "coverage_case_pct": 66.74,
+      "accuracy_pct": 68.48,
+      "checkable_count": 33823,
+      "correct_count": 23161
+    },
+    "0.7": {
+      "threshold": 0.7,
+      "coverage_case_pct": 49.07,
+      "accuracy_pct": 76.43,
+      "checkable_count": 24869,
+      "correct_count": 19008
+    },
+    "0.9": {
+      "threshold": 0.9,
+      "coverage_case_pct": 34.14,
+      "accuracy_pct": 81.4,
+      "checkable_count": 17302,
+      "correct_count": 14084
+    }
+  },
+  "p5_fadel_val_reference": {
+    "total_words": 121126,
+    "total_case_bearing": 50679,
+    "total_decided": 49560,
+    "total_not_checkable": 12071,
+    "total_checkable": 35763,
+    "total_correct": 19416,
+    "total_errors": 16347,
+    "confirm_count": 0,
+    "overturn_count": 0,
+    "coverage_all_pct": 40.92,
+    "coverage_case_pct": 97.79,
+    "coverage_case_ci95": [
+      97.44,
+      98.15
+    ],
+    "accuracy_pct": 54.29,
+    "accuracy_ci95": [
+      53.68,
+      54.89
+    ],
+    "hidden_words_checkable": 0,
+    "hidden_words_correct": 0,
+    "hidden_words_accuracy_pct": 0.0
+  },
+  "resources": {
+    "elapsed_sec": 99.49,
+    "peak_rss_mb": 1304.49,
+    "memory_ceiling_mb": 3500.0,
+    "compliant": true
+  }
+}

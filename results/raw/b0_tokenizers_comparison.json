@@ -1,0 +1,40 @@
+{
+  "dev_words": 200000,
+  "dev_unique_words": 37521,
+  "bpe8k": {
+    "old": {
+      "vocab_size": 8000,
+      "active_vocab": 2511,
+      "tpw_mean": 1.9819,
+      "tpw_p95": 3.0,
+      "total_tokens": 396386
+    },
+    "new_v2": {
+      "vocab_size": 8000,
+      "active_vocab": 2605,
+      "tpw_mean": 1.9755,
+      "tpw_p95": 3.0,
+      "total_tokens": 395099
+    }
+  },
+  "rp": {
+    "old": {
+      "vocab_size": 9072,
+      "active_vocab": 5073,
+      "tpw_mean": 2.3504,
+      "tpw_p95": 4.0,
+      "total_tokens": 470088,
+      "fallback_rate_pct": 8.38,
+      "fallback_words": 16769
+    },
+    "new_v2": {
+      "vocab_size": 5226,
+      "active_vocab": 3453,
+      "tpw_mean": 2.1731,
+      "tpw_p95": 4.0,
+      "total_tokens": 434613,
+      "fallback_rate_pct": 26.23,
+      "fallback_words": 52459
+    }
+  }
+}

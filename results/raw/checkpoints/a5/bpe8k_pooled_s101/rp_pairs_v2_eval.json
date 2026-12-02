@@ -1,0 +1,12 @@
+[
+  {
+    "arm": "bpe8k_pooled",
+    "checkpoint": "/home/smello/ezmo/projects/arabic-lm/results/checkpoints/a5/bpe8k_pooled_s101/checkpoint_latest.pt",
+    "total_items": 1000,
+    "acc_a_same_root": 86.0,
+    "acc_b_same_pattern": 78.6,
+    "acc_c_fake_root": 99.9,
+    "acc_overall": 82.3,
+    "status": "not checked by Ismail yet"
+  }
+]

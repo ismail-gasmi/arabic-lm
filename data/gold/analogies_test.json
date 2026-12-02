@@ -1,0 +1,4223 @@
+[
+  {
+    "relation": "verb_to_place",
+    "wA": "خرج",
+    "wB": "مخرج",
+    "wC": "طبخ",
+    "wD": "مطبخ",
+    "question": "خرج:مخرج :: طبخ:?",
+    "answer": "مطبخ"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "طلب",
+    "wB": "طالب",
+    "wC": "جمع",
+    "wD": "جامع",
+    "question": "طلب:طالب :: جمع:?",
+    "answer": "جامع"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "سكن",
+    "wB": "ساكن",
+    "wC": "شهد",
+    "wD": "شاهد",
+    "question": "سكن:ساكن :: شهد:?",
+    "answer": "شاهد"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "درس",
+    "wB": "دارس",
+    "wC": "كتب",
+    "wD": "كاتب",
+    "question": "درس:دارس :: كتب:?",
+    "answer": "كاتب"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "سكن",
+    "wB": "مسكون",
+    "wC": "طلب",
+    "wD": "مطلوب",
+    "question": "سكن:مسكون :: طلب:?",
+    "answer": "مطلوب"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "قسم",
+    "wB": "تقسيم",
+    "wC": "فكر",
+    "wD": "تفكير",
+    "question": "قسم:تقسيم :: فكر:?",
+    "answer": "تفكير"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "حسن",
+    "wB": "أحسن",
+    "wC": "صغير",
+    "wD": "أصغر",
+    "question": "حسن:أحسن :: صغير:?",
+    "answer": "أصغر"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "خرج",
+    "wB": "إخراج",
+    "wC": "دخل",
+    "wD": "إدخال",
+    "question": "خرج:إخراج :: دخل:?",
+    "answer": "إدخال"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "قسم",
+    "wB": "تقسيم",
+    "wC": "نظم",
+    "wD": "تنظيم",
+    "question": "قسم:تقسيم :: نظم:?",
+    "answer": "تنظيم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "صنع",
+    "wB": "صانع",
+    "wC": "دخل",
+    "wD": "داخل",
+    "question": "صنع:صانع :: دخل:?",
+    "answer": "داخل"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "غفر",
+    "wB": "استغفر",
+    "wC": "نكر",
+    "wD": "استنكر",
+    "question": "غفر:استغفر :: نكر:?",
+    "answer": "استنكر"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "صانع",
+    "wB": "مصنوع",
+    "wC": "كاتب",
+    "wD": "مكتوب",
+    "question": "صانع:مصنوع :: كاتب:?",
+    "answer": "مكتوب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "صنع",
+    "wB": "صانع",
+    "wC": "رسم",
+    "wD": "راسم",
+    "question": "صنع:صانع :: رسم:?",
+    "answer": "راسم"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "بحث",
+    "wB": "مبحوث",
+    "wC": "درس",
+    "wD": "مدروس",
+    "question": "بحث:مبحوث :: درس:?",
+    "answer": "مدروس"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "طلب",
+    "wB": "مطلوب",
+    "wC": "قصد",
+    "wD": "مقصود",
+    "question": "طلب:مطلوب :: قصد:?",
+    "answer": "مقصود"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "بعد",
+    "wB": "بعيد",
+    "wC": "شرف",
+    "wD": "شريف",
+    "question": "بعد:بعيد :: شرف:?",
+    "answer": "شريف"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "كتب",
+    "wB": "مكتوب",
+    "wC": "رسم",
+    "wD": "مرسوم",
+    "question": "كتب:مكتوب :: رسم:?",
+    "answer": "مرسوم"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "نظم",
+    "wB": "تنظيم",
+    "wC": "علم",
+    "wD": "تعليم",
+    "question": "نظم:تنظيم :: علم:?",
+    "answer": "تعليم"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "علم",
+    "wB": "تعليم",
+    "wC": "درب",
+    "wD": "تدريب",
+    "question": "علم:تعليم :: درب:?",
+    "answer": "تدريب"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "سكن",
+    "wB": "مسكون",
+    "wC": "صنع",
+    "wD": "مصنوع",
+    "question": "سكن:مسكون :: صنع:?",
+    "answer": "مصنوع"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "صغر",
+    "wB": "صغير",
+    "wC": "قرب",
+    "wD": "قريب",
+    "question": "صغر:صغير :: قرب:?",
+    "answer": "قريب"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "درس",
+    "wB": "مدروس",
+    "wC": "صنع",
+    "wD": "مصنوع",
+    "question": "درس:مدروس :: صنع:?",
+    "answer": "مصنوع"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "كشف",
+    "wB": "مكشوف",
+    "wC": "نشر",
+    "wD": "منشور",
+    "question": "كشف:مكشوف :: نشر:?",
+    "answer": "منشور"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "شرف",
+    "wB": "شريف",
+    "wC": "قرب",
+    "wD": "قريب",
+    "question": "شرف:شريف :: قرب:?",
+    "answer": "قريب"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "طالب",
+    "wB": "مطلوب",
+    "wC": "ناقل",
+    "wD": "منقول",
+    "question": "طالب:مطلوب :: ناقل:?",
+    "answer": "منقول"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "رسم",
+    "wB": "راسم",
+    "wC": "كشف",
+    "wD": "كاشف",
+    "question": "رسم:راسم :: كشف:?",
+    "answer": "كاشف"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "كبير",
+    "wB": "أكبر",
+    "wC": "حسن",
+    "wD": "أحسن",
+    "question": "كبير:أكبر :: حسن:?",
+    "answer": "أحسن"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "بحث",
+    "wB": "باحث",
+    "wC": "رسم",
+    "wD": "راسم",
+    "question": "بحث:باحث :: رسم:?",
+    "answer": "راسم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "درس",
+    "wB": "دارس",
+    "wC": "نقل",
+    "wD": "ناقل",
+    "question": "درس:دارس :: نقل:?",
+    "answer": "ناقل"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "حفظ",
+    "wB": "محفوظ",
+    "wC": "نقل",
+    "wD": "منقول",
+    "question": "حفظ:محفوظ :: نقل:?",
+    "answer": "منقول"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "صنع",
+    "wB": "مصنوع",
+    "wC": "حفظ",
+    "wD": "محفوظ",
+    "question": "صنع:مصنوع :: حفظ:?",
+    "answer": "محفوظ"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "ظهر",
+    "wB": "إظهار",
+    "wC": "حضر",
+    "wD": "إحضار",
+    "question": "ظهر:إظهار :: حضر:?",
+    "answer": "إحضار"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "خرج",
+    "wB": "مخرج",
+    "wC": "دخل",
+    "wD": "مدخل",
+    "question": "خرج:مخرج :: دخل:?",
+    "answer": "مدخل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "دخل",
+    "wB": "داخل",
+    "wC": "ظهر",
+    "wD": "ظاهر",
+    "question": "دخل:داخل :: ظهر:?",
+    "answer": "ظاهر"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "نزل",
+    "wB": "إنزال",
+    "wC": "نجز",
+    "wD": "إنجاز",
+    "question": "نزل:إنزال :: نجز:?",
+    "answer": "إنجاز"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "لعب",
+    "wB": "ملعب",
+    "wC": "طبخ",
+    "wD": "مطبخ",
+    "question": "لعب:ملعب :: طبخ:?",
+    "answer": "مطبخ"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "رسم",
+    "wB": "راسم",
+    "wC": "دخل",
+    "wD": "داخل",
+    "question": "رسم:راسم :: دخل:?",
+    "answer": "داخل"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "رجع",
+    "wB": "استرجع",
+    "wC": "عرض",
+    "wD": "استعرض",
+    "question": "رجع:استرجع :: عرض:?",
+    "answer": "استعرض"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "قدر",
+    "wB": "تقدير",
+    "wC": "نظم",
+    "wD": "تنظيم",
+    "question": "قدر:تقدير :: نظم:?",
+    "answer": "تنظيم"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "عظم",
+    "wB": "أعظم",
+    "wC": "قديم",
+    "wD": "أقدم",
+    "question": "عظم:أعظم :: قديم:?",
+    "answer": "أقدم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نزل",
+    "wB": "نازل",
+    "wC": "سكن",
+    "wD": "ساكن",
+    "question": "نزل:نازل :: سكن:?",
+    "answer": "ساكن"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "درس",
+    "wB": "دارس",
+    "wC": "كشف",
+    "wD": "كاشف",
+    "question": "درس:دارس :: كشف:?",
+    "answer": "كاشف"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "عمل",
+    "wB": "عامل",
+    "wC": "حضر",
+    "wD": "حاضر",
+    "question": "عمل:عامل :: حضر:?",
+    "answer": "حاضر"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "حضر",
+    "wB": "استحضر",
+    "wC": "رجع",
+    "wD": "استرجع",
+    "question": "حضر:استحضر :: رجع:?",
+    "answer": "استرجع"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "حكم",
+    "wB": "حاكم",
+    "wC": "طلب",
+    "wD": "طالب",
+    "question": "حكم:حاكم :: طلب:?",
+    "answer": "طالب"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "فكر",
+    "wB": "تفكير",
+    "wC": "حقق",
+    "wD": "تحقيق",
+    "question": "فكر:تفكير :: حقق:?",
+    "answer": "تحقيق"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نزل",
+    "wB": "نازل",
+    "wC": "شهد",
+    "wD": "شاهد",
+    "question": "نزل:نازل :: شهد:?",
+    "answer": "شاهد"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "جمع",
+    "wB": "جامع",
+    "wC": "درس",
+    "wD": "دارس",
+    "question": "جمع:جامع :: درس:?",
+    "answer": "دارس"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "طلب",
+    "wB": "طالب",
+    "wC": "بحث",
+    "wD": "باحث",
+    "question": "طلب:طالب :: بحث:?",
+    "answer": "باحث"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "قتل",
+    "wB": "قاتل",
+    "wC": "ظهر",
+    "wD": "ظاهر",
+    "question": "قتل:قاتل :: ظهر:?",
+    "answer": "ظاهر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "ظهر",
+    "wB": "ظاهر",
+    "wC": "طلب",
+    "wD": "طالب",
+    "question": "ظهر:ظاهر :: طلب:?",
+    "answer": "طالب"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "خرج",
+    "wB": "إخراج",
+    "wC": "عرض",
+    "wD": "إعراض",
+    "question": "خرج:إخراج :: عرض:?",
+    "answer": "إعراض"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نقل",
+    "wB": "ناقل",
+    "wC": "كشف",
+    "wD": "كاشف",
+    "question": "نقل:ناقل :: كشف:?",
+    "answer": "كاشف"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "نشر",
+    "wB": "منشور",
+    "wC": "صنع",
+    "wD": "مصنوع",
+    "question": "نشر:منشور :: صنع:?",
+    "answer": "مصنوع"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "حسن",
+    "wB": "أحسن",
+    "wC": "قديم",
+    "wD": "أقدم",
+    "question": "حسن:أحسن :: قديم:?",
+    "answer": "أقدم"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "عرض",
+    "wB": "استعرض",
+    "wC": "غفر",
+    "wD": "استغفر",
+    "question": "عرض:استعرض :: غفر:?",
+    "answer": "استغفر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "درس",
+    "wB": "دارس",
+    "wC": "قتل",
+    "wD": "قاتل",
+    "question": "درس:دارس :: قتل:?",
+    "answer": "قاتل"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "ناقل",
+    "wB": "منقول",
+    "wC": "طالب",
+    "wD": "مطلوب",
+    "question": "ناقل:منقول :: طالب:?",
+    "answer": "مطلوب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "طلب",
+    "wB": "طالب",
+    "wC": "حضر",
+    "wD": "حاضر",
+    "question": "طلب:طالب :: حضر:?",
+    "answer": "حاضر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نزل",
+    "wB": "نازل",
+    "wC": "نشر",
+    "wD": "ناشر",
+    "question": "نزل:نازل :: نشر:?",
+    "answer": "ناشر"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "عظم",
+    "wB": "عظيم",
+    "wC": "كبر",
+    "wD": "كبير",
+    "question": "عظم:عظيم :: كبر:?",
+    "answer": "كبير"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "غفر",
+    "wB": "استغفر",
+    "wC": "خدم",
+    "wD": "استخدم",
+    "question": "غفر:استغفر :: خدم:?",
+    "answer": "استخدم"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "صنع",
+    "wB": "مصنوع",
+    "wC": "كتب",
+    "wD": "مكتوب",
+    "question": "صنع:مصنوع :: كتب:?",
+    "answer": "مكتوب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نزل",
+    "wB": "نازل",
+    "wC": "خرج",
+    "wD": "خارج",
+    "question": "نزل:نازل :: خرج:?",
+    "answer": "خارج"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "كشف",
+    "wB": "كاشف",
+    "wC": "نشر",
+    "wD": "ناشر",
+    "question": "كشف:كاشف :: نشر:?",
+    "answer": "ناشر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "قتل",
+    "wB": "قاتل",
+    "wC": "نشر",
+    "wD": "ناشر",
+    "question": "قتل:قاتل :: نشر:?",
+    "answer": "ناشر"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "بحث",
+    "wB": "مبحوث",
+    "wC": "حفظ",
+    "wD": "محفوظ",
+    "question": "بحث:مبحوث :: حفظ:?",
+    "answer": "محفوظ"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "صغر",
+    "wB": "صغير",
+    "wC": "شرف",
+    "wD": "شريف",
+    "question": "صغر:صغير :: شرف:?",
+    "answer": "شريف"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نقل",
+    "wB": "ناقل",
+    "wC": "رسم",
+    "wD": "راسم",
+    "question": "نقل:ناقل :: رسم:?",
+    "answer": "راسم"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "دخل",
+    "wB": "مدخل",
+    "wC": "سكن",
+    "wD": "مسكن",
+    "question": "دخل:مدخل :: سكن:?",
+    "answer": "مسكن"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "طلب",
+    "wB": "طالب",
+    "wC": "كتب",
+    "wD": "كاتب",
+    "question": "طلب:طالب :: كتب:?",
+    "answer": "كاتب"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "عمل",
+    "wB": "إعمال",
+    "wC": "عرض",
+    "wD": "إعراض",
+    "question": "عمل:إعمال :: عرض:?",
+    "answer": "إعراض"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "كشف",
+    "wB": "كاشف",
+    "wC": "ظهر",
+    "wD": "ظاهر",
+    "question": "كشف:كاشف :: ظهر:?",
+    "answer": "ظاهر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "شهد",
+    "wB": "شاهد",
+    "wC": "عمل",
+    "wD": "عامل",
+    "question": "شهد:شاهد :: عمل:?",
+    "answer": "عامل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "جمع",
+    "wB": "جامع",
+    "wC": "صنع",
+    "wD": "صانع",
+    "question": "جمع:جامع :: صنع:?",
+    "answer": "صانع"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "سكن",
+    "wB": "ساكن",
+    "wC": "رسم",
+    "wD": "راسم",
+    "question": "سكن:ساكن :: رسم:?",
+    "answer": "راسم"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "خرج",
+    "wB": "استخرج",
+    "wC": "خدم",
+    "wD": "استخدم",
+    "question": "خرج:استخرج :: خدم:?",
+    "answer": "استخدم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "حكم",
+    "wB": "حاكم",
+    "wC": "خرج",
+    "wD": "خارج",
+    "question": "حكم:حاكم :: خرج:?",
+    "answer": "خارج"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "قصد",
+    "wB": "مقصود",
+    "wC": "سكن",
+    "wD": "مسكون",
+    "question": "قصد:مقصود :: سكن:?",
+    "answer": "مسكون"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "حفظ",
+    "wB": "محفوظ",
+    "wC": "سكن",
+    "wD": "مسكون",
+    "question": "حفظ:محفوظ :: سكن:?",
+    "answer": "مسكون"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "درس",
+    "wB": "دارس",
+    "wC": "رسم",
+    "wD": "راسم",
+    "question": "درس:دارس :: رسم:?",
+    "answer": "راسم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نقل",
+    "wB": "ناقل",
+    "wC": "نزل",
+    "wD": "نازل",
+    "question": "نقل:ناقل :: نزل:?",
+    "answer": "نازل"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "دخل",
+    "wB": "مدخل",
+    "wC": "صنع",
+    "wD": "مصنع",
+    "question": "دخل:مدخل :: صنع:?",
+    "answer": "مصنع"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نشر",
+    "wB": "ناشر",
+    "wC": "عمل",
+    "wD": "عامل",
+    "question": "نشر:ناشر :: عمل:?",
+    "answer": "عامل"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "سكن",
+    "wB": "مسكون",
+    "wC": "حفظ",
+    "wD": "محفوظ",
+    "question": "سكن:مسكون :: حفظ:?",
+    "answer": "محفوظ"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "نجز",
+    "wB": "إنجاز",
+    "wC": "خرج",
+    "wD": "إخراج",
+    "question": "نجز:إنجاز :: خرج:?",
+    "answer": "إخراج"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "صنع",
+    "wB": "مصنوع",
+    "wC": "بحث",
+    "wD": "مبحوث",
+    "question": "صنع:مصنوع :: بحث:?",
+    "answer": "مبحوث"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "بحث",
+    "wB": "باحث",
+    "wC": "دخل",
+    "wD": "داخل",
+    "question": "بحث:باحث :: دخل:?",
+    "answer": "داخل"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "سكن",
+    "wB": "مسكن",
+    "wC": "كتب",
+    "wD": "مكتب",
+    "question": "سكن:مسكن :: كتب:?",
+    "answer": "مكتب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "خرج",
+    "wB": "خارج",
+    "wC": "نشر",
+    "wD": "ناشر",
+    "question": "خرج:خارج :: نشر:?",
+    "answer": "ناشر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "عمل",
+    "wB": "عامل",
+    "wC": "صنع",
+    "wD": "صانع",
+    "question": "عمل:عامل :: صنع:?",
+    "answer": "صانع"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "بحث",
+    "wB": "باحث",
+    "wC": "نقل",
+    "wD": "ناقل",
+    "question": "بحث:باحث :: نقل:?",
+    "answer": "ناقل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "حكم",
+    "wB": "حاكم",
+    "wC": "كشف",
+    "wD": "كاشف",
+    "question": "حكم:حاكم :: كشف:?",
+    "answer": "كاشف"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "غفر",
+    "wB": "استغفر",
+    "wC": "حسن",
+    "wD": "استحسن",
+    "question": "غفر:استغفر :: حسن:?",
+    "answer": "استحسن"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "طلب",
+    "wB": "مطلوب",
+    "wC": "نشر",
+    "wD": "منشور",
+    "question": "طلب:مطلوب :: نشر:?",
+    "answer": "منشور"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "نزل",
+    "wB": "منزل",
+    "wC": "سكن",
+    "wD": "مسكن",
+    "question": "نزل:منزل :: سكن:?",
+    "answer": "مسكن"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "حضر",
+    "wB": "استحضر",
+    "wC": "خرج",
+    "wD": "استخرج",
+    "question": "حضر:استحضر :: خرج:?",
+    "answer": "استخرج"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "راسم",
+    "wB": "مرسوم",
+    "wC": "كاشف",
+    "wD": "مكشوف",
+    "question": "راسم:مرسوم :: كاشف:?",
+    "answer": "مكشوف"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "خرج",
+    "wB": "إخراج",
+    "wC": "نزل",
+    "wD": "إنزال",
+    "question": "خرج:إخراج :: نزل:?",
+    "answer": "إنزال"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "حفظ",
+    "wB": "محفوظ",
+    "wC": "طلب",
+    "wD": "مطلوب",
+    "question": "حفظ:محفوظ :: طلب:?",
+    "answer": "مطلوب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "سكن",
+    "wB": "ساكن",
+    "wC": "قتل",
+    "wD": "قاتل",
+    "question": "سكن:ساكن :: قتل:?",
+    "answer": "قاتل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "درس",
+    "wB": "دارس",
+    "wC": "طلب",
+    "wD": "طالب",
+    "question": "درس:دارس :: طلب:?",
+    "answer": "طالب"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "ناشر",
+    "wB": "منشور",
+    "wC": "كاشف",
+    "wD": "مكشوف",
+    "question": "ناشر:منشور :: كاشف:?",
+    "answer": "مكشوف"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "طبخ",
+    "wB": "مطبخ",
+    "wC": "كتب",
+    "wD": "مكتب",
+    "question": "طبخ:مطبخ :: كتب:?",
+    "answer": "مكتب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "بحث",
+    "wB": "باحث",
+    "wC": "شهد",
+    "wD": "شاهد",
+    "question": "بحث:باحث :: شهد:?",
+    "answer": "شاهد"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "عرض",
+    "wB": "إعراض",
+    "wC": "ظهر",
+    "wD": "إظهار",
+    "question": "عرض:إعراض :: ظهر:?",
+    "answer": "إظهار"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "حسن",
+    "wB": "استحسن",
+    "wC": "حضر",
+    "wD": "استحضر",
+    "question": "حسن:استحسن :: حضر:?",
+    "answer": "استحضر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "طلب",
+    "wB": "طالب",
+    "wC": "عمل",
+    "wD": "عامل",
+    "question": "طلب:طالب :: عمل:?",
+    "answer": "عامل"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "درس",
+    "wB": "مدروس",
+    "wC": "حفظ",
+    "wD": "محفوظ",
+    "question": "درس:مدروس :: حفظ:?",
+    "answer": "محفوظ"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "بحث",
+    "wB": "باحث",
+    "wC": "حكم",
+    "wD": "حاكم",
+    "question": "بحث:باحث :: حكم:?",
+    "answer": "حاكم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "ظهر",
+    "wB": "ظاهر",
+    "wC": "كتب",
+    "wD": "كاتب",
+    "question": "ظهر:ظاهر :: كتب:?",
+    "answer": "كاتب"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "حضر",
+    "wB": "إحضار",
+    "wC": "نزل",
+    "wD": "إنزال",
+    "question": "حضر:إحضار :: نزل:?",
+    "answer": "إنزال"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "نظم",
+    "wB": "تنظيم",
+    "wC": "قسم",
+    "wD": "تقسيم",
+    "question": "نظم:تنظيم :: قسم:?",
+    "answer": "تقسيم"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "درب",
+    "wB": "تدريب",
+    "wC": "درس",
+    "wD": "تدريس",
+    "question": "درب:تدريب :: درس:?",
+    "answer": "تدريس"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "طلب",
+    "wB": "مطلوب",
+    "wC": "رسم",
+    "wD": "مرسوم",
+    "question": "طلب:مطلوب :: رسم:?",
+    "answer": "مرسوم"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "نزل",
+    "wB": "منزل",
+    "wC": "حضر",
+    "wD": "محضر",
+    "question": "نزل:منزل :: حضر:?",
+    "answer": "محضر"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "دخل",
+    "wB": "إدخال",
+    "wC": "حضر",
+    "wD": "إحضار",
+    "question": "دخل:إدخال :: حضر:?",
+    "answer": "إحضار"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "ظهر",
+    "wB": "ظاهر",
+    "wC": "نشر",
+    "wD": "ناشر",
+    "question": "ظهر:ظاهر :: نشر:?",
+    "answer": "ناشر"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "حضر",
+    "wB": "استحضر",
+    "wC": "حسن",
+    "wD": "استحسن",
+    "question": "حضر:استحضر :: حسن:?",
+    "answer": "استحسن"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "عمل",
+    "wB": "عامل",
+    "wC": "درس",
+    "wD": "دارس",
+    "question": "عمل:عامل :: درس:?",
+    "answer": "دارس"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "عمل",
+    "wB": "عامل",
+    "wC": "سكن",
+    "wD": "ساكن",
+    "question": "عمل:عامل :: سكن:?",
+    "answer": "ساكن"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "شهد",
+    "wB": "شاهد",
+    "wC": "نزل",
+    "wD": "نازل",
+    "question": "شهد:شاهد :: نزل:?",
+    "answer": "نازل"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "حقق",
+    "wB": "تحقيق",
+    "wC": "قدر",
+    "wD": "تقدير",
+    "question": "حقق:تحقيق :: قدر:?",
+    "answer": "تقدير"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "بعد",
+    "wB": "أبعد",
+    "wC": "شريف",
+    "wD": "أشرف",
+    "question": "بعد:أبعد :: شريف:?",
+    "answer": "أشرف"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "كشف",
+    "wB": "كاشف",
+    "wC": "بحث",
+    "wD": "باحث",
+    "question": "كشف:كاشف :: بحث:?",
+    "answer": "باحث"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "نظم",
+    "wB": "تنظيم",
+    "wC": "فكر",
+    "wD": "تفكير",
+    "question": "نظم:تنظيم :: فكر:?",
+    "answer": "تفكير"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "نشر",
+    "wB": "منشور",
+    "wC": "حفظ",
+    "wD": "محفوظ",
+    "question": "نشر:منشور :: حفظ:?",
+    "answer": "محفوظ"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "درس",
+    "wB": "تدريس",
+    "wC": "قدر",
+    "wD": "تقدير",
+    "question": "درس:تدريس :: قدر:?",
+    "answer": "تقدير"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "طلب",
+    "wB": "مطلوب",
+    "wC": "كشف",
+    "wD": "مكشوف",
+    "question": "طلب:مطلوب :: كشف:?",
+    "answer": "مكشوف"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "عرض",
+    "wB": "إعراض",
+    "wC": "نزل",
+    "wD": "إنزال",
+    "question": "عرض:إعراض :: نزل:?",
+    "answer": "إنزال"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "لعب",
+    "wB": "ملعب",
+    "wC": "صنع",
+    "wD": "مصنع",
+    "question": "لعب:ملعب :: صنع:?",
+    "answer": "مصنع"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "علم",
+    "wB": "تعليم",
+    "wC": "قدر",
+    "wD": "تقدير",
+    "question": "علم:تعليم :: قدر:?",
+    "answer": "تقدير"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "رحم",
+    "wB": "رحيم",
+    "wC": "كبر",
+    "wD": "كبير",
+    "question": "رحم:رحيم :: كبر:?",
+    "answer": "كبير"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نشر",
+    "wB": "ناشر",
+    "wC": "كشف",
+    "wD": "كاشف",
+    "question": "نشر:ناشر :: كشف:?",
+    "answer": "كاشف"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "رسم",
+    "wB": "راسم",
+    "wC": "شهد",
+    "wD": "شاهد",
+    "question": "رسم:راسم :: شهد:?",
+    "answer": "شاهد"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "عظم",
+    "wB": "أعظم",
+    "wC": "كبير",
+    "wD": "أكبر",
+    "question": "عظم:أعظم :: كبير:?",
+    "answer": "أكبر"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "قصد",
+    "wB": "مقصود",
+    "wC": "حفظ",
+    "wD": "محفوظ",
+    "question": "قصد:مقصود :: حفظ:?",
+    "answer": "محفوظ"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "بعد",
+    "wB": "بعيد",
+    "wC": "صغر",
+    "wD": "صغير",
+    "question": "بعد:بعيد :: صغر:?",
+    "answer": "صغير"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "كاتب",
+    "wB": "مكتوب",
+    "wC": "ناشر",
+    "wD": "منشور",
+    "question": "كاتب:مكتوب :: ناشر:?",
+    "answer": "منشور"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "كتب",
+    "wB": "مكتوب",
+    "wC": "طلب",
+    "wD": "مطلوب",
+    "question": "كتب:مكتوب :: طلب:?",
+    "answer": "مطلوب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "كشف",
+    "wB": "كاشف",
+    "wC": "كتب",
+    "wD": "كاتب",
+    "question": "كشف:كاشف :: كتب:?",
+    "answer": "كاتب"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "طلب",
+    "wB": "مطلوب",
+    "wC": "صنع",
+    "wD": "مصنوع",
+    "question": "طلب:مطلوب :: صنع:?",
+    "answer": "مصنوع"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "خرج",
+    "wB": "خارج",
+    "wC": "طلب",
+    "wD": "طالب",
+    "question": "خرج:خارج :: طلب:?",
+    "answer": "طالب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "قتل",
+    "wB": "قاتل",
+    "wC": "عمل",
+    "wD": "عامل",
+    "question": "قتل:قاتل :: عمل:?",
+    "answer": "عامل"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "خرج",
+    "wB": "استخرج",
+    "wC": "حسن",
+    "wD": "استحسن",
+    "question": "خرج:استخرج :: حسن:?",
+    "answer": "استحسن"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "خرج",
+    "wB": "مخرج",
+    "wC": "حضر",
+    "wD": "محضر",
+    "question": "خرج:مخرج :: حضر:?",
+    "answer": "محضر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "عمل",
+    "wB": "عامل",
+    "wC": "قتل",
+    "wD": "قاتل",
+    "question": "عمل:عامل :: قتل:?",
+    "answer": "قاتل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "قتل",
+    "wB": "قاتل",
+    "wC": "دخل",
+    "wD": "داخل",
+    "question": "قتل:قاتل :: دخل:?",
+    "answer": "داخل"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "حسن",
+    "wB": "أحسن",
+    "wC": "قريب",
+    "wD": "أقرب",
+    "question": "حسن:أحسن :: قريب:?",
+    "answer": "أقرب"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "درب",
+    "wB": "تدريب",
+    "wC": "فكر",
+    "wD": "تفكير",
+    "question": "درب:تدريب :: فكر:?",
+    "answer": "تفكير"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نزل",
+    "wB": "نازل",
+    "wC": "طلب",
+    "wD": "طالب",
+    "question": "نزل:نازل :: طلب:?",
+    "answer": "طالب"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "بعد",
+    "wB": "بعيد",
+    "wC": "رحم",
+    "wD": "رحيم",
+    "question": "بعد:بعيد :: رحم:?",
+    "answer": "رحيم"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "شريف",
+    "wB": "أشرف",
+    "wC": "قديم",
+    "wD": "أقدم",
+    "question": "شريف:أشرف :: قديم:?",
+    "answer": "أقدم"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "بحث",
+    "wB": "مبحوث",
+    "wC": "كتب",
+    "wD": "مكتوب",
+    "question": "بحث:مبحوث :: كتب:?",
+    "answer": "مكتوب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "ظهر",
+    "wB": "ظاهر",
+    "wC": "حضر",
+    "wD": "حاضر",
+    "question": "ظهر:ظاهر :: حضر:?",
+    "answer": "حاضر"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "درس",
+    "wB": "مدروس",
+    "wC": "كشف",
+    "wD": "مكشوف",
+    "question": "درس:مدروس :: كشف:?",
+    "answer": "مكشوف"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "قديم",
+    "wB": "أقدم",
+    "wC": "عظم",
+    "wD": "أعظم",
+    "question": "قديم:أقدم :: عظم:?",
+    "answer": "أعظم"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "صانع",
+    "wB": "مصنوع",
+    "wC": "دارس",
+    "wD": "مدروس",
+    "question": "صانع:مصنوع :: دارس:?",
+    "answer": "مدروس"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "حكم",
+    "wB": "حاكم",
+    "wC": "صنع",
+    "wD": "صانع",
+    "question": "حكم:حاكم :: صنع:?",
+    "answer": "صانع"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "كشف",
+    "wB": "كاشف",
+    "wC": "خرج",
+    "wD": "خارج",
+    "question": "كشف:كاشف :: خرج:?",
+    "answer": "خارج"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "خرج",
+    "wB": "مخرج",
+    "wC": "نزل",
+    "wD": "منزل",
+    "question": "خرج:مخرج :: نزل:?",
+    "answer": "منزل"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "نجز",
+    "wB": "إنجاز",
+    "wC": "حضر",
+    "wD": "إحضار",
+    "question": "نجز:إنجاز :: حضر:?",
+    "answer": "إحضار"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نشر",
+    "wB": "ناشر",
+    "wC": "ظهر",
+    "wD": "ظاهر",
+    "question": "نشر:ناشر :: ظهر:?",
+    "answer": "ظاهر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "خرج",
+    "wB": "خارج",
+    "wC": "سكن",
+    "wD": "ساكن",
+    "question": "خرج:خارج :: سكن:?",
+    "answer": "ساكن"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "رجع",
+    "wB": "استرجع",
+    "wC": "حضر",
+    "wD": "استحضر",
+    "question": "رجع:استرجع :: حضر:?",
+    "answer": "استحضر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "طلب",
+    "wB": "طالب",
+    "wC": "حكم",
+    "wD": "حاكم",
+    "question": "طلب:طالب :: حكم:?",
+    "answer": "حاكم"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "نقل",
+    "wB": "منقول",
+    "wC": "حفظ",
+    "wD": "محفوظ",
+    "question": "نقل:منقول :: حفظ:?",
+    "answer": "محفوظ"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "دخل",
+    "wB": "داخل",
+    "wC": "بحث",
+    "wD": "باحث",
+    "question": "دخل:داخل :: بحث:?",
+    "answer": "باحث"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "عمل",
+    "wB": "عامل",
+    "wC": "جمع",
+    "wD": "جامع",
+    "question": "عمل:عامل :: جمع:?",
+    "answer": "جامع"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "نزل",
+    "wB": "إنزال",
+    "wC": "ظهر",
+    "wD": "إظهار",
+    "question": "نزل:إنزال :: ظهر:?",
+    "answer": "إظهار"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "نكر",
+    "wB": "استنكر",
+    "wC": "خدم",
+    "wD": "استخدم",
+    "question": "نكر:استنكر :: خدم:?",
+    "answer": "استخدم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "حضر",
+    "wB": "حاضر",
+    "wC": "ظهر",
+    "wD": "ظاهر",
+    "question": "حضر:حاضر :: ظهر:?",
+    "answer": "ظاهر"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "بعد",
+    "wB": "أبعد",
+    "wC": "كبير",
+    "wD": "أكبر",
+    "question": "بعد:أبعد :: كبير:?",
+    "answer": "أكبر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "عمل",
+    "wB": "عامل",
+    "wC": "خرج",
+    "wD": "خارج",
+    "question": "عمل:عامل :: خرج:?",
+    "answer": "خارج"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "حقق",
+    "wB": "تحقيق",
+    "wC": "درس",
+    "wD": "تدريس",
+    "question": "حقق:تحقيق :: درس:?",
+    "answer": "تدريس"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "جمع",
+    "wB": "جامع",
+    "wC": "رسم",
+    "wD": "راسم",
+    "question": "جمع:جامع :: رسم:?",
+    "answer": "راسم"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "قدر",
+    "wB": "تقدير",
+    "wC": "فكر",
+    "wD": "تفكير",
+    "question": "قدر:تقدير :: فكر:?",
+    "answer": "تفكير"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "بعد",
+    "wB": "أبعد",
+    "wC": "صغير",
+    "wD": "أصغر",
+    "question": "بعد:أبعد :: صغير:?",
+    "answer": "أصغر"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "كتب",
+    "wB": "مكتب",
+    "wC": "صنع",
+    "wD": "مصنع",
+    "question": "كتب:مكتب :: صنع:?",
+    "answer": "مصنع"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "كاشف",
+    "wB": "مكشوف",
+    "wC": "ناقل",
+    "wD": "منقول",
+    "question": "كاشف:مكشوف :: ناقل:?",
+    "answer": "منقول"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "عرض",
+    "wB": "معرض",
+    "wC": "نزل",
+    "wD": "منزل",
+    "question": "عرض:معرض :: نزل:?",
+    "answer": "منزل"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "ناقل",
+    "wB": "منقول",
+    "wC": "كاتب",
+    "wD": "مكتوب",
+    "question": "ناقل:منقول :: كاتب:?",
+    "answer": "مكتوب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "حضر",
+    "wB": "حاضر",
+    "wC": "نزل",
+    "wD": "نازل",
+    "question": "حضر:حاضر :: نزل:?",
+    "answer": "نازل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "بحث",
+    "wB": "باحث",
+    "wC": "درس",
+    "wD": "دارس",
+    "question": "بحث:باحث :: درس:?",
+    "answer": "دارس"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "نشر",
+    "wB": "منشور",
+    "wC": "قصد",
+    "wD": "مقصود",
+    "question": "نشر:منشور :: قصد:?",
+    "answer": "مقصود"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "ظهر",
+    "wB": "ظاهر",
+    "wC": "كشف",
+    "wD": "كاشف",
+    "question": "ظهر:ظاهر :: كشف:?",
+    "answer": "كاشف"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "نقل",
+    "wB": "منقول",
+    "wC": "نشر",
+    "wD": "منشور",
+    "question": "نقل:منقول :: نشر:?",
+    "answer": "منشور"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "عرض",
+    "wB": "معرض",
+    "wC": "سكن",
+    "wD": "مسكن",
+    "question": "عرض:معرض :: سكن:?",
+    "answer": "مسكن"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "حكم",
+    "wB": "حاكم",
+    "wC": "سكن",
+    "wD": "ساكن",
+    "question": "حكم:حاكم :: سكن:?",
+    "answer": "ساكن"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "قريب",
+    "wB": "أقرب",
+    "wC": "صغير",
+    "wD": "أصغر",
+    "question": "قريب:أقرب :: صغير:?",
+    "answer": "أصغر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "سكن",
+    "wB": "ساكن",
+    "wC": "ظهر",
+    "wD": "ظاهر",
+    "question": "سكن:ساكن :: ظهر:?",
+    "answer": "ظاهر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "خرج",
+    "wB": "خارج",
+    "wC": "درس",
+    "wD": "دارس",
+    "question": "خرج:خارج :: درس:?",
+    "answer": "دارس"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "سكن",
+    "wB": "مسكن",
+    "wC": "لعب",
+    "wD": "ملعب",
+    "question": "سكن:مسكن :: لعب:?",
+    "answer": "ملعب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "حكم",
+    "wB": "حاكم",
+    "wC": "قتل",
+    "wD": "قاتل",
+    "question": "حكم:حاكم :: قتل:?",
+    "answer": "قاتل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "خرج",
+    "wB": "خارج",
+    "wC": "كتب",
+    "wD": "كاتب",
+    "question": "خرج:خارج :: كتب:?",
+    "answer": "كاتب"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "رسم",
+    "wB": "مرسوم",
+    "wC": "سكن",
+    "wD": "مسكون",
+    "question": "رسم:مرسوم :: سكن:?",
+    "answer": "مسكون"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "طلب",
+    "wB": "طالب",
+    "wC": "ظهر",
+    "wD": "ظاهر",
+    "question": "طلب:طالب :: ظهر:?",
+    "answer": "ظاهر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نزل",
+    "wB": "نازل",
+    "wC": "صنع",
+    "wD": "صانع",
+    "question": "نزل:نازل :: صنع:?",
+    "answer": "صانع"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "حفظ",
+    "wB": "محفوظ",
+    "wC": "صنع",
+    "wD": "مصنوع",
+    "question": "حفظ:محفوظ :: صنع:?",
+    "answer": "مصنوع"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "شرف",
+    "wB": "شريف",
+    "wC": "صغر",
+    "wD": "صغير",
+    "question": "شرف:شريف :: صغر:?",
+    "answer": "صغير"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "جمع",
+    "wB": "جامع",
+    "wC": "خرج",
+    "wD": "خارج",
+    "question": "جمع:جامع :: خرج:?",
+    "answer": "خارج"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "شرف",
+    "wB": "شريف",
+    "wC": "بعد",
+    "wD": "بعيد",
+    "question": "شرف:شريف :: بعد:?",
+    "answer": "بعيد"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "عمل",
+    "wB": "عامل",
+    "wC": "حكم",
+    "wD": "حاكم",
+    "question": "عمل:عامل :: حكم:?",
+    "answer": "حاكم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نشر",
+    "wB": "ناشر",
+    "wC": "صنع",
+    "wD": "صانع",
+    "question": "نشر:ناشر :: صنع:?",
+    "answer": "صانع"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "طبخ",
+    "wB": "مطبخ",
+    "wC": "صنع",
+    "wD": "مصنع",
+    "question": "طبخ:مطبخ :: صنع:?",
+    "answer": "مصنع"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "رسم",
+    "wB": "راسم",
+    "wC": "صنع",
+    "wD": "صانع",
+    "question": "رسم:راسم :: صنع:?",
+    "answer": "صانع"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "طلب",
+    "wB": "طالب",
+    "wC": "دخل",
+    "wD": "داخل",
+    "question": "طلب:طالب :: دخل:?",
+    "answer": "داخل"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "عمل",
+    "wB": "إعمال",
+    "wC": "خرج",
+    "wD": "إخراج",
+    "question": "عمل:إعمال :: خرج:?",
+    "answer": "إخراج"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "ظهر",
+    "wB": "ظاهر",
+    "wC": "حكم",
+    "wD": "حاكم",
+    "question": "ظهر:ظاهر :: حكم:?",
+    "answer": "حاكم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "شهد",
+    "wB": "شاهد",
+    "wC": "حكم",
+    "wD": "حاكم",
+    "question": "شهد:شاهد :: حكم:?",
+    "answer": "حاكم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "بحث",
+    "wB": "باحث",
+    "wC": "صنع",
+    "wD": "صانع",
+    "question": "بحث:باحث :: صنع:?",
+    "answer": "صانع"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نقل",
+    "wB": "ناقل",
+    "wC": "درس",
+    "wD": "دارس",
+    "question": "نقل:ناقل :: درس:?",
+    "answer": "دارس"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "قصد",
+    "wB": "مقصود",
+    "wC": "كشف",
+    "wD": "مكشوف",
+    "question": "قصد:مقصود :: كشف:?",
+    "answer": "مكشوف"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "نقل",
+    "wB": "منقول",
+    "wC": "صنع",
+    "wD": "مصنوع",
+    "question": "نقل:منقول :: صنع:?",
+    "answer": "مصنوع"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نزل",
+    "wB": "نازل",
+    "wC": "عمل",
+    "wD": "عامل",
+    "question": "نزل:نازل :: عمل:?",
+    "answer": "عامل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نشر",
+    "wB": "ناشر",
+    "wC": "بحث",
+    "wD": "باحث",
+    "question": "نشر:ناشر :: بحث:?",
+    "answer": "باحث"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "جمع",
+    "wB": "جامع",
+    "wC": "كشف",
+    "wD": "كاشف",
+    "question": "جمع:جامع :: كشف:?",
+    "answer": "كاشف"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "سكن",
+    "wB": "مسكون",
+    "wC": "درس",
+    "wD": "مدروس",
+    "question": "سكن:مسكون :: درس:?",
+    "answer": "مدروس"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "صنع",
+    "wB": "صانع",
+    "wC": "قتل",
+    "wD": "قاتل",
+    "question": "صنع:صانع :: قتل:?",
+    "answer": "قاتل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "كشف",
+    "wB": "كاشف",
+    "wC": "سكن",
+    "wD": "ساكن",
+    "question": "كشف:كاشف :: سكن:?",
+    "answer": "ساكن"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "قتل",
+    "wB": "قاتل",
+    "wC": "خرج",
+    "wD": "خارج",
+    "question": "قتل:قاتل :: خرج:?",
+    "answer": "خارج"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "ظهر",
+    "wB": "ظاهر",
+    "wC": "عمل",
+    "wD": "عامل",
+    "question": "ظهر:ظاهر :: عمل:?",
+    "answer": "عامل"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "نزل",
+    "wB": "إنزال",
+    "wC": "دخل",
+    "wD": "إدخال",
+    "question": "نزل:إنزال :: دخل:?",
+    "answer": "إدخال"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "طلب",
+    "wB": "طالب",
+    "wC": "درس",
+    "wD": "دارس",
+    "question": "طلب:طالب :: درس:?",
+    "answer": "دارس"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "درس",
+    "wB": "دارس",
+    "wC": "حضر",
+    "wD": "حاضر",
+    "question": "درس:دارس :: حضر:?",
+    "answer": "حاضر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "رسم",
+    "wB": "راسم",
+    "wC": "حكم",
+    "wD": "حاكم",
+    "question": "رسم:راسم :: حكم:?",
+    "answer": "حاكم"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "سكن",
+    "wB": "مسكون",
+    "wC": "كشف",
+    "wD": "مكشوف",
+    "question": "سكن:مسكون :: كشف:?",
+    "answer": "مكشوف"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "خرج",
+    "wB": "إخراج",
+    "wC": "ظهر",
+    "wD": "إظهار",
+    "question": "خرج:إخراج :: ظهر:?",
+    "answer": "إظهار"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "جمع",
+    "wB": "جامع",
+    "wC": "حكم",
+    "wD": "حاكم",
+    "question": "جمع:جامع :: حكم:?",
+    "answer": "حاكم"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "قصد",
+    "wB": "مقصود",
+    "wC": "درس",
+    "wD": "مدروس",
+    "question": "قصد:مقصود :: درس:?",
+    "answer": "مدروس"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "خرج",
+    "wB": "استخرج",
+    "wC": "عرض",
+    "wD": "استعرض",
+    "question": "خرج:استخرج :: عرض:?",
+    "answer": "استعرض"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نشر",
+    "wB": "ناشر",
+    "wC": "طلب",
+    "wD": "طالب",
+    "question": "نشر:ناشر :: طلب:?",
+    "answer": "طالب"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "كشف",
+    "wB": "مكشوف",
+    "wC": "بحث",
+    "wD": "مبحوث",
+    "question": "كشف:مكشوف :: بحث:?",
+    "answer": "مبحوث"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "درس",
+    "wB": "مدروس",
+    "wC": "نقل",
+    "wD": "منقول",
+    "question": "درس:مدروس :: نقل:?",
+    "answer": "منقول"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "غفر",
+    "wB": "استغفر",
+    "wC": "حضر",
+    "wD": "استحضر",
+    "question": "غفر:استغفر :: حضر:?",
+    "answer": "استحضر"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "درس",
+    "wB": "تدريس",
+    "wC": "حقق",
+    "wD": "تحقيق",
+    "question": "درس:تدريس :: حقق:?",
+    "answer": "تحقيق"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "لعب",
+    "wB": "ملعب",
+    "wC": "دخل",
+    "wD": "مدخل",
+    "question": "لعب:ملعب :: دخل:?",
+    "answer": "مدخل"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "حفظ",
+    "wB": "محفوظ",
+    "wC": "نشر",
+    "wD": "منشور",
+    "question": "حفظ:محفوظ :: نشر:?",
+    "answer": "منشور"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "رحم",
+    "wB": "رحيم",
+    "wC": "بعد",
+    "wD": "بعيد",
+    "question": "رحم:رحيم :: بعد:?",
+    "answer": "بعيد"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "كشف",
+    "wB": "كاشف",
+    "wC": "درس",
+    "wD": "دارس",
+    "question": "كشف:كاشف :: درس:?",
+    "answer": "دارس"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "قسم",
+    "wB": "تقسيم",
+    "wC": "حقق",
+    "wD": "تحقيق",
+    "question": "قسم:تقسيم :: حقق:?",
+    "answer": "تحقيق"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "دخل",
+    "wB": "داخل",
+    "wC": "خرج",
+    "wD": "خارج",
+    "question": "دخل:داخل :: خرج:?",
+    "answer": "خارج"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "لعب",
+    "wB": "ملعب",
+    "wC": "نزل",
+    "wD": "منزل",
+    "question": "لعب:ملعب :: نزل:?",
+    "answer": "منزل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نقل",
+    "wB": "ناقل",
+    "wC": "طلب",
+    "wD": "طالب",
+    "question": "نقل:ناقل :: طلب:?",
+    "answer": "طالب"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "عمل",
+    "wB": "إعمال",
+    "wC": "نزل",
+    "wD": "إنزال",
+    "question": "عمل:إعمال :: نزل:?",
+    "answer": "إنزال"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "كرم",
+    "wB": "كريم",
+    "wC": "صغر",
+    "wD": "صغير",
+    "question": "كرم:كريم :: صغر:?",
+    "answer": "صغير"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نقل",
+    "wB": "ناقل",
+    "wC": "سكن",
+    "wD": "ساكن",
+    "question": "نقل:ناقل :: سكن:?",
+    "answer": "ساكن"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "عمل",
+    "wB": "عامل",
+    "wC": "دخل",
+    "wD": "داخل",
+    "question": "عمل:عامل :: دخل:?",
+    "answer": "داخل"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "كتب",
+    "wB": "مكتب",
+    "wC": "طبخ",
+    "wD": "مطبخ",
+    "question": "كتب:مكتب :: طبخ:?",
+    "answer": "مطبخ"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "شهد",
+    "wB": "شاهد",
+    "wC": "نقل",
+    "wD": "ناقل",
+    "question": "شهد:شاهد :: نقل:?",
+    "answer": "ناقل"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "علم",
+    "wB": "تعليم",
+    "wC": "درس",
+    "wD": "تدريس",
+    "question": "علم:تعليم :: درس:?",
+    "answer": "تدريس"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نقل",
+    "wB": "ناقل",
+    "wC": "جمع",
+    "wD": "جامع",
+    "question": "نقل:ناقل :: جمع:?",
+    "answer": "جامع"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "حقق",
+    "wB": "تحقيق",
+    "wC": "فكر",
+    "wD": "تفكير",
+    "question": "حقق:تحقيق :: فكر:?",
+    "answer": "تفكير"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "دخل",
+    "wB": "مدخل",
+    "wC": "نزل",
+    "wD": "منزل",
+    "question": "دخل:مدخل :: نزل:?",
+    "answer": "منزل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "خرج",
+    "wB": "خارج",
+    "wC": "رسم",
+    "wD": "راسم",
+    "question": "خرج:خارج :: رسم:?",
+    "answer": "راسم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "درس",
+    "wB": "دارس",
+    "wC": "شهد",
+    "wD": "شاهد",
+    "question": "درس:دارس :: شهد:?",
+    "answer": "شاهد"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "صنع",
+    "wB": "صانع",
+    "wC": "درس",
+    "wD": "دارس",
+    "question": "صنع:صانع :: درس:?",
+    "answer": "دارس"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "بحث",
+    "wB": "مبحوث",
+    "wC": "صنع",
+    "wD": "مصنوع",
+    "question": "بحث:مبحوث :: صنع:?",
+    "answer": "مصنوع"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "كتب",
+    "wB": "كاتب",
+    "wC": "نقل",
+    "wD": "ناقل",
+    "question": "كتب:كاتب :: نقل:?",
+    "answer": "ناقل"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "نكر",
+    "wB": "استنكر",
+    "wC": "رجع",
+    "wD": "استرجع",
+    "question": "نكر:استنكر :: رجع:?",
+    "answer": "استرجع"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "كبير",
+    "wB": "أكبر",
+    "wC": "قريب",
+    "wD": "أقرب",
+    "question": "كبير:أكبر :: قريب:?",
+    "answer": "أقرب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "شهد",
+    "wB": "شاهد",
+    "wC": "صنع",
+    "wD": "صانع",
+    "question": "شهد:شاهد :: صنع:?",
+    "answer": "صانع"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "عرض",
+    "wB": "معرض",
+    "wC": "حضر",
+    "wD": "محضر",
+    "question": "عرض:معرض :: حضر:?",
+    "answer": "محضر"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "حضر",
+    "wB": "محضر",
+    "wC": "كتب",
+    "wD": "مكتب",
+    "question": "حضر:محضر :: كتب:?",
+    "answer": "مكتب"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "كشف",
+    "wB": "مكشوف",
+    "wC": "رسم",
+    "wD": "مرسوم",
+    "question": "كشف:مكشوف :: رسم:?",
+    "answer": "مرسوم"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "سكن",
+    "wB": "مسكن",
+    "wC": "حضر",
+    "wD": "محضر",
+    "question": "سكن:مسكن :: حضر:?",
+    "answer": "محضر"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "كتب",
+    "wB": "مكتوب",
+    "wC": "حفظ",
+    "wD": "محفوظ",
+    "question": "كتب:مكتوب :: حفظ:?",
+    "answer": "محفوظ"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "نزل",
+    "wB": "منزل",
+    "wC": "صنع",
+    "wD": "مصنع",
+    "question": "نزل:منزل :: صنع:?",
+    "answer": "مصنع"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "دخل",
+    "wB": "داخل",
+    "wC": "نشر",
+    "wD": "ناشر",
+    "question": "دخل:داخل :: نشر:?",
+    "answer": "ناشر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "صنع",
+    "wB": "صانع",
+    "wC": "جمع",
+    "wD": "جامع",
+    "question": "صنع:صانع :: جمع:?",
+    "answer": "جامع"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نشر",
+    "wB": "ناشر",
+    "wC": "قتل",
+    "wD": "قاتل",
+    "question": "نشر:ناشر :: قتل:?",
+    "answer": "قاتل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "طلب",
+    "wB": "طالب",
+    "wC": "نشر",
+    "wD": "ناشر",
+    "question": "طلب:طالب :: نشر:?",
+    "answer": "ناشر"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "سكن",
+    "wB": "مسكن",
+    "wC": "دخل",
+    "wD": "مدخل",
+    "question": "سكن:مسكن :: دخل:?",
+    "answer": "مدخل"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "عرض",
+    "wB": "إعراض",
+    "wC": "عمل",
+    "wD": "إعمال",
+    "question": "عرض:إعراض :: عمل:?",
+    "answer": "إعمال"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "جمع",
+    "wB": "جامع",
+    "wC": "كتب",
+    "wD": "كاتب",
+    "question": "جمع:جامع :: كتب:?",
+    "answer": "كاتب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "طلب",
+    "wB": "طالب",
+    "wC": "رسم",
+    "wD": "راسم",
+    "question": "طلب:طالب :: رسم:?",
+    "answer": "راسم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "شهد",
+    "wB": "شاهد",
+    "wC": "سكن",
+    "wD": "ساكن",
+    "question": "شهد:شاهد :: سكن:?",
+    "answer": "ساكن"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "فكر",
+    "wB": "تفكير",
+    "wC": "درب",
+    "wD": "تدريب",
+    "question": "فكر:تفكير :: درب:?",
+    "answer": "تدريب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نشر",
+    "wB": "ناشر",
+    "wC": "شهد",
+    "wD": "شاهد",
+    "question": "نشر:ناشر :: شهد:?",
+    "answer": "شاهد"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "صغير",
+    "wB": "أصغر",
+    "wC": "قديم",
+    "wD": "أقدم",
+    "question": "صغير:أصغر :: قديم:?",
+    "answer": "أقدم"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "صانع",
+    "wB": "مصنوع",
+    "wC": "راسم",
+    "wD": "مرسوم",
+    "question": "صانع:مصنوع :: راسم:?",
+    "answer": "مرسوم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "عمل",
+    "wB": "عامل",
+    "wC": "رسم",
+    "wD": "راسم",
+    "question": "عمل:عامل :: رسم:?",
+    "answer": "راسم"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "نكر",
+    "wB": "استنكر",
+    "wC": "حضر",
+    "wD": "استحضر",
+    "question": "نكر:استنكر :: حضر:?",
+    "answer": "استحضر"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "عظم",
+    "wB": "عظيم",
+    "wC": "رحم",
+    "wD": "رحيم",
+    "question": "عظم:عظيم :: رحم:?",
+    "answer": "رحيم"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "دخل",
+    "wB": "إدخال",
+    "wC": "خرج",
+    "wD": "إخراج",
+    "question": "دخل:إدخال :: خرج:?",
+    "answer": "إخراج"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "حضر",
+    "wB": "محضر",
+    "wC": "لعب",
+    "wD": "ملعب",
+    "question": "حضر:محضر :: لعب:?",
+    "answer": "ملعب"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "طبخ",
+    "wB": "مطبخ",
+    "wC": "سكن",
+    "wD": "مسكن",
+    "question": "طبخ:مطبخ :: سكن:?",
+    "answer": "مسكن"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "رحم",
+    "wB": "رحيم",
+    "wC": "صغر",
+    "wD": "صغير",
+    "question": "رحم:رحيم :: صغر:?",
+    "answer": "صغير"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "حضر",
+    "wB": "استحضر",
+    "wC": "عرض",
+    "wD": "استعرض",
+    "question": "حضر:استحضر :: عرض:?",
+    "answer": "استعرض"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "شهد",
+    "wB": "شاهد",
+    "wC": "جمع",
+    "wD": "جامع",
+    "question": "شهد:شاهد :: جمع:?",
+    "answer": "جامع"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "لعب",
+    "wB": "ملعب",
+    "wC": "سكن",
+    "wD": "مسكن",
+    "question": "لعب:ملعب :: سكن:?",
+    "answer": "مسكن"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "شريف",
+    "wB": "أشرف",
+    "wC": "كبير",
+    "wD": "أكبر",
+    "question": "شريف:أشرف :: كبير:?",
+    "answer": "أكبر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "ظهر",
+    "wB": "ظاهر",
+    "wC": "صنع",
+    "wD": "صانع",
+    "question": "ظهر:ظاهر :: صنع:?",
+    "answer": "صانع"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "حسن",
+    "wB": "أحسن",
+    "wC": "شريف",
+    "wD": "أشرف",
+    "question": "حسن:أحسن :: شريف:?",
+    "answer": "أشرف"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "خدم",
+    "wB": "استخدم",
+    "wC": "حضر",
+    "wD": "استحضر",
+    "question": "خدم:استخدم :: حضر:?",
+    "answer": "استحضر"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "ناشر",
+    "wB": "منشور",
+    "wC": "صانع",
+    "wD": "مصنوع",
+    "question": "ناشر:منشور :: صانع:?",
+    "answer": "مصنوع"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "كتب",
+    "wB": "مكتب",
+    "wC": "نزل",
+    "wD": "منزل",
+    "question": "كتب:مكتب :: نزل:?",
+    "answer": "منزل"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "نظم",
+    "wB": "تنظيم",
+    "wC": "درب",
+    "wD": "تدريب",
+    "question": "نظم:تنظيم :: درب:?",
+    "answer": "تدريب"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "شريف",
+    "wB": "أشرف",
+    "wC": "حسن",
+    "wD": "أحسن",
+    "question": "شريف:أشرف :: حسن:?",
+    "answer": "أحسن"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "عمل",
+    "wB": "عامل",
+    "wC": "ظهر",
+    "wD": "ظاهر",
+    "question": "عمل:عامل :: ظهر:?",
+    "answer": "ظاهر"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "كاتب",
+    "wB": "مكتوب",
+    "wC": "ناقل",
+    "wD": "منقول",
+    "question": "كاتب:مكتوب :: ناقل:?",
+    "answer": "منقول"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "سكن",
+    "wB": "ساكن",
+    "wC": "كشف",
+    "wD": "كاشف",
+    "question": "سكن:ساكن :: كشف:?",
+    "answer": "كاشف"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "بحث",
+    "wB": "باحث",
+    "wC": "طلب",
+    "wD": "طالب",
+    "question": "بحث:باحث :: طلب:?",
+    "answer": "طالب"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "درس",
+    "wB": "مدروس",
+    "wC": "بحث",
+    "wD": "مبحوث",
+    "question": "درس:مدروس :: بحث:?",
+    "answer": "مبحوث"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "حضر",
+    "wB": "إحضار",
+    "wC": "نجز",
+    "wD": "إنجاز",
+    "question": "حضر:إحضار :: نجز:?",
+    "answer": "إنجاز"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "نشر",
+    "wB": "منشور",
+    "wC": "بحث",
+    "wD": "مبحوث",
+    "question": "نشر:منشور :: بحث:?",
+    "answer": "مبحوث"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "دارس",
+    "wB": "مدروس",
+    "wC": "صانع",
+    "wD": "مصنوع",
+    "question": "دارس:مدروس :: صانع:?",
+    "answer": "مصنوع"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "نقل",
+    "wB": "منقول",
+    "wC": "بحث",
+    "wD": "مبحوث",
+    "question": "نقل:منقول :: بحث:?",
+    "answer": "مبحوث"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "صغر",
+    "wB": "صغير",
+    "wC": "رحم",
+    "wD": "رحيم",
+    "question": "صغر:صغير :: رحم:?",
+    "answer": "رحيم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نشر",
+    "wB": "ناشر",
+    "wC": "دخل",
+    "wD": "داخل",
+    "question": "نشر:ناشر :: دخل:?",
+    "answer": "داخل"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "طالب",
+    "wB": "مطلوب",
+    "wC": "راسم",
+    "wD": "مرسوم",
+    "question": "طالب:مطلوب :: راسم:?",
+    "answer": "مرسوم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "قتل",
+    "wB": "قاتل",
+    "wC": "رسم",
+    "wD": "راسم",
+    "question": "قتل:قاتل :: رسم:?",
+    "answer": "راسم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "سكن",
+    "wB": "ساكن",
+    "wC": "بحث",
+    "wD": "باحث",
+    "question": "سكن:ساكن :: بحث:?",
+    "answer": "باحث"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "نقل",
+    "wB": "منقول",
+    "wC": "درس",
+    "wD": "مدروس",
+    "question": "نقل:منقول :: درس:?",
+    "answer": "مدروس"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "قريب",
+    "wB": "أقرب",
+    "wC": "قديم",
+    "wD": "أقدم",
+    "question": "قريب:أقرب :: قديم:?",
+    "answer": "أقدم"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "حضر",
+    "wB": "استحضر",
+    "wC": "خدم",
+    "wD": "استخدم",
+    "question": "حضر:استحضر :: خدم:?",
+    "answer": "استخدم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "بحث",
+    "wB": "باحث",
+    "wC": "كشف",
+    "wD": "كاشف",
+    "question": "بحث:باحث :: كشف:?",
+    "answer": "كاشف"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "رسم",
+    "wB": "مرسوم",
+    "wC": "بحث",
+    "wD": "مبحوث",
+    "question": "رسم:مرسوم :: بحث:?",
+    "answer": "مبحوث"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "كاشف",
+    "wB": "مكشوف",
+    "wC": "دارس",
+    "wD": "مدروس",
+    "question": "كاشف:مكشوف :: دارس:?",
+    "answer": "مدروس"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "كبر",
+    "wB": "كبير",
+    "wC": "رحم",
+    "wD": "رحيم",
+    "question": "كبر:كبير :: رحم:?",
+    "answer": "رحيم"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "كبر",
+    "wB": "كبير",
+    "wC": "عظم",
+    "wD": "عظيم",
+    "question": "كبر:كبير :: عظم:?",
+    "answer": "عظيم"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "بحث",
+    "wB": "مبحوث",
+    "wC": "نشر",
+    "wD": "منشور",
+    "question": "بحث:مبحوث :: نشر:?",
+    "answer": "منشور"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "نزل",
+    "wB": "منزل",
+    "wC": "لعب",
+    "wD": "ملعب",
+    "question": "نزل:منزل :: لعب:?",
+    "answer": "ملعب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "قتل",
+    "wB": "قاتل",
+    "wC": "نقل",
+    "wD": "ناقل",
+    "question": "قتل:قاتل :: نقل:?",
+    "answer": "ناقل"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "دارس",
+    "wB": "مدروس",
+    "wC": "ناقل",
+    "wD": "منقول",
+    "question": "دارس:مدروس :: ناقل:?",
+    "answer": "منقول"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "سكن",
+    "wB": "ساكن",
+    "wC": "صنع",
+    "wD": "صانع",
+    "question": "سكن:ساكن :: صنع:?",
+    "answer": "صانع"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "بعد",
+    "wB": "أبعد",
+    "wC": "عظم",
+    "wD": "أعظم",
+    "question": "بعد:أبعد :: عظم:?",
+    "answer": "أعظم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "سكن",
+    "wB": "ساكن",
+    "wC": "نقل",
+    "wD": "ناقل",
+    "question": "سكن:ساكن :: نقل:?",
+    "answer": "ناقل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "ظهر",
+    "wB": "ظاهر",
+    "wC": "بحث",
+    "wD": "باحث",
+    "question": "ظهر:ظاهر :: بحث:?",
+    "answer": "باحث"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "رسم",
+    "wB": "راسم",
+    "wC": "بحث",
+    "wD": "باحث",
+    "question": "رسم:راسم :: بحث:?",
+    "answer": "باحث"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "رسم",
+    "wB": "راسم",
+    "wC": "طلب",
+    "wD": "طالب",
+    "question": "رسم:راسم :: طلب:?",
+    "answer": "طالب"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "كشف",
+    "wB": "مكشوف",
+    "wC": "سكن",
+    "wD": "مسكون",
+    "question": "كشف:مكشوف :: سكن:?",
+    "answer": "مسكون"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "نظم",
+    "wB": "تنظيم",
+    "wC": "قدر",
+    "wD": "تقدير",
+    "question": "نظم:تنظيم :: قدر:?",
+    "answer": "تقدير"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "سكن",
+    "wB": "مسكون",
+    "wC": "نقل",
+    "wD": "منقول",
+    "question": "سكن:مسكون :: نقل:?",
+    "answer": "منقول"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "شريف",
+    "wB": "أشرف",
+    "wC": "قريب",
+    "wD": "أقرب",
+    "question": "شريف:أشرف :: قريب:?",
+    "answer": "أقرب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "ظهر",
+    "wB": "ظاهر",
+    "wC": "دخل",
+    "wD": "داخل",
+    "question": "ظهر:ظاهر :: دخل:?",
+    "answer": "داخل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "سكن",
+    "wB": "ساكن",
+    "wC": "نزل",
+    "wD": "نازل",
+    "question": "سكن:ساكن :: نزل:?",
+    "answer": "نازل"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "درب",
+    "wB": "تدريب",
+    "wC": "قسم",
+    "wD": "تقسيم",
+    "question": "درب:تدريب :: قسم:?",
+    "answer": "تقسيم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "جمع",
+    "wB": "جامع",
+    "wC": "قتل",
+    "wD": "قاتل",
+    "question": "جمع:جامع :: قتل:?",
+    "answer": "قاتل"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "رسم",
+    "wB": "مرسوم",
+    "wC": "كشف",
+    "wD": "مكشوف",
+    "question": "رسم:مرسوم :: كشف:?",
+    "answer": "مكشوف"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "لعب",
+    "wB": "ملعب",
+    "wC": "حضر",
+    "wD": "محضر",
+    "question": "لعب:ملعب :: حضر:?",
+    "answer": "محضر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "كتب",
+    "wB": "كاتب",
+    "wC": "دخل",
+    "wD": "داخل",
+    "question": "كتب:كاتب :: دخل:?",
+    "answer": "داخل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "كتب",
+    "wB": "كاتب",
+    "wC": "نشر",
+    "wD": "ناشر",
+    "question": "كتب:كاتب :: نشر:?",
+    "answer": "ناشر"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "كبير",
+    "wB": "أكبر",
+    "wC": "عظم",
+    "wD": "أعظم",
+    "question": "كبير:أكبر :: عظم:?",
+    "answer": "أعظم"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "فكر",
+    "wB": "تفكير",
+    "wC": "قسم",
+    "wD": "تقسيم",
+    "question": "فكر:تفكير :: قسم:?",
+    "answer": "تقسيم"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "عرض",
+    "wB": "استعرض",
+    "wC": "نكر",
+    "wD": "استنكر",
+    "question": "عرض:استعرض :: نكر:?",
+    "answer": "استنكر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "عمل",
+    "wB": "عامل",
+    "wC": "نقل",
+    "wD": "ناقل",
+    "question": "عمل:عامل :: نقل:?",
+    "answer": "ناقل"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "بعد",
+    "wB": "بعيد",
+    "wC": "عظم",
+    "wD": "عظيم",
+    "question": "بعد:بعيد :: عظم:?",
+    "answer": "عظيم"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "عرض",
+    "wB": "معرض",
+    "wC": "دخل",
+    "wD": "مدخل",
+    "question": "عرض:معرض :: دخل:?",
+    "answer": "مدخل"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "كرم",
+    "wB": "كريم",
+    "wC": "قرب",
+    "wD": "قريب",
+    "question": "كرم:كريم :: قرب:?",
+    "answer": "قريب"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "حضر",
+    "wB": "إحضار",
+    "wC": "عمل",
+    "wD": "إعمال",
+    "question": "حضر:إحضار :: عمل:?",
+    "answer": "إعمال"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "بعد",
+    "wB": "بعيد",
+    "wC": "كرم",
+    "wD": "كريم",
+    "question": "بعد:بعيد :: كرم:?",
+    "answer": "كريم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "سكن",
+    "wB": "ساكن",
+    "wC": "جمع",
+    "wD": "جامع",
+    "question": "سكن:ساكن :: جمع:?",
+    "answer": "جامع"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "حضر",
+    "wB": "محضر",
+    "wC": "خرج",
+    "wD": "مخرج",
+    "question": "حضر:محضر :: خرج:?",
+    "answer": "مخرج"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "كبر",
+    "wB": "كبير",
+    "wC": "بعد",
+    "wD": "بعيد",
+    "question": "كبر:كبير :: بعد:?",
+    "answer": "بعيد"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "دخل",
+    "wB": "داخل",
+    "wC": "كشف",
+    "wD": "كاشف",
+    "question": "دخل:داخل :: كشف:?",
+    "answer": "كاشف"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "جمع",
+    "wB": "جامع",
+    "wC": "نشر",
+    "wD": "ناشر",
+    "question": "جمع:جامع :: نشر:?",
+    "answer": "ناشر"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "قسم",
+    "wB": "تقسيم",
+    "wC": "قدر",
+    "wD": "تقدير",
+    "question": "قسم:تقسيم :: قدر:?",
+    "answer": "تقدير"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نشر",
+    "wB": "ناشر",
+    "wC": "رسم",
+    "wD": "راسم",
+    "question": "نشر:ناشر :: رسم:?",
+    "answer": "راسم"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "حقق",
+    "wB": "تحقيق",
+    "wC": "علم",
+    "wD": "تعليم",
+    "question": "حقق:تحقيق :: علم:?",
+    "answer": "تعليم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "حضر",
+    "wB": "حاضر",
+    "wC": "جمع",
+    "wD": "جامع",
+    "question": "حضر:حاضر :: جمع:?",
+    "answer": "جامع"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "قرب",
+    "wB": "قريب",
+    "wC": "بعد",
+    "wD": "بعيد",
+    "question": "قرب:قريب :: بعد:?",
+    "answer": "بعيد"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "صنع",
+    "wB": "مصنوع",
+    "wC": "طلب",
+    "wD": "مطلوب",
+    "question": "صنع:مصنوع :: طلب:?",
+    "answer": "مطلوب"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "دارس",
+    "wB": "مدروس",
+    "wC": "راسم",
+    "wD": "مرسوم",
+    "question": "دارس:مدروس :: راسم:?",
+    "answer": "مرسوم"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "طالب",
+    "wB": "مطلوب",
+    "wC": "ناشر",
+    "wD": "منشور",
+    "question": "طالب:مطلوب :: ناشر:?",
+    "answer": "منشور"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "لعب",
+    "wB": "ملعب",
+    "wC": "عرض",
+    "wD": "معرض",
+    "question": "لعب:ملعب :: عرض:?",
+    "answer": "معرض"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "بحث",
+    "wB": "باحث",
+    "wC": "قتل",
+    "wD": "قاتل",
+    "question": "بحث:باحث :: قتل:?",
+    "answer": "قاتل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "حكم",
+    "wB": "حاكم",
+    "wC": "عمل",
+    "wD": "عامل",
+    "question": "حكم:حاكم :: عمل:?",
+    "answer": "عامل"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "قديم",
+    "wB": "أقدم",
+    "wC": "شريف",
+    "wD": "أشرف",
+    "question": "قديم:أقدم :: شريف:?",
+    "answer": "أشرف"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "خرج",
+    "wB": "استخرج",
+    "wC": "حضر",
+    "wD": "استحضر",
+    "question": "خرج:استخرج :: حضر:?",
+    "answer": "استحضر"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "قصد",
+    "wB": "مقصود",
+    "wC": "صنع",
+    "wD": "مصنوع",
+    "question": "قصد:مقصود :: صنع:?",
+    "answer": "مصنوع"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "غفر",
+    "wB": "استغفر",
+    "wC": "عرض",
+    "wD": "استعرض",
+    "question": "غفر:استغفر :: عرض:?",
+    "answer": "استعرض"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "حسن",
+    "wB": "استحسن",
+    "wC": "غفر",
+    "wD": "استغفر",
+    "question": "حسن:استحسن :: غفر:?",
+    "answer": "استغفر"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "نقل",
+    "wB": "منقول",
+    "wC": "كتب",
+    "wD": "مكتوب",
+    "question": "نقل:منقول :: كتب:?",
+    "answer": "مكتوب"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "خرج",
+    "wB": "استخرج",
+    "wC": "رجع",
+    "wD": "استرجع",
+    "question": "خرج:استخرج :: رجع:?",
+    "answer": "استرجع"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "قرب",
+    "wB": "قريب",
+    "wC": "كبر",
+    "wD": "كبير",
+    "question": "قرب:قريب :: كبر:?",
+    "answer": "كبير"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "جمع",
+    "wB": "جامع",
+    "wC": "شهد",
+    "wD": "شاهد",
+    "question": "جمع:جامع :: شهد:?",
+    "answer": "شاهد"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نزل",
+    "wB": "نازل",
+    "wC": "كتب",
+    "wD": "كاتب",
+    "question": "نزل:نازل :: كتب:?",
+    "answer": "كاتب"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "عرض",
+    "wB": "إعراض",
+    "wC": "خرج",
+    "wD": "إخراج",
+    "question": "عرض:إعراض :: خرج:?",
+    "answer": "إخراج"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "طبخ",
+    "wB": "مطبخ",
+    "wC": "عرض",
+    "wD": "معرض",
+    "question": "طبخ:مطبخ :: عرض:?",
+    "answer": "معرض"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "سكن",
+    "wB": "ساكن",
+    "wC": "درس",
+    "wD": "دارس",
+    "question": "سكن:ساكن :: درس:?",
+    "answer": "دارس"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "نقل",
+    "wB": "منقول",
+    "wC": "رسم",
+    "wD": "مرسوم",
+    "question": "نقل:منقول :: رسم:?",
+    "answer": "مرسوم"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "عظم",
+    "wB": "أعظم",
+    "wC": "بعد",
+    "wD": "أبعد",
+    "question": "عظم:أعظم :: بعد:?",
+    "answer": "أبعد"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "حفظ",
+    "wB": "محفوظ",
+    "wC": "رسم",
+    "wD": "مرسوم",
+    "question": "حفظ:محفوظ :: رسم:?",
+    "answer": "مرسوم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نقل",
+    "wB": "ناقل",
+    "wC": "نشر",
+    "wD": "ناشر",
+    "question": "نقل:ناقل :: نشر:?",
+    "answer": "ناشر"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "كرم",
+    "wB": "كريم",
+    "wC": "عظم",
+    "wD": "عظيم",
+    "question": "كرم:كريم :: عظم:?",
+    "answer": "عظيم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "سكن",
+    "wB": "ساكن",
+    "wC": "نشر",
+    "wD": "ناشر",
+    "question": "سكن:ساكن :: نشر:?",
+    "answer": "ناشر"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "ناقل",
+    "wB": "منقول",
+    "wC": "كاشف",
+    "wD": "مكشوف",
+    "question": "ناقل:منقول :: كاشف:?",
+    "answer": "مكشوف"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "قسم",
+    "wB": "تقسيم",
+    "wC": "درب",
+    "wD": "تدريب",
+    "question": "قسم:تقسيم :: درب:?",
+    "answer": "تدريب"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "طلب",
+    "wB": "مطلوب",
+    "wC": "بحث",
+    "wD": "مبحوث",
+    "question": "طلب:مطلوب :: بحث:?",
+    "answer": "مبحوث"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "شريف",
+    "wB": "أشرف",
+    "wC": "بعد",
+    "wD": "أبعد",
+    "question": "شريف:أشرف :: بعد:?",
+    "answer": "أبعد"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "نجز",
+    "wB": "إنجاز",
+    "wC": "نزل",
+    "wD": "إنزال",
+    "question": "نجز:إنجاز :: نزل:?",
+    "answer": "إنزال"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "رسم",
+    "wB": "مرسوم",
+    "wC": "نشر",
+    "wD": "منشور",
+    "question": "رسم:مرسوم :: نشر:?",
+    "answer": "منشور"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نقل",
+    "wB": "ناقل",
+    "wC": "عمل",
+    "wD": "عامل",
+    "question": "نقل:ناقل :: عمل:?",
+    "answer": "عامل"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "سكن",
+    "wB": "مسكن",
+    "wC": "صنع",
+    "wD": "مصنع",
+    "question": "سكن:مسكن :: صنع:?",
+    "answer": "مصنع"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "درس",
+    "wB": "دارس",
+    "wC": "بحث",
+    "wD": "باحث",
+    "question": "درس:دارس :: بحث:?",
+    "answer": "باحث"
+  },
+  {
+    "relation": "verb_to_masdar_ii",
+    "wA": "درس",
+    "wB": "تدريس",
+    "wC": "درب",
+    "wD": "تدريب",
+    "question": "درس:تدريس :: درب:?",
+    "answer": "تدريب"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "ظهر",
+    "wB": "إظهار",
+    "wC": "عرض",
+    "wD": "إعراض",
+    "question": "ظهر:إظهار :: عرض:?",
+    "answer": "إعراض"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "شرف",
+    "wB": "شريف",
+    "wC": "كرم",
+    "wD": "كريم",
+    "question": "شرف:شريف :: كرم:?",
+    "answer": "كريم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "حضر",
+    "wB": "حاضر",
+    "wC": "بحث",
+    "wD": "باحث",
+    "question": "حضر:حاضر :: بحث:?",
+    "answer": "باحث"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "كتب",
+    "wB": "مكتب",
+    "wC": "لعب",
+    "wD": "ملعب",
+    "question": "كتب:مكتب :: لعب:?",
+    "answer": "ملعب"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "قديم",
+    "wB": "أقدم",
+    "wC": "قريب",
+    "wD": "أقرب",
+    "question": "قديم:أقدم :: قريب:?",
+    "answer": "أقرب"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "بعد",
+    "wB": "أبعد",
+    "wC": "قديم",
+    "wD": "أقدم",
+    "question": "بعد:أبعد :: قديم:?",
+    "answer": "أقدم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "طلب",
+    "wB": "طالب",
+    "wC": "قتل",
+    "wD": "قاتل",
+    "question": "طلب:طالب :: قتل:?",
+    "answer": "قاتل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "طلب",
+    "wB": "طالب",
+    "wC": "نقل",
+    "wD": "ناقل",
+    "question": "طلب:طالب :: نقل:?",
+    "answer": "ناقل"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "نقل",
+    "wB": "منقول",
+    "wC": "طلب",
+    "wD": "مطلوب",
+    "question": "نقل:منقول :: طلب:?",
+    "answer": "مطلوب"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "كشف",
+    "wB": "مكشوف",
+    "wC": "كتب",
+    "wD": "مكتوب",
+    "question": "كشف:مكشوف :: كتب:?",
+    "answer": "مكتوب"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "ناشر",
+    "wB": "منشور",
+    "wC": "ناقل",
+    "wD": "منقول",
+    "question": "ناشر:منشور :: ناقل:?",
+    "answer": "منقول"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "حكم",
+    "wB": "حاكم",
+    "wC": "بحث",
+    "wD": "باحث",
+    "question": "حكم:حاكم :: بحث:?",
+    "answer": "باحث"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "كاشف",
+    "wB": "مكشوف",
+    "wC": "صانع",
+    "wD": "مصنوع",
+    "question": "كاشف:مكشوف :: صانع:?",
+    "answer": "مصنوع"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "قتل",
+    "wB": "قاتل",
+    "wC": "حكم",
+    "wD": "حاكم",
+    "question": "قتل:قاتل :: حكم:?",
+    "answer": "حاكم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "درس",
+    "wB": "دارس",
+    "wC": "حكم",
+    "wD": "حاكم",
+    "question": "درس:دارس :: حكم:?",
+    "answer": "حاكم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "عمل",
+    "wB": "عامل",
+    "wC": "طلب",
+    "wD": "طالب",
+    "question": "عمل:عامل :: طلب:?",
+    "answer": "طالب"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "عمل",
+    "wB": "إعمال",
+    "wC": "حضر",
+    "wD": "إحضار",
+    "question": "عمل:إعمال :: حضر:?",
+    "answer": "إحضار"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نقل",
+    "wB": "ناقل",
+    "wC": "ظهر",
+    "wD": "ظاهر",
+    "question": "نقل:ناقل :: ظهر:?",
+    "answer": "ظاهر"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "كشف",
+    "wB": "مكشوف",
+    "wC": "طلب",
+    "wD": "مطلوب",
+    "question": "كشف:مكشوف :: طلب:?",
+    "answer": "مطلوب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "كشف",
+    "wB": "كاشف",
+    "wC": "حكم",
+    "wD": "حاكم",
+    "question": "كشف:كاشف :: حكم:?",
+    "answer": "حاكم"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "كاتب",
+    "wB": "مكتوب",
+    "wC": "راسم",
+    "wD": "مرسوم",
+    "question": "كاتب:مكتوب :: راسم:?",
+    "answer": "مرسوم"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "كاتب",
+    "wB": "مكتوب",
+    "wC": "كاشف",
+    "wD": "مكشوف",
+    "question": "كاتب:مكتوب :: كاشف:?",
+    "answer": "مكشوف"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "قتل",
+    "wB": "قاتل",
+    "wC": "كشف",
+    "wD": "كاشف",
+    "question": "قتل:قاتل :: كشف:?",
+    "answer": "كاشف"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "صنع",
+    "wB": "مصنوع",
+    "wC": "درس",
+    "wD": "مدروس",
+    "question": "صنع:مصنوع :: درس:?",
+    "answer": "مدروس"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نقل",
+    "wB": "ناقل",
+    "wC": "كتب",
+    "wD": "كاتب",
+    "question": "نقل:ناقل :: كتب:?",
+    "answer": "كاتب"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "خدم",
+    "wB": "استخدم",
+    "wC": "عرض",
+    "wD": "استعرض",
+    "question": "خدم:استخدم :: عرض:?",
+    "answer": "استعرض"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "حضر",
+    "wB": "حاضر",
+    "wC": "حكم",
+    "wD": "حاكم",
+    "question": "حضر:حاضر :: حكم:?",
+    "answer": "حاكم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "دخل",
+    "wB": "داخل",
+    "wC": "قتل",
+    "wD": "قاتل",
+    "question": "دخل:داخل :: قتل:?",
+    "answer": "قاتل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نقل",
+    "wB": "ناقل",
+    "wC": "دخل",
+    "wD": "داخل",
+    "question": "نقل:ناقل :: دخل:?",
+    "answer": "داخل"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "صنع",
+    "wB": "مصنع",
+    "wC": "كتب",
+    "wD": "مكتب",
+    "question": "صنع:مصنع :: كتب:?",
+    "answer": "مكتب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "صنع",
+    "wB": "صانع",
+    "wC": "ظهر",
+    "wD": "ظاهر",
+    "question": "صنع:صانع :: ظهر:?",
+    "answer": "ظاهر"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "رسم",
+    "wB": "مرسوم",
+    "wC": "كتب",
+    "wD": "مكتوب",
+    "question": "رسم:مرسوم :: كتب:?",
+    "answer": "مكتوب"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "دارس",
+    "wB": "مدروس",
+    "wC": "ناشر",
+    "wD": "منشور",
+    "question": "دارس:مدروس :: ناشر:?",
+    "answer": "منشور"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "لعب",
+    "wB": "ملعب",
+    "wC": "كتب",
+    "wD": "مكتب",
+    "question": "لعب:ملعب :: كتب:?",
+    "answer": "مكتب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "قتل",
+    "wB": "قاتل",
+    "wC": "حضر",
+    "wD": "حاضر",
+    "question": "قتل:قاتل :: حضر:?",
+    "answer": "حاضر"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "حضر",
+    "wB": "محضر",
+    "wC": "نزل",
+    "wD": "منزل",
+    "question": "حضر:محضر :: نزل:?",
+    "answer": "منزل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "خرج",
+    "wB": "خارج",
+    "wC": "عمل",
+    "wD": "عامل",
+    "question": "خرج:خارج :: عمل:?",
+    "answer": "عامل"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "كتب",
+    "wB": "مكتوب",
+    "wC": "درس",
+    "wD": "مدروس",
+    "question": "كتب:مكتوب :: درس:?",
+    "answer": "مدروس"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "رحم",
+    "wB": "رحيم",
+    "wC": "عظم",
+    "wD": "عظيم",
+    "question": "رحم:رحيم :: عظم:?",
+    "answer": "عظيم"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "صانع",
+    "wB": "مصنوع",
+    "wC": "ناشر",
+    "wD": "منشور",
+    "question": "صانع:مصنوع :: ناشر:?",
+    "answer": "منشور"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "رجع",
+    "wB": "استرجع",
+    "wC": "حسن",
+    "wD": "استحسن",
+    "question": "رجع:استرجع :: حسن:?",
+    "answer": "استحسن"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نزل",
+    "wB": "نازل",
+    "wC": "دخل",
+    "wD": "داخل",
+    "question": "نزل:نازل :: دخل:?",
+    "answer": "داخل"
+  },
+  {
+    "relation": "verb_to_form10",
+    "wA": "خدم",
+    "wB": "استخدم",
+    "wC": "غفر",
+    "wD": "استغفر",
+    "question": "خدم:استخدم :: غفر:?",
+    "answer": "استغفر"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "صنع",
+    "wB": "مصنع",
+    "wC": "نزل",
+    "wD": "منزل",
+    "question": "صنع:مصنع :: نزل:?",
+    "answer": "منزل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "ظهر",
+    "wB": "ظاهر",
+    "wC": "سكن",
+    "wD": "ساكن",
+    "question": "ظهر:ظاهر :: سكن:?",
+    "answer": "ساكن"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "خرج",
+    "wB": "إخراج",
+    "wC": "عمل",
+    "wD": "إعمال",
+    "question": "خرج:إخراج :: عمل:?",
+    "answer": "إعمال"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نزل",
+    "wB": "نازل",
+    "wC": "كشف",
+    "wD": "كاشف",
+    "question": "نزل:نازل :: كشف:?",
+    "answer": "كاشف"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نزل",
+    "wB": "نازل",
+    "wC": "درس",
+    "wD": "دارس",
+    "question": "نزل:نازل :: درس:?",
+    "answer": "دارس"
+  },
+  {
+    "relation": "verb_to_pass_part",
+    "wA": "كشف",
+    "wB": "مكشوف",
+    "wC": "حفظ",
+    "wD": "محفوظ",
+    "question": "كشف:مكشوف :: حفظ:?",
+    "answer": "محفوظ"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "صانع",
+    "wB": "مصنوع",
+    "wC": "طالب",
+    "wD": "مطلوب",
+    "question": "صانع:مصنوع :: طالب:?",
+    "answer": "مطلوب"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "كبير",
+    "wB": "أكبر",
+    "wC": "صغير",
+    "wD": "أصغر",
+    "question": "كبير:أكبر :: صغير:?",
+    "answer": "أصغر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "شهد",
+    "wB": "شاهد",
+    "wC": "رسم",
+    "wD": "راسم",
+    "question": "شهد:شاهد :: رسم:?",
+    "answer": "راسم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "عمل",
+    "wB": "عامل",
+    "wC": "كتب",
+    "wD": "كاتب",
+    "question": "عمل:عامل :: كتب:?",
+    "answer": "كاتب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "شهد",
+    "wB": "شاهد",
+    "wC": "حضر",
+    "wD": "حاضر",
+    "question": "شهد:شاهد :: حضر:?",
+    "answer": "حاضر"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "قتل",
+    "wB": "قاتل",
+    "wC": "نزل",
+    "wD": "نازل",
+    "question": "قتل:قاتل :: نزل:?",
+    "answer": "نازل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "جمع",
+    "wB": "جامع",
+    "wC": "نقل",
+    "wD": "ناقل",
+    "question": "جمع:جامع :: نقل:?",
+    "answer": "ناقل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "عمل",
+    "wB": "عامل",
+    "wC": "كشف",
+    "wD": "كاشف",
+    "question": "عمل:عامل :: كشف:?",
+    "answer": "كاشف"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "نقل",
+    "wB": "ناقل",
+    "wC": "حضر",
+    "wD": "حاضر",
+    "question": "نقل:ناقل :: حضر:?",
+    "answer": "حاضر"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "قرب",
+    "wB": "قريب",
+    "wC": "شرف",
+    "wD": "شريف",
+    "question": "قرب:قريب :: شرف:?",
+    "answer": "شريف"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "صانع",
+    "wB": "مصنوع",
+    "wC": "ناقل",
+    "wD": "منقول",
+    "question": "صانع:مصنوع :: ناقل:?",
+    "answer": "منقول"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "نجز",
+    "wB": "إنجاز",
+    "wC": "دخل",
+    "wD": "إدخال",
+    "question": "نجز:إنجاز :: دخل:?",
+    "answer": "إدخال"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "عرض",
+    "wB": "معرض",
+    "wC": "كتب",
+    "wD": "مكتب",
+    "question": "عرض:معرض :: كتب:?",
+    "answer": "مكتب"
+  },
+  {
+    "relation": "adj_to_comparative",
+    "wA": "قديم",
+    "wB": "أقدم",
+    "wC": "حسن",
+    "wD": "أحسن",
+    "question": "قديم:أقدم :: حسن:?",
+    "answer": "أحسن"
+  },
+  {
+    "relation": "verb_to_faeel",
+    "wA": "بعد",
+    "wB": "بعيد",
+    "wC": "كبر",
+    "wD": "كبير",
+    "question": "بعد:بعيد :: كبر:?",
+    "answer": "كبير"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "نزل",
+    "wB": "منزل",
+    "wC": "عرض",
+    "wD": "معرض",
+    "question": "نزل:منزل :: عرض:?",
+    "answer": "معرض"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "حضر",
+    "wB": "حاضر",
+    "wC": "نقل",
+    "wD": "ناقل",
+    "question": "حضر:حاضر :: نقل:?",
+    "answer": "ناقل"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "بحث",
+    "wB": "باحث",
+    "wC": "نزل",
+    "wD": "نازل",
+    "question": "بحث:باحث :: نزل:?",
+    "answer": "نازل"
+  },
+  {
+    "relation": "act_to_pass_part",
+    "wA": "راسم",
+    "wB": "مرسوم",
+    "wC": "طالب",
+    "wD": "مطلوب",
+    "question": "راسم:مرسوم :: طالب:?",
+    "answer": "مطلوب"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "خرج",
+    "wB": "خارج",
+    "wC": "حكم",
+    "wD": "حاكم",
+    "question": "خرج:خارج :: حكم:?",
+    "answer": "حاكم"
+  },
+  {
+    "relation": "verb_to_act_part",
+    "wA": "دخل",
+    "wB": "داخل",
+    "wC": "كتب",
+    "wD": "كاتب",
+    "question": "دخل:داخل :: كتب:?",
+    "answer": "كاتب"
+  },
+  {
+    "relation": "verb_to_place",
+    "wA": "دخل",
+    "wB": "مدخل",
+    "wC": "كتب",
+    "wD": "مكتب",
+    "question": "دخل:مدخل :: كتب:?",
+    "answer": "مكتب"
+  },
+  {
+    "relation": "verb_to_masdar_iv",
+    "wA": "ظهر",
+    "wB": "إظهار",
+    "wC": "دخل",
+    "wD": "إدخال",
+    "question": "ظهر:إظهار :: دخل:?",
+    "answer": "إدخال"
+  }
+]

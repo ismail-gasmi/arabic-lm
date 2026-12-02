@@ -1,0 +1,5157 @@
+{
+  "timestamp": "2026-11-13 20:03:05",
+  "dataset_name": "ar_padt-ud-dev.conllu",
+  "conllu_path": "/home/smello/ezmo/projects/arabic-lm/data/external/UD_Arabic-PADT/ar_padt-ud-dev.conllu",
+  "num_sentences": 909,
+  "total_tokens": 30239,
+  "total_case_bearing_words": 15082,
+  "setting_G": {
+    "setting": "G (Gold word features, Case strictly removed)",
+    "total_sentences": 909,
+    "total_case_bearing_words": 15082,
+    "total_decided_words_case_bearing": 6706,
+    "total_correct_words_case_bearing": 6655,
+    "coverage_X_pct": 44.46,
+    "coverage_X_ci95": [
+      42.12,
+      44.22
+    ],
+    "accuracy_Y_pct": 99.24,
+    "accuracy_Y_ci95": [
+      98.5,
+      99.34
+    ],
+    "categories_case_bearing": {
+      "jar": {
+        "decided_count": 3316,
+        "share_of_all_case_words_pct": 21.99,
+        "accuracy_pct": 99.94
+      },
+      "idafa": {
+        "decided_count": 2275,
+        "share_of_all_case_words_pct": 15.08,
+        "accuracy_pct": 98.51
+      },
+      "naat": {
+        "decided_count": 624,
+        "share_of_all_case_words_pct": 4.14,
+        "accuracy_pct": 97.92
+      },
+      "zarf": {
+        "decided_count": 491,
+        "share_of_all_case_words_pct": 3.26,
+        "accuracy_pct": 99.59
+      }
+    },
+    "certainty": {
+      "all_k_agree": {
+        "decided_count": 6705,
+        "accuracy_pct": 99.25
+      },
+      "top1_only": {
+        "decided_count": 1,
+        "accuracy_pct": 0.0
+      }
+    },
+    "three_way_table": {
+      "jar": {
+        "agrees": 3314,
+        "disagrees": 2,
+        "no_case": 557,
+        "total_decided": 3873,
+        "accuracy_excluding_no_case_pct": 99.94,
+        "accuracy_including_no_case_as_error_pct": 85.57
+      },
+      "idafa": {
+        "agrees": 2241,
+        "disagrees": 34,
+        "no_case": 3,
+        "total_decided": 2278,
+        "accuracy_excluding_no_case_pct": 98.51,
+        "accuracy_including_no_case_as_error_pct": 98.38
+      },
+      "naat": {
+        "agrees": 611,
+        "disagrees": 13,
+        "no_case": 0,
+        "total_decided": 624,
+        "accuracy_excluding_no_case_pct": 97.92,
+        "accuracy_including_no_case_as_error_pct": 97.92
+      },
+      "zarf": {
+        "agrees": 489,
+        "disagrees": 2,
+        "no_case": 99,
+        "total_decided": 590,
+        "accuracy_excluding_no_case_pct": 99.59,
+        "accuracy_including_no_case_as_error_pct": 82.88
+      },
+      "all": {
+        "agrees": 6655,
+        "disagrees": 51,
+        "no_case": 659,
+        "total_decided": 7365,
+        "accuracy_excluding_no_case_pct": 99.24,
+        "accuracy_including_no_case_as_error_pct": 90.36
+      }
+    },
+    "top_30_no_case_words": [
+      {
+        "word": "أن",
+        "lemma": "أَنَّ",
+        "upos": "SCONJ",
+        "count": 61,
+        "pct_of_no_case": 9.26
+      },
+      {
+        "word": "ما",
+        "lemma": "مَا",
+        "upos": "DET",
+        "count": 40,
+        "pct_of_no_case": 6.07
+      },
+      {
+        "word": "ان",
+        "lemma": "أَن",
+        "upos": "SCONJ",
+        "count": 18,
+        "pct_of_no_case": 2.73
+      },
+      {
+        "word": "كامب",
+        "lemma": "كَامب",
+        "upos": "X",
+        "count": 17,
+        "pct_of_no_case": 2.58
+      },
+      {
+        "word": "أن",
+        "lemma": "أَن",
+        "upos": "SCONJ",
+        "count": 16,
+        "pct_of_no_case": 2.43
+      },
+      {
+        "word": "ان",
+        "lemma": "أَنَّ",
+        "upos": "SCONJ",
+        "count": 12,
+        "pct_of_no_case": 1.82
+      },
+      {
+        "word": "باراك",
+        "lemma": "بَارَاك",
+        "upos": "X",
+        "count": 10,
+        "pct_of_no_case": 1.52
+      },
+      {
+        "word": "بشار",
+        "lemma": "بشار",
+        "upos": "X",
+        "count": 10,
+        "pct_of_no_case": 1.52
+      },
+      {
+        "word": "اوبك",
+        "lemma": "أُوبِك",
+        "upos": "X",
+        "count": 8,
+        "pct_of_no_case": 1.21
+      },
+      {
+        "word": "بودغوريتشا",
+        "lemma": "بُودغُورِيتشَا",
+        "upos": "X",
+        "count": 7,
+        "pct_of_no_case": 1.06
+      },
+      {
+        "word": "باليرمو",
+        "lemma": "بَالِيرمُو",
+        "upos": "X",
+        "count": 6,
+        "pct_of_no_case": 0.91
+      },
+      {
+        "word": "صربيا",
+        "lemma": "صربيا",
+        "upos": "X",
+        "count": 6,
+        "pct_of_no_case": 0.91
+      },
+      {
+        "word": "كاسترو",
+        "lemma": "كَاسترُو",
+        "upos": "X",
+        "count": 6,
+        "pct_of_no_case": 0.91
+      },
+      {
+        "word": "بيتش",
+        "lemma": "بِيتش",
+        "upos": "X",
+        "count": 5,
+        "pct_of_no_case": 0.76
+      },
+      {
+        "word": "10",
+        "lemma": "10",
+        "upos": "NUM",
+        "count": 5,
+        "pct_of_no_case": 0.76
+      },
+      {
+        "word": "20",
+        "lemma": "20",
+        "upos": "NUM",
+        "count": 5,
+        "pct_of_no_case": 0.76
+      },
+      {
+        "word": "بيلزبوري",
+        "lemma": "بِيلزبُورِي",
+        "upos": "X",
+        "count": 5,
+        "pct_of_no_case": 0.76
+      },
+      {
+        "word": "مونتينيغرو",
+        "lemma": "مُونتِينِيغرُو",
+        "upos": "X",
+        "count": 5,
+        "pct_of_no_case": 0.76
+      },
+      {
+        "word": "واشنطن",
+        "lemma": "وَاشِنطُن",
+        "upos": "X",
+        "count": 5,
+        "pct_of_no_case": 0.76
+      },
+      {
+        "word": "100",
+        "lemma": "100",
+        "upos": "NUM",
+        "count": 5,
+        "pct_of_no_case": 0.76
+      },
+      {
+        "word": "رومانيا",
+        "lemma": "رُومَانِيَا",
+        "upos": "X",
+        "count": 5,
+        "pct_of_no_case": 0.76
+      },
+      {
+        "word": "كويرتن",
+        "lemma": "كُوِيرتِن",
+        "upos": "X",
+        "count": 4,
+        "pct_of_no_case": 0.61
+      },
+      {
+        "word": "فيينا",
+        "lemma": "فِيِينَّا",
+        "upos": "X",
+        "count": 4,
+        "pct_of_no_case": 0.61
+      },
+      {
+        "word": "40",
+        "lemma": "40",
+        "upos": "NUM",
+        "count": 4,
+        "pct_of_no_case": 0.61
+      },
+      {
+        "word": "30",
+        "lemma": "30",
+        "upos": "NUM",
+        "count": 4,
+        "pct_of_no_case": 0.61
+      },
+      {
+        "word": "كوريا",
+        "lemma": "كُورِيَا",
+        "upos": "X",
+        "count": 4,
+        "pct_of_no_case": 0.61
+      },
+      {
+        "word": "13",
+        "lemma": "13",
+        "upos": "NUM",
+        "count": 4,
+        "pct_of_no_case": 0.61
+      },
+      {
+        "word": "بوتفليقة",
+        "lemma": "بُوتَفلِيقَة",
+        "upos": "X",
+        "count": 4,
+        "pct_of_no_case": 0.61
+      },
+      {
+        "word": "كوفي",
+        "lemma": "كوفي",
+        "upos": "X",
+        "count": 4,
+        "pct_of_no_case": 0.61
+      },
+      {
+        "word": "حوالي",
+        "lemma": "حَوَالَى",
+        "upos": "ADP",
+        "count": 4,
+        "pct_of_no_case": 0.61
+      }
+    ],
+    "links": {
+      "jar": {
+        "tp": 3292,
+        "fp": 578,
+        "fn": 879,
+        "precision": 85.06,
+        "recall": 78.93,
+        "f1": 81.88
+      },
+      "idafa_pure": {
+        "note": "Gold idafa = nmod with Case=Gen and no ADP child (3,590 links)",
+        "tp": 1839,
+        "fp": 748,
+        "fn": 1751,
+        "precision": 71.09,
+        "recall": 51.23,
+        "f1": 59.54
+      },
+      "idafa_all_nmod": {
+        "note": "Unconstrained nmod with Case=Gen including PPs (5,490 links)",
+        "tp": 1839,
+        "fp": 748,
+        "fn": 3651,
+        "precision": 71.09,
+        "recall": 33.5,
+        "f1": 45.54
+      },
+      "naat": {
+        "tp": 759,
+        "fp": 150,
+        "fn": 1464,
+        "precision": 83.5,
+        "recall": 34.14,
+        "f1": 48.47
+      }
+    },
+    "errors": [
+      {
+        "sent_id": "afp.20000715.0001:p12u1",
+        "text": "وهتف له صاحب محل مازحا وهو يصعد الى الباص \"عليك الا تنسى انك مدين لي بمال\".",
+        "token_id": 21,
+        "word": "مدين",
+        "lemma": "مَدِين",
+        "upos": "ADJ",
+        "rule_ids": [
+          "jar_ka"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree",
+        "governor": "ك"
+      },
+      {
+        "sent_id": "afp.20000715.0002:p10u1",
+        "text": "ونقلت وكالة ايتار-تاس عن وزارة الداخلية الروسية في غروزني ان الوضع هادىء اليوم السبت في الشيشان، في ما عدا هذا الحادث.",
+        "token_id": 16,
+        "word": "اليوم",
+        "lemma": "يَوم",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "هادىء"
+      },
+      {
+        "sent_id": "afp.20000715.0003:p2u1",
+        "text": "سبيلبرغ (النمسا) 15-7 (أ ف ب)- اعلن السائق الايرلندي ايدي ايرفاين (جاغوار) انسحابه من سباق جائزة النمسا الكبرى، المرحلة العاشرة من بطولة العالم لسباقات الفورمولا واحد (الفئة الاولى)، التي تقام غدا الاحد على حلبة سبيلبرغ.",
+        "token_id": 47,
+        "word": "الاحد",
+        "lemma": "أَحَد",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "غدا"
+      },
+      {
+        "sent_id": "afp.20000715.0003:p4u1",
+        "text": "وسيحل سائق التجارب في جاغوار البرازيلي لوسيانو بورتي مكان ايرفاين في السباق غدا الاحد، الذي سيكون اولى خطواته في عالم سباقات الفورمولا واحد.",
+        "token_id": 16,
+        "word": "الاحد",
+        "lemma": "أَحَد",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "غدا"
+      },
+      {
+        "sent_id": "afp.20000715.0006:p2u1",
+        "text": "عمان 15-7 (اف ب)- افادت حصيلة نهائية رسمية اليوم ان حادث اطلاق النار الذي وقع مساء الجمعة خلال حفل الزفاف الجماعي الذي نظم في احدى مدارس عمان قد اسفر عن مقتل شخصين واصابة ثلاثة من رجال الشرطة.",
+        "token_id": 14,
+        "word": "اليوم",
+        "lemma": "يَوم",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "رسمية"
+      },
+      {
+        "sent_id": "afp.20000715.0009:p4u1",
+        "text": "وصرح المندوب الايراني لدى اوبك حسين قاظمبور اردبيلي اليوم لاذاعة طهران ان زيارة رودريغيز \"تتناول في شكل اساسي التحضير لقمة رؤساء الدول الاعضاء في اوبك المقرر عقدها في ايلول/سبتمبر في كراكاس\".",
+        "token_id": 22,
+        "word": "التحضير",
+        "lemma": "تَحضِير",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_chain",
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "اساسي"
+      },
+      {
+        "sent_id": "afp.20000715.0009:p8u1",
+        "text": "لكن يبدو ان احتمال رفع الانتاج لا يحظى بالاجماع داخل اوبك وقد اعلن رودريغيز امس الجمعة ان المنظمة لن تعقد اجتماعا استثنائيا سبق واعلن عنه مسؤول كويتي الثلاثاء في فيينا.",
+        "token_id": 32,
+        "word": "الثلاثاء",
+        "lemma": "ثُلَاثَاء",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "كويتي"
+      },
+      {
+        "sent_id": "afp.20000715.0011:p2u1",
+        "text": "بغداد 15-7 (اف ب)- توجهت صباح اليوم السبت مجموعة اميركية معارضة للحظر المفروض على العراق تضم خمسة اشخاص الى مدينة البصرة (جنوب شرق العراق ) لمشاركة العراقيين لمدة شهرين الظروف المعيشية القاسية التي يعانون منها حسب ما اعلنت رئيسة المجموعة.",
+        "token_id": 39,
+        "word": "الظروف",
+        "lemma": "ظَرف",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "شهرين"
+      },
+      {
+        "sent_id": "afp.20000715.0011:p4u1",
+        "text": "واشارت كيلي الى ان اللقاء الذي كان مقررا اليوم السبت مع نائب رئيس الوزراء العراقي طارق عزيز ارجئ بسبب \"التزامات طارئة\" للمسؤول العراقي.",
+        "token_id": 10,
+        "word": "اليوم",
+        "lemma": "يَوم",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "مقررا"
+      },
+      {
+        "sent_id": "afp.20000715.0012:p9u1",
+        "text": "وقد عمل المفاوضون الاميركيون والاسرائيليون والفلسطينيون بكد الجمعة ضمن مجموعات صغيرة وفي جو متوتر بهدف التوصل الى اتفاق خلال القمة التي كادت تنهار بالامس، بحسب مصادر فلسطينية.",
+        "token_id": 12,
+        "word": "الجمعة",
+        "lemma": "جُمعَة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "كد"
+      },
+      {
+        "sent_id": "afp.20000715.0013:p6u1",
+        "text": "وكتبت الصحيفة \"هذه اللاءات تلغي عمليا القضية الفلسطينية وتسقط حقوق الشعب الفلسطيني\".",
+        "token_id": 9,
+        "word": "القضية",
+        "lemma": "قَضِيَّة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "عمليا"
+      },
+      {
+        "sent_id": "afp.20000715.0014:p2u1",
+        "text": "الجزائر 15-7 (اف ب)- ذكرت صحف جزائرية اليوم السبت ان 14 شخصا بينهم 10 من عناصر قوى الامن قتلوا وجرح سبعة اخرون بين الاربعاء والجمعة جراء اعمال عنف في الجزائر.",
+        "token_id": 13,
+        "word": "اليوم",
+        "lemma": "يَوم",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "جزائرية"
+      },
+      {
+        "sent_id": "afp.20000715.0014:p4u1",
+        "text": "وافادت صحف عدة ان عنصرين من الشرطة قتلا واصيب اخر بجروح الاربعاء في كمين نصبته مجموعة اسلامية مسلحة في زموري قرب بومرداس (50 كلم الى شرق العاصمة).",
+        "token_id": 15,
+        "word": "الاربعاء",
+        "lemma": "أَربِعَاء",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "جروح"
+      },
+      {
+        "sent_id": "afp.20000715.0014:p9u1",
+        "text": "الى ذلك قتل ثلاثة اسلاميين مسلحين الخميس في عملية لقوات الامن في الشلف (200 كلم الى غرب العاصمة) وفي البويرة (120 كلم الى شرق العاصمة) بحسب الصحف.",
+        "token_id": 7,
+        "word": "الخميس",
+        "lemma": "خَمِيس",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "مسلحين"
+      },
+      {
+        "sent_id": "afp.20000715.0014:p10u1",
+        "text": "وتشهد الجزائر منذ بداية تموز/يوليو تصعيدا ملحوظا لمسلسل العنف اوقع 160 قتيلا على الاقل بينهم نحو 20 اسلاميا مسلحا، ونحو 40 جريحا بحسب حصيلة اعدت استنادا الى الصحف.",
+        "token_id": 23,
+        "word": "اسلاميا",
+        "lemma": "إِسلَامِيّ",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_naat_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "20"
+      },
+      {
+        "sent_id": "afp.20000715.0014:p10u1",
+        "text": "وتشهد الجزائر منذ بداية تموز/يوليو تصعيدا ملحوظا لمسلسل العنف اوقع 160 قتيلا على الاقل بينهم نحو 20 اسلاميا مسلحا، ونحو 40 جريحا بحسب حصيلة اعدت استنادا الى الصحف.",
+        "token_id": 24,
+        "word": "مسلحا",
+        "lemma": "مُسَلَّح",
+        "upos": "ADJ",
+        "rule_ids": [
+          "naat_after_idafa"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "اسلاميا"
+      },
+      {
+        "sent_id": "afp.20000715.0016:p5u1",
+        "text": "ويتوجه الشباب الى الاردن الاثنين المقبل على ان يلحق به مدربه الجديد البرازيلي باولو كامبوس لاحقا، علما بأنه لم يشرف عليه في فترة الاعداد للبطولة.",
+        "token_id": 19,
+        "word": "لاحقا",
+        "lemma": "لَاحِق",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_naat_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "كامبوس"
+      },
+      {
+        "sent_id": "afp.20000715.0017:p4u1",
+        "text": "وجاء الجنوب افريقي مالكوم هندريكس ثانيا (20ر2 م) واوجين ارنيستا من سيشل ثالثا (02ر2 م أيضا).",
+        "token_id": 19,
+        "word": "ثالثا",
+        "lemma": "ثَالِث",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_naat_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "سيشل"
+      },
+      {
+        "sent_id": "afp.20000715.0022:p10u1",
+        "text": "ومن المفترض ان يشكل الرئيس الفيدجي الجديد راتو جوزيفا ايلويلو المقرب من جورج سبيت غدا الاحد حكومة انتقالية لقيادة البلاد خلال فترة سنتين.",
+        "token_id": 17,
+        "word": "الاحد",
+        "lemma": "أَحَد",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "غدا"
+      },
+      {
+        "sent_id": "afp.20000715.0026:p2u1",
+        "text": "نيقوسيا 15-7 (أ ف ب)- تنطلق غدا الاحد الجولة الاولى من الدور نصف النهائي لتصفيات اتحاد الكونكاكاف (اميركا الشمالية والوسطى والكاريبي) المؤهلة الى كأس العالم 2002 لكرة القدم المقررة نهائياتها في اليابان وكوريا الجنوبية.",
+        "token_id": 13,
+        "word": "الاحد",
+        "lemma": "أَحَد",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "غدا"
+      },
+      {
+        "sent_id": "afp.20000715.0029:p10u1",
+        "text": "وقال ديورو ستكوفيتش \"ان مونتينغيرو في حال الاستقلال لن تكون قادرة على الاستمرار وهناك قسم كبير من سكانها يرفض هذا المستقبل بسبب الروابط التي تشده الى صربيا: الدين (الارثوذكسية) والثقافة (لغة واحدة هي الصربية) وتقاسم العديد من التقاليد والارتباط الاقتصادي\".",
+        "token_id": 54,
+        "word": "الاقتصادي",
+        "lemma": "اِقتِصَادِيّ",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_naat_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree",
+        "governor": "التقاليد"
+      },
+      {
+        "sent_id": "afp.20000715.0031:p4u1",
+        "text": "واضاف عرفات \"نثمن عاليا المواقف الأخوية الأصيلة التي تقفونها في سوريا الشقيقة لدعم تطلعات وأماني شعبنا في نضاله لاستعادة وممارسة حقوقه الثابتة غير القابلة للتصرف، وفي مقدمتها حقه في العودة وتقرير المصير، وإقامة دولته الفلسطينية وعاصمتها القدس الشريف\".",
+        "token_id": 7,
+        "word": "المواقف",
+        "lemma": "مَوقِف",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "عاليا"
+      },
+      {
+        "sent_id": "afp.20000715.0036:p7u1",
+        "text": "واشار الوزير السوري الى ان سوريا مستعدة لاستئناف مفاوضات السلام مع اسرائيل قائلا \"اذا كانت اسرائيل جادة فنحن مستعدون\".",
+        "token_id": 15,
+        "word": "قائلا",
+        "lemma": "قَائِل",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_naat_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "اسرائيل"
+      },
+      {
+        "sent_id": "afp.20000715.0039:p2u1",
+        "text": "بغداد 15-7 (اف ب)- اعتبر نائب الرئيس العراقي طه ياسين رمضان في مقابلة صحافية تصدر غدا الاحد ان رفع الحظر المفروض على العراق منذ ما يقارب العشرة اعوام \"لن يكون بقرار من مجلس الامن\".",
+        "token_id": 22,
+        "word": "الاحد",
+        "lemma": "أَحَد",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "غدا"
+      },
+      {
+        "sent_id": "afp.20000715.0042:p9u1",
+        "text": "وقال، بحسب المصدر نفسه ان \"95 في المئة من التصريحات التي تم الادلاء بها مغلوطة وكانت استجابة لطلب من رحمي وعبادي\".",
+        "token_id": 21,
+        "word": "مغلوطة",
+        "lemma": "مَغلُوط",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_naat_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree",
+        "governor": "ها"
+      },
+      {
+        "sent_id": "afp.20000715.0044:p2u1",
+        "text": "رفح (قطاع غزة) 15-7 (اف ب)- بدا 1800 فتى فلسطيني اليوم السبت دورة تدريب عسكرية في ستة معسكرات في قطاع غزة للتدرب اساسا على استخدام السلاح والدفاع عن النفس كما افاد احد الضباط الذين يتولون التدريب.",
+        "token_id": 18,
+        "word": "اليوم",
+        "lemma": "يَوم",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "فلسطيني"
+      },
+      {
+        "sent_id": "afp.20000715.0045:p4u1",
+        "text": "وتاتي مهمة بن يحيى بعد 48 ساعة من الزيارة التي قام بها وزير التعليم المغربي مولاي اسماعيل علوي الذي سلم الخميس الرئيس التونسي رسالة خطية من الملك محمد السادس حول \"قضايا اقليمية\" ولا سيما اتحاد المغرب العربي (الذي يضم الجزائر وليبيا والمغرب وموريتانيا وليبيا).",
+        "token_id": 17,
+        "word": "المغربي",
+        "lemma": "مَغرِبِيّ",
+        "upos": "ADJ",
+        "rule_ids": [
+          "naat_after_idafa"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree",
+        "governor": "التعليم"
+      },
+      {
+        "sent_id": "afp.20000715.0045:p6u1",
+        "text": "وتسعى تونس الى اعادة تنشيط الاتحاد المغاربي منذ ايار/مايو وحزيران/يونيو وقاد زارها رسميا الملك المغربي محمد السادس والرئيس الجزائري بوتفليقة الذي اكد خلال زيارته على حق الشعب الصحراوي في تقرير مصيره.",
+        "token_id": 21,
+        "word": "الملك",
+        "lemma": "مَلِك",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree",
+        "governor": "رسميا"
+      },
+      {
+        "sent_id": "afp.20000715.0048:p2u1",
+        "text": "روما 15-7 (اف ب)- افاد مصدر قضائي اليوم السبت ان نائب الجمهورية في باليرمو (صقلية) استانف القرار الذي اصدرته محكمة هذه المدينة بتبرئة رئيس الحكومة الايطالي الاسبق جوليو اندريوتي في قضية اتهم خلالها بالتواطؤ مع المافيا.",
+        "token_id": 13,
+        "word": "اليوم",
+        "lemma": "يَوم",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "قضائي"
+      },
+      {
+        "sent_id": "afp.20000715.0048:p8u1",
+        "text": "ورد احد محامي اندريوتي جيواكينو سباكي على قرار النيابة في باليرمو واصفا اياه بانه \"اصرار شيطاني\" من قبل الاتهام.",
+        "token_id": 13,
+        "word": "واصفا",
+        "lemma": "وَاصِف",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_naat_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "باليرمو"
+      },
+      {
+        "sent_id": "afp.20000715.0049:p3u1",
+        "text": "وجاءت تصريحات وزير النفط الايراني عقب لقاء مع الرئيس الحالي لمنظمة اوبك الفنزويلي علي رودريغيس الذي وصل ليل الجمعة السبت الى طهران قادما من بغداد.",
+        "token_id": 25,
+        "word": "قادما",
+        "lemma": "قَادِم",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_naat_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "طهران"
+      },
+      {
+        "sent_id": "afp.20000715.0049:p11u2",
+        "text": "وكان رودريغيز اعلن امس الجمعة ان المنظمة النفطية لن تعقد اجتماعا استثنائيا الثلاثاء في فيينا كما سبق واعلن مسؤول كويتي.",
+        "token_id": 14,
+        "word": "الثلاثاء",
+        "lemma": "ثُلَاثَاء",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "استثنائيا"
+      },
+      {
+        "sent_id": "afp.20000715.0052:p3u1",
+        "text": "وحصلت السعودية بالتالي على اول نقطتين لها في البطولة اذ خسرت مباراتها الاولى امام الجزائر 18-20، في حين تقرر ان تعاد غدا الاحد مباراتها الثانية مع قطر التي انتهت بالتعادل 23-23 الاربعاء الماضي بقرار من اللجنة الفنية للبطولة.",
+        "token_id": 30,
+        "word": "الاحد",
+        "lemma": "أَحَد",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "غدا"
+      },
+      {
+        "sent_id": "afp.20000715.0060:p8u1",
+        "text": "واضاف مدرب النصر الجديد \"ان خبرتي في مجال التدريب تمتد الى عشرين عاما وابتعادي في الموسم الماضي كان لالتقاط الانفاس والبقاء مع عائلتي برغم انني تلقيت عروضا عدة من اندية فرنسية وايطالية واسبانية لكني فضلت الراحة\".",
+        "token_id": 38,
+        "word": "عدة",
+        "lemma": "عِدَّة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only",
+        "governor": "عروضا"
+      },
+      {
+        "sent_id": "afp.20000715.0072:p4u1",
+        "text": "وادلى المسؤول بهذه التصريحات بعد اعلان طهران اليوم السبت تنفيذها \"بنجاح\" اختبارا جديدا لصاروخ ارض-ارض \"شهاب 3\" الذي يصل مداه الى 1300 كيلومتر.",
+        "token_id": 10,
+        "word": "اليوم",
+        "lemma": "يَوم",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "طهران"
+      },
+      {
+        "sent_id": "afp.20000715.0073:p2u1",
+        "text": "الخليل (الضفة الغربية) 15-7 (اف ب)- ادخل المستشفى سبعة فلسطينيين من بينهم ثلاثة صحافيين اليوم السبت واصيب نحو 20 شخصا آخر بجروح في مواجهات بين مستوطنين اسرائيليين وفلسطينيين، وفق ما افاد مراسل وكالة فرانس برس.",
+        "token_id": 23,
+        "word": "اليوم",
+        "lemma": "يَوم",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "صحافيين"
+      },
+      {
+        "sent_id": "assabah.20041010.0015:p4u1",
+        "text": "وقد عثر عليه لاحقا احد اقاربه فأطلق عقيرته بالصراخ وعلى صدى صيحاته هب الاهالي الى موطن الواقعة لاستجلاء الامر فعثروا على الشيخ جثة تتدلى من غصن شجرة فأشعر احدهم قاعة العمليات التابعة للحرس الوطني.",
+        "token_id": 6,
+        "word": "لاحقا",
+        "lemma": "لَاحِق",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_naat_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "ه"
+      },
+      {
+        "sent_id": "assabah.20041016.0019:p8u1",
+        "text": "غير ان الافارقة اختفوا منه ذلك اليوم وغيروا مقر سكناهم ووجد المتضرر نفسه في حيرة وتأكد انه تعرض لعملية تحيل فتوجه مباشرة الى مقر الامن واشعر الاعوان بالموضوع.",
+        "token_id": 12,
+        "word": "سكنى",
+        "lemma": "سُكنَى",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree",
+        "governor": "مقر"
+      },
+      {
+        "sent_id": "ummah.20040407.0002:p5u1",
+        "text": "وأضاف \"بالنسبة لأحمد الجلبي الموضوع يتعلق بمسألة قضائية، السيد أحمد الجلبي عليه حكم قضائي لا نستطيع تجاهله إذا أردنا احترام الدستور الأردني، سواء كان السيد أحمد الجلبي داخل المجلس أو خارجه، فإنه مطلوب في الأردن وعليه حكم لمدة 22 عاماً بتهمة اختلاس أموال وهذا الحكم باق وعلينا أن ننفذه\"، واستطرد \"لم يختلف موقفنا من السيد أحمد الجلبي، بل على العكس نحن نعتقد أنه أعطى بعض النصائح للإدارة الأمريكية ثبت عدم جدواها\".",
+        "token_id": 100,
+        "word": "جدوى",
+        "lemma": "جَدوَى",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree",
+        "governor": "عدم"
+      },
+      {
+        "sent_id": "ummah.20040705.0004:p4u2",
+        "text": "وقال الناصري: \"انه لم يتم بعد بحث أي أجل محدد للتأجيل المحتمل\".",
+        "token_id": 11,
+        "word": "بحث",
+        "lemma": "بَحث",
+        "upos": "NOUN",
+        "rule_ids": [
+          "zarf_bada"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree",
+        "governor": "بعد"
+      },
+      {
+        "sent_id": "ummah.20040715.0035:p3u1",
+        "text": "كما يتوقع زيارة وزير الخارجية د. يوسف بطرس غالي لطهران مارس المقبل وسوف يعقبها زيارات لمسئولين اقتصاديين إيرانيين لمصر.",
+        "token_id": 14,
+        "word": "المقبل",
+        "lemma": "مُقبِل",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "مارس"
+      },
+      {
+        "sent_id": "ummah.20040726.0007:p5u1",
+        "text": "وجاء في وثيقة \"المنهاج السياسي والاستراتيجي للمقاومة العراقية\" أن هذه المقاومة التي \"يقودها ويديرها حزب البعث العربي الاشتراكي حددت هدفها الاستراتيجي كحركة تحرير وطنية بطرد قوات الاحتلال وتحرير العراق والحفاظ عليه موحداً ووطناً لكل العراقيين\".",
+        "token_id": 47,
+        "word": "موحداً",
+        "lemma": "مُوَحَّد",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_naat_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "ه"
+      },
+      {
+        "sent_id": "ummah.20040726.0059:p2u1",
+        "text": "قرر 15 نائباً في البرلمان المصري من اتجاهات مختلفة تقديم بيانات عاجلة خلال الساعات القادمة إلى الحكومة المصرية يطالبون فيه بإغلاق باب المفاوضات السرية مع إسرائيل نهائياً بشأن تصدير الغاز الطبيعي إليها.",
+        "token_id": 29,
+        "word": "نهائياً",
+        "lemma": "نِهَائِيّ",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_naat_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "إسرائيل"
+      },
+      {
+        "sent_id": "ummah.20040726.0072:p8u1",
+        "text": "ورد فياض بأنه لا يملك مثل هذه الوثائق التي اختفت من الوزارة، واعداً المجلس بتقديم المعلومات والوثائق اللازمة إلى المجلس التشريعي بغية مساءلة المسؤولين ومحاسبتهم.",
+        "token_id": 18,
+        "word": "المجلس",
+        "lemma": "مَجلِس",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "واعداً"
+      },
+      {
+        "sent_id": "ummah.20040809.0032:p9u4",
+        "text": "وهل يجد الحديث عن الإعلان الفوري عن هدنة فلسطينية أي صدى في وقت تكشف فيه صحيفة \"معاريف\" الإسرائيلية ـ يوم 5/12 الحالي ـ عن تفاصيل مشروع شارون لفرض تسوية على الفلسطينيين من طرف واحد يتم بموجبها \"منح\" الفلسطينيين 57% من أراضي الضفة الغربية، وضم 43% منها إلى إسرائيل، وكذلك ضم 86 تكتلاً استيطانيا ضخماً (يقيم فيه 367 ألف مستوطن) إلى الدولة الإسرائيلية؟",
+        "token_id": 11,
+        "word": "أي",
+        "lemma": "أَيّ",
+        "upos": "ADJ",
+        "rule_ids": [
+          "naat_after_idafa"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "هدنة"
+      },
+      {
+        "sent_id": "ummah.20040819.0029:p1u1",
+        "text": "معرض \"أفريكا تيلكوم\" 2004 ينطلق في القاهرة مايو القادم بمشاركة 40 وزيراً",
+        "token_id": 11,
+        "word": "القادم",
+        "lemma": "قَادِم",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "مايو"
+      },
+      {
+        "sent_id": "ummah.20040906.0005:p1u1",
+        "text": "40 ألف حالة اختفاء بمصر أشهرها الصحافي رضا هلال",
+        "token_id": 7,
+        "word": "أشهر",
+        "lemma": "أَشهَر",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_naat_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree",
+        "governor": "مصر"
+      },
+      {
+        "sent_id": "ummah.20040906.0005:p3u2",
+        "text": "وأن حالات الاختفاء التي تم رفعها لأقسام الشرطة أو الدعاوى المرفوعة أمام المحاكم لنظر قضايا اختفاء بلغت 39 ألفاً و962 حالة حتى أول شهر ديسمبر 2003 لتصل نسب الاختفاء في مصر إلى 3 في كل عشرة آلاف مواطن.",
+        "token_id": 14,
+        "word": "المرفوعة",
+        "lemma": "مَرفُوع",
+        "upos": "ADJ",
+        "rule_ids": [
+          "naat_after_idafa"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "الشرطة"
+      },
+      {
+        "sent_id": "ummah.20040906.0013:p11u1",
+        "text": "* هل ستكون أنت ضمن القضاة باعتبارك قاضياً وعضواً في مجلس الحكم؟",
+        "token_id": 11,
+        "word": "قاضياً",
+        "lemma": "قَاضِي",
+        "upos": "NOUN",
+        "rule_ids": [
+          "jar_ka"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "ك"
+      },
+      {
+        "sent_id": "ummah.20040906.0013:p21u2",
+        "text": "ـ أنا قاض وكنت رئيس محكمة جنايات، ومثل أمامي الكثير من المتهمين والمجرمين في قضايا مختلفة، والقاضي إذا أعطى رأيه مسبقاً فسوف يكون قاضياً فاشلاً وبعيداً عن النزاهة التي يتطلبها القضاء، وإذا قلت لك إن الإعدام سيكون مصير صدام حسين فسأكون قد حكمت عليه مسبقاً ولا داعي لعقد المحكمة.",
+        "token_id": 12,
+        "word": "أمام",
+        "lemma": "أَمَامَ",
+        "upos": "ADP",
+        "rule_ids": [
+          "zarf_mithla"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "مثل"
+      },
+      {
+        "sent_id": "ummah.20040906.0013:p21u2",
+        "text": "ـ أنا قاض وكنت رئيس محكمة جنايات، ومثل أمامي الكثير من المتهمين والمجرمين في قضايا مختلفة، والقاضي إذا أعطى رأيه مسبقاً فسوف يكون قاضياً فاشلاً وبعيداً عن النزاهة التي يتطلبها القضاء، وإذا قلت لك إن الإعدام سيكون مصير صدام حسين فسأكون قد حكمت عليه مسبقاً ولا داعي لعقد المحكمة.",
+        "token_id": 63,
+        "word": "مسبقاً",
+        "lemma": "مُسبَق",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_naat_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree",
+        "governor": "ه"
+      }
+    ]
+  },
+  "setting_C": {
+    "setting": "C (CAMeL features on surface text, aligned to UD)",
+    "total_sentences": 909,
+    "total_case_bearing_words": 15082,
+    "total_decided_words_case_bearing": 6193,
+    "total_correct_words_case_bearing": 5981,
+    "coverage_X_pct": 41.06,
+    "coverage_X_ci95": [
+      38.78,
+      40.84
+    ],
+    "accuracy_Y_pct": 96.58,
+    "accuracy_Y_ci95": [
+      95.9,
+      97.11
+    ],
+    "categories_case_bearing": {
+      "jar": {
+        "decided_count": 2601,
+        "share_of_all_case_words_pct": 17.25,
+        "accuracy_pct": 98.96
+      },
+      "idafa": {
+        "decided_count": 2755,
+        "share_of_all_case_words_pct": 18.27,
+        "accuracy_pct": 93.54
+      },
+      "naat": {
+        "decided_count": 413,
+        "share_of_all_case_words_pct": 2.74,
+        "accuracy_pct": 99.03
+      },
+      "zarf": {
+        "decided_count": 424,
+        "share_of_all_case_words_pct": 2.81,
+        "accuracy_pct": 99.29
+      }
+    },
+    "certainty": {
+      "all_k_agree": {
+        "decided_count": 5261,
+        "accuracy_pct": 97.49
+      },
+      "top1_only": {
+        "decided_count": 932,
+        "accuracy_pct": 91.42
+      }
+    },
+    "three_way_table": {
+      "jar": {
+        "agrees": 2574,
+        "disagrees": 27,
+        "no_case": 271,
+        "total_decided": 2872,
+        "accuracy_excluding_no_case_pct": 98.96,
+        "accuracy_including_no_case_as_error_pct": 89.62
+      },
+      "idafa": {
+        "agrees": 2577,
+        "disagrees": 178,
+        "no_case": 288,
+        "total_decided": 3043,
+        "accuracy_excluding_no_case_pct": 93.54,
+        "accuracy_including_no_case_as_error_pct": 84.69
+      },
+      "naat": {
+        "agrees": 409,
+        "disagrees": 4,
+        "no_case": 1,
+        "total_decided": 414,
+        "accuracy_excluding_no_case_pct": 99.03,
+        "accuracy_including_no_case_as_error_pct": 98.79
+      },
+      "zarf": {
+        "agrees": 421,
+        "disagrees": 3,
+        "no_case": 60,
+        "total_decided": 484,
+        "accuracy_excluding_no_case_pct": 99.29,
+        "accuracy_including_no_case_as_error_pct": 86.98
+      },
+      "all": {
+        "agrees": 5981,
+        "disagrees": 212,
+        "no_case": 620,
+        "total_decided": 6813,
+        "accuracy_excluding_no_case_pct": 96.58,
+        "accuracy_including_no_case_as_error_pct": 87.79
+      }
+    },
+    "top_30_no_case_words": [
+      {
+        "word": "ما",
+        "lemma": "مَا",
+        "upos": "DET",
+        "count": 21,
+        "pct_of_no_case": 3.39
+      },
+      {
+        "word": "كامب",
+        "lemma": "كَامب",
+        "upos": "X",
+        "count": 17,
+        "pct_of_no_case": 2.74
+      },
+      {
+        "word": "اوبك",
+        "lemma": "أُوبِك",
+        "upos": "X",
+        "count": 15,
+        "pct_of_no_case": 2.42
+      },
+      {
+        "word": "فرانس",
+        "lemma": "فرَانس",
+        "upos": "X",
+        "count": 14,
+        "pct_of_no_case": 2.26
+      },
+      {
+        "word": "مونتينيغرو",
+        "lemma": "مُونتِينِيغرُو",
+        "upos": "X",
+        "count": 12,
+        "pct_of_no_case": 1.94
+      },
+      {
+        "word": "أن",
+        "lemma": "أَنَّ",
+        "upos": "SCONJ",
+        "count": 12,
+        "pct_of_no_case": 1.94
+      },
+      {
+        "word": "التاي",
+        "lemma": "أَلتَاي",
+        "upos": "X",
+        "count": 8,
+        "pct_of_no_case": 1.29
+      },
+      {
+        "word": "صدام",
+        "lemma": "صدام",
+        "upos": "X",
+        "count": 8,
+        "pct_of_no_case": 1.29
+      },
+      {
+        "word": "النصر",
+        "lemma": "النصر",
+        "upos": "X",
+        "count": 6,
+        "pct_of_no_case": 0.97
+      },
+      {
+        "word": "صربيا",
+        "lemma": "صربيا",
+        "upos": "X",
+        "count": 6,
+        "pct_of_no_case": 0.97
+      },
+      {
+        "word": "سوريا",
+        "lemma": "سُورِيَا",
+        "upos": "X",
+        "count": 6,
+        "pct_of_no_case": 0.97
+      },
+      {
+        "word": "الله",
+        "lemma": "الله",
+        "upos": "X",
+        "count": 6,
+        "pct_of_no_case": 0.97
+      },
+      {
+        "word": "10",
+        "lemma": "10",
+        "upos": "NUM",
+        "count": 5,
+        "pct_of_no_case": 0.81
+      },
+      {
+        "word": "باليرمو",
+        "lemma": "بَالِيرمُو",
+        "upos": "X",
+        "count": 5,
+        "pct_of_no_case": 0.81
+      },
+      {
+        "word": "فيينا",
+        "lemma": "فِيِينَّا",
+        "upos": "X",
+        "count": 5,
+        "pct_of_no_case": 0.81
+      },
+      {
+        "word": "20",
+        "lemma": "20",
+        "upos": "NUM",
+        "count": 5,
+        "pct_of_no_case": 0.81
+      },
+      {
+        "word": "افريقيا",
+        "lemma": "افريقيا",
+        "upos": "X",
+        "count": 5,
+        "pct_of_no_case": 0.81
+      },
+      {
+        "word": "واشنطن",
+        "lemma": "وَاشِنطُن",
+        "upos": "X",
+        "count": 5,
+        "pct_of_no_case": 0.81
+      },
+      {
+        "word": "رومانيا",
+        "lemma": "رُومَانِيَا",
+        "upos": "X",
+        "count": 5,
+        "pct_of_no_case": 0.81
+      },
+      {
+        "word": "30",
+        "lemma": "30",
+        "upos": "NUM",
+        "count": 4,
+        "pct_of_no_case": 0.65
+      },
+      {
+        "word": "جورج",
+        "lemma": "جُورج",
+        "upos": "X",
+        "count": 4,
+        "pct_of_no_case": 0.65
+      },
+      {
+        "word": "باخ",
+        "lemma": "باخ",
+        "upos": "X",
+        "count": 4,
+        "pct_of_no_case": 0.65
+      },
+      {
+        "word": "13",
+        "lemma": "13",
+        "upos": "NUM",
+        "count": 4,
+        "pct_of_no_case": 0.65
+      },
+      {
+        "word": "حوالي",
+        "lemma": "حَوَالَى",
+        "upos": "ADP",
+        "count": 4,
+        "pct_of_no_case": 0.65
+      },
+      {
+        "word": "100",
+        "lemma": "100",
+        "upos": "NUM",
+        "count": 4,
+        "pct_of_no_case": 0.65
+      },
+      {
+        "word": "الكاظمية",
+        "lemma": "الكاظمية",
+        "upos": "X",
+        "count": 4,
+        "pct_of_no_case": 0.65
+      },
+      {
+        "word": "لونغ",
+        "lemma": "لُونغ",
+        "upos": "X",
+        "count": 3,
+        "pct_of_no_case": 0.48
+      },
+      {
+        "word": "اوهايو",
+        "lemma": "أُوهَايُو",
+        "upos": "X",
+        "count": 3,
+        "pct_of_no_case": 0.48
+      },
+      {
+        "word": "لوس",
+        "lemma": "لُوس",
+        "upos": "X",
+        "count": 3,
+        "pct_of_no_case": 0.48
+      },
+      {
+        "word": "25",
+        "lemma": "25",
+        "upos": "NUM",
+        "count": 3,
+        "pct_of_no_case": 0.48
+      }
+    ],
+    "links": {
+      "jar": {
+        "tp": 2466,
+        "fp": 308,
+        "fn": 1705,
+        "precision": 88.9,
+        "recall": 59.12,
+        "f1": 71.02
+      },
+      "idafa_pure": {
+        "note": "Gold idafa = nmod with Case=Gen and no ADP child (3,590 links)",
+        "tp": 1928,
+        "fp": 1337,
+        "fn": 1662,
+        "precision": 59.05,
+        "recall": 53.7,
+        "f1": 56.25
+      },
+      "idafa_all_nmod": {
+        "note": "Unconstrained nmod with Case=Gen including PPs (5,490 links)",
+        "tp": 1928,
+        "fp": 1337,
+        "fn": 3562,
+        "precision": 59.05,
+        "recall": 35.12,
+        "f1": 44.04
+      },
+      "naat": {
+        "tp": 544,
+        "fp": 155,
+        "fn": 1679,
+        "precision": 77.83,
+        "recall": 24.47,
+        "f1": 37.23
+      }
+    },
+    "errors": [
+      {
+        "sent_id": "afp.20000715.0001:p2u1",
+        "text": "لونغ بيتش (الولايات المتحدة) 15-7 (اف ب)- كل شيء تغير في حياة المتشرد ستيفن كنت عندما عثرت عليه شقيقته بعد عناء طويل لتبلغه بانه ورث 300 الف دولار وبانه بات قادرا على وضع حد لعشرين سنة من حياة التشرد في شوارع مدينة لونغ بيتش في ولاية كاليفورنيا.",
+        "token_id": 34,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0001:p2u1",
+        "text": "لونغ بيتش (الولايات المتحدة) 15-7 (اف ب)- كل شيء تغير في حياة المتشرد ستيفن كنت عندما عثرت عليه شقيقته بعد عناء طويل لتبلغه بانه ورث 300 الف دولار وبانه بات قادرا على وضع حد لعشرين سنة من حياة التشرد في شوارع مدينة لونغ بيتش في ولاية كاليفورنيا.",
+        "token_id": 37,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0001:p2u1",
+        "text": "لونغ بيتش (الولايات المتحدة) 15-7 (اف ب)- كل شيء تغير في حياة المتشرد ستيفن كنت عندما عثرت عليه شقيقته بعد عناء طويل لتبلغه بانه ورث 300 الف دولار وبانه بات قادرا على وضع حد لعشرين سنة من حياة التشرد في شوارع مدينة لونغ بيتش في ولاية كاليفورنيا.",
+        "token_id": 45,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "idafa_chain",
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0001:p5u2",
+        "text": "وقال بصوت خافت يكاد لا يسمع \"الامر يخيفني بعض الشيء (...) انها مفاجأة بالفعل.",
+        "token_id": 13,
+        "word": "بعض",
+        "lemma": "بَعض",
+        "upos": "NOUN",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0001:p7u2",
+        "text": "وقال \"في المرة الاولى كانت رائحته نتنة الى حد دفع سائق الباص الى منعه من الصعود\" في اشارة الى رفضه الاغتسال وادمانه على الكحول.",
+        "token_id": 14,
+        "word": "سائق",
+        "lemma": "سَائِق",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0002:p6u1",
+        "text": "ولكن الكولونيل ماتفيف تابع يقول \"وعلى اثر القصف، سقطت قذيفة في مكان تواجد قيادة اركان وحدات وزارة الداخلية واصابت دبابة. وشب حريق في الدبابة ثم نقل الجنود الذين كانوا في داخلها الى المستشفى للعلاج. واصيب اثنان منهم بجروح فيما لم يصب الثالث الا بكدمات\".",
+        "token_id": 34,
+        "word": "الجنود",
+        "lemma": "جُندِيّ",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0002:p8u1",
+        "text": "وكان التلفزيون الروسي نقل عن المتحدث باسم قوات وزارة الداخلية غينادي مارتشنكو قوله ان المتمردين هاجموا القوات الروسية في مطار خان قلعة شرق غروزني.",
+        "token_id": 26,
+        "word": "شرق",
+        "lemma": "شَرق",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0002:p12u1",
+        "text": "وكان عسكريون روس اكدوا لوكالة فرانس برس من جهة اخرى انه سيتم حظر اي تحرك في الشيشان اعتبارا من 15 تموز/يوليو ولفترة غير محددة.",
+        "token_id": 4,
+        "word": "روس",
+        "lemma": "رُوسِيّ",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0002:p12u1",
+        "text": "وكان عسكريون روس اكدوا لوكالة فرانس برس من جهة اخرى انه سيتم حظر اي تحرك في الشيشان اعتبارا من 15 تموز/يوليو ولفترة غير محددة.",
+        "token_id": 14,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "idafa_chain",
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0003:p2u1",
+        "text": "سبيلبرغ (النمسا) 15-7 (أ ف ب)- اعلن السائق الايرلندي ايدي ايرفاين (جاغوار) انسحابه من سباق جائزة النمسا الكبرى، المرحلة العاشرة من بطولة العالم لسباقات الفورمولا واحد (الفئة الاولى)، التي تقام غدا الاحد على حلبة سبيلبرغ.",
+        "token_id": 47,
+        "word": "الاحد",
+        "lemma": "أَحَد",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0003:p4u1",
+        "text": "وسيحل سائق التجارب في جاغوار البرازيلي لوسيانو بورتي مكان ايرفاين في السباق غدا الاحد، الذي سيكون اولى خطواته في عالم سباقات الفورمولا واحد.",
+        "token_id": 8,
+        "word": "البرازيلي",
+        "lemma": "بَرَازِيلِيّ",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_naat_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0003:p4u1",
+        "text": "وسيحل سائق التجارب في جاغوار البرازيلي لوسيانو بورتي مكان ايرفاين في السباق غدا الاحد، الذي سيكون اولى خطواته في عالم سباقات الفورمولا واحد.",
+        "token_id": 16,
+        "word": "الاحد",
+        "lemma": "أَحَد",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0004:p7u1",
+        "text": "وكان اكثر من مليوني ايراني غالبيتهم من الكوادر المتخصصة وخريجي جامعات اوروبية واميركية، غادروا ايران اثناء الثورة الاسلامية.",
+        "token_id": 7,
+        "word": "غالبية",
+        "lemma": "غَالِبِيَّة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0005:p7u1",
+        "text": "ولم يكن فوز وودروف وستول سهلا لانهما احتاجا الى 3 ساعات و25 دقيقة لتخطي كويرتن واونسينس.",
+        "token_id": 9,
+        "word": "هما",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0006:p2u1",
+        "text": "عمان 15-7 (اف ب)- افادت حصيلة نهائية رسمية اليوم ان حادث اطلاق النار الذي وقع مساء الجمعة خلال حفل الزفاف الجماعي الذي نظم في احدى مدارس عمان قد اسفر عن مقتل شخصين واصابة ثلاثة من رجال الشرطة.",
+        "token_id": 14,
+        "word": "اليوم",
+        "lemma": "يَوم",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0006:p4u3",
+        "text": "ووصف المصدر نفسه حالة المصابين الثلاثة بانها \"جيدة\".",
+        "token_id": 11,
+        "word": "ها",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0009:p4u1",
+        "text": "وصرح المندوب الايراني لدى اوبك حسين قاظمبور اردبيلي اليوم لاذاعة طهران ان زيارة رودريغيز \"تتناول في شكل اساسي التحضير لقمة رؤساء الدول الاعضاء في اوبك المقرر عقدها في ايلول/سبتمبر في كراكاس\".",
+        "token_id": 22,
+        "word": "التحضير",
+        "lemma": "تَحضِير",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_chain",
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0009:p8u1",
+        "text": "لكن يبدو ان احتمال رفع الانتاج لا يحظى بالاجماع داخل اوبك وقد اعلن رودريغيز امس الجمعة ان المنظمة لن تعقد اجتماعا استثنائيا سبق واعلن عنه مسؤول كويتي الثلاثاء في فيينا.",
+        "token_id": 18,
+        "word": "الجمعة",
+        "lemma": "جُمعَة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0009:p8u1",
+        "text": "لكن يبدو ان احتمال رفع الانتاج لا يحظى بالاجماع داخل اوبك وقد اعلن رودريغيز امس الجمعة ان المنظمة لن تعقد اجتماعا استثنائيا سبق واعلن عنه مسؤول كويتي الثلاثاء في فيينا.",
+        "token_id": 32,
+        "word": "الثلاثاء",
+        "lemma": "ثُلَاثَاء",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0009:p9u1",
+        "text": "اما ايران التي تعتبر المنتج الثاني في اوبك وتعتمد الى حد كبير على عائداتها النفطية فتعارض من جهتها اي زيادة للانتاج، علما بانها تنتج 3،7 مليون برميل في اليوم منها 2،4 مليون برميل مخصصة للتصدير.",
+        "token_id": 31,
+        "word": "ها",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0011:p2u1",
+        "text": "بغداد 15-7 (اف ب)- توجهت صباح اليوم السبت مجموعة اميركية معارضة للحظر المفروض على العراق تضم خمسة اشخاص الى مدينة البصرة (جنوب شرق العراق ) لمشاركة العراقيين لمدة شهرين الظروف المعيشية القاسية التي يعانون منها حسب ما اعلنت رئيسة المجموعة.",
+        "token_id": 39,
+        "word": "الظروف",
+        "lemma": "ظَرف",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0011:p4u1",
+        "text": "واشارت كيلي الى ان اللقاء الذي كان مقررا اليوم السبت مع نائب رئيس الوزراء العراقي طارق عزيز ارجئ بسبب \"التزامات طارئة\" للمسؤول العراقي.",
+        "token_id": 10,
+        "word": "اليوم",
+        "lemma": "يَوم",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0011:p6u1",
+        "text": "واضافت كيلي البالغة من العمر 47 عاما \"نريد العيش ببساطة ودراسة اللغة العربية ان امكن لنكون اصوات معبرة عن اولئك الذين نؤمن بانهم ضحايا ابرياء لحصار ظالم\".",
+        "token_id": 30,
+        "word": "هم",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0011:p6u1",
+        "text": "واضافت كيلي البالغة من العمر 47 عاما \"نريد العيش ببساطة ودراسة اللغة العربية ان امكن لنكون اصوات معبرة عن اولئك الذين نؤمن بانهم ضحايا ابرياء لحصار ظالم\".",
+        "token_id": 32,
+        "word": "ابرياء",
+        "lemma": "بَرِيء",
+        "upos": "ADJ",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0012:p9u1",
+        "text": "وقد عمل المفاوضون الاميركيون والاسرائيليون والفلسطينيون بكد الجمعة ضمن مجموعات صغيرة وفي جو متوتر بهدف التوصل الى اتفاق خلال القمة التي كادت تنهار بالامس، بحسب مصادر فلسطينية.",
+        "token_id": 4,
+        "word": "المفاوضون",
+        "lemma": "مُفَاوِض",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0012:p9u1",
+        "text": "وقد عمل المفاوضون الاميركيون والاسرائيليون والفلسطينيون بكد الجمعة ضمن مجموعات صغيرة وفي جو متوتر بهدف التوصل الى اتفاق خلال القمة التي كادت تنهار بالامس، بحسب مصادر فلسطينية.",
+        "token_id": 12,
+        "word": "الجمعة",
+        "lemma": "جُمعَة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0012:p10u1",
+        "text": "واضطر الرئيس بيل كلينتون الى التدخل شخصيا لسحب مشروع تسوية اميركي اعتبره الفلسطينيون قريبا جدا من المواقف الاسرائيلية، وذلك بعدما هدد الرئيس الفلسطيني ياسر عرفات بالانسحاب من القمة في حال استمر هذا المشروع مطروحا، حسب مسؤول فلسطيني في غزة.",
+        "token_id": 15,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0012:p11u1",
+        "text": "ونقلت الاذاعة الاسرائيلية الرسمية عن مصادر فلسطينية قولها ان خبراء خرائط اسرائيليين وفلسطينيين تلقوا، خلال المباحثات الاخيرة، دعوة للمشاركة في المحادثات الجارية حول مدى الانسحاب الاسرائيلي وترسيم حدود الدولة الفلسطينية المستقبلية.",
+        "token_id": 9,
+        "word": "قول",
+        "lemma": "قَول",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_chain",
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0013:p6u1",
+        "text": "وكتبت الصحيفة \"هذه اللاءات تلغي عمليا القضية الفلسطينية وتسقط حقوق الشعب الفلسطيني\".",
+        "token_id": 9,
+        "word": "القضية",
+        "lemma": "قَضِيَّة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0014:p2u1",
+        "text": "الجزائر 15-7 (اف ب)- ذكرت صحف جزائرية اليوم السبت ان 14 شخصا بينهم 10 من عناصر قوى الامن قتلوا وجرح سبعة اخرون بين الاربعاء والجمعة جراء اعمال عنف في الجزائر.",
+        "token_id": 13,
+        "word": "اليوم",
+        "lemma": "يَوم",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0014:p3u1",
+        "text": "واوضحت صحيفة \"اليوم\" ان ستة عسكريين قتلوا واصيب ثلاثة اخرون ليل الخميس الجمعة في هجوم شنته مجموعة اسلامية مسلحة على دوريتهم في بومدفع بمنطقة عين دفلة (160 كلم الى غرب العاصمة الجزائرية).",
+        "token_id": 21,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0014:p4u1",
+        "text": "وافادت صحف عدة ان عنصرين من الشرطة قتلا واصيب اخر بجروح الاربعاء في كمين نصبته مجموعة اسلامية مسلحة في زموري قرب بومرداس (50 كلم الى شرق العاصمة).",
+        "token_id": 15,
+        "word": "الاربعاء",
+        "lemma": "أَربِعَاء",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0014:p4u1",
+        "text": "وافادت صحف عدة ان عنصرين من الشرطة قتلا واصيب اخر بجروح الاربعاء في كمين نصبته مجموعة اسلامية مسلحة في زموري قرب بومرداس (50 كلم الى شرق العاصمة).",
+        "token_id": 19,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0014:p8u1",
+        "text": "وذكرت الصحف ايضا ان ثلاثة مزارعين اصيبوا بجروح امس الجمعة في انفجار قنبلة وضعت في احد الحقول في واد جمعة قرب الاربعاء (15 كلم الى جنوب العاصمة).",
+        "token_id": 12,
+        "word": "الجمعة",
+        "lemma": "جُمعَة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0014:p9u1",
+        "text": "الى ذلك قتل ثلاثة اسلاميين مسلحين الخميس في عملية لقوات الامن في الشلف (200 كلم الى غرب العاصمة) وفي البويرة (120 كلم الى شرق العاصمة) بحسب الصحف.",
+        "token_id": 7,
+        "word": "الخميس",
+        "lemma": "خَمِيس",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0015:p2u1",
+        "text": "هراري 15-7 (اف ب)- اعلن نائب رئيس زيمبابوي ورئيس لجنة اعادة توزيع الاراضي جوزف مسيكا اليوم السبت في هراري البدء باعادة توزيع الاراضي التي يملكها مزارعون بيض الى السود المجردين من الملكية.",
+        "token_id": 22,
+        "word": "اليوم",
+        "lemma": "يَوم",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_dual_pl_nun_drop"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0015:p4u1",
+        "text": "وكان عدد من محتلي الاراضي بقيادة المحاربين القدامى في حرب الاستقلال، بدأوا باحتلال مزارع يملكها بيض في شباط/فبراير الماضي.",
+        "token_id": 20,
+        "word": "ها",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0015:p4u2",
+        "text": "وفي 12 حزيران/يونيو نشرت الحكومة لائحة ب804 مزارع بغية نزع الملكية عنها في حين تم احتلال اكثر من 1600 مزرعة.",
+        "token_id": 13,
+        "word": "بغية",
+        "lemma": "بُغيَة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0016:p3u1",
+        "text": "ويشارك في هذه البطولة اول وثاني مسابقتي كأس ابطال الاندية وكأس الكؤوس العربية في كل موسم، حيث احرز الشباب لقب بطل المسابقة الاولى التي اقيمت في مصر وحل الجيش السوري ثانيا، وفاز الاتحاد القطري بلقب بطل المسابقة الثانية التي اقيمت في الكويت وجاء الجيش وصيفا ايضا، وسيشارك الفيصلي الاردني ثالث كأس الكؤوس بدلا منه.",
+        "token_id": 34,
+        "word": "الجيش",
+        "lemma": "جَيش",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0016:p5u1",
+        "text": "ويتوجه الشباب الى الاردن الاثنين المقبل على ان يلحق به مدربه الجديد البرازيلي باولو كامبوس لاحقا، علما بأنه لم يشرف عليه في فترة الاعداد للبطولة.",
+        "token_id": 24,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0016:p6u1",
+        "text": "وسبق لكامبوس الذي كان يشرف على الريان القطري في الموسم الماضي ان درب الشباب في مطلع التسعينيات.",
+        "token_id": 15,
+        "word": "الشباب",
+        "lemma": "شَبَاب",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0016:p7u1",
+        "text": "وكان مسؤولو الشباب انهوا في الايام الماضية تعاقدات عدة مع لاعبين اجانب لتدعيم صفوف الفريق في كأس النخبة، فضم التونسي رياض الجلاصي مقابل 50 الف دولار والسنغالي مالك جون من فريق الكويت الكويتي والبرازيلي كوستا والذين حلوا بدلا من ثلاثي الموسم الماضي المغربي يوسف مريانة والاردني فيصل ابراهيم والمالي يحيى ديسا بعد ان تم الاستغناء عنهم اثر انتهاء فترة عقودهم.",
+        "token_id": 32,
+        "word": "السنغالي",
+        "lemma": "سِنِغَالِيّ",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0016:p7u1",
+        "text": "وكان مسؤولو الشباب انهوا في الايام الماضية تعاقدات عدة مع لاعبين اجانب لتدعيم صفوف الفريق في كأس النخبة، فضم التونسي رياض الجلاصي مقابل 50 الف دولار والسنغالي مالك جون من فريق الكويت الكويتي والبرازيلي كوستا والذين حلوا بدلا من ثلاثي الموسم الماضي المغربي يوسف مريانة والاردني فيصل ابراهيم والمالي يحيى ديسا بعد ان تم الاستغناء عنهم اثر انتهاء فترة عقودهم.",
+        "token_id": 50,
+        "word": "المغربي",
+        "lemma": "مَغرِبِيّ",
+        "upos": "NOUN",
+        "rule_ids": [
+          "naat_after_idafa"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0016:p14u1",
+        "text": "ومن باب تشجيع اللاعبين، صرفت ادارة الشباب قبل مغادرة الفريق الى الاردن مكافآت الفوز بكأس الاندية العربية الخامسة عشرة في مصر حيث حصل كل لاعب على مبلغ 20 الف ريال (نحو 5400 دولار).",
+        "token_id": 21,
+        "word": "الخامسة",
+        "lemma": "خَامِس",
+        "upos": "ADJ",
+        "rule_ids": [
+          "naat_after_idafa"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0016:p15u1",
+        "text": "يذكر ان الشباب هو اول فريق يدون اسمه في سجلات مسابقة كأس النخبة العربية عندما احرز لقب النسخة الاولى التي اقيمت في الرياض عام 1996، وسجله حافل بالالقاب اذ احرز حتى الان 13 لقبا، ففاز بالدوري السعودي 3 مرات اعوام 91 و92 و1993، وكأس الاتحاد (كأس الامير فيصل حاليا) مرتين عامي 88 و89، وكأس ولي العهد السعودي 3 مرات اعوام 93 و96 و99، وكأس ابطال الاندية العربية مرتين عامي 93 و99، وكأس الاندية الخليجية مرتين عامي 93 و94، وكأس النخبة العربية الاولى عام 96.",
+        "token_id": 65,
+        "word": "عامي",
+        "lemma": "عَام",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0016:p15u1",
+        "text": "يذكر ان الشباب هو اول فريق يدون اسمه في سجلات مسابقة كأس النخبة العربية عندما احرز لقب النسخة الاولى التي اقيمت في الرياض عام 1996، وسجله حافل بالالقاب اذ احرز حتى الان 13 لقبا، ففاز بالدوري السعودي 3 مرات اعوام 91 و92 و1993، وكأس الاتحاد (كأس الامير فيصل حاليا) مرتين عامي 88 و89، وكأس ولي العهد السعودي 3 مرات اعوام 93 و96 و99، وكأس ابطال الاندية العربية مرتين عامي 93 و99، وكأس الاندية الخليجية مرتين عامي 93 و94، وكأس النخبة العربية الاولى عام 96.",
+        "token_id": 90,
+        "word": "عامي",
+        "lemma": "عَام",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0016:p15u1",
+        "text": "يذكر ان الشباب هو اول فريق يدون اسمه في سجلات مسابقة كأس النخبة العربية عندما احرز لقب النسخة الاولى التي اقيمت في الرياض عام 1996، وسجله حافل بالالقاب اذ احرز حتى الان 13 لقبا، ففاز بالدوري السعودي 3 مرات اعوام 91 و92 و1993، وكأس الاتحاد (كأس الامير فيصل حاليا) مرتين عامي 88 و89، وكأس ولي العهد السعودي 3 مرات اعوام 93 و96 و99، وكأس ابطال الاندية العربية مرتين عامي 93 و99، وكأس الاندية الخليجية مرتين عامي 93 و94، وكأس النخبة العربية الاولى عام 96.",
+        "token_id": 100,
+        "word": "عامي",
+        "lemma": "عَام",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0017:p2u1",
+        "text": "الجزائر 15-7 (أ ف ب)- حقق الجزائري عبد الرزاق حماد رقما قياسيا افريقيا في مسابقة الوثب العالي بتسجيله 34ر2 م في اليوم الخامس الاخير من بطولة افريقيا لالعاب القوى التي استضافتها الجزائر.",
+        "token_id": 18,
+        "word": "افريقيا",
+        "lemma": "أَفرِيقِيّ",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0019:p6u1",
+        "text": "واشار مدير دائرة الاثار ان \"العلاقات المهنية المعلقة منذ اربعة اعوام مع مسؤولي الاوقاف تحسنت بعض الشيء في الاونة الاخيرة\" من دون اعطاء المزيد من التفاصيل.",
+        "token_id": 18,
+        "word": "بعض",
+        "lemma": "بَعض",
+        "upos": "NOUN",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0019:p8u1",
+        "text": "واثارت هذه العملية تظاهرات دامية في الاراضي الفلسطينية في ايلول/سبتمبر 1996 اوقعت اكثر من 80 قتيلا في الجانبين الفلسطيني والاسرائيلي.",
+        "token_id": 19,
+        "word": "قتيلا",
+        "lemma": "قَتِيل",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_naat_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0020:p2u1",
+        "text": "نيقوسيا 15-7 (اف ب) - في ما يلي بعض المواضيع المتوقعة لليوم السبت: يوغوسلافيا/مونتينيغرو بودغوريتشا (مونتينيغرو) احدث احتمال حصول جمهورية مونتينيغرو على استقلالها شرخا كبيرا بين سكانها الذين يريدون اجراء مناقشات واسعة على المستوى الوطني لحسم هذه المسالة الحساسة.",
+        "token_id": 13,
+        "word": "بعض",
+        "lemma": "بَعض",
+        "upos": "NOUN",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0020:p2u1",
+        "text": "نيقوسيا 15-7 (اف ب) - في ما يلي بعض المواضيع المتوقعة لليوم السبت: يوغوسلافيا/مونتينيغرو بودغوريتشا (مونتينيغرو) احدث احتمال حصول جمهورية مونتينيغرو على استقلالها شرخا كبيرا بين سكانها الذين يريدون اجراء مناقشات واسعة على المستوى الوطني لحسم هذه المسالة الحساسة.",
+        "token_id": 28,
+        "word": "احتمال",
+        "lemma": "اِحتِمَال",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0022:p3u1",
+        "text": "وقال شودري الذي افرج عنه الخميس مع رهائن اخرين احتجزهم في مبنى البرلمان خلال 55 يوما قائد حركة الانقلاب رجل الاعمال جورج سبيت، امام الصحافيين ان اعادة حكومته مسالة مرتبطة ب\"احترام الديموقراطية الدستورية\".",
+        "token_id": 13,
+        "word": "هم",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0022:p5u1",
+        "text": "وكان الجيش الذي فرض القوانين العرفية خلال الحركة الانقلابية اعاد الخميس السلطة الى حكومة مدنية بقيادة مقرب من سبيت.",
+        "token_id": 6,
+        "word": "القوانين",
+        "lemma": "قَانُون",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0022:p8u1",
+        "text": "يشار الى ان حركة الانقلاب كانت بدوافع عنصرية اذ ان مشاعر ضغينة نمت لدى السكان الاصليين تجاه مواطنيهم الهنود الاصل الذين يمثلون 40 % من التعداد السكاني ويسيطرون على القسم الاكبر من مرافق التجارة.",
+        "token_id": 13,
+        "word": "ضغينة",
+        "lemma": "ضَغِينَة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0022:p10u1",
+        "text": "ومن المفترض ان يشكل الرئيس الفيدجي الجديد راتو جوزيفا ايلويلو المقرب من جورج سبيت غدا الاحد حكومة انتقالية لقيادة البلاد خلال فترة سنتين.",
+        "token_id": 17,
+        "word": "الاحد",
+        "lemma": "أَحَد",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0026:p2u1",
+        "text": "نيقوسيا 15-7 (أ ف ب)- تنطلق غدا الاحد الجولة الاولى من الدور نصف النهائي لتصفيات اتحاد الكونكاكاف (اميركا الشمالية والوسطى والكاريبي) المؤهلة الى كأس العالم 2002 لكرة القدم المقررة نهائياتها في اليابان وكوريا الجنوبية.",
+        "token_id": 13,
+        "word": "الاحد",
+        "lemma": "أَحَد",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0026:p2u1",
+        "text": "نيقوسيا 15-7 (أ ف ب)- تنطلق غدا الاحد الجولة الاولى من الدور نصف النهائي لتصفيات اتحاد الكونكاكاف (اميركا الشمالية والوسطى والكاريبي) المؤهلة الى كأس العالم 2002 لكرة القدم المقررة نهائياتها في اليابان وكوريا الجنوبية.",
+        "token_id": 41,
+        "word": "نهائيات",
+        "lemma": "نِهَائِيّ",
+        "upos": "NOUN",
+        "rule_ids": [
+          "naat_after_idafa"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0027:p4u1",
+        "text": "وتغطي شجرة العائلة المرحلة الممتدة بين عامي 1504 و1990 وتتضمن اسماء 88 موسيقيا وبعض الرسامين.",
+        "token_id": 18,
+        "word": "بعض",
+        "lemma": "بَعض",
+        "upos": "NOUN",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0029:p2u1",
+        "text": "بودغوريتشا (مونتينيغرو) 15-7 (اف ب)- احدث احتمال حصول جمهورية مونتينيغرو على استقلالها شرخا كبيرا بين سكانها الذين يريدون اجراء مناقشات واسعة على المستوى الوطني لحسم هذه المسالة الحساسة.",
+        "token_id": 14,
+        "word": "احتمال",
+        "lemma": "اِحتِمَال",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0029:p3u1",
+        "text": "ويعتبر \"التحالف الليبرالي\" ابرز التنظيمات التي تعمل بقوة لاجراء استفتاء حول استقلال هذه المنطقة الجبلية الصغيرة عن الاتحاد اليوغوسلافي برئاسة سلوبودان ميلوسيفيتش.",
+        "token_id": 16,
+        "word": "حول",
+        "lemma": "حَولَ",
+        "upos": "ADP",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0029:p10u1",
+        "text": "وقال ديورو ستكوفيتش \"ان مونتينغيرو في حال الاستقلال لن تكون قادرة على الاستمرار وهناك قسم كبير من سكانها يرفض هذا المستقبل بسبب الروابط التي تشده الى صربيا: الدين (الارثوذكسية) والثقافة (لغة واحدة هي الصربية) وتقاسم العديد من التقاليد والارتباط الاقتصادي\".",
+        "token_id": 54,
+        "word": "الاقتصادي",
+        "lemma": "اِقتِصَادِيّ",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_naat_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0029:p20u1",
+        "text": "وهي مقولة يرددها ايضا انصار تطبيع العلاقات داخل الاتحاد اليوغوسلافي.",
+        "token_id": 5,
+        "word": "ها",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0030:p4u1",
+        "text": "وقال ديميتري لاشوتين المسؤول عن المركز الحكومي لتنمية السياحة في التاي لوكالة فرانس برس \"عام 1999 زارنا نحو 300 الف سائح غالبيتهم من الروس الذين قدموا من مناطق مجاورة (كيميروفو ونوفوسيبيرسك) ونحو الف اجنبي فقط الا اننا نامل بان يزيد هذا الرقم سريعا\".",
+        "token_id": 27,
+        "word": "غالبية",
+        "lemma": "غَالِبِيَّة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0030:p6u1",
+        "text": "وبالامكان ممارسة الكثير من انواع الرياضة في هذه المناطق الشاسعة التي لم تطأ بعض زواياها ربما اقدام انسان.",
+        "token_id": 16,
+        "word": "بعض",
+        "lemma": "بَعض",
+        "upos": "NOUN",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0031:p3u1",
+        "text": "وجاء في برقية التهنئة التي نشرتها وكالة الانباء الفلسطينية وفا ان انتخاب بشار رئيسا هو \"التزام ووفاء من الشعب لنهج\" الرئيس الراحل حافظ الاسد مضيفا \"نحن على يقين تام بأنكم ستكونون أهلاً لهذه الثقه وستكونون خير سلف لخير خلف، لتحقيق ما يصبو إليه شعبكم من عز ورفعة ورفاه\".",
+        "token_id": 21,
+        "word": "وفاء",
+        "lemma": "وَفَاء",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0031:p3u1",
+        "text": "وجاء في برقية التهنئة التي نشرتها وكالة الانباء الفلسطينية وفا ان انتخاب بشار رئيسا هو \"التزام ووفاء من الشعب لنهج\" الرئيس الراحل حافظ الاسد مضيفا \"نحن على يقين تام بأنكم ستكونون أهلاً لهذه الثقه وستكونون خير سلف لخير خلف، لتحقيق ما يصبو إليه شعبكم من عز ورفعة ورفاه\".",
+        "token_id": 39,
+        "word": "كم",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0031:p4u1",
+        "text": "واضاف عرفات \"نثمن عاليا المواقف الأخوية الأصيلة التي تقفونها في سوريا الشقيقة لدعم تطلعات وأماني شعبنا في نضاله لاستعادة وممارسة حقوقه الثابتة غير القابلة للتصرف، وفي مقدمتها حقه في العودة وتقرير المصير، وإقامة دولته الفلسطينية وعاصمتها القدس الشريف\".",
+        "token_id": 7,
+        "word": "المواقف",
+        "lemma": "مَوقِف",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0031:p4u1",
+        "text": "واضاف عرفات \"نثمن عاليا المواقف الأخوية الأصيلة التي تقفونها في سوريا الشقيقة لدعم تطلعات وأماني شعبنا في نضاله لاستعادة وممارسة حقوقه الثابتة غير القابلة للتصرف، وفي مقدمتها حقه في العودة وتقرير المصير، وإقامة دولته الفلسطينية وعاصمتها القدس الشريف\".",
+        "token_id": 20,
+        "word": "أماني",
+        "lemma": "أُمنِيَة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0031:p5u1",
+        "text": "وشدد عرفات على \"الحاجة الى حشد كافة الجهود، وتنسيق المواقف ولم الشمل وإعادة اللحمة الى الصف العربي، ليعود اكثر قوة وصلابة في مواجهة التحديات المقبلة، معرباً عن الأمل في مساندة سوريا لنا في جهودنا من اجل تجسيد حق شعبنا على ترابه الوطني، ليعيش حراً مستقلا في وطنه\".",
+        "token_id": 27,
+        "word": "قوة",
+        "lemma": "قُوَّة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0033:p3u1",
+        "text": "وقد انطلقت مسيرة في مدينة غزة نظمتها شبيبة فتح وشارك بها العشرات اليوم رافعين لافتات كتب عليها عبارات دعم وتاييد للوفد الفلسطيني برئاسة الرئيس ياسر عرفات، بينما تطالب اخرى بازالة المستوطنات الاسرائيلية والقدس عاصمة ابدية للدولة الفلسطينية المستقلة.",
+        "token_id": 46,
+        "word": "ابدية",
+        "lemma": "أَبَدِيّ",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0033:p5u1",
+        "text": "واضاف البيان \"ان حالة الاستنفار والتاهب هما حالة تلازم واقعنا لنبقى على جاهزية لكل الاحتمالات مدركين دورنا النضالي والكفاحي على الدوام باستعدادية الجماهير لرد العدوان والتعبئة الشاملة لبسط السيادة على ارضنا اذا ما فشلت القمة والالتزام بدورنا نفسه في اطار قرارات الحركة اذا مانجحت القمة\".",
+        "token_id": 23,
+        "word": "دور",
+        "lemma": "دَور",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0034:p3u1",
+        "text": "من الصعب جدا علينا كوكالة انباء دولية ان نستخدم عبارات انتقادية مباشرة لاي عمل مثل \"جهد ضائع\" و\"صورة ساذجة\" و\"بلا معنى\" و\"منطق متعال\" وغيرها على هذا النحو من دون ان ننسبها الى احد.",
+        "token_id": 13,
+        "word": "انتقادية",
+        "lemma": "اِنتِقَادِيّ",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0034:p4u2",
+        "text": "بمعنى آخر ان دورنا الاساسي هو العرض وليس الانتقاد.",
+        "token_id": 12,
+        "word": "الانتقاد",
+        "lemma": "اِنتِقَاد",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0034:p5u1",
+        "text": "اذا كان هذا الفيلم يستحق فعلا انتقادا لنوعيته الرديئة، وهذا ما شعرت به على يبدو، بالامكان ابراز الانتقادات عبر طرح سؤال او سؤالين على اربعة او خمسة اشخاص شاهدوه لدى خروجهم من القاعة، ثم طرح السؤال على ناقد سينمائي او اثنين ليعطوا رايهم في الفيلم.",
+        "token_id": 37,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0036:p10u1",
+        "text": "وردا على سؤال حول اسباب \"عدم اطلاق اي طلقة واحدة من الجولان منذ عام 1973 لمقاومة الاحتلال\" على مثال ما قام به حزب الله اللبناني الذي دفع الجيش الاسرائيلي الى الانسحاب من جنوب لبنان بعد 22 عاما من الاحتلال، قال طلاس \"ما من شك ان الصمود اسلوب من اساليب المقاومة من خلال التزامنا ما وقعنا عليه\".",
+        "token_id": 33,
+        "word": "الجيش",
+        "lemma": "جَيش",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0036:p11u1",
+        "text": "غير انه اضاف \"هذا الالتزام بالصمود ليس نهائيا ولا بد من سقف للصبر والصمود\".",
+        "token_id": 3,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0037:p3u1",
+        "text": "وقال الناطق باسم برنامج الانشطة الانسانية في الامم المتحدة في العراق جورج سمرويل لوكالة فرانس برس ان \"موعد الزيارة لم يتحدد بعد لكنني اعتقد انه من المحتمل ان تكون بين العشرين ونهاية الشهر الحالي\".",
+        "token_id": 28,
+        "word": "ني",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0038:p3u1",
+        "text": "وفي بيان نقلته وكالة الانباء السعودية اليوم السبت جاء ان الوزارة \"ترغب من الجميع المسارعة الى تصحيح اوضاع منشآتهم خلال المهلة التي تنتهي في 29 تموز/يوليو والاستفادة من الفرصة المتاحة لهم\".",
+        "token_id": 5,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0038:p9u1",
+        "text": "وشنت الرياض في 1997 حملات ضد الاجانب الذين لا يتمتعون باوراق ثبوتية قانونية ادت الى ترحيل اكثر من 1،5 مليون شخص غالبيتهم من الهنود والباكستانيين بحسب ارقام رسمية.",
+        "token_id": 24,
+        "word": "غالبية",
+        "lemma": "غَالِبِيَّة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0039:p2u1",
+        "text": "بغداد 15-7 (اف ب)- اعتبر نائب الرئيس العراقي طه ياسين رمضان في مقابلة صحافية تصدر غدا الاحد ان رفع الحظر المفروض على العراق منذ ما يقارب العشرة اعوام \"لن يكون بقرار من مجلس الامن\".",
+        "token_id": 22,
+        "word": "الاحد",
+        "lemma": "أَحَد",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0041:p2u1",
+        "text": "نيقوسيا 15-7 (اف ب) - في ما يلي بعض المواضيع المتوقعة الاضافية لليوم السبت: ايران/مجتمع طهران تتلاحق الحلقات الدراسية والمؤتمرات التي تعقد في ايران بحثا عن اجراءات يمكن ان تسهل عودة المهاجرين الايرانيين، وخصوصا المتمولين منهم الذين يعيشون في المنفى في اوروبا والولايات المتحدة ويشكلون قوة مالية لا يستهان بها لبلد يمر في مرحلة تطور.",
+        "token_id": 13,
+        "word": "بعض",
+        "lemma": "بَعض",
+        "upos": "NOUN",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0042:p2u1",
+        "text": "طهران 15-7 (ا ف ب)- اعلنت الاذاعة الايرانية ان محاكمة مثيرة للجدل لمحاميين اصلاحيين متورطين في قضية \"فبركة\" شرائط فيديو تتضمن تصريحات لاصولي حول دور مسؤولين في النظام في تنفيذ اعمال عنف بدأت اليوم السبت في طهران.",
+        "token_id": 16,
+        "word": "مثيرة",
+        "lemma": "مُثِير",
+        "upos": "ADJ",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0042:p14u1",
+        "text": "والى جانب ابراهيمي ورحمي وعبادي، يحاكم في القضية نفسها خمسة اشخاص هم حميد مراشيزاده الذي يعتبر احد العناصر السابقين في منظمة مجاهدي خلق وعلي رضا سريخاني الناشط في منظمة المسلمين المحاربين الاصولية ومحمد ابو الحسني وعبد الله شريعاتي ومحمد جواد دهقاني تفتي، الذين لم تتوافر اي معلومات في شانهم.",
+        "token_id": 30,
+        "word": "علي",
+        "lemma": "عَلِيّ",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0044:p2u1",
+        "text": "رفح (قطاع غزة) 15-7 (اف ب)- بدا 1800 فتى فلسطيني اليوم السبت دورة تدريب عسكرية في ستة معسكرات في قطاع غزة للتدرب اساسا على استخدام السلاح والدفاع عن النفس كما افاد احد الضباط الذين يتولون التدريب.",
+        "token_id": 18,
+        "word": "اليوم",
+        "lemma": "يَوم",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0045:p3u1",
+        "text": "واضاف المصدر نفسه ان المبعوث الخاص التونسي يحمل \"رسالة خطية\" لرئيس الدولة الجزائرية تندرج \"في اطار مواصلة التشاور بين رئيسي البلدين بشان القضايا الاقليمية والدولية ذات الاهتمام المشترك\".",
+        "token_id": 13,
+        "word": "خطية",
+        "lemma": "خَطِّيّ",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0045:p4u1",
+        "text": "وتاتي مهمة بن يحيى بعد 48 ساعة من الزيارة التي قام بها وزير التعليم المغربي مولاي اسماعيل علوي الذي سلم الخميس الرئيس التونسي رسالة خطية من الملك محمد السادس حول \"قضايا اقليمية\" ولا سيما اتحاد المغرب العربي (الذي يضم الجزائر وليبيا والمغرب وموريتانيا وليبيا).",
+        "token_id": 28,
+        "word": "خطية",
+        "lemma": "خَطِّيّ",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0045:p6u1",
+        "text": "وتسعى تونس الى اعادة تنشيط الاتحاد المغاربي منذ ايار/مايو وحزيران/يونيو وقاد زارها رسميا الملك المغربي محمد السادس والرئيس الجزائري بوتفليقة الذي اكد خلال زيارته على حق الشعب الصحراوي في تقرير مصيره.",
+        "token_id": 21,
+        "word": "الملك",
+        "lemma": "مَلِك",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0048:p2u1",
+        "text": "روما 15-7 (اف ب)- افاد مصدر قضائي اليوم السبت ان نائب الجمهورية في باليرمو (صقلية) استانف القرار الذي اصدرته محكمة هذه المدينة بتبرئة رئيس الحكومة الايطالي الاسبق جوليو اندريوتي في قضية اتهم خلالها بالتواطؤ مع المافيا.",
+        "token_id": 13,
+        "word": "اليوم",
+        "lemma": "يَوم",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0048:p4u1",
+        "text": "وقال المدعي ان حكم المحكمة \"اجرى تجزئة غير مقبولة وتقييم منعزل ومن ثم الحط من شان عناصر الاتهام\".",
+        "token_id": 10,
+        "word": "غير",
+        "lemma": "غَير",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0048:p7u1",
+        "text": "واتهم حوالى اربعين من اعضاء المافيا \"التائبين\" رئيس الحكومة الايطالية السابق والسيناتور مدى الحياة بانه كان \"مرجعا\" للمافيا اثناء توليه رئاسة الحكومة الايطالية.",
+        "token_id": 21,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0048:p8u1",
+        "text": "ورد احد محامي اندريوتي جيواكينو سباكي على قرار النيابة في باليرمو واصفا اياه بانه \"اصرار شيطاني\" من قبل الاتهام.",
+        "token_id": 18,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0048:p8u1",
+        "text": "ورد احد محامي اندريوتي جيواكينو سباكي على قرار النيابة في باليرمو واصفا اياه بانه \"اصرار شيطاني\" من قبل الاتهام.",
+        "token_id": 21,
+        "word": "شيطاني",
+        "lemma": "شَيطَانِيّ",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0049:p7u1",
+        "text": "وقال خاتمي خلال لقاء مع الرئيس الحالي لمنظمة الدول المصدرة للنفط \"اوبك\" ووزير النفط الفنزويلي علي رودريغيس \"اعتقد ان ثمة ايادي تسعى الى احداث فجوة بين العرض والطلب والتسبب في هبوط اسعار النفط مما يلحق ضررا لا يمكن اصلاحه بالدول المنتجة\".",
+        "token_id": 33,
+        "word": "بين",
+        "lemma": "بَينَ",
+        "upos": "ADP",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0049:p11u1",
+        "text": "غير انه لا يوجد اجماع بين دول اوبك بشان رفع الانتاج.",
+        "token_id": 3,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0049:p11u1",
+        "text": "غير انه لا يوجد اجماع بين دول اوبك بشان رفع الانتاج.",
+        "token_id": 7,
+        "word": "بين",
+        "lemma": "بَينَ",
+        "upos": "ADP",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0049:p11u2",
+        "text": "وكان رودريغيز اعلن امس الجمعة ان المنظمة النفطية لن تعقد اجتماعا استثنائيا الثلاثاء في فيينا كما سبق واعلن مسؤول كويتي.",
+        "token_id": 6,
+        "word": "الجمعة",
+        "lemma": "جُمعَة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0049:p11u2",
+        "text": "وكان رودريغيز اعلن امس الجمعة ان المنظمة النفطية لن تعقد اجتماعا استثنائيا الثلاثاء في فيينا كما سبق واعلن مسؤول كويتي.",
+        "token_id": 14,
+        "word": "الثلاثاء",
+        "lemma": "ثُلَاثَاء",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0050:p2u1",
+        "text": "كييف 15-7 (اف ب)- اعلنت وزارة الحالات الطارئة اليوم السبت ان اوكرانية لقيت مصرعها وان التيار الكهربائي انقطع عن 1700 بلدة تقريبا في اعقاب موجة جديدة من الامطار الغزيرة يومي الخميس والجمعة.",
+        "token_id": 29,
+        "word": "تقريبا",
+        "lemma": "تَقرِيب",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0050:p3u1",
+        "text": "وصرح سيرغي راشيفسكي المسؤول في الوزارة ان شجرة اقتلعها الرياح العنيفة في تشركاسي (وسط) سحقت امراة في ال67، هي الضحية الخامسة لسوء الاحوال الجوية منذ اسبوعين.",
+        "token_id": 11,
+        "word": "ها",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0050:p6u2",
+        "text": "كما صعق التيار الكهربائي رجلا في منطقة تشيركاسي (وسط) نتيجة لسقوط خط توتر عال.",
+        "token_id": 3,
+        "word": "التيار",
+        "lemma": "تَيَّار",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0051:p2u1",
+        "text": "ثورمونت (الولايات المتحدة) 15-7 (اف ب)- عقد الرئيس الاميركي بيل كلينتون ورئيس الوزراء الاسرائيلي ايهود باراك والرئيس الفلسطيني ياسر عرفات مساء الجمعة اجتماع عمل ثلاثيا هو الثاني منذ بدء قمة كامب ديفيد، حسبما اعلن مسؤول في البيت الابيض اليوم السبت.",
+        "token_id": 15,
+        "word": "الرئيس",
+        "lemma": "رَئِيس",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0052:p3u1",
+        "text": "وحصلت السعودية بالتالي على اول نقطتين لها في البطولة اذ خسرت مباراتها الاولى امام الجزائر 18-20، في حين تقرر ان تعاد غدا الاحد مباراتها الثانية مع قطر التي انتهت بالتعادل 23-23 الاربعاء الماضي بقرار من اللجنة الفنية للبطولة.",
+        "token_id": 30,
+        "word": "الاحد",
+        "lemma": "أَحَد",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0053:p2u1",
+        "text": "لوساكا 15-7 (أ ف ب)- تأهلت زامبيا الى الدور الاول من تصفيات كأس الامم الافريقية لكرة القدم التي تستضيف مالي نهائياتها عام 2002 اثر فوزها على اثيوبيا 2-صفر في اياب الدور التمهيدي اليوم السبت في لوساكا.",
+        "token_id": 27,
+        "word": "نهائيات",
+        "lemma": "نِهَائِيّ",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0055:p2u1",
+        "text": "ويندهوك 15-7 (أ ف ب)- تأهلت ناميبيا الى الدور الاول من تصفيات كأس الامم الافريقية لكرة القدم التي تستضيف مالي نهائياتها عام 2002 بفوزها الكاسح على بنين 8-2 في اياب الدور التمهيدي اليوم السبت في ويندهوك.",
+        "token_id": 27,
+        "word": "نهائيات",
+        "lemma": "نِهَائِيّ",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0056:p2u1",
+        "text": "ليبرفيل 15-7 (أ ف ب)- بلغت الغابون الى الدور الاول من تصفيات كأس الامم الافريقية لكرة القدم التي تستضيف مالي نهائياتها عام 2002 اثر فوزها على ساو تومي 4-1 في اياب الدور التمهيدي اليوم السبت في ليبرفيل.",
+        "token_id": 27,
+        "word": "نهائيات",
+        "lemma": "نِهَائِيّ",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0057:p2u1",
+        "text": "بلانتير (مالاوي) 15-7 (أ ف ب)- تأهلت اوغندا الى الدور الاول من تصفيات كأس الامم الافريقية لكرة القدم التي تستضيف مالي نهائياتها عام 2002 اثر فوزها على مالاوي 2-1 في اياب الدور التمهيدي اليوم السبت في بلانتير.",
+        "token_id": 30,
+        "word": "نهائيات",
+        "lemma": "نِهَائِيّ",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0058:p3u1",
+        "text": "واضافت الصحيفة ان كاسترو الذي زار عائلة اليان بمناسبة انتهاء العام الدراسي منح الصغير نسخة تحمل اهداء شخصيا من كتاب \"العهد الذهبي\" للبطل القومي الكوبي خوسيه مارتي.",
+        "token_id": 16,
+        "word": "الصغير",
+        "lemma": "صَغِير",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0059:p3u1",
+        "text": "واعتبر الرئيس واد في مقابلة اجراها في الطائرة التي كانت تقله من لومي الى داكار مع صحيفة \"سود كوتيديان\" الصادرة اليوم السبت انه يجب \"التشجيع شعبيا على مشروع الوحدة الافريقية\" مضيفا ان \"هذا ما سافعله معكم انتم الصحافيون في داكار\".",
+        "token_id": 8,
+        "word": "ها",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0059:p6u1",
+        "text": "واضاف \"ان المشكلة الوحيدة هي ان بعض البلدان، مثل السنغال تريد الذهاب بعيدا جدا بينما يفضل البعض الاخر الانتظار حتى تتضح الرؤية جيدا\" مقرا بانه \"علينا ان نعترف بان بعض جوانب المعاهدة ليست واضحة\".",
+        "token_id": 9,
+        "word": "بعض",
+        "lemma": "بَعض",
+        "upos": "NOUN",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0059:p6u1",
+        "text": "واضاف \"ان المشكلة الوحيدة هي ان بعض البلدان، مثل السنغال تريد الذهاب بعيدا جدا بينما يفضل البعض الاخر الانتظار حتى تتضح الرؤية جيدا\" مقرا بانه \"علينا ان نعترف بان بعض جوانب المعاهدة ليست واضحة\".",
+        "token_id": 31,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0059:p6u1",
+        "text": "واضاف \"ان المشكلة الوحيدة هي ان بعض البلدان، مثل السنغال تريد الذهاب بعيدا جدا بينما يفضل البعض الاخر الانتظار حتى تتضح الرؤية جيدا\" مقرا بانه \"علينا ان نعترف بان بعض جوانب المعاهدة ليست واضحة\".",
+        "token_id": 39,
+        "word": "بعض",
+        "lemma": "بَعض",
+        "upos": "NOUN",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0060:p2u1",
+        "text": "الرياض 15-7 (أ ف ب)- اعرب المدرب البرتغالي الشهير ارتور جورج عن سعادته للعمل في السعودية، التي وصل اليها اليوم السبت، وتحديدا في نادي النصر حيث سيشرف على الادارة الفنية لفريق كرة القدم في الموسم المقبل ووعد بأنه سيظهر \"بثوب جديد\".",
+        "token_id": 54,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0060:p5u1",
+        "text": "وقال جورج انه يملك معلومات عن فريق النصر: \"لدي معلومات عن النصر اذ تابعته في بطولة القارات الاولى للاندية التي اقيمت في البرازيل اوائل العام الحالي وكان يمثل القارة الاسيوية، كما حصلت على معلومات ايضا من بعض المدربين السابقين للفريق ومن رئيس النادي الامير عبد الرحمن بن سعود\".",
+        "token_id": 15,
+        "word": "معلومات",
+        "lemma": "مَعلُومَة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "zarf_laday"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0060:p6u1",
+        "text": "ووعد جورج الجمهور السعودي بأنه \"سيشاهد فريق النصر بثوب جديد مختلف عن المواسم الماضية من الناحية الفنية\"، وبدا واثقا جدا في حديثه عما سيصل اليه النصر بقوله \"ستخشاه المنتخبات وليس الاندية فقط\".",
+        "token_id": 8,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0060:p6u1",
+        "text": "ووعد جورج الجمهور السعودي بأنه \"سيشاهد فريق النصر بثوب جديد مختلف عن المواسم الماضية من الناحية الفنية\"، وبدا واثقا جدا في حديثه عما سيصل اليه النصر بقوله \"ستخشاه المنتخبات وليس الاندية فقط\".",
+        "token_id": 50,
+        "word": "الاندية",
+        "lemma": "نَادِي",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0060:p7u1",
+        "text": "وتابع \"بعد اشرافي على تدريبات الفريق سأحدد مراكز الضعف وسأسعى الى التنسيق مع المسؤولين في النادي لضم بعض اللاعبين الذين احتاج اليهم لاتمكن من تطبيق اسلوبي التدريبي\".",
+        "token_id": 35,
+        "word": "أسلوب",
+        "lemma": "أُسلُوب",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0060:p8u1",
+        "text": "واضاف مدرب النصر الجديد \"ان خبرتي في مجال التدريب تمتد الى عشرين عاما وابتعادي في الموسم الماضي كان لالتقاط الانفاس والبقاء مع عائلتي برغم انني تلقيت عروضا عدة من اندية فرنسية وايطالية واسبانية لكني فضلت الراحة\".",
+        "token_id": 18,
+        "word": "ابتعاد",
+        "lemma": "اِبتِعَاد",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0060:p8u1",
+        "text": "واضاف مدرب النصر الجديد \"ان خبرتي في مجال التدريب تمتد الى عشرين عاما وابتعادي في الموسم الماضي كان لالتقاط الانفاس والبقاء مع عائلتي برغم انني تلقيت عروضا عدة من اندية فرنسية وايطالية واسبانية لكني فضلت الراحة\".",
+        "token_id": 35,
+        "word": "ني",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0061:p5u1",
+        "text": "وتظهر اللائحة التي اعلنها الرئيس موغابي في مؤتمر صحافي ان الحكومة الجديدة تضم عشرة وزراء جدد من الشخصيات التي تتولى مناصب وزارية للمرة الاولى من بينهم وزير شاب يدعى سيمبا ماكوني عين على راس وزارة المالية والتنمية الاقتصادية في ظرف تشهد فيه البلاد ازمة اقتصادية لم يسبق لها مثيل.",
+        "token_id": 32,
+        "word": "شاب",
+        "lemma": "شَابّ",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0061:p11u1",
+        "text": "ومن جهتها اعلنت حركة التغيير الديموقراطي التي دخلت البرلمان بقوة، بوضوح رفضها المشاركة في حكومة ائتلافية.",
+        "token_id": 17,
+        "word": "رفض",
+        "lemma": "رَفض",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0064:p2u1",
+        "text": "غشتاد (سويسرا) 15-7 (أ ف ب)- بلغ الاسباني البرت كوستا المصنف رابعا والارجنتيني ماريانو بويرتا الثامن الدور نصف النهائي من دورة غشتاد السويسرية الدولية لكرة المضرب البالغة قيمة جوائزها 600 الف دولار بفوزهما على التشيكي ييري نوفاك 6-3 و6-1، والفرنسي سيباستيان غروجان 7-6 (7-4) و6-3 على التوالي اليوم السبت.",
+        "token_id": 21,
+        "word": "الأرجنتيني",
+        "lemma": "أَرجَنتِينِيّ",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0065:p3u1",
+        "text": "واوضحت الشرطة ان ناشطي اليسار المتطرف رشقوا النازيين الجدد بالحجارة والبيض والتفاح مما دفع قوات الامن الى التدخل بقوة للحيولة دون حدوث مواجهات جديدة وتفريق المتظاهرين.",
+        "token_id": 19,
+        "word": "قوات",
+        "lemma": "قُوَّة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0067:p6u1",
+        "text": "واشارت الوثيقة الثانية التي ارسلت بواسطة البعثة السلوفينية الى الامم المتحدة الى ان بعض المؤسسات اليوغوسلافية لا سيما الجيش والشرطة \"لا تتردد في افتعال نزاعات داخلية وحتى حرب اهلية\".",
+        "token_id": 16,
+        "word": "بعض",
+        "lemma": "بَعض",
+        "upos": "NOUN",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0070:p6u1",
+        "text": "(وتبنت منظمة مجاهدي خلق المعارضة للنظام الايراني في اتصال هاتفي مع وكالة فرانس برس في نيقوسيا هذه الانفجارات).",
+        "token_id": 7,
+        "word": "المعارضة",
+        "lemma": "مُعَارِض",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0071:p2u1",
+        "text": "ابوجا 15-7 (اف ب) - اعلنت الرئاسة النيجيرية اليوم السبت ان الرئيس اولوسيغون اوباسانجو سيتوجه الثلاثاء المقبل الى اليابان في اطار جولة تقوده ايضا الى كوريا الجنوبية وتركيا.",
+        "token_id": 29,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0071:p5u1",
+        "text": "وسيواصل اوباسانجو ايضا حملته الداعية الى تخفيف ديون نيجيريا الخارجية (اكثر من 30 مليار دولار).",
+        "token_id": 6,
+        "word": "حملة",
+        "lemma": "حَملَة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "afp.20000715.0072:p2u1",
+        "text": "القدس 15-7 (اف ب)- اعلن مسؤول عسكري اسرائيلي رفيع المستوى اليوم السبت ان اسرائيل تعتبر ان ايران ستبدأ بالحصول على قدرات نووية لاغراض عسكرية اعتبارا من العام 2005 وسيكون بوسعها وضع رؤوس نووية على صواريخ يمكنها الوصول الى اسرائيل في غضون عشر سنوات.",
+        "token_id": 49,
+        "word": "ها",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0072:p6u1",
+        "text": "واكد استنادا الى معلومات بحوزة اسرائيل ان اختبار الصاروخ ارض-ارض \"شهاب 3\" كان فعلا ناجحا وانه بلغ مداه الاقصى اي 1300 كيلومتر \"الامر الذي يسمح له بالوصول الى مراكز استراتيجية في اسرائيل\".",
+        "token_id": 24,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "afp.20000715.0073:p2u1",
+        "text": "الخليل (الضفة الغربية) 15-7 (اف ب)- ادخل المستشفى سبعة فلسطينيين من بينهم ثلاثة صحافيين اليوم السبت واصيب نحو 20 شخصا آخر بجروح في مواجهات بين مستوطنين اسرائيليين وفلسطينيين، وفق ما افاد مراسل وكالة فرانس برس.",
+        "token_id": 23,
+        "word": "اليوم",
+        "lemma": "يَوم",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "assabah.20041010.0015:p6u1",
+        "text": "وموازاة مع ذلك فتح محضر بحث في الغرض باشر التحريات فيه محققو مركز الامن العمومي بالجهة فقاموا بسماع أقوال افراد عائلة الضحية وبعض الاقارب والاجوار.",
+        "token_id": 6,
+        "word": "محضر",
+        "lemma": "مَحضَر",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "assabah.20041016.0019:p4u1",
+        "text": "منطلق البحث في الموضوع كانت شكاية تقدم بها المتضرر التونسي افاد فيها تعرضه لعملية تحيل من قبل افارقة نهبوه مبلغا ماليا هاما قدّره بعدة الاف من الدنانير.",
+        "token_id": 29,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "idafa_dual_pl_nun_drop"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "assabah.20041016.0019:p5u1",
+        "text": "وبمــــزيد التــحري معــه ذكــر انــه تــعرف عـــلى مواطن افريقي ووثق فيه وبعد فترة زمنية التقى به وكان برفقته مواطنان افريقيان واشعره بانه قادر على جعله \"مليونير\" بين عشية وضحاها وطلب منه مرافقته الى مكان ما.",
+        "token_id": 34,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "assabah.20041016.0019:p5u1",
+        "text": "وبمــــزيد التــحري معــه ذكــر انــه تــعرف عـــلى مواطن افريقي ووثق فيه وبعد فترة زمنية التقى به وكان برفقته مواطنان افريقيان واشعره بانه قادر على جعله \"مليونير\" بين عشية وضحاها وطلب منه مرافقته الى مكان ما.",
+        "token_id": 37,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "assabah.20041016.0019:p5u1",
+        "text": "وبمــــزيد التــحري معــه ذكــر انــه تــعرف عـــلى مواطن افريقي ووثق فيه وبعد فترة زمنية التقى به وكان برفقته مواطنان افريقيان واشعره بانه قادر على جعله \"مليونير\" بين عشية وضحاها وطلب منه مرافقته الى مكان ما.",
+        "token_id": 48,
+        "word": "ضحى",
+        "lemma": "ضُحَى",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "assabah.20041016.0019:p6u1",
+        "text": "وهناك قام الافارقة الثلاثة بعملية غسل الاموال تحولت اثرها بعض الورقات السوداء الى دولارات وهو ما أسال لعاب المتضرر وانطلت بالتالي عليه الحيلة.",
+        "token_id": 13,
+        "word": "بعض",
+        "lemma": "بَعض",
+        "upos": "NOUN",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "assabah.20041016.0019:p8u1",
+        "text": "غير ان الافارقة اختفوا منه ذلك اليوم وغيروا مقر سكناهم ووجد المتضرر نفسه في حيرة وتأكد انه تعرض لعملية تحيل فتوجه مباشرة الى مقر الامن واشعر الاعوان بالموضوع.",
+        "token_id": 12,
+        "word": "سكنى",
+        "lemma": "سُكنَى",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "assabah.20041016.0019:p8u1",
+        "text": "غير ان الافارقة اختفوا منه ذلك اليوم وغيروا مقر سكناهم ووجد المتضرر نفسه في حيرة وتأكد انه تعرض لعملية تحيل فتوجه مباشرة الى مقر الامن واشعر الاعوان بالموضوع.",
+        "token_id": 24,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "idafa_chain",
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "assabah.20041019.0014:p2u1",
+        "text": "750 جنديا بريطانيا سيعوضون القوات الأمريكية جنوب بغداد",
+        "token_id": 3,
+        "word": "بريطانيا",
+        "lemma": "برِيطَانِيّ",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "assabah.20041019.0014:p3u1",
+        "text": "لندن (فب) - ذكرت صحيفة \"التايمز\" البريطانية امس ان حوالى 750 جنديا بريطانيا قد يتم نشرهم في جنوب بغداد في مكان القوات الامريكية التي ارسلت الى الفلوجة على اساس خطط للحالات الطارئة وضعتها قيادة اركان القوات البريطانية في البصرة.",
+        "token_id": 18,
+        "word": "بريطانيا",
+        "lemma": "برِيطَانِيّ",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "assabah.20041023.0012:p5u1",
+        "text": "رئيس الجمعية موافق وقسم هام من الاعضاء رافضون والاختلاف محوره هذه المرة قضية التطبيع وتداعياتها المعقدة المحمولة على اجنحة متعددة بين السياسي والثقافي والفكري والعلمي مشدودة الى الاشكال الحارق الوحيد: هل نقبل باسرائيل ام نصمد على خط القطيعة؟",
+        "token_id": 11,
+        "word": "الاختلاف",
+        "lemma": "اِختِلَاف",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "assabah.20041023.0012:p5u1",
+        "text": "رئيس الجمعية موافق وقسم هام من الاعضاء رافضون والاختلاف محوره هذه المرة قضية التطبيع وتداعياتها المعقدة المحمولة على اجنحة متعددة بين السياسي والثقافي والفكري والعلمي مشدودة الى الاشكال الحارق الوحيد: هل نقبل باسرائيل ام نصمد على خط القطيعة؟",
+        "token_id": 26,
+        "word": "بين",
+        "lemma": "بَينَ",
+        "upos": "ADP",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "assabah.20041023.0012:p6u1",
+        "text": "بوابة السياسة حملت للعالم العربي اجابة متوجة بين رفض وقبول وتمنع وحماس هي بالضبط ما صنع قصة السياسة العربية مع اسرائيل على مدى عقود من المراوحات الاكثر تناقضا وغرابة لكن واجهات اخرى حافظت على ثبات الموقف ووضوح الرؤيا منسجمة مع قاعدة الحد الادنى من الواقعية الشريفة وهي ان لا سلام مع اسرائيل دون ان يسترجع الشعب الفلسطيني حقوقه الوطنية وان من حق الشعب الفلسطيني علينا كاضعف ايمان ان لا نمد اليد لاسرائيل مادامت حكومتها ممعنة في التقتيل والهدم والتشريد والاحتلال.",
+        "token_id": 8,
+        "word": "متوجة",
+        "lemma": "مُتَوَّج",
+        "upos": "ADJ",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "assabah.20041023.0012:p6u1",
+        "text": "بوابة السياسة حملت للعالم العربي اجابة متوجة بين رفض وقبول وتمنع وحماس هي بالضبط ما صنع قصة السياسة العربية مع اسرائيل على مدى عقود من المراوحات الاكثر تناقضا وغرابة لكن واجهات اخرى حافظت على ثبات الموقف ووضوح الرؤيا منسجمة مع قاعدة الحد الادنى من الواقعية الشريفة وهي ان لا سلام مع اسرائيل دون ان يسترجع الشعب الفلسطيني حقوقه الوطنية وان من حق الشعب الفلسطيني علينا كاضعف ايمان ان لا نمد اليد لاسرائيل مادامت حكومتها ممعنة في التقتيل والهدم والتشريد والاحتلال.",
+        "token_id": 22,
+        "word": "قصة",
+        "lemma": "قَصَّة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "assabah.20041023.0012:p7u1",
+        "text": "في قضية الحال اسمح لنفسي باستعارة القالب الفقهي ان الحق بين والباطل بين وان موقف اعضاء جمعية الجغرافيين التونسيين هو الموقف المشرف المطلوب في هذه اللحظة التي اختلطت فيها المقاييس وتضاءلت حظوظ المواقف الرمزية المعبرة، فالمسألة لا تتعلق برياضيين او فنانين او شعراء اسرائيليين بل اساسا بجغرافيين اسرائيليين اي باخصائيي ارض وخرائط وهل معركتنا مع اسرائيل الا معركة ارض وخرائط؟!",
+        "token_id": 15,
+        "word": "الباطل",
+        "lemma": "بَاطِل",
+        "upos": "ADJ",
+        "rule_ids": [
+          "zarf_bayna"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040407.0002:p5u1",
+        "text": "وأضاف \"بالنسبة لأحمد الجلبي الموضوع يتعلق بمسألة قضائية، السيد أحمد الجلبي عليه حكم قضائي لا نستطيع تجاهله إذا أردنا احترام الدستور الأردني، سواء كان السيد أحمد الجلبي داخل المجلس أو خارجه، فإنه مطلوب في الأردن وعليه حكم لمدة 22 عاماً بتهمة اختلاس أموال وهذا الحكم باق وعلينا أن ننفذه\"، واستطرد \"لم يختلف موقفنا من السيد أحمد الجلبي، بل على العكس نحن نعتقد أنه أعطى بعض النصائح للإدارة الأمريكية ثبت عدم جدواها\".",
+        "token_id": 93,
+        "word": "بعض",
+        "lemma": "بَعض",
+        "upos": "NOUN",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040407.0002:p5u1",
+        "text": "وأضاف \"بالنسبة لأحمد الجلبي الموضوع يتعلق بمسألة قضائية، السيد أحمد الجلبي عليه حكم قضائي لا نستطيع تجاهله إذا أردنا احترام الدستور الأردني، سواء كان السيد أحمد الجلبي داخل المجلس أو خارجه، فإنه مطلوب في الأردن وعليه حكم لمدة 22 عاماً بتهمة اختلاس أموال وهذا الحكم باق وعلينا أن ننفذه\"، واستطرد \"لم يختلف موقفنا من السيد أحمد الجلبي، بل على العكس نحن نعتقد أنه أعطى بعض النصائح للإدارة الأمريكية ثبت عدم جدواها\".",
+        "token_id": 100,
+        "word": "جدوى",
+        "lemma": "جَدوَى",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040407.0030:p1u1",
+        "text": "محافظ المركزي المصري الجديد: أسواق النقد مستقرة ومهمتي القضاء على المضاربين",
+        "token_id": 10,
+        "word": "مهمة",
+        "lemma": "مَهَمَّة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040407.0030:p4u1",
+        "text": "وأضاف أن المشكلة تكمن في المضاربين الذين يستغلون زيادة الطلب على العملات الأجنبية في أوقات محددة ويعبثون بأسعارها لتحقيق أرباح مثلما حدث في حالة الريال السعودي قبل وأثناء شهر رمضان المبارك حيث ارتفع سعره بشكل غير حقيقي مقابل الجنيه في السوق الموازية رغم استقراره في السوق الرسمية وتوفير العملة للراغبين في الحصول عليها وفق قواعد محددة وضعها البنك المركزي لعدم استغلال ما يحصلون عليه في المضاربة، ونفس الحال بالنسبة للدولار في أوقات زيادة الطلب عليه من جانب رجال الأعمال لإنهاء تعاقداتهم الاستيرادية.",
+        "token_id": 34,
+        "word": "أثناء",
+        "lemma": "أَثنَاءَ",
+        "upos": "ADP",
+        "rule_ids": [
+          "zarf_qabla"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040407.0030:p4u1",
+        "text": "وأضاف أن المشكلة تكمن في المضاربين الذين يستغلون زيادة الطلب على العملات الأجنبية في أوقات محددة ويعبثون بأسعارها لتحقيق أرباح مثلما حدث في حالة الريال السعودي قبل وأثناء شهر رمضان المبارك حيث ارتفع سعره بشكل غير حقيقي مقابل الجنيه في السوق الموازية رغم استقراره في السوق الرسمية وتوفير العملة للراغبين في الحصول عليها وفق قواعد محددة وضعها البنك المركزي لعدم استغلال ما يحصلون عليه في المضاربة، ونفس الحال بالنسبة للدولار في أوقات زيادة الطلب عليه من جانب رجال الأعمال لإنهاء تعاقداتهم الاستيرادية.",
+        "token_id": 70,
+        "word": "ها",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "idafa_chain",
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040531.0015:p3u1",
+        "text": "وقال غالي إن هناك بعض المشاكل في قضية رسوم الإغراق على الحديد، وإن الجانب التركي أبدى استعداد الشركات التركية المفروض عليها رسوم إغراق للالتزام بارتباطات سعرية لمنع الإغراق في السوق المصرية..",
+        "token_id": 6,
+        "word": "بعض",
+        "lemma": "بَعض",
+        "upos": "NOUN",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040531.0015:p4u1",
+        "text": "وكان الدكتور بطرس غالي قد عقد اجتماعاً مع نظيره التركي كورشات توزمان يوم 11/2 الحالي لبحث سبل دعم التعاون وتكثيف الجهود لإقامة منطقة تجارة حرة بين البلدين استجابة لتعليمات الرئيسين حسني مبارك والتركي نجدت سيزار بعد محادثات القمة بينهما في أنقرة وأشار غالي إلى أن الجانبين المصري والتركي اتفقا على هامش محادثات القمة المصرية التركية على الانتهاء من مفاوضات إقامة منطقة تجارة حرة والتوقيع على اتفاقية في هذا الشأن بحلول يونيو القادم على الأكثر.",
+        "token_id": 8,
+        "word": "اجتماعاً",
+        "lemma": "اِجتِمَاع",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040531.0023:p2u4",
+        "text": "وقال في اجتماع حضره أعضاء مجلس إدارة الاتحاد ورؤساء النقابات العامة يوم 27/10 الحالي إن بنك الاستثمار القومي (الذي تملكه الحكومة) استولى على أموال التأمينات، دون اتفاق أو وجود قرار جمهوري بذلك، وإنما بتعليمات شفوية\"!!",
+        "token_id": 6,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040531.0023:p5u1",
+        "text": "من جهة أخرى واجه د. عاطف عبيد، انتقادات لاذعة لأداء حكومته من بعض النقابيين المشاركين في الاجتماع بدءاً بفشلها في السيطرة على الارتفاعات المتوالية في الأسعار، وأزمة الخبز التي شهدتها البلاد مؤخرا، مروراً بتردي أوضاع العمال في أغلب القطاعات وعلى رأسها قطاع المقاولات والأدوية والشحن والتفريغ بالموانئ، وكذلك تردي أوضاع شركات قطاع الأعمال العام وفشل الحكومة في وقف نزيف الخسائر بها.",
+        "token_id": 11,
+        "word": "لاذعة",
+        "lemma": "لَاذِع",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040705.0014:p2u1",
+        "text": "أعلن مصدر نفطي في سورية أمس أنه تم اختيار كونسورتيوم مؤلف من ثلاث شركات دولية هي \"بتروكندا\" كندا و\"اوكسيدنتال\" الولايات المتحدة و\"بتروفاك\" بريطانيا، لمشروع تطوير قطاع الغاز في سورية تبلغ قيمته حوإلى 700 مليون دولار.",
+        "token_id": 8,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040705.0014:p5u1",
+        "text": "وأشار الوزير حداد الذي افتتح ايضا المعرض السوري الدولي للبيئة نيابة عن رئيس الوزراء السوري محمد ناجي العطري الذي رعى المعرضين إلى أن هذا المجال يشهد تطوراً كبيراً ومتسارعاً عبر إدخال التقنية والتقنيات الحديثة، الأمر الذي ينعكس إيجاباً على خطط وبرامج الشركات المحلية وعلى تطورها بالسرعة الممكنة، كما أشار إلى أن هذا المعرض غني بالتجهيزات والتقنيات المختلفة التي تؤدي جميع الأغراض والحاجات اللازمة للصناعة النفطية في سورية.",
+        "token_id": 8,
+        "word": "المعرض",
+        "lemma": "مَعرِض",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040705.0014:p5u1",
+        "text": "وأشار الوزير حداد الذي افتتح ايضا المعرض السوري الدولي للبيئة نيابة عن رئيس الوزراء السوري محمد ناجي العطري الذي رعى المعرضين إلى أن هذا المجال يشهد تطوراً كبيراً ومتسارعاً عبر إدخال التقنية والتقنيات الحديثة، الأمر الذي ينعكس إيجاباً على خطط وبرامج الشركات المحلية وعلى تطورها بالسرعة الممكنة، كما أشار إلى أن هذا المعرض غني بالتجهيزات والتقنيات المختلفة التي تؤدي جميع الأغراض والحاجات اللازمة للصناعة النفطية في سورية.",
+        "token_id": 33,
+        "word": "عبر",
+        "lemma": "عَبرَ",
+        "upos": "ADP",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040705.0014:p6u1",
+        "text": "ويشارك في هذا المعرض أكثر من ثلاثمائة شركة من نحو ثلاثين بلداً عربياً وأجنبياً بغية تبادل آلافكار فيما يخص قطاعي الغاز والنفط، بما يفسح المجال للاطلاع على أحدث المبتكرات والمنجزات ألفنية في هذين القطاعين ومناقشة البرامج وطرح المشكلات الماثلة وتشجيع ألفعاليات المتخصصة بما يدفع إلى الأمام عملية تطوير صناعة النفط والغاز في سورية والمنطقة.",
+        "token_id": 17,
+        "word": "بغية",
+        "lemma": "بُغيَة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040705.0014:p6u2",
+        "text": "وستقام على هامش هذا المعرض 32 محاضرة وندوة فنية وفعاليات تحيط بكافة المشاكل البيئية والحلول المقترحة لمعالجتها حفاظاً على البيئة والتنوع الحيوي والطاقة والتنمية وتطبيقات التخطيط البيئي وتطوير إدارة الموارد المائية ومعالجة النفايات الصلبة ومكافحة التصحر، ويشارك في هذه الندوات والمحاضرات وألفعاليات خبراء عرب وأجانب للتركيز على آخر مبتكرات التقنية المعاصرة في صناعة النفط والغاز.",
+        "token_id": 63,
+        "word": "عرب",
+        "lemma": "عَرَبِيّ",
+        "upos": "ADJ",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040705.0030:p2u2",
+        "text": "وكان التلفزيون المصري قد قطع إرساله أثناء إلقاء مبارك خطابه، ثم أعلن وزير الإعلام صفوت الشريف أن الرئيس \"أصيب بوعكة صحية، بعد إصابته منذ يومين بنزلة برد\".",
+        "token_id": 7,
+        "word": "إرسال",
+        "lemma": "إِرسَال",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040705.0030:p5u1",
+        "text": "وعلى الرغم من أنه لم يصدر عن الرئاسة المصرية ما يؤكد اعتزامه الاحتجاب لفترة محددة، فإن مصادر شبه رسمية أكدت أن الرئيس \"سيقلل إلى حد كبير من نشاطاته الرسمية المعتادة، وأن تعديلاً طفيفاً يطرأ على مواعيده الرسمية، لتوفير أكبر قدر ممكن من الراحة له\".",
+        "token_id": 24,
+        "word": "شبه",
+        "lemma": "شِبه",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040715.0012:p3u1",
+        "text": "ووصفت المصادر ادعاء موفاز بأن عناصر من الحزب عبروا الحدود السورية ويشاركون في الهجمات ضد الأمريكيين في العراق بـ \"الهرطقة\" وقالت: \"إن ادعاءات العدو لن تلقى آذاناً صاغية إلا في واشنطن التي تدعم العدوان الإسرائيلي المستمر على الشعب الفلسطيني\".",
+        "token_id": 36,
+        "word": "صاغية",
+        "lemma": "صَاغِي",
+        "upos": "ADJ",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040715.0016:p5u1",
+        "text": "واعتبر خدام تهديدات يعلون جزءاً من حرب نفسية بدأها الكونجرس الأمريكي وتواصلها إسرائيل للتأثير على القرار السياسي السوري.",
+        "token_id": 11,
+        "word": "ها",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040715.0016:p6u2",
+        "text": "وأوضح العماد طلاس \"إن الرد على العدوان الإسرائيلي ليس بالضرورة أن يكون عسكريا، فالرد السياسي قد يكون أشد تأثيراً على الطرف المعادي إذا أحسن استخدامه\".",
+        "token_id": 24,
+        "word": "تأثيراً",
+        "lemma": "تَأثِير",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040715.0016:p6u2",
+        "text": "وأوضح العماد طلاس \"إن الرد على العدوان الإسرائيلي ليس بالضرورة أن يكون عسكريا، فالرد السياسي قد يكون أشد تأثيراً على الطرف المعادي إذا أحسن استخدامه\".",
+        "token_id": 30,
+        "word": "استخدام",
+        "lemma": "اِستِخدَام",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040715.0016:p7u2",
+        "text": "وقال يعلون \"لكن إذا أيقنا أن الرئيس الأسد لم يستوعبهما فعلاً فإننا سنوجه له رسائل أخرى.",
+        "token_id": 17,
+        "word": "نا",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040715.0026:p1u1",
+        "text": "\"اوراسكوم\" المصرية تصدر سندات قيمتها 66 مليون دولار",
+        "token_id": 7,
+        "word": "قيمة",
+        "lemma": "قِيمَة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040715.0026:p3u1",
+        "text": "وقالت الشركة في بيان أصدرته في القاهرة إن تخصيص السندات على المكتتبين سيتم وفقاً لنسبة الاكتتاب حيث ضمت قائمة الاكتتاب عدداً من أبرز البنوك المصرية والعاملة في مصر، منها بنك فيصل الإسلامي ـ مصر والبنك التجاري الدولي والمؤسسة العربية المصرفية وبنك مصر (أحد البنوك العامة المصرية) والبنك المصري الخليجي وبنك مصر إيران.",
+        "token_id": 7,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040715.0035:p4u1",
+        "text": "أوضح ذلك د. حسين عمران رئيس قطاع البحوث الاقتصادية والسلعية بوزارة التجارة الخارجية مشيرا إلى أن الصادرات المصرية إلى إيران حققت ارتفاعاً ملحوظاً خلال السنوات الخمس الماضية حيث بلغت 21.9 مليون جنيه عام 2002 بمعدل زيادة قدرها 2.8.1% مقارنة بعام 2001 بسبب ارتفاع الميزة التنافسية لمصر في مجال تصدير المنتجات الكيماوية العضوية وغير العضوية إلى السوق الإيراني حيث ارتفعت صادرات مصر من المنتجات الكيماوية من 9.8 مليون جنيه عام 2001 إلى 20.5 مليون جنيه عام وتتمثل أهم الصادرات المصرية للسوق الإيراني في الآلات والأجهزة وقطع غيارها والأدوية والبلاستك ومصنوعاته.",
+        "token_id": 41,
+        "word": "قدر",
+        "lemma": "قَدر",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040715.0035:p5u1",
+        "text": "وبالنسبة لوارداتنا من السوق الإيراني فقد بلغ 56.1 مليون جنيه عام 2002 بزيادة قدرها 25% عن عام 2001 بسبب زيادة وارداتنا من النحاس ومصنوعاته ومنتجات البترول والبلاستك ومصنوعاته والألياف الصناعية في حين تراجعت الواردات المصرية من إيران من الفواكه والبذور الزيتية والزجاج ومصنوعاته.",
+        "token_id": 20,
+        "word": "قدر",
+        "lemma": "قَدر",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040715.0035:p6u1",
+        "text": "وأكد د. حسين عمران وجود العديد من الفرص التصديرية للمنتجات المصرية للسوق الإيراني فمثلاً يحتل الأزر المركز السابع عشر ضمن واردات إيران وكذلك الأسمنت الذي تستورد إيران غالبيته من فرنسا بالإضافة إلى وارداتها من السيراميك من مختلف الفئات وأفضل طريقة لفتح السوق الإيراني أمام السيراميك المصري هو المشاركة في معرض طهران لمواد البناء.",
+        "token_id": 25,
+        "word": "ضمن",
+        "lemma": "ضِمنَ",
+        "upos": "ADP",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040726.0007:p3u1",
+        "text": "وأرفق البيان بوثيقة أصدرها الحزب في 9 سبتمبر الماضي بعنوان \"المنهاج السياسي والاستراتيجي للمقاومة العراقية\"، أشارت إلى أن الحركة تضم أيضا، إلى جانب كوادر البعث وقوات الحرس الجمهوري والحرس الخاص وقوات الأمن القومي وفدائيي صدام ومقاومين عراقيين، و\"المتطوعين العرب النجباء، والذين يعملون تحت مسميات وعناوين التعبئة والتشكيلات العاملة وفقاً لمقتضيات التعامل القتالي التعرضي على قوات الاحتلال الأجنبية.",
+        "token_id": 7,
+        "word": "ها",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040726.0007:p6u1",
+        "text": "واعتبر \"المنهاج\" أن \"ما نتج وسينتج عن احتلال العراق، سواء من تواجد قوات متحالفة من جنسيات أخرى، أو قوات أممية أو إدارات وهيئات مختلفة، ستعتبر وتعامل على أنها قوات وإدارات وهيئات احتلال، وبذلك تكون أهدافاً مشروعة للمقاومة في حربها التحريرية\".",
+        "token_id": 44,
+        "word": "إدارات",
+        "lemma": "إِدَارَة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040726.0024:p2u1",
+        "text": "أعلن هادي فهمي رئيس الشركة القابضة للتجارة في مصر رفض العروض التي تلقتها الشركة القابضة من مستثمرين عرب وأسبان لشراء شركة محلات \"عمر أفندي\"، وذلك بعد أن عرض المستثمرون مبالغ متدنية تقل كثيرا عن القيمة التي حددتها الشركة القابضة لبيع المحلات.",
+        "token_id": 39,
+        "word": "متدنية",
+        "lemma": "مُتَدَنِّي",
+        "upos": "ADJ",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040726.0059:p3u1",
+        "text": "وقال البرلمانيون إنهم اكتشفوا وجود مفاوضات سرية في هذا الأمر ولذلك لابد من إعلان وتقرير إغلاق باب الحوار مع إسرائيل.",
+        "token_id": 16,
+        "word": "بد",
+        "lemma": "بُدّ",
+        "upos": "NOUN",
+        "rule_ids": [
+          "jar_li"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040726.0059:p7u1",
+        "text": "وأكد البرلمانيون المصريون أنهم على ثقة بأن البرلمان لن يقبل التصديق على اتفاقية تصدير الغاز إلى إسرائيل ولا يمكن للحكومة أن توقع اتفاقاً وتنفذه دون عرض على البرلمان.",
+        "token_id": 31,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040726.0072:p3u1",
+        "text": "وقال في جلسة عقدها المجلس التشريعي الفلسطيني في مقره المؤقت بمدينة غزة يوم 2/12 الحالي إن وثائق رسمية متعلقة بعائدات الهيئة المالية من مبيعات مشتقات البترول التي كانت تحتكر استيرادها وبيعها إلى شهور عدة خلت في الأراضي الفلسطينية اختفت من وزارة المال.",
+        "token_id": 6,
+        "word": "ها",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040726.0072:p4u1",
+        "text": "وأشار فياض في رده على سؤال وجهه إليه النائب عن دائرة نابلس معاوية المصري حول الإيرادات المالية للهيئة من مشتقات البترول إلى أن \"الوثائق المتعلقة بالمبالغ التي وردت إلى الهيئة غير موجودة\".",
+        "token_id": 10,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040726.0072:p6u1",
+        "text": "وكان المجلس التشريعي عقد جلسته في مقره المؤقت أو في مقر الرئيس ياسر عرفات في مبنى المقاطعة في مدينة رام الله بسبب تقطيع أوصال الأراضي الفلسطينية وفرض الحصار على الرئيس.",
+        "token_id": 6,
+        "word": "جلسة",
+        "lemma": "جَلسَة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040726.0072:p8u1",
+        "text": "ورد فياض بأنه لا يملك مثل هذه الوثائق التي اختفت من الوزارة، واعداً المجلس بتقديم المعلومات والوثائق اللازمة إلى المجلس التشريعي بغية مساءلة المسؤولين ومحاسبتهم.",
+        "token_id": 6,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040726.0072:p14u2",
+        "text": "وقال في معرض رده على سؤال وجهه إليه النائب من دائرة رام الله عبد الجواد صالح إن السلطة الفلسطينية وقّعت اتفاقاً مع البنك الدولي في الثامن والعشرين من فبراير 2002 حصلت بموجبه على قرض ميسر بقيمة 20 مليون دولار أمريكي لدعم خزانة السلطة.",
+        "token_id": 10,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040726.0072:p14u3",
+        "text": "ولفت إلى أن البنك الدولي منح السلطة فترة سماح مدتها 10 سنوات، ومدة سداد 30 سنة بفائدة قيمتها واعترف فياض بأن ذلك مخالف للقانون الأساسي (الدستور المؤقت)، مبدياً استعداده لـ \"إصلاح هذه المخالفة\" علماً أنها حصلت قبل توليه منصبه وزيراً للمال.",
+        "token_id": 8,
+        "word": "السلطة",
+        "lemma": "سُلطَة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040726.0072:p14u3",
+        "text": "ولفت إلى أن البنك الدولي منح السلطة فترة سماح مدتها 10 سنوات، ومدة سداد 30 سنة بفائدة قيمتها واعترف فياض بأن ذلك مخالف للقانون الأساسي (الدستور المؤقت)، مبدياً استعداده لـ \"إصلاح هذه المخالفة\" علماً أنها حصلت قبل توليه منصبه وزيراً للمال.",
+        "token_id": 11,
+        "word": "مدة",
+        "lemma": "مُدَّة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040726.0072:p14u3",
+        "text": "ولفت إلى أن البنك الدولي منح السلطة فترة سماح مدتها 10 سنوات، ومدة سداد 30 سنة بفائدة قيمتها واعترف فياض بأن ذلك مخالف للقانون الأساسي (الدستور المؤقت)، مبدياً استعداده لـ \"إصلاح هذه المخالفة\" علماً أنها حصلت قبل توليه منصبه وزيراً للمال.",
+        "token_id": 41,
+        "word": "استعداد",
+        "lemma": "اِستِعدَاد",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040726.0072:p14u3",
+        "text": "ولفت إلى أن البنك الدولي منح السلطة فترة سماح مدتها 10 سنوات، ومدة سداد 30 سنة بفائدة قيمتها واعترف فياض بأن ذلك مخالف للقانون الأساسي (الدستور المؤقت)، مبدياً استعداده لـ \"إصلاح هذه المخالفة\" علماً أنها حصلت قبل توليه منصبه وزيراً للمال.",
+        "token_id": 51,
+        "word": "ها",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040809.0030:p1u1",
+        "text": "إسرائيل: حزب الله\" قد يخطف جنوداً وسيكون ردنا عملية داخل سورية",
+        "token_id": 15,
+        "word": "داخل",
+        "lemma": "دَاخِلَ",
+        "upos": "ADP",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040809.0032:p5u2",
+        "text": "تصور أن على الفلسطينيين إنهاء مقاومتهم للاحتلال بينما العدو يواصل إقامة الجدار الفاصل، وتوسيع وتكثيف الاستيطان، ومصادرة الأراضي الفلسطينية، وتجريف المزروعات، واستمرار الاجتياحات العسكرية للقرى والمخيمات والمدن، والمداهمات وحملات الاعتقال، واغتيال القيادات والكوادر، واستمرار الحصار الخانق وحواجز الإذلال.",
+        "token_id": 20,
+        "word": "تكثيف",
+        "lemma": "تَكثِيف",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040809.0032:p12u2",
+        "text": "فبعد أن تنازل وبعد أن استقر الإجماع العربي على أن الحد الأدنى (الذي لا يوجد له حد أدنى) للأماني القومية العربية ـ الفلسطينية هو إقامة دولة فلسطينية على الأراضي التي احتلتها إسرائيل في عدوان يونيو 1967، بما في ذلك القدس الشرقية..",
+        "token_id": 6,
+        "word": "بعد",
+        "lemma": "بَعدَ",
+        "upos": "ADP",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040809.0032:p12u2",
+        "text": "فبعد أن تنازل وبعد أن استقر الإجماع العربي على أن الحد الأدنى (الذي لا يوجد له حد أدنى) للأماني القومية العربية ـ الفلسطينية هو إقامة دولة فلسطينية على الأراضي التي احتلتها إسرائيل في عدوان يونيو 1967، بما في ذلك القدس الشرقية..",
+        "token_id": 22,
+        "word": "أدنى",
+        "lemma": "أَدنَى",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040809.0077:p5u4",
+        "text": "ولما كان القمح مادة استراتيجية حيوية فما الذي يضمن لنا ـ في زمن الأزمات الدولية ـ أن يصل هذا القمح الروماني إلى مصر..",
+        "token_id": 6,
+        "word": "استراتيجية",
+        "lemma": "إِسترَاتِيجِيّ",
+        "upos": "ADJ",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040809.0077:p9u1",
+        "text": "بينما يمكننا أن نوجد معاً تجمعات سكانية تنتج أكثر مما تستهلك في هذا الفراغ الهائل، وما أسهل أن تتحرك جموع المصريين جنوباً وتتحرك جموع السودانيين شمالاً، ليلتقي الكل في منطقة التكامل هذه لكي ينتجوا معاً القمح الذي نستورده نحن والسودان..",
+        "token_id": 8,
+        "word": "سكانية",
+        "lemma": "سُكَّانِيّ",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040819.0003:p5u2",
+        "text": "وهو خزينة فعلاً، فمنذ حرب الخليج الثانية تغير في معالم المدينة الشيء الكثير، وأصبحت محلات الصاغة في الكاظمية وشارع النهر ومناطق أخرى من بغداد، لا تبيع الذهب بقدر ما تشتريه بعدما ضاقت سبل المعيشة، ولم يكن أمام البغداديات إلا الاستعانة بالإكسسوارات والحلي الكاذبة وبيع ما بحوزتهن من مصوغات ذهبية لسد العوز المادي من جراء الحرب والحصار الاقتصادي.",
+        "token_id": 4,
+        "word": "فعلاً",
+        "lemma": "فِعل",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040819.0003:p6u1",
+        "text": "وقال أركان السعدي (30 سنة) صاحب محل صياغة في الكاظمية، لـ \"الحياة\" إنه منذ بداية الحصار توقف الناس عن شراء الذهب واقتصر الأمر على خواتم الخطوبة وبعض الأشياء البسيطة، باستثناء عائلات رجال الأعمال وتجار الحصار، لكنهم كانوا محدودين.",
+        "token_id": 25,
+        "word": "الناس",
+        "lemma": "إِنسَان",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040819.0003:p9u1",
+        "text": "وأضاف: \"في الفترة الماضية كانت للحلي الكاذبة سوقاً رائجة، لأنها ربما تعوض المرأة عن تعلقها بالذهب لكن الأمر الآن تغير تماماً\".",
+        "token_id": 13,
+        "word": "رائجة",
+        "lemma": "رَائِج",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040819.0003:p10u1",
+        "text": "وعند تجول \"الحياة\" في سوق الصاغة في الكاظمية في شارع الشريف الرضي وشارع باب المراد، وفي شارع النهر المحاذي لنهر دجلة قرب المدرسة المستنصرية، وجدت أن بعض المحلات يعرض في واجهاتها ما يقدر بنحو 35 إلى 40 كيلو جراماً من الأساور والقلائد والخواتم والأقراط المتنوعة الأشكال والأحجام، لاجتذاب الزبائن على رغم تدهور الأوضاع الأمنية.",
+        "token_id": 35,
+        "word": "بعض",
+        "lemma": "بَعض",
+        "upos": "NOUN",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040819.0003:p11u1",
+        "text": "وقال ميثم العاملي، صاحب أحد محلات الصياغة في بغداد إنه على رغم التغيير في أسعار الذهب إلا أن الإقبال على الشراء كان كبيراً، مشيرا إلى أن الذهب لا يزال في عرف العراقيين أفضل وسيلة للادخار لأن العملات الأجنبية غير مستقرة القيمة في العراق، والعملة العراقية لا تزال تبحث عن عافيتها المفقودة لتصبح وسيلة مضمونة.",
+        "token_id": 63,
+        "word": "مضمونة",
+        "lemma": "مَضمُون",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040819.0003:p12u1",
+        "text": "وقدر ميثم سعر مثقال الذهب (خمسة جرامات) عيار 21 قيراطاً قبل الحرب بأنه كان يراوح بين 80 إلى 85 ألف دينار عراقي، لكنه لفت إلى أنه ارتفع الآن إلى بين 110 و115 ألف دينار هذه الأيام، نظراً إلى زيادة الطلب عليه وتعدد الزبائن.",
+        "token_id": 14,
+        "word": "قبل",
+        "lemma": "قَبلَ",
+        "upos": "ADP",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040819.0003:p12u1",
+        "text": "وقدر ميثم سعر مثقال الذهب (خمسة جرامات) عيار 21 قيراطاً قبل الحرب بأنه كان يراوح بين 80 إلى 85 ألف دينار عراقي، لكنه لفت إلى أنه ارتفع الآن إلى بين 110 و115 ألف دينار هذه الأيام، نظراً إلى زيادة الطلب عليه وتعدد الزبائن.",
+        "token_id": 18,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040819.0023:p2u1",
+        "text": "قررت شركة \"فايزر ـ مصر\" استمرارها في السوق المصري رغم تجاوز خسائرها مبلغ 64.54 مليون جنيه في عام 2003 وهو ما يتجاوز أكثر من ضعفي رأسمالها البالغ 26.3 مليون جنيه والتوقعات بوصول رقم الخسائر إلى 100 مليون جنيه عن عام 2004.",
+        "token_id": 38,
+        "word": "التوقعات",
+        "lemma": "تَوَقُّع",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_chain"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040819.0023:p4u1",
+        "text": "وقد أوضح تقرير مراقب الحسابات أن تحرير سعر الصرف أدى إلى زيادة في أسعار المواد الخام بنسبة 74.7% حيث إن 85% من المواد الخام مستوردة معظمها من الشركة الأم ولم تتغير أسعارها منذ سنوات.",
+        "token_id": 30,
+        "word": "معظم",
+        "lemma": "مُعظَم",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040819.0023:p4u2",
+        "text": "في حين أشار تقرير مجلس الإدارة إلى أن خسائر فروق تقييم العملات ارتفعت من 7.5 مليون جنيه عام 2002 إلى 34.3 مليون العام الماضي.",
+        "token_id": 23,
+        "word": "العام",
+        "lemma": "عَام",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040819.0029:p3u1",
+        "text": "وأعلن الدكتور طارق كامل مستشار وزير الاتصالات والمعلومات المصري في مؤتمر صحافي يوم 5/3 الحالي عقد بمركز المؤتمرات بمناسبة زيارة انطونيو فرناندو لاجرانيا رئيس قطاع الاتصالات والمؤتمرات بالاتحاد الدولي للاتصالات لإعلان الترتيبات النهائية، أن الوزارة وجهت الدعوة لنحو 40 وزيراً للاتصالات بأفريقيا، وهناك تأكيدات كثيرة على الحضور.",
+        "token_id": 61,
+        "word": "كثيرة",
+        "lemma": "كَثِير",
+        "upos": "ADJ",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040819.0029:p5u1",
+        "text": "وأوضح كامل أن هناك لجنة تنظيمية لهذا المعرض الكبير تضم ممثلين لكل الوزارات والجهات المرتبطة بالمعرض وعقدت حتى الآن 10 اجتماعات للإعداد لتنظيم المؤتمر.",
+        "token_id": 7,
+        "word": "تنظيمية",
+        "lemma": "تَنظِيمِيّ",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040819.0029:p6u1",
+        "text": "وقال السفير صلاح سليم رئيس مركز القاهرة الدولي للمؤتمرات إنه تم إنشاء صالة عرض جديدة لعقد المعرض بها وسيتم الانتهاء منها في أبريل القادم وتوفر قاعة العرض الجديدة 6 آلاف متر مربع، وسيكون نصيب الجناح المصري 2000 متر مربع، مشيراً إلى أنه تمت دعوة 200 صحافي لحضور المعرض بهدف إبراز مصر كمقصد سياحي.",
+        "token_id": 35,
+        "word": "قاعة",
+        "lemma": "قَاعَة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040906.0005:p2u1",
+        "text": "أشار آخر التقارير الصادرة عن وزارتي العدل والداخلية المصريتين بقلق إلى تزايد حالات الاختفاء في مصر عام 2003، موضحا أن المشكلة لا تقتصر على من يتم التبليغ عن غيابهم بل تمتد لتشمل حالات كثيرة جداً لا يتم التبليغ عنها، وأن عدد المختفين في ظروف غامضة وصل إلى ما يقرب من 40 ألف مواطن خلال العام الماضي.",
+        "token_id": 39,
+        "word": "كثيرة",
+        "lemma": "كَثِير",
+        "upos": "ADJ",
+        "rule_ids": [
+          "idafa_indef"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040906.0013:p2u1",
+        "text": "سيتمكن الرئيس العراقي السابق صدام حسين من ارتداء ما يعجبه من ملابس، سواء كان بدلة أوروبية وربطة عنق أو زياً عربياً (دشداشة وكوفية وعقال) وهو ماثل في قفص الاتهام أمام المحكمة الخاصة التي ستحاكم أركان نظامه السابق.",
+        "token_id": 21,
+        "word": "ربطة",
+        "lemma": "رَبطَة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040906.0013:p2u1",
+        "text": "سيتمكن الرئيس العراقي السابق صدام حسين من ارتداء ما يعجبه من ملابس، سواء كان بدلة أوروبية وربطة عنق أو زياً عربياً (دشداشة وكوفية وعقال) وهو ماثل في قفص الاتهام أمام المحكمة الخاصة التي ستحاكم أركان نظامه السابق.",
+        "token_id": 29,
+        "word": "كوفية",
+        "lemma": "كُوفِيَّة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "jar_ka"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040906.0013:p5u2",
+        "text": "ـ هذه المحكمة شرعت بقانون، لا يختلف كثيراً عن قانون المحاكم الجنائية، لكننا أكدنا في قانون هذه المحكمة على وجوب مثول المتهمين أمام القضاة وسماع لوائح الاتهام وتعريفهم حقوقهم في الدفاع عن أنفسهم، كما يجب أن يكون المتهم على اطلاع بالقوانين التي سيحاكم بموجبها، والمحكمة شكلت وفق قانون الأحوال الجزائية رقم 23 لسنة 1971 المعدل الذي يتناول سن أنواع المحاكم وهو قانون إجرائي بحت.",
+        "token_id": 81,
+        "word": "إجرائي",
+        "lemma": "إِجرَائِيّ",
+        "upos": "ADJ",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "top1_only"
+      },
+      {
+        "sent_id": "ummah.20040906.0013:p16u2",
+        "text": "ـ بالطبع، أي متهم يمثل أمام المحكمة يجب أن يقف في قفص الاتهام حتى يعرف حدوده وحدود المحكمة وبأنه متهم.",
+        "token_id": 26,
+        "word": "ه",
+        "lemma": "هُوَ",
+        "upos": "PRON",
+        "rule_ids": [
+          "jar_bi"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040906.0013:p17u2",
+        "text": "ـ له الحق في أن يرتدي ما يعجبه سواء كانت بدلة أوروبية وربطة عنق أو الزي العربي.",
+        "token_id": 16,
+        "word": "ربطة",
+        "lemma": "رَبطَة",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040906.0013:p20u2",
+        "text": "ـ هذه قضايا ليست سهلة وبالتالي فإن هذه المحاكمات ستأخذ وقتها ومداها الزمني لأن القضايا لا تتعلق بالعراق والعراقيين فحسب بل تهم العرب والعالم، وكذلك المحالون إليها هم ليسوا أشخاصاً عاديين بل رئيس جمهورية سابق وأعضاء نظام سابق، أتوقع أن تأخذ التحقيقات أشهراً عديدة، ومن ثم تبدأ المرافعات أمام هيئة القضاة.",
+        "token_id": 33,
+        "word": "العرب",
+        "lemma": "عَرَب",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_idafa_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Acc",
+        "certainty": "all_k_agree"
+      },
+      {
+        "sent_id": "ummah.20040906.0013:p24u3",
+        "text": "فقد اعتقلت عام 1994 عاماً كاملاً في زنزانة انفرادية ضيقة وعذبت في سجون دائرة الأمن العامة ومنعت من ممارسة مهنتي كقاض أو محام أو العمل في دوائر الدولة كما منعت من السفر لعدم تنفيذي قرارات المحاكم الخاصة ومحاكم الأمن والمخابرات، ومع ذلك وكقاض يجب أن أنظر إلى أي قضية بعيداً عن أي موقف مسبق.",
+        "token_id": 39,
+        "word": "تنفيذ",
+        "lemma": "تَنفِيذ",
+        "upos": "NOUN",
+        "rule_ids": [
+          "al_naat_def"
+        ],
+        "decided_case": "gen",
+        "gold_case": "Nom",
+        "certainty": "all_k_agree"
+      }
+    ]
+  },
+  "top_20_errors_setting_G": [
+    {
+      "sent_id": "afp.20000715.0001:p12u1",
+      "text": "وهتف له صاحب محل مازحا وهو يصعد الى الباص \"عليك الا تنسى انك مدين لي بمال\".",
+      "token_id": 21,
+      "word": "مدين",
+      "lemma": "مَدِين",
+      "upos": "ADJ",
+      "rule_ids": [
+        "jar_ka"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Nom",
+      "certainty": "all_k_agree",
+      "governor": "ك"
+    },
+    {
+      "sent_id": "afp.20000715.0002:p10u1",
+      "text": "ونقلت وكالة ايتار-تاس عن وزارة الداخلية الروسية في غروزني ان الوضع هادىء اليوم السبت في الشيشان، في ما عدا هذا الحادث.",
+      "token_id": 16,
+      "word": "اليوم",
+      "lemma": "يَوم",
+      "upos": "NOUN",
+      "rule_ids": [
+        "al_idafa_def"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Acc",
+      "certainty": "all_k_agree",
+      "governor": "هادىء"
+    },
+    {
+      "sent_id": "afp.20000715.0003:p2u1",
+      "text": "سبيلبرغ (النمسا) 15-7 (أ ف ب)- اعلن السائق الايرلندي ايدي ايرفاين (جاغوار) انسحابه من سباق جائزة النمسا الكبرى، المرحلة العاشرة من بطولة العالم لسباقات الفورمولا واحد (الفئة الاولى)، التي تقام غدا الاحد على حلبة سبيلبرغ.",
+      "token_id": 47,
+      "word": "الاحد",
+      "lemma": "أَحَد",
+      "upos": "NOUN",
+      "rule_ids": [
+        "al_idafa_def"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Acc",
+      "certainty": "all_k_agree",
+      "governor": "غدا"
+    },
+    {
+      "sent_id": "afp.20000715.0003:p4u1",
+      "text": "وسيحل سائق التجارب في جاغوار البرازيلي لوسيانو بورتي مكان ايرفاين في السباق غدا الاحد، الذي سيكون اولى خطواته في عالم سباقات الفورمولا واحد.",
+      "token_id": 16,
+      "word": "الاحد",
+      "lemma": "أَحَد",
+      "upos": "NOUN",
+      "rule_ids": [
+        "al_idafa_def"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Acc",
+      "certainty": "all_k_agree",
+      "governor": "غدا"
+    },
+    {
+      "sent_id": "afp.20000715.0006:p2u1",
+      "text": "عمان 15-7 (اف ب)- افادت حصيلة نهائية رسمية اليوم ان حادث اطلاق النار الذي وقع مساء الجمعة خلال حفل الزفاف الجماعي الذي نظم في احدى مدارس عمان قد اسفر عن مقتل شخصين واصابة ثلاثة من رجال الشرطة.",
+      "token_id": 14,
+      "word": "اليوم",
+      "lemma": "يَوم",
+      "upos": "NOUN",
+      "rule_ids": [
+        "al_idafa_def"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Acc",
+      "certainty": "all_k_agree",
+      "governor": "رسمية"
+    },
+    {
+      "sent_id": "afp.20000715.0009:p4u1",
+      "text": "وصرح المندوب الايراني لدى اوبك حسين قاظمبور اردبيلي اليوم لاذاعة طهران ان زيارة رودريغيز \"تتناول في شكل اساسي التحضير لقمة رؤساء الدول الاعضاء في اوبك المقرر عقدها في ايلول/سبتمبر في كراكاس\".",
+      "token_id": 22,
+      "word": "التحضير",
+      "lemma": "تَحضِير",
+      "upos": "NOUN",
+      "rule_ids": [
+        "idafa_chain",
+        "al_idafa_def"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Acc",
+      "certainty": "all_k_agree",
+      "governor": "اساسي"
+    },
+    {
+      "sent_id": "afp.20000715.0009:p8u1",
+      "text": "لكن يبدو ان احتمال رفع الانتاج لا يحظى بالاجماع داخل اوبك وقد اعلن رودريغيز امس الجمعة ان المنظمة لن تعقد اجتماعا استثنائيا سبق واعلن عنه مسؤول كويتي الثلاثاء في فيينا.",
+      "token_id": 32,
+      "word": "الثلاثاء",
+      "lemma": "ثُلَاثَاء",
+      "upos": "NOUN",
+      "rule_ids": [
+        "al_idafa_def"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Acc",
+      "certainty": "all_k_agree",
+      "governor": "كويتي"
+    },
+    {
+      "sent_id": "afp.20000715.0011:p2u1",
+      "text": "بغداد 15-7 (اف ب)- توجهت صباح اليوم السبت مجموعة اميركية معارضة للحظر المفروض على العراق تضم خمسة اشخاص الى مدينة البصرة (جنوب شرق العراق ) لمشاركة العراقيين لمدة شهرين الظروف المعيشية القاسية التي يعانون منها حسب ما اعلنت رئيسة المجموعة.",
+      "token_id": 39,
+      "word": "الظروف",
+      "lemma": "ظَرف",
+      "upos": "NOUN",
+      "rule_ids": [
+        "al_idafa_def"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Acc",
+      "certainty": "all_k_agree",
+      "governor": "شهرين"
+    },
+    {
+      "sent_id": "afp.20000715.0011:p4u1",
+      "text": "واشارت كيلي الى ان اللقاء الذي كان مقررا اليوم السبت مع نائب رئيس الوزراء العراقي طارق عزيز ارجئ بسبب \"التزامات طارئة\" للمسؤول العراقي.",
+      "token_id": 10,
+      "word": "اليوم",
+      "lemma": "يَوم",
+      "upos": "NOUN",
+      "rule_ids": [
+        "al_idafa_def"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Acc",
+      "certainty": "all_k_agree",
+      "governor": "مقررا"
+    },
+    {
+      "sent_id": "afp.20000715.0012:p9u1",
+      "text": "وقد عمل المفاوضون الاميركيون والاسرائيليون والفلسطينيون بكد الجمعة ضمن مجموعات صغيرة وفي جو متوتر بهدف التوصل الى اتفاق خلال القمة التي كادت تنهار بالامس، بحسب مصادر فلسطينية.",
+      "token_id": 12,
+      "word": "الجمعة",
+      "lemma": "جُمعَة",
+      "upos": "NOUN",
+      "rule_ids": [
+        "idafa_chain"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Acc",
+      "certainty": "all_k_agree",
+      "governor": "كد"
+    },
+    {
+      "sent_id": "afp.20000715.0013:p6u1",
+      "text": "وكتبت الصحيفة \"هذه اللاءات تلغي عمليا القضية الفلسطينية وتسقط حقوق الشعب الفلسطيني\".",
+      "token_id": 9,
+      "word": "القضية",
+      "lemma": "قَضِيَّة",
+      "upos": "NOUN",
+      "rule_ids": [
+        "al_idafa_def"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Acc",
+      "certainty": "all_k_agree",
+      "governor": "عمليا"
+    },
+    {
+      "sent_id": "afp.20000715.0014:p2u1",
+      "text": "الجزائر 15-7 (اف ب)- ذكرت صحف جزائرية اليوم السبت ان 14 شخصا بينهم 10 من عناصر قوى الامن قتلوا وجرح سبعة اخرون بين الاربعاء والجمعة جراء اعمال عنف في الجزائر.",
+      "token_id": 13,
+      "word": "اليوم",
+      "lemma": "يَوم",
+      "upos": "NOUN",
+      "rule_ids": [
+        "al_idafa_def"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Acc",
+      "certainty": "all_k_agree",
+      "governor": "جزائرية"
+    },
+    {
+      "sent_id": "afp.20000715.0014:p4u1",
+      "text": "وافادت صحف عدة ان عنصرين من الشرطة قتلا واصيب اخر بجروح الاربعاء في كمين نصبته مجموعة اسلامية مسلحة في زموري قرب بومرداس (50 كلم الى شرق العاصمة).",
+      "token_id": 15,
+      "word": "الاربعاء",
+      "lemma": "أَربِعَاء",
+      "upos": "NOUN",
+      "rule_ids": [
+        "idafa_chain"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Acc",
+      "certainty": "all_k_agree",
+      "governor": "جروح"
+    },
+    {
+      "sent_id": "afp.20000715.0014:p9u1",
+      "text": "الى ذلك قتل ثلاثة اسلاميين مسلحين الخميس في عملية لقوات الامن في الشلف (200 كلم الى غرب العاصمة) وفي البويرة (120 كلم الى شرق العاصمة) بحسب الصحف.",
+      "token_id": 7,
+      "word": "الخميس",
+      "lemma": "خَمِيس",
+      "upos": "NOUN",
+      "rule_ids": [
+        "al_idafa_def"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Acc",
+      "certainty": "all_k_agree",
+      "governor": "مسلحين"
+    },
+    {
+      "sent_id": "afp.20000715.0014:p10u1",
+      "text": "وتشهد الجزائر منذ بداية تموز/يوليو تصعيدا ملحوظا لمسلسل العنف اوقع 160 قتيلا على الاقل بينهم نحو 20 اسلاميا مسلحا، ونحو 40 جريحا بحسب حصيلة اعدت استنادا الى الصحف.",
+      "token_id": 23,
+      "word": "اسلاميا",
+      "lemma": "إِسلَامِيّ",
+      "upos": "ADJ",
+      "rule_ids": [
+        "al_naat_def"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Acc",
+      "certainty": "all_k_agree",
+      "governor": "20"
+    },
+    {
+      "sent_id": "afp.20000715.0014:p10u1",
+      "text": "وتشهد الجزائر منذ بداية تموز/يوليو تصعيدا ملحوظا لمسلسل العنف اوقع 160 قتيلا على الاقل بينهم نحو 20 اسلاميا مسلحا، ونحو 40 جريحا بحسب حصيلة اعدت استنادا الى الصحف.",
+      "token_id": 24,
+      "word": "مسلحا",
+      "lemma": "مُسَلَّح",
+      "upos": "ADJ",
+      "rule_ids": [
+        "naat_after_idafa"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Acc",
+      "certainty": "all_k_agree",
+      "governor": "اسلاميا"
+    },
+    {
+      "sent_id": "afp.20000715.0016:p5u1",
+      "text": "ويتوجه الشباب الى الاردن الاثنين المقبل على ان يلحق به مدربه الجديد البرازيلي باولو كامبوس لاحقا، علما بأنه لم يشرف عليه في فترة الاعداد للبطولة.",
+      "token_id": 19,
+      "word": "لاحقا",
+      "lemma": "لَاحِق",
+      "upos": "ADJ",
+      "rule_ids": [
+        "al_naat_def"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Acc",
+      "certainty": "all_k_agree",
+      "governor": "كامبوس"
+    },
+    {
+      "sent_id": "afp.20000715.0017:p4u1",
+      "text": "وجاء الجنوب افريقي مالكوم هندريكس ثانيا (20ر2 م) واوجين ارنيستا من سيشل ثالثا (02ر2 م أيضا).",
+      "token_id": 19,
+      "word": "ثالثا",
+      "lemma": "ثَالِث",
+      "upos": "ADJ",
+      "rule_ids": [
+        "al_naat_def"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Acc",
+      "certainty": "all_k_agree",
+      "governor": "سيشل"
+    },
+    {
+      "sent_id": "afp.20000715.0022:p10u1",
+      "text": "ومن المفترض ان يشكل الرئيس الفيدجي الجديد راتو جوزيفا ايلويلو المقرب من جورج سبيت غدا الاحد حكومة انتقالية لقيادة البلاد خلال فترة سنتين.",
+      "token_id": 17,
+      "word": "الاحد",
+      "lemma": "أَحَد",
+      "upos": "NOUN",
+      "rule_ids": [
+        "al_idafa_def"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Acc",
+      "certainty": "all_k_agree",
+      "governor": "غدا"
+    },
+    {
+      "sent_id": "afp.20000715.0026:p2u1",
+      "text": "نيقوسيا 15-7 (أ ف ب)- تنطلق غدا الاحد الجولة الاولى من الدور نصف النهائي لتصفيات اتحاد الكونكاكاف (اميركا الشمالية والوسطى والكاريبي) المؤهلة الى كأس العالم 2002 لكرة القدم المقررة نهائياتها في اليابان وكوريا الجنوبية.",
+      "token_id": 13,
+      "word": "الاحد",
+      "lemma": "أَحَد",
+      "upos": "NOUN",
+      "rule_ids": [
+        "al_idafa_def"
+      ],
+      "decided_case": "gen",
+      "gold_case": "Acc",
+      "certainty": "all_k_agree",
+      "governor": "غدا"
+    }
+  ],
+  "top_30_no_case_words_setting_G": [
+    {
+      "word": "أن",
+      "lemma": "أَنَّ",
+      "upos": "SCONJ",
+      "count": 61,
+      "pct_of_no_case": 9.26
+    },
+    {
+      "word": "ما",
+      "lemma": "مَا",
+      "upos": "DET",
+      "count": 40,
+      "pct_of_no_case": 6.07
+    },
+    {
+      "word": "ان",
+      "lemma": "أَن",
+      "upos": "SCONJ",
+      "count": 18,
+      "pct_of_no_case": 2.73
+    },
+    {
+      "word": "كامب",
+      "lemma": "كَامب",
+      "upos": "X",
+      "count": 17,
+      "pct_of_no_case": 2.58
+    },
+    {
+      "word": "أن",
+      "lemma": "أَن",
+      "upos": "SCONJ",
+      "count": 16,
+      "pct_of_no_case": 2.43
+    },
+    {
+      "word": "ان",
+      "lemma": "أَنَّ",
+      "upos": "SCONJ",
+      "count": 12,
+      "pct_of_no_case": 1.82
+    },
+    {
+      "word": "باراك",
+      "lemma": "بَارَاك",
+      "upos": "X",
+      "count": 10,
+      "pct_of_no_case": 1.52
+    },
+    {
+      "word": "بشار",
+      "lemma": "بشار",
+      "upos": "X",
+      "count": 10,
+      "pct_of_no_case": 1.52
+    },
+    {
+      "word": "اوبك",
+      "lemma": "أُوبِك",
+      "upos": "X",
+      "count": 8,
+      "pct_of_no_case": 1.21
+    },
+    {
+      "word": "بودغوريتشا",
+      "lemma": "بُودغُورِيتشَا",
+      "upos": "X",
+      "count": 7,
+      "pct_of_no_case": 1.06
+    },
+    {
+      "word": "باليرمو",
+      "lemma": "بَالِيرمُو",
+      "upos": "X",
+      "count": 6,
+      "pct_of_no_case": 0.91
+    },
+    {
+      "word": "صربيا",
+      "lemma": "صربيا",
+      "upos": "X",
+      "count": 6,
+      "pct_of_no_case": 0.91
+    },
+    {
+      "word": "كاسترو",
+      "lemma": "كَاسترُو",
+      "upos": "X",
+      "count": 6,
+      "pct_of_no_case": 0.91
+    },
+    {
+      "word": "بيتش",
+      "lemma": "بِيتش",
+      "upos": "X",
+      "count": 5,
+      "pct_of_no_case": 0.76
+    },
+    {
+      "word": "10",
+      "lemma": "10",
+      "upos": "NUM",
+      "count": 5,
+      "pct_of_no_case": 0.76
+    },
+    {
+      "word": "20",
+      "lemma": "20",
+      "upos": "NUM",
+      "count": 5,
+      "pct_of_no_case": 0.76
+    },
+    {
+      "word": "بيلزبوري",
+      "lemma": "بِيلزبُورِي",
+      "upos": "X",
+      "count": 5,
+      "pct_of_no_case": 0.76
+    },
+    {
+      "word": "مونتينيغرو",
+      "lemma": "مُونتِينِيغرُو",
+      "upos": "X",
+      "count": 5,
+      "pct_of_no_case": 0.76
+    },
+    {
+      "word": "واشنطن",
+      "lemma": "وَاشِنطُن",
+      "upos": "X",
+      "count": 5,
+      "pct_of_no_case": 0.76
+    },
+    {
+      "word": "100",
+      "lemma": "100",
+      "upos": "NUM",
+      "count": 5,
+      "pct_of_no_case": 0.76
+    },
+    {
+      "word": "رومانيا",
+      "lemma": "رُومَانِيَا",
+      "upos": "X",
+      "count": 5,
+      "pct_of_no_case": 0.76
+    },
+    {
+      "word": "كويرتن",
+      "lemma": "كُوِيرتِن",
+      "upos": "X",
+      "count": 4,
+      "pct_of_no_case": 0.61
+    },
+    {
+      "word": "فيينا",
+      "lemma": "فِيِينَّا",
+      "upos": "X",
+      "count": 4,
+      "pct_of_no_case": 0.61
+    },
+    {
+      "word": "40",
+      "lemma": "40",
+      "upos": "NUM",
+      "count": 4,
+      "pct_of_no_case": 0.61
+    },
+    {
+      "word": "30",
+      "lemma": "30",
+      "upos": "NUM",
+      "count": 4,
+      "pct_of_no_case": 0.61
+    },
+    {
+      "word": "كوريا",
+      "lemma": "كُورِيَا",
+      "upos": "X",
+      "count": 4,
+      "pct_of_no_case": 0.61
+    },
+    {
+      "word": "13",
+      "lemma": "13",
+      "upos": "NUM",
+      "count": 4,
+      "pct_of_no_case": 0.61
+    },
+    {
+      "word": "بوتفليقة",
+      "lemma": "بُوتَفلِيقَة",
+      "upos": "X",
+      "count": 4,
+      "pct_of_no_case": 0.61
+    },
+    {
+      "word": "كوفي",
+      "lemma": "كوفي",
+      "upos": "X",
+      "count": 4,
+      "pct_of_no_case": 0.61
+    },
+    {
+      "word": "حوالي",
+      "lemma": "حَوَالَى",
+      "upos": "ADP",
+      "count": 4,
+      "pct_of_no_case": 0.61
+    }
+  ],
+  "top_30_no_case_words_setting_C": [
+    {
+      "word": "ما",
+      "lemma": "مَا",
+      "upos": "DET",
+      "count": 21,
+      "pct_of_no_case": 3.39
+    },
+    {
+      "word": "كامب",
+      "lemma": "كَامب",
+      "upos": "X",
+      "count": 17,
+      "pct_of_no_case": 2.74
+    },
+    {
+      "word": "اوبك",
+      "lemma": "أُوبِك",
+      "upos": "X",
+      "count": 15,
+      "pct_of_no_case": 2.42
+    },
+    {
+      "word": "فرانس",
+      "lemma": "فرَانس",
+      "upos": "X",
+      "count": 14,
+      "pct_of_no_case": 2.26
+    },
+    {
+      "word": "مونتينيغرو",
+      "lemma": "مُونتِينِيغرُو",
+      "upos": "X",
+      "count": 12,
+      "pct_of_no_case": 1.94
+    },
+    {
+      "word": "أن",
+      "lemma": "أَنَّ",
+      "upos": "SCONJ",
+      "count": 12,
+      "pct_of_no_case": 1.94
+    },
+    {
+      "word": "التاي",
+      "lemma": "أَلتَاي",
+      "upos": "X",
+      "count": 8,
+      "pct_of_no_case": 1.29
+    },
+    {
+      "word": "صدام",
+      "lemma": "صدام",
+      "upos": "X",
+      "count": 8,
+      "pct_of_no_case": 1.29
+    },
+    {
+      "word": "النصر",
+      "lemma": "النصر",
+      "upos": "X",
+      "count": 6,
+      "pct_of_no_case": 0.97
+    },
+    {
+      "word": "صربيا",
+      "lemma": "صربيا",
+      "upos": "X",
+      "count": 6,
+      "pct_of_no_case": 0.97
+    },
+    {
+      "word": "سوريا",
+      "lemma": "سُورِيَا",
+      "upos": "X",
+      "count": 6,
+      "pct_of_no_case": 0.97
+    },
+    {
+      "word": "الله",
+      "lemma": "الله",
+      "upos": "X",
+      "count": 6,
+      "pct_of_no_case": 0.97
+    },
+    {
+      "word": "10",
+      "lemma": "10",
+      "upos": "NUM",
+      "count": 5,
+      "pct_of_no_case": 0.81
+    },
+    {
+      "word": "باليرمو",
+      "lemma": "بَالِيرمُو",
+      "upos": "X",
+      "count": 5,
+      "pct_of_no_case": 0.81
+    },
+    {
+      "word": "فيينا",
+      "lemma": "فِيِينَّا",
+      "upos": "X",
+      "count": 5,
+      "pct_of_no_case": 0.81
+    },
+    {
+      "word": "20",
+      "lemma": "20",
+      "upos": "NUM",
+      "count": 5,
+      "pct_of_no_case": 0.81
+    },
+    {
+      "word": "افريقيا",
+      "lemma": "افريقيا",
+      "upos": "X",
+      "count": 5,
+      "pct_of_no_case": 0.81
+    },
+    {
+      "word": "واشنطن",
+      "lemma": "وَاشِنطُن",
+      "upos": "X",
+      "count": 5,
+      "pct_of_no_case": 0.81
+    },
+    {
+      "word": "رومانيا",
+      "lemma": "رُومَانِيَا",
+      "upos": "X",
+      "count": 5,
+      "pct_of_no_case": 0.81
+    },
+    {
+      "word": "30",
+      "lemma": "30",
+      "upos": "NUM",
+      "count": 4,
+      "pct_of_no_case": 0.65
+    },
+    {
+      "word": "جورج",
+      "lemma": "جُورج",
+      "upos": "X",
+      "count": 4,
+      "pct_of_no_case": 0.65
+    },
+    {
+      "word": "باخ",
+      "lemma": "باخ",
+      "upos": "X",
+      "count": 4,
+      "pct_of_no_case": 0.65
+    },
+    {
+      "word": "13",
+      "lemma": "13",
+      "upos": "NUM",
+      "count": 4,
+      "pct_of_no_case": 0.65
+    },
+    {
+      "word": "حوالي",
+      "lemma": "حَوَالَى",
+      "upos": "ADP",
+      "count": 4,
+      "pct_of_no_case": 0.65
+    },
+    {
+      "word": "100",
+      "lemma": "100",
+      "upos": "NUM",
+      "count": 4,
+      "pct_of_no_case": 0.65
+    },
+    {
+      "word": "الكاظمية",
+      "lemma": "الكاظمية",
+      "upos": "X",
+      "count": 4,
+      "pct_of_no_case": 0.65
+    },
+    {
+      "word": "لونغ",
+      "lemma": "لُونغ",
+      "upos": "X",
+      "count": 3,
+      "pct_of_no_case": 0.48
+    },
+    {
+      "word": "اوهايو",
+      "lemma": "أُوهَايُو",
+      "upos": "X",
+      "count": 3,
+      "pct_of_no_case": 0.48
+    },
+    {
+      "word": "لوس",
+      "lemma": "لُوس",
+      "upos": "X",
+      "count": 3,
+      "pct_of_no_case": 0.48
+    },
+    {
+      "word": "25",
+      "lemma": "25",
+      "upos": "NUM",
+      "count": 3,
+      "pct_of_no_case": 0.48
+    }
+  ]
+}

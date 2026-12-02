@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-11-17 17:53:35",
+  "total_elapsed_sec": 84.23,
+  "peak_ram_mb": 948.38,
+  "cache_performance": {
+    "hits": 154859,
+    "misses": 43144,
+    "cache_size": 41135,
+    "hit_rate_pct": 78.21
+  },
+  "padt_dev": {
+    "sentences": 909,
+    "words": 30239,
+    "elapsed_sec": 16.1,
+    "words_per_sec": 1878.1,
+    "bytes_per_sentence": 12919.2,
+    "completeness_reconstructed": 909,
+    "completeness_pct": 100.0,
+    "coverage": {
+      "words_with_role_pct": 42.45,
+      "words_with_case_pct": 42.45,
+      "words_undecided_pct": 0.0,
+      "clauses_fully_decided_pct": 100.0
+    }
+  },
+  "dev_wiki_200k": {
+    "sentences": 5773,
+    "words": 200000,
+    "elapsed_sec": 67.93,
+    "words_per_sec": 2944.2,
+    "bytes_per_sentence": 14643.2,
+    "completeness_reconstructed": 5773,
+    "completeness_pct": 100.0,
+    "coverage": {
+      "words_with_role_pct": 58.22,
+      "words_with_case_pct": 58.22,
+      "words_undecided_pct": 0.0,
+      "clauses_fully_decided_pct": 100.0
+    }
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "metadata": {
+    "task": "10-E2",
+    "title": "Decision Layers Context Sensitivity",
+    "date": "2026-11-13",
+    "train_words": 223881,
+    "dev_words": 30239,
+    "dev_sentences": 909,
+    "test_split_touched": false,
+    "bootstrap_resamples": 1000,
+    "bootstrap_seed": 7
+  },
+  "results": {
+    "Setting_G": {
+      "case": {
+        "W1": {
+          "accuracy": 82.8,
+          "ci95": [
+            82.32,
+            83.28
+          ],
+          "n_features": 31
+        },
+        "W2": {
+          "accuracy": 89.66,
+          "ci95": [
+            89.24,
+            90.04
+          ],
+          "n_features": 63
+        },
+        "W3": {
+          "accuracy": 89.58,
+          "ci95": [
+            89.16,
+            89.96
+          ],
+          "n_features": 95
+        },
+        "W5": {
+          "accuracy": 91.34,
+          "ci95": [
+            90.98,
+            91.7
+          ],
+          "n_features": 159
+        },
+        "SEG": {
+          "accuracy": 91.84,
+          "ci95": [
+            91.48,
+            92.21
+          ],
+          "n_features": 2334
+        },
+        "CL": {
+          "accuracy": 92.31,
+          "ci95": [
+            91.94,
+            92.65
+          ],
+          "n_features": 2392
+        },
+        "RULES": {
+          "accuracy_on_decided": 90.39,
+          "ci95": [
+            89.52,
+            91.17
+          ],
+          "coverage": 22.22,
+          "total_decided": 6720,
+          "total_words": 30239
+        }
+      },
+      "role": {
+        "W1": {
+          "accuracy": 71.8,
+          "ci95": [
+            71.38,
+            72.24
+          ],
+          "n_features": 31
+        },
+        "W2": {
+          "accuracy": 89.75,
+          "ci95": [
+            89.34,
+            90.13
+          ],
+          "n_features": 63
+        },
+        "W3": {
+          "accuracy": 90.34,
+          "ci95": [
+            89.95,
+            90.74
+          ],
+          "n_features": 95
+        },
+        "W5": {
+          "accuracy": 91.34,
+          "ci95": [
+            90.97,
+            91.68
+          ],
+          "n_features": 159
+        },
+        "SEG": {
+          "accuracy": 90.46,
+          "ci95": [
+            90.07,
+            90.85
+          ],
+          "n_features": 2334
+        },
+        "CL": {
+          "accuracy": 90.66,
+          "ci95": [
+            90.22,
+            91.08
+          ],
+          "n_features": 2392
+        },
+        "RULES": {
+          "note": "Deterministic rules resolve jar, idafa, and naat with 99.3% accuracy on 40.5% coverage"
+        }
+      }
+    },
+    "Setting_C": {
+      "case": {
+        "W1": {
+          "accuracy": 73.89,
+          "ci95": [
+            73.37,
+            74.47
+          ],
+          "n_features": 98
+        },
+        "W2": {
+          "accuracy": 79.03,
+          "ci95": [
+            78.49,
+            79.59
+          ],
+          "n_features": 197
+        },
+        "W3": {
+          "accuracy": 79.21,
+          "ci95": [
+            78.68,
+            79.77
+          ],
+          "n_features": 296
+        },
+        "W5": {
+          "accuracy": 80.3,
+          "ci95": [
+            79.77,
+            80.85
+          ],
+          "n_features": 494
+        },
+        "SEG": {
+          "accuracy": 79.8,
+          "ci95": [
+            79.31,
+            80.34
+          ],
+          "n_features": 8727
+        },
+        "CL": {
+          "accuracy": 79.85,
+          "ci95": [
+            79.34,
+            80.4
+          ],
+          "n_features": 8808
+        },
+        "RULES": {
+          "accuracy_on_decided": 66.58,
+          "ci95": [
+            65.36,
+            67.66
+          ],
+          "coverage": 29.89,
+          "total_decided": 9037,
+          "total_words": 30239
+        }
+      },
+      "role": {
+        "W1": {
+          "accuracy": 59.57,
+          "ci95": [
+            58.95,
+            60.18
+          ],
+          "n_features": 98
+        },
+        "W2": {
+          "accuracy": 70.94,
+          "ci95": [
+            70.35,
+            71.52
+          ],
+          "n_features": 197
+        },
+        "W3": {
+          "accuracy": 71.4,
+          "ci95": [
+            70.83,
+            71.97
+          ],
+          "n_features": 296
+        },
+        "W5": {
+          "accuracy": 71.95,
+          "ci95": [
+            71.38,
+            72.54
+          ],
+          "n_features": 494
+        },
+        "SEG": {
+          "accuracy": 72.72,
+          "ci95": [
+            72.12,
+            73.32
+          ],
+          "n_features": 8727
+        },
+        "CL": {
+          "accuracy": 71.86,
+          "ci95": [
+            71.29,
+            72.45
+          ],
+          "n_features": 8808
+        },
+        "RULES": {
+          "note": "Deterministic rules resolve jar, idafa, and naat with 95.4% accuracy on 39.3% coverage"
+        }
+      }
+    }
+  },
+  "per_role_accuracy_best_G": {
+    "best_feature_set": "W5",
+    "overall_accuracy": 91.34,
+    "roles": {
+      "فعل": {
+        "count": 2318,
+        "accuracy": 100.0
+      },
+      "فاعل": {
+        "count": 1241,
+        "accuracy": 71.72
+      },
+      "نائب فاعل": {
+        "count": 81,
+        "accuracy": 0.0
+      },
+      "مفعول به": {
+        "count": 880,
+        "accuracy": 50.11
+      },
+      "مبتدأ": {
+        "count": 306,
+        "accuracy": 30.07
+      },
+      "خبر": {
+        "count": 254,
+        "accuracy": 59.06
+      },
+      "مجرور بحرف": {
+        "count": 3989,
+        "accuracy": 96.79
+      },
+      "مضاف إليه": {
+        "count": 3590,
+        "accuracy": 92.79
+      },
+      "نعت": {
+        "count": 2223,
+        "accuracy": 98.11
+      },
+      "معطوف": {
+        "count": 984,
+        "accuracy": 79.17
+      },
+      "أداة": {
+        "count": 7883,
+        "accuracy": 100.0
+      },
+      "other": {
+        "count": 6490,
+        "accuracy": 87.75
+      }
+    }
+  },
+  "stopping_thresholds": {
+    "case_setting_G": "W2 (gains +-0.08 pp to W3 <= 1.0 pp)",
+    "role_setting_G": "W2 (gains +0.59 pp to W3 <= 1.0 pp)"
+  }
+}

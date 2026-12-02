@@ -1,0 +1,12 @@
+[
+  {
+    "arm": "rp_pooled_comp_s13",
+    "checkpoint": "projects/arabic-lm/results/checkpoints/comp5m/rp_pooled_comp_s13/checkpoint_latest.pt",
+    "total_items": 1000,
+    "acc_a_same_root": 88.9,
+    "acc_b_same_pattern": 80.9,
+    "acc_c_fake_root": 100.0,
+    "acc_overall": 89.93,
+    "status": "not checked by Ismail yet"
+  }
+]

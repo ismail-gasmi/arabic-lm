@@ -1,0 +1,1116 @@
+{
+  "n_groups": 41,
+  "total_pairs": 343,
+  "concordant_pairs": 143,
+  "discordant_pairs": 102,
+  "tied_pairs": 98,
+  "observed_concordance_rate": 0.5597667638483965,
+  "null_concordance_mean": 0.5008411407470703,
+  "null_concordance_std": 0.030136600136756897,
+  "concordance_z": 1.9552843663162927,
+  "concordance_p_value": 0.0258,
+  "observed_mean_spearman_rho": 0.16600916857018322,
+  "null_rho_mean": 0.002287263050675392,
+  "null_rho_std": 0.08182131499052048,
+  "rho_z": 2.000968886145084,
+  "rho_p_value": 0.021,
+  "groups": [
+    {
+      "group_id": "G01",
+      "domain_en": "fear_dread",
+      "domain_ar": "الخوف والرعب",
+      "n_roots": 5,
+      "roots": [
+        "و.ج.ل",
+        "خ.و.ف",
+        "ف.ز.ع",
+        "ذ.ع.ر",
+        "ر.ع.ب"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "mean_weight": 1.0
+    },
+    {
+      "group_id": "G02",
+      "domain_en": "breaking_crushing",
+      "domain_ar": "الكسر والتحطيم",
+      "n_roots": 4,
+      "roots": [
+        "ك.س.ر",
+        "ه.ش.م",
+        "ح.ط.م",
+        "ق.ص.م"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weights": [
+        1,
+        1,
+        2,
+        4
+      ],
+      "mean_weight": 2.0
+    },
+    {
+      "group_id": "G03",
+      "domain_en": "eating_chewing",
+      "domain_ar": "الأكل والمضغ",
+      "n_roots": 5,
+      "roots": [
+        "ل.و.ك",
+        "م.ض.غ",
+        "خ.ض.م",
+        "ق.ض.م",
+        "ن.ه.ش"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        0,
+        2,
+        2,
+        3,
+        1
+      ],
+      "mean_weight": 1.6
+    },
+    {
+      "group_id": "G04",
+      "domain_en": "fatigue_hardship",
+      "domain_ar": "التعب والمشقة",
+      "n_roots": 4,
+      "roots": [
+        "ت.ع.ب",
+        "ن.ص.ب",
+        "ك.د.ح",
+        "ش.ق.ي"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weights": [
+        1,
+        2,
+        1,
+        3
+      ],
+      "mean_weight": 1.75
+    },
+    {
+      "group_id": "G05",
+      "domain_en": "anger_rage",
+      "domain_ar": "الغضب والغيظ",
+      "n_roots": 5,
+      "roots": [
+        "س.خ.ط",
+        "غ.ض.ب",
+        "ك.ظ.م",
+        "غ.ي.ظ",
+        "ح.ن.ق"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        3,
+        2,
+        1,
+        2,
+        3
+      ],
+      "mean_weight": 2.2
+    },
+    {
+      "group_id": "G06",
+      "domain_en": "joy_delight",
+      "domain_ar": "الفرح والسرور",
+      "n_roots": 4,
+      "roots": [
+        "س.ر.ر",
+        "ف.ر.ح",
+        "ب.ه.ج",
+        "ج.ذ.ل"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weights": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "mean_weight": 0.5
+    },
+    {
+      "group_id": "G07",
+      "domain_en": "sadness_grief",
+      "domain_ar": "الحزن والغم",
+      "n_roots": 5,
+      "roots": [
+        "أ.س.ف",
+        "ح.ز.ن",
+        "غ.م.م",
+        "ك.أ.ب",
+        "ك.م.د"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        1,
+        2,
+        1,
+        0,
+        0
+      ],
+      "mean_weight": 0.8
+    },
+    {
+      "group_id": "G08",
+      "domain_en": "cutting_severing",
+      "domain_ar": "القطع والبتر",
+      "n_roots": 5,
+      "roots": [
+        "ف.ص.ل",
+        "ق.ط.ع",
+        "ب.ت.ك",
+        "ب.ت.ر",
+        "ج.ذ.ذ"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        2,
+        4,
+        0,
+        0,
+        0
+      ],
+      "mean_weight": 1.2
+    },
+    {
+      "group_id": "G09",
+      "domain_en": "tearing_shredding",
+      "domain_ar": "التمزيق والخرق",
+      "n_roots": 4,
+      "roots": [
+        "ش.ر.م",
+        "خ.ر.ق",
+        "ق.د.د",
+        "م.ز.ق"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weights": [
+        1,
+        3,
+        2,
+        3
+      ],
+      "mean_weight": 2.25
+    },
+    {
+      "group_id": "G10",
+      "domain_en": "striking_hitting",
+      "domain_ar": "الضرب واللطم",
+      "n_roots": 5,
+      "roots": [
+        "ل.م.س",
+        "ص.ف.ع",
+        "ل.ط.م",
+        "ض.ر.ب",
+        "ل.ك.م"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        1,
+        3,
+        1,
+        1,
+        0
+      ],
+      "mean_weight": 1.2
+    },
+    {
+      "group_id": "G11",
+      "domain_en": "shouting_screaming",
+      "domain_ar": "الصياح والصراخ",
+      "n_roots": 5,
+      "roots": [
+        "ه.ت.ف",
+        "ن.د.ي",
+        "ص.ي.ح",
+        "ص.ر.خ",
+        "ز.ع.ق"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        0,
+        0,
+        3,
+        3,
+        4
+      ],
+      "mean_weight": 2.0
+    },
+    {
+      "group_id": "G12",
+      "domain_en": "weeping_wailing",
+      "domain_ar": "البكاء والعويل",
+      "n_roots": 5,
+      "roots": [
+        "د.م.ع",
+        "ب.ك.ي",
+        "ن.ح.ب",
+        "ن.و.ح",
+        "ع.و.ل"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "mean_weight": 0.8
+    },
+    {
+      "group_id": "G13",
+      "domain_en": "looking_staring",
+      "domain_ar": "النظر والحدج",
+      "n_roots": 6,
+      "roots": [
+        "ل.م.ح",
+        "ر.أ.ي",
+        "ن.ظ.ر",
+        "ب.ص.ر",
+        "ح.د.ج",
+        "ش.خ.ص"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "weights": [
+        1,
+        0,
+        1,
+        2,
+        1,
+        4
+      ],
+      "mean_weight": 1.5
+    },
+    {
+      "group_id": "G14",
+      "domain_en": "pushing_repelling",
+      "domain_ar": "الدفع والزجر",
+      "n_roots": 4,
+      "roots": [
+        "ل.م.س",
+        "د.ف.ع",
+        "ز.ج.ر",
+        "د.ع.ع"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weights": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "mean_weight": 1.25
+    },
+    {
+      "group_id": "G15",
+      "domain_en": "pulling_dragging",
+      "domain_ar": "الجذب والجر",
+      "n_roots": 5,
+      "roots": [
+        "ق.و.د",
+        "ج.ذ.ب",
+        "س.ح.ب",
+        "ج.ر.ر",
+        "ع.ت.ل"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        2,
+        0,
+        2,
+        0,
+        1
+      ],
+      "mean_weight": 1.0
+    },
+    {
+      "group_id": "G16",
+      "domain_en": "falling_collapsing",
+      "domain_ar": "السقوط والانهيار",
+      "n_roots": 4,
+      "roots": [
+        "ز.ل.ل",
+        "س.ق.ط",
+        "ه.و.ي",
+        "خ.ر.ر"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weights": [
+        1,
+        4,
+        0,
+        1
+      ],
+      "mean_weight": 1.5
+    },
+    {
+      "group_id": "G17",
+      "domain_en": "burning_heat",
+      "domain_ar": "الحرق والالتهاب",
+      "n_roots": 5,
+      "roots": [
+        "د.ف.أ",
+        "س.خ.ن",
+        "ح.ر.ق",
+        "ل.ه.ب",
+        "ص.ه.د"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        0,
+        2,
+        3,
+        0,
+        2
+      ],
+      "mean_weight": 1.4
+    },
+    {
+      "group_id": "G18",
+      "domain_en": "extinguishing_calming",
+      "domain_ar": "الإخماد والهمود",
+      "n_roots": 4,
+      "roots": [
+        "س.ك.ن",
+        "ط.ف.أ",
+        "ه.م.د",
+        "خ.م.د"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weights": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "mean_weight": 0.75
+    },
+    {
+      "group_id": "G19",
+      "domain_en": "drinking_gulping",
+      "domain_ar": "الشرب والجرع",
+      "n_roots": 4,
+      "roots": [
+        "ر.ش.ف",
+        "ش.ر.ب",
+        "ج.ر.ع",
+        "ع.ب.ب"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "mean_weight": 1.0
+    },
+    {
+      "group_id": "G20",
+      "domain_en": "gathering_assembling",
+      "domain_ar": "الجمع والحشر",
+      "n_roots": 4,
+      "roots": [
+        "ض.م.م",
+        "ج.م.ع",
+        "ك.د.س",
+        "ح.ش.ر"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weights": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "mean_weight": 1.25
+    },
+    {
+      "group_id": "G21",
+      "domain_en": "dispersing_scattering",
+      "domain_ar": "التفريق والتبديد",
+      "n_roots": 4,
+      "roots": [
+        "ف.ر.ق",
+        "ن.ث.ر",
+        "ذ.ر.و",
+        "ش.ت.ت"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weights": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "mean_weight": 0.75
+    },
+    {
+      "group_id": "G22",
+      "domain_en": "filling_overflowing",
+      "domain_ar": "الامتلاء والفيض",
+      "n_roots": 4,
+      "roots": [
+        "ش.ب.ع",
+        "م.ل.أ",
+        "ف.ي.ض",
+        "ط.ف.ح"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weights": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "mean_weight": 1.25
+    },
+    {
+      "group_id": "G23",
+      "domain_en": "emptying_depletion",
+      "domain_ar": "الفراغ والنفاد",
+      "n_roots": 4,
+      "roots": [
+        "خ.ل.و",
+        "ف.ر.غ",
+        "ن.ف.د",
+        "ن.ز.ف"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weights": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "mean_weight": 0.75
+    },
+    {
+      "group_id": "G24",
+      "domain_en": "drying_desiccation",
+      "domain_ar": "الجفاف واليبس",
+      "n_roots": 4,
+      "roots": [
+        "ن.ش.ف",
+        "ج.ف.ف",
+        "ي.ب.س",
+        "ق.ح.ط"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weights": [
+        1,
+        0,
+        1,
+        4
+      ],
+      "mean_weight": 1.5
+    },
+    {
+      "group_id": "G25",
+      "domain_en": "moistening_soaking",
+      "domain_ar": "البلل والنقع",
+      "n_roots": 5,
+      "roots": [
+        "ن.د.ي",
+        "ر.ط.ب",
+        "ب.ل.ل",
+        "ن.ق.ع",
+        "غ.م.ر"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        0,
+        1,
+        0,
+        3,
+        1
+      ],
+      "mean_weight": 1.0
+    },
+    {
+      "group_id": "G26",
+      "domain_en": "hiding_concealment",
+      "domain_ar": "الستر والكتمان",
+      "n_roots": 5,
+      "roots": [
+        "س.ت.ر",
+        "ك.ت.م",
+        "خ.ف.ي",
+        "د.ف.ن",
+        "ط.م.س"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      "mean_weight": 0.8
+    },
+    {
+      "group_id": "G27",
+      "domain_en": "revealing_unveiling",
+      "domain_ar": "الظهور والفضح",
+      "n_roots": 4,
+      "roots": [
+        "ب.د.و",
+        "ظ.ه.ر",
+        "ج.ل.و",
+        "ف.ض.ح"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weights": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "mean_weight": 0.75
+    },
+    {
+      "group_id": "G28",
+      "domain_en": "binding_fastening",
+      "domain_ar": "الربط والشد",
+      "n_roots": 5,
+      "roots": [
+        "ع.ق.د",
+        "ر.ب.ط",
+        "ح.ز.م",
+        "ش.د.د",
+        "ق.ي.د"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        3,
+        1,
+        2,
+        1,
+        2
+      ],
+      "mean_weight": 1.8
+    },
+    {
+      "group_id": "G29",
+      "domain_en": "loosening_releasing",
+      "domain_ar": "الحل والإطلاق",
+      "n_roots": 4,
+      "roots": [
+        "ر.خ.و",
+        "ح.ل.ل",
+        "ف.ك.ك",
+        "ط.ل.ق"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weights": [
+        1,
+        1,
+        0,
+        3
+      ],
+      "mean_weight": 1.25
+    },
+    {
+      "group_id": "G30",
+      "domain_en": "pressing_squeezing",
+      "domain_ar": "الضغط والعصر",
+      "n_roots": 4,
+      "roots": [
+        "ك.ب.س",
+        "ض.غ.ط",
+        "ع.ص.ر",
+        "خ.ن.ق"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weights": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "mean_weight": 2.5
+    },
+    {
+      "group_id": "G31",
+      "domain_en": "scratching_flaying",
+      "domain_ar": "الخدش والسلخ",
+      "n_roots": 5,
+      "roots": [
+        "ح.ك.ك",
+        "خ.د.ش",
+        "ق.ش.ر",
+        "ك.ش.ط",
+        "س.ل.خ"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        1,
+        2,
+        3,
+        2,
+        2
+      ],
+      "mean_weight": 2.0
+    },
+    {
+      "group_id": "G32",
+      "domain_en": "gentleness_mildness",
+      "domain_ar": "اللين والرفق",
+      "n_roots": 5,
+      "roots": [
+        "ه.و.ن",
+        "ل.ي.ن",
+        "س.ل.س",
+        "ر.ف.ق",
+        "ل.ط.ف"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        0,
+        0,
+        2,
+        2,
+        1
+      ],
+      "mean_weight": 1.0
+    },
+    {
+      "group_id": "G33",
+      "domain_en": "hardness_harshness",
+      "domain_ar": "الصلابة والقسوة",
+      "n_roots": 5,
+      "roots": [
+        "ص.ل.ب",
+        "ش.د.د",
+        "ق.س.و",
+        "غ.ل.ظ",
+        "ع.ن.ف"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        2,
+        1,
+        3,
+        2,
+        1
+      ],
+      "mean_weight": 1.8
+    },
+    {
+      "group_id": "G34",
+      "domain_en": "speed_rushing",
+      "domain_ar": "السرعة والعجلة",
+      "n_roots": 4,
+      "roots": [
+        "خ.ف.ف",
+        "س.ر.ع",
+        "ع.ج.ل",
+        "ب.د.ر"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weights": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "mean_weight": 1.0
+    },
+    {
+      "group_id": "G35",
+      "domain_en": "slowness_deliberation",
+      "domain_ar": "البطء والتؤدة",
+      "n_roots": 4,
+      "roots": [
+        "ت.أ.ن",
+        "م.ه.ل",
+        "ب.ط.أ",
+        "ر.و.د"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "weights": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "mean_weight": 0.25
+    },
+    {
+      "group_id": "G36",
+      "domain_en": "giving_liberality",
+      "domain_ar": "الجود والكرم",
+      "n_roots": 5,
+      "roots": [
+        "و.ه.ب",
+        "ب.ذ.ل",
+        "ك.ر.م",
+        "س.خ.و",
+        "ج.و.د"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "mean_weight": 0.4
+    },
+    {
+      "group_id": "G37",
+      "domain_en": "stinginess_avarice",
+      "domain_ar": "البخل والشح",
+      "n_roots": 5,
+      "roots": [
+        "م.س.ك",
+        "ق.ت.ر",
+        "ب.خ.ل",
+        "ض.ن.ن",
+        "ش.ح.ح"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        1,
+        2,
+        1,
+        1,
+        3
+      ],
+      "mean_weight": 1.6
+    },
+    {
+      "group_id": "G38",
+      "domain_en": "victory_triumph",
+      "domain_ar": "الظفر والنصر",
+      "n_roots": 5,
+      "roots": [
+        "ف.و.ز",
+        "ظ.ف.ر",
+        "ن.ص.ر",
+        "غ.ل.ب",
+        "ق.ه.ر"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "mean_weight": 1.4
+    },
+    {
+      "group_id": "G39",
+      "domain_en": "defeat_humiliation",
+      "domain_ar": "الهزيمة والذل",
+      "n_roots": 5,
+      "roots": [
+        "خ.س.ر",
+        "خ.ذ.ل",
+        "ه.ز.م",
+        "ذ.ل.ل",
+        "ق.م.ع"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        2,
+        1,
+        1,
+        0,
+        3
+      ],
+      "mean_weight": 1.4
+    },
+    {
+      "group_id": "G40",
+      "domain_en": "blame_reproach",
+      "domain_ar": "اللوم والذم",
+      "n_roots": 5,
+      "roots": [
+        "ع.ت.ب",
+        "ل.و.م",
+        "ذ.م.م",
+        "ق.د.ح",
+        "ه.ج.و"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        1,
+        0,
+        0,
+        3,
+        0
+      ],
+      "mean_weight": 0.8
+    },
+    {
+      "group_id": "G41",
+      "domain_en": "sickness_disease",
+      "domain_ar": "المرض والسقم",
+      "n_roots": 5,
+      "roots": [
+        "و.ع.ك",
+        "ع.ل.ل",
+        "م.ر.ض",
+        "س.ق.م",
+        "د.ن.ف"
+      ],
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        1,
+        1,
+        1,
+        3,
+        0
+      ],
+      "mean_weight": 1.2
+    }
+  ]
+}

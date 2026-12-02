@@ -1,0 +1,766 @@
+# Rules inventory: ظروف الإضافة (Locative and Temporal Adverbs Annexing a Noun)
+# Schema version: 1.0
+# References:
+#   - Mustafa al-Ghalayini, جامع الدروس العربية, باب المفعول فيه (ظرف الزمان وظرف المكان)
+#   - Karin C. Ryding (2005), A Reference Grammar of Modern Standard Arabic, §19.3 (Adverbial Prepositions / Semiprepositions)
+
+- id: zarf_fawqa
+  name_ar: "فَوْقَ"
+  name_en: "fawqa (above/over)"
+  forms: ["فوق", "فَوْقَ", "فوقَ"]
+  pos: "adv_loc"
+  governs: "مضاف إليه (اسم ظاهر أو ضمير متصل) مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "فوقُ المقطوعة عن الإضافة لفظاً المنوية معنى"
+      detection: "تبنى على الضم عند انقطاعها عن الإضافة: 'من قبلُ ومن بعدُ'"
+  source: "al-Ghalayini, جامع الدروس العربية, المفعول فيه; Ryding 2005 §19.3.1"
+  example: "الكِتَابُ فَوْقَ الطَّاوِلَةِ"
+  reviewed_by_ismail: false
+
+- id: zarf_tahta
+  name_ar: "تَحْتَ"
+  name_en: "tahta (under/below)"
+  forms: ["تحت", "تَحْتَ", "تحتَ"]
+  pos: "adv_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "انقطاع عن الإضافة"
+      detection: "بناء على الضم إذا حُذف المضاف إليه"
+  source: "al-Ghalayini, جامع الدروس العربية, المفعول فيه; Ryding 2005 §19.3.1"
+  example: "القِطُّ تَحْتَ السَّرِيرِ"
+  reviewed_by_ismail: false
+
+- id: zarf_inda
+  name_ar: "عِنْدَ"
+  name_en: "'inda (at/with/by)"
+  forms: ["عند", "عِنْدَ", "عندَ"]
+  pos: "adv_loc_time"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "سبقها بحرف جر (مِنْ عِنْدِ)"
+      detection: "إذا سبقت بـ 'من' تجر بالكسرة ويبقى ما بعدها مضافاً إليه مجروراً"
+  source: "al-Ghalayini, جامع الدروس العربية, المفعول فيه; Ryding 2005 §19.3.2"
+  example: "اِلْتَقَيْنَا عِنْدَ بَابِ المَكْتَبَةِ"
+  reviewed_by_ismail: false
+
+- id: zarf_bada
+  name_ar: "بَعْدَ"
+  name_en: "ba'da (after)"
+  forms: ["بعد", "بَعْدَ", "بعدَ"]
+  pos: "adv_time_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "بَعْدُ المقطوعة عن الإضافة"
+      detection: "مبنية على الضم إذا حُذف المضاف إليه ونُوي معناه"
+  source: "al-Ghalayini, جامع الدروس العربية, المفعول فيه; Ryding 2005 §19.3.3"
+  example: "نَلْتَقِي بَعْدَ صَلَاةِ العَصْرِ"
+  reviewed_by_ismail: false
+
+- id: zarf_qabla
+  name_ar: "قَبْلَ"
+  name_en: "qabla (before)"
+  forms: ["قبل", "قَبْلَ", "قبلَ"]
+  pos: "adv_time_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "قَبْلُ المقطوعة عن الإضافة"
+      detection: "مبنية على الضم: 'للهِ الأَمْرُ مِنْ قَبْلُ وَمِنْ بَعْدُ'"
+  source: "al-Ghalayini, جامع الدروس العربية, المفعول فيه; Ryding 2005 §19.3.3"
+  example: "وَصَلْتُ قَبْلَ مَوْعِدِ القِطَارِ"
+  reviewed_by_ismail: false
+
+- id: zarf_bayna
+  name_ar: "بَيْنَ"
+  name_en: "bayna (between/among)"
+  forms: ["بين", "بَيْنَ", "بينَ"]
+  pos: "adv_loc_time"
+  governs: "مضاف إليه مجرور (اسم جمع أو معطوف)"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "بينما / بين / بين يديه"
+      detection: "اتصال 'ما' بها يجعلها أداة توقيت تليها جملة"
+  source: "al-Ghalayini, جامع الدروس العربية, المفعول فيه; Ryding 2005 §19.3.4"
+  example: "جَلَسَ بَيْنَ أَصْدِقَائِهِ"
+  reviewed_by_ismail: false
+
+- id: zarf_maa
+  name_ar: "مَعَ"
+  name_en: "ma'a (with/along with)"
+  forms: ["مع", "مَعَ", "معَ"]
+  pos: "adv_loc_time"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "مَعاً بالتنوين"
+      detection: "إذا نونت 'معاً' صارت حالاً منصوبة وليست ظرف إضافة"
+  trap_disallow_tanwin_forms: ["معا"]
+  source: "al-Ghalayini, جامع الدروس العربية, المفعول فيه; Ryding 2005 §19.3.5"
+  example: "سَافَرْتُ مَعَ الأُسْرَةِ"
+  reviewed_by_ismail: false
+
+- id: zarf_duna
+  name_ar: "دُونَ"
+  name_en: "duna (without/below/short of)"
+  forms: ["دون", "دُونَ", "دونَ"]
+  pos: "adv_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "دونك كاسم فعل أمر (دُونَكَ الكِتَابَ)"
+      detection: "اسم فعل أمر بمعنى خذ ينصب مفعولاً به"
+  source: "al-Ghalayini, جامع الدروس العربية, المفعول فيه; Ryding 2005 §19.3.6"
+  example: "تَحَقَّقَ النَّجَاحُ دُونَ صُعُوبَةٍ"
+  reviewed_by_ismail: false
+
+- id: zarf_hawla
+  name_ar: "حَوْلَ"
+  name_en: "hawla (around/about)"
+  forms: ["حول", "حَوْلَ", "حولَ"]
+  pos: "adv_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "حول بمعنى السنة أو القوة (لا حول ولا قوة)"
+      detection: "اسم مفرد بمعنى الحول (العام) أو الطاقة"
+  source: "al-Ghalayini, جامع الدروس العربية, المفعول فيه; Ryding 2005 §19.3.7"
+  example: "طَافَ الحُجَّاجُ حَوْلَ الكَعْبَةِ"
+  reviewed_by_ismail: false
+
+- id: zarf_amama
+  name_ar: "أَمَامَ"
+  name_en: "amama (in front of)"
+  forms: ["أمام", "أَمَامَ", "أمامَ", "امام"]
+  pos: "adv_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "إمام (كسر الهمزة: قائد/رائد)"
+      detection: "إِمَام بكسر الهمزة اسم ذات، أَمَام بفتحها ظرف مكان"
+  source: "al-Ghalayini, جامع الدروس العربية, المفعول فيه; Ryding 2005 §19.3.1"
+  example: "وَقَفَ الخَطِيبُ أَمَامَ الجُمْهُورِ"
+  reviewed_by_ismail: false
+
+- id: zarf_khalfa
+  name_ar: "خَلْفَ"
+  name_en: "khalfa (behind/in back of)"
+  forms: ["خلف", "خَلْفَ", "خلفَ"]
+  pos: "adv_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "خُلْف (الاسم بمعنى الخلاف أو نقض الوعد)"
+      detection: "خَلْفَ المفتوحة ظرف، خُلْف بضم الخاء اسم معنى"
+  source: "al-Ghalayini, جامع الدروس العربية, المفعول فيه; Ryding 2005 §19.3.1"
+  example: "تَرَكَ الحَقِيبَةَ خَلْفَ البَابِ"
+  reviewed_by_ismail: false
+
+- id: zarf_laday
+  name_ar: "لَدَى"
+  name_en: "laday (at/with/by)"
+  forms: ["لدى", "لَدَى", "لدي", "لَدَيْـ"]
+  pos: "adv_loc_time"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر (لَدَيْهِ)"
+  traps:
+    - trap: "تنقلب الألف ياء عند الاتصال بالضمير"
+      detection: "لدينا، لديه"
+  source: "al-Ghalayini, جامع الدروس العربية, المفعول فيه; Ryding 2005 §19.3.8"
+  example: "وَجَدْتُ الرِّسَالَةَ لَدَى المُوَظَّفِ"
+  reviewed_by_ismail: false
+
+- id: zarf_khilal
+  name_ar: "خِلَالَ"
+  name_en: "khilal (during/through)"
+  forms: ["خلال", "خِلَالَ"]
+  pos: "adv_time"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "خلل بمعنى العيب أو الفساد"
+      detection: "خِلَال ظرف زمان ملازم للإضافة غالباً"
+  source: "al-Ghalayini, جامع الدروس العربية, باب الظروف; Ryding 2005 §19.3.2"
+  example: "خِلَالَ الشَّهْرِ المَاضِي"
+  reviewed_by_ismail: false
+
+- id: zarf_nahwa
+  name_ar: "نَحْوَ"
+  name_en: "nahwa (towards/about)"
+  forms: ["نحو", "نَحْوَ"]
+  pos: "adv_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "النحو (علم النحو)"
+      detection: "المعرف بأل علم النحو؛ المنكر المضاف ظرف جهة أو تقريب"
+  source: "Ibn Aqil §208; al-Ghalayini ج2 ص23; Ryding 2005 §19.3"
+  example: "سَارَ نَحْوَ المَدِينَةِ"
+  reviewed_by_ismail: false
+
+- id: zarf_muqabila
+  name_ar: "مُقَابِلَ"
+  name_en: "muqabila (in exchange for / opposite)"
+  forms: ["مقابل", "مُقَابِلَ"]
+  pos: "adv_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "مقابلة (المصدر)"
+      detection: "مُقَابِل ظرف مكان أو بدل عوض"
+  source: "al-Ghalayini, جامع الدروس العربية; Ryding 2005 §19.3"
+  example: "مُقَابِلَ المَسْجِدِ"
+  reviewed_by_ismail: false
+
+- id: zarf_dakhil
+  name_ar: "دَاخِلَ"
+  name_en: "dakhil (inside)"
+  forms: ["داخل", "دَاخِلَ"]
+  pos: "adv_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "داخل اسم فاعل من دخل"
+      detection: "اسم الفاعل منون؛ ظرف المكان مضاف منصوب"
+  source: "al-Ghalayini, جامع الدروس العربية, باب الظروف المكانية; Ryding 2005 §19.3"
+  example: "دَاخِلَ القَاعَةِ"
+  reviewed_by_ismail: false
+
+- id: zarf_kharij
+  name_ar: "خَارِجَ"
+  name_en: "kharij (outside)"
+  forms: ["خارج", "خَارِجَ"]
+  pos: "adv_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "خارج اسم فاعل من خرج"
+      detection: "خارج المضاف ظرف مكان مبهم"
+  source: "al-Ghalayini, جامع الدروس العربية, باب الظروف المكانية; Ryding 2005 §19.3"
+  example: "خَارِجَ المَنْزِلِ"
+  reviewed_by_ismail: false
+
+- id: zarf_raghma
+  name_ar: "رَغْمَ"
+  name_en: "raghma (despite)"
+  forms: ["رغم", "رَغْمَ"]
+  pos: "adv"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "على الرغم من (مجرورة بعلى)"
+      detection: "إذا سبقت بعلى تكون اسماً مجروراً، وإن جردت نصبت على المفعولية المطلقة أو الظرفية"
+  source: "al-Ghalayini, جامع الدروس العربية; Ryding 2005 §19.3"
+  example: "رَغْمَ الصُّعُوبَاتِ"
+  reviewed_by_ismail: false
+
+- id: zarf_wifqa
+  name_ar: "وَفْقَ"
+  name_en: "wifqa (in accordance with)"
+  forms: ["وفق", "وَفْقَ"]
+  pos: "adv"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "وَفَّقَ (الفعل المضعف)"
+      detection: "الفعل يتعدى لمفعولين؛ وَفْقَ ظرف مضاف لاسم"
+  source: "al-Ghalayini, جامع الدروس العربية; Ryding 2005 §19.3"
+  example: "وَفْقَ الخُطَّةِ"
+  reviewed_by_ismail: false
+
+- id: zarf_mithla
+  name_ar: "مِثْلَ"
+  name_en: "mithla (like/such as)"
+  forms: ["مثل", "مِثْلَ"]
+  pos: "adv"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "مَثَل (بفتحتين: القدوة أو العبرة)"
+      detection: "مِثْل بكسر الميم تفيد الشبه والملازمة للإضافة"
+  source: "al-Ghalayini, جامع الدروس العربية, باب الأسماء الملازمة للإضافة; Ryding 2005 §19.3"
+  example: "مِثْلَ هَذَا اليَوْمِ"
+  reviewed_by_ismail: false
+
+- id: zarf_dimna
+  name_ar: "ضِمْنَ"
+  name_en: "dimna (within/among)"
+  forms: ["ضمن", "ضِمْنَ"]
+  pos: "adv_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "ضَمِنَ (الفعل الماضي)"
+      detection: "الفعل يرفع فاعلاً؛ ضِمْنَ ظرف مكان مضاف"
+  source: "al-Ghalayini, جامع الدروس العربية; Ryding 2005 §19.3"
+  example: "ضِمْنَ المَجْمُوعَةِ"
+  reviewed_by_ismail: false
+
+- id: zarf_siwa
+  name_ar: "سِوَى"
+  name_en: "siwa (except/other than)"
+  forms: ["سوى", "سِوَى"]
+  pos: "adv"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "سَوَّى (الفعل)"
+      detection: "سِوَى اسم استثناء ملازم للإضافة معرب بحركات مقدرة"
+  source: "al-Ghalayini, جامع الدروس العربية, باب المستثنى; Ryding 2005 §19.3"
+  example: "سِوَى زَيْدٍ"
+  reviewed_by_ismail: false
+
+- id: zarf_ithra
+  name_ar: "إِثْرَ"
+  name_en: "ithra (in the wake of / following)"
+  forms: ["إثر", "اثر", "إِثْرَ"]
+  pos: "adv_time"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "أَثَر (الاسم المفرد بمعنى العلامة)"
+      detection: "إِثْرَ ظرف زمان بمعنى بعد وعقب"
+  source: "al-Ghalayini, جامع الدروس العربية; Ryding 2005 §19.3"
+  example: "إِثْرَ الحَادِثِ"
+  reviewed_by_ismail: false
+
+- id: zarf_hasaba
+  name_ar: "حَسْبَ"
+  name_en: "hasaba (according to)"
+  forms: ["حسب", "حَسْبَ"]
+  pos: "adv"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "حَسَبَ (الفعل الماضي يَعُدّ)"
+      detection: "حَسْبَ ظرف بمعنى وِفْقَ ملازم للإضافة"
+  source: "al-Ghalayini, جامع الدروس العربية, باب الأسماء الملازمة للإضافة; Ryding 2005 §19.3"
+  example: "حَسْبَ التَّقْرِيرِ"
+  reviewed_by_ismail: false
+
+- id: zarf_qurba
+  name_ar: "قُرْبَ"
+  name_en: "qurba (near)"
+  forms: ["قرب", "قُرْبَ"]
+  pos: "adv_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "قَرُبَ (الفعل)"
+      detection: "قُرْبَ ظرف مكان منصوب ملازم للإضافة"
+  source: "al-Ghalayini, جامع الدروس العربية, باب الظروف; Ryding 2005 §19.3"
+  example: "قُرْبَ المَدْرَسَةِ"
+  reviewed_by_ismail: false
+
+- id: zarf_abra
+  name_ar: "عَبْرَ"
+  name_en: "abra (across/via)"
+  forms: ["عبر", "عَبْرَ"]
+  pos: "adv_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "عَبَرَ (الفعل الماضي)"
+      detection: "عَبْرَ ظرف مكان أو وسيلة مضاف"
+  source: "al-Ghalayini, جامع الدروس العربية; Ryding 2005 §19.3"
+  example: "عَبْرَ الحُدُودِ"
+  reviewed_by_ismail: false
+
+- id: zarf_athnaa
+  name_ar: "أَثْنَاءَ"
+  name_en: "athnaa (during)"
+  forms: ["أثناء", "اثناء", "أَثْنَاءَ"]
+  pos: "adv_time"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "في أثناء (مجرور بفي)"
+      detection: "إذا جرد من في نصب على الظرفية وهو مضاف"
+  source: "al-Ghalayini, جامع الدروس العربية, باب الظروف; Ryding 2005 §19.3"
+  example: "أَثْنَاءَ الِاجْتِمَاعِ"
+  reviewed_by_ismail: false
+
+- id: zarf_tijaha
+  name_ar: "تِجَاهَ"
+  name_en: "tijaha (towards)"
+  forms: ["تجاه", "تِجَاهَ"]
+  pos: "adv_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "تجارة / اتجاه"
+      detection: "تِجَاهَ ظرف مكان مبهم بمعنى تِلْقَاءَ"
+  source: "al-Ghalayini, جامع الدروس العربية; Ryding 2005 §19.3"
+  example: "تِجَاهَ القِبْلَةِ"
+  reviewed_by_ismail: false
+
+- id: zarf_didda
+  name_ar: "ضِدَّ"
+  name_en: "didda (against)"
+  forms: ["ضد", "ضِدَّ"]
+  pos: "adv"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "ضِدّ (الاسم المفرد المنون)"
+      detection: "ضِدَّ المضاف ظرف أو حال منصوب"
+  source: "al-Ghalayini, جامع الدروس العربية; Ryding 2005 §19.3"
+  example: "ضِدَّ العَدُوِّ"
+  reviewed_by_ismail: false
+
+- id: zarf_tiwala
+  name_ar: "طِوَالَ"
+  name_en: "tiwala (throughout/during)"
+  forms: ["طوال", "طِوَالَ"]
+  pos: "adv_time"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "طِوَال (جمع طويل)"
+      detection: "طِوَالَ المضاف للزمان ظرف زمان مستغرق"
+  source: "al-Ghalayini, جامع الدروس العربية; Ryding 2005 §19.3"
+  example: "طِوَالَ العَامِ"
+  reviewed_by_ismail: false
+
+- id: zarf_jaraa
+  name_ar: "جَرَّاءَ"
+  name_en: "jaraa (as a result of)"
+  forms: ["جراء", "جَرَّاءَ"]
+  pos: "adv"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "جرى (الفعل)"
+      detection: "جَرَّاءَ اسم مضاف يفيد السببية والعلة"
+  source: "Ryding 2005 §19.3; المعجم الوسيط"
+  example: "جَرَّاءَ السَّيْلِ"
+  reviewed_by_ismail: false
+
+- id: zarf_izaa
+  name_ar: "إِزَاءَ"
+  name_en: "izaa (facing/in view of)"
+  forms: ["إزاء", "ازاء", "إِزَاءَ"]
+  pos: "adv_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "أزاء (خطأ إملائي في الهمزة)"
+      detection: "إِزَاءَ ظرف مكان بمعنى مقابل وحذاء"
+  source: "al-Ghalayini, جامع الدروس العربية, باب الظروف; Ryding 2005 §19.3"
+  example: "إِزَاءَ المَوْقِفِ"
+  reviewed_by_ismail: false
+
+- id: zarf_hawalay
+  name_ar: "حَوَالَيْ"
+  name_en: "hawalay (approximately)"
+  forms: ["حوالي", "حوالى", "حَوَالَيْ"]
+  pos: "adv"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "حوالي (جمع حَوْل)"
+      detection: "حَوَالَيْ ملحق بالمثنى مضاف للعدد أو الزمان"
+  source: "al-Ghalayini, جامع الدروس العربية; Ryding 2005 §19.3"
+  example: "حَوَالَيْ عِشْرِينَ يَوْمًا"
+  reviewed_by_ismail: false
+
+- id: zarf_hiyala
+  name_ar: "حِيَالَ"
+  name_en: "hiyala (regarding/towards)"
+  forms: ["حيال", "حِيَالَ"]
+  pos: "adv_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "حِيَل (جمع حيلة)"
+      detection: "حِيَالَ ظرف مكان بمعنى إزاء ومقابل"
+  source: "al-Ghalayini, جامع الدروس العربية; Ryding 2005 §19.3"
+  example: "حِيَالَ القَضِيَّةِ"
+  reviewed_by_ismail: false
+
+- id: zarf_qurabata
+  name_ar: "قُرَابَةَ"
+  name_en: "qurabata (nearly/approximately)"
+  forms: ["قرابة", "قُرَابَةَ"]
+  pos: "adv"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "القَرَابَة (صلة الرحم)"
+      detection: "قُرَابَة بضم القاف ظرف تقريب مضاف"
+  source: "al-Ghalayini, جامع الدروس العربية; Ryding 2005 §19.3"
+  example: "قُرَابَةَ سَاعَةٍ"
+  reviewed_by_ismail: false
+
+- id: zarf_uqba
+  name_ar: "عَقِبَ"
+  name_en: "uqba (following/immediately after)"
+  forms: ["عقب", "عَقِبَ"]
+  pos: "adv_time"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "عَقِب (مؤخر القدم) أو عَقَبَ (الفعل)"
+      detection: "عَقِبَ بفتح فسكون ففتح ظرف زمان بمعنى إثر وبعد"
+  source: "al-Ghalayini, جامع الدروس العربية; Ryding 2005 §19.3"
+  example: "عَقِبَ اللِّقَاءِ"
+  reviewed_by_ismail: false
+
+- id: zarf_qubalata
+  name_ar: "قُبَالَةَ"
+  name_en: "qubalata (opposite/facing)"
+  forms: ["قبالة", "قُبَالَةَ"]
+  pos: "adv_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "قَبَالَة (الكفالة أو الصك)"
+      detection: "قُبَالَةَ بضم القاف ظرف مكان ملازم للإضافة"
+  source: "al-Ghalayini, جامع الدروس العربية; Ryding 2005 §19.3"
+  example: "قُبَالَةَ المِينَاءِ"
+  reviewed_by_ismail: false
+
+- id: zarf_qayda
+  name_ar: "قَيْدَ"
+  name_en: "qayda (under/in the state of)"
+  forms: ["قيد", "قَيْدَ"]
+  pos: "adv"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "قَيْد (الوثاق أو الحبل)"
+      detection: "قَيْدَ المضاف في مثل قيد التحقيق / قيد الدرس ظرف حالي"
+  source: "al-Ghalayini, جامع الدروس العربية; Ryding 2005 §19.3"
+  example: "قَيْدَ التَّحْقِيقِ"
+  reviewed_by_ismail: false
+
+- id: zarf_wasat
+  name_ar: "وَسَطَ"
+  name_en: "wasat (in the middle of)"
+  forms: ["وسط", "وَسَطَ"]
+  pos: "adv_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "الوَسَط (الاسم الموصوف بالاعتدال)"
+      detection: "وَسَطَ المضاف ظرف مكان مبهم"
+  source: "Ibn Aqil §204; al-Ghalayini, جامع الدروس العربية"
+  example: "وَسَطَ المَدِينَةِ"
+  reviewed_by_ismail: false
+
+- id: zarf_waraa
+  name_ar: "وَرَاءَ"
+  name_en: "waraa (behind)"
+  forms: ["وراء", "وَرَاءَ"]
+  pos: "adv_loc"
+  governs: "مضاف إليه مجرور"
+  marking:
+    standard: "kasra / kasratan"
+    dual_plural_masc: "yaa'"
+    diptote: "fatha"
+    estimated: "مقدّر"
+    pronoun: "مبني في محل جر"
+  traps:
+    - trap: "وراء اسم فعل بمعنى تأخر (وراءك)"
+      detection: "وراءك اسم فعل، وراء المضاف لاسم ظاهر ظرف مكان"
+  source: "Ibn Aqil §204; al-Ghalayini, جامع الدروس العربية, باب ظروف المكان"
+  example: "وَقَفَ وَرَاءَ البَابِ"
+  reviewed_by_ismail: false

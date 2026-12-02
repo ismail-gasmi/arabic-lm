@@ -1,0 +1,15 @@
+{
+  "arm": "rp_flat_s101",
+  "total_params": 2014336,
+  "non_embedding_params": 853120,
+  "words_seen": 5001216,
+  "wall_time_sec": 5839.56,
+  "peak_ram_mb": 3230.7,
+  "words_per_sec": 856.4,
+  "initial_dev_bpc": 8.0656,
+  "final_dev_bpc": 2.1878,
+  "bpc_decreased": "YES",
+  "unseen_dev_bpw": 30.6646,
+  "unseen_dev_bpw_method": "in_context_v2 (audit fix; see AUDIT.md)",
+  "seed": 101
+}

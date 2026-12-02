@@ -1,0 +1,98 @@
+{
+  "metadata": {
+    "version": "v3",
+    "date": "2026-11-25",
+    "git_commit": "c0804ac638ac1ff98ae7acc593e841c4a871710e",
+    "corpus": "UD_Arabic-PADT_dev",
+    "sentences": 909,
+    "paragraphs": 763,
+    "peak_ram_mb": 2109.3,
+    "runtime_s": 43.32
+  },
+  "results": {
+    "C": {
+      "reader_doer": {
+        "head_prec": 37.86,
+        "head_rec": 56.82,
+        "head_f1": 45.45,
+        "span_prec": 40.53,
+        "span_rec": 60.83,
+        "span_f1": 48.65,
+        "n_pred": 2398,
+        "n_gold": 1598
+      },
+      "reader_receiver": {
+        "head_prec": 25.35,
+        "head_rec": 62.05,
+        "head_f1": 35.99,
+        "span_prec": 26.86,
+        "span_rec": 65.76,
+        "span_f1": 38.14,
+        "n_pred": 2245,
+        "n_gold": 917
+      },
+      "store_doer": {
+        "head_prec": 40.01,
+        "head_rec": 52.0,
+        "head_f1": 45.22,
+        "span_prec": 24.8,
+        "span_rec": 32.23,
+        "span_f1": 28.03,
+        "n_pred": 2077,
+        "n_gold": 1598
+      },
+      "store_receiver": {
+        "head_prec": 27.75,
+        "head_rec": 38.82,
+        "head_f1": 32.36,
+        "span_prec": 17.15,
+        "span_rec": 23.99,
+        "span_f1": 20.0,
+        "n_pred": 1283,
+        "n_gold": 917
+      }
+    },
+    "G": {
+      "reader_doer": {
+        "head_prec": 69.42,
+        "head_rec": 61.08,
+        "head_f1": 64.98,
+        "span_prec": 55.12,
+        "span_rec": 48.5,
+        "span_f1": 51.6,
+        "n_pred": 1406,
+        "n_gold": 1598
+      },
+      "reader_receiver": {
+        "head_prec": 67.91,
+        "head_rec": 55.62,
+        "head_f1": 61.15,
+        "span_prec": 51.26,
+        "span_rec": 41.98,
+        "span_f1": 46.16,
+        "n_pred": 751,
+        "n_gold": 917
+      },
+      "store_doer": {
+        "head_prec": 69.42,
+        "head_rec": 61.08,
+        "head_f1": 64.98,
+        "span_prec": 59.03,
+        "span_rec": 51.94,
+        "span_f1": 55.26,
+        "n_pred": 1406,
+        "n_gold": 1598
+      },
+      "store_receiver": {
+        "head_prec": 67.91,
+        "head_rec": 55.62,
+        "head_f1": 61.15,
+        "span_prec": 55.53,
+        "span_rec": 45.47,
+        "span_f1": 50.0,
+        "n_pred": 751,
+        "n_gold": 917
+      }
+    }
+  }
+}

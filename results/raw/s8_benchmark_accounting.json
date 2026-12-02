@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-11-13 16:20:04",
+  "hardware": "HP EliteBook 820 (8 GB RAM, Intel CPU only)",
+  "sample_words": 30007,
+  "sample_sentences": 1072,
+  "without_cache": {
+    "words_per_sec": 1320.8,
+    "elapsed_sec": 25.4115,
+    "total_words": 33563
+  },
+  "with_cache_cold_populating": {
+    "words_per_sec": 3735.4,
+    "elapsed_sec": 8.9851,
+    "total_words": 33563,
+    "hit_rate_pct": 63.42,
+    "hits": 18629,
+    "misses": 10746,
+    "cache_entries": 10103
+  },
+  "with_cache_warm": {
+    "words_per_sec": 81125.7,
+    "elapsed_sec": 0.4137,
+    "total_words": 33563,
+    "hit_rate_pct": 100.0,
+    "hits": 29375,
+    "total_calls": 29375
+  },
+  "cache_speedup_factor": 61.42,
+  "peak_ram_mb": 1178.08
+}

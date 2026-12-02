@@ -1,0 +1,13 @@
+{
+  "arm": "rp_pooled_comp_s13",
+  "total_params": 2744832,
+  "non_embedding_params": 1545472,
+  "words_seen": 5001216,
+  "wall_time_sec": 9644.12,
+  "peak_ram_mb": 4068.0,
+  "words_per_sec": 518.6,
+  "initial_dev_bpc": 9.1893,
+  "final_dev_bpc": 2.287,
+  "bpc_decreased": "YES",
+  "unseen_dev_bpw": 32.9619
+}

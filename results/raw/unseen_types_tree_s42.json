@@ -1,0 +1,20 @@
+[
+  {
+    "arm": "rp_pooled_tree_s42",
+    "checkpoint": "projects/arabic-lm/results/checkpoints/tree5m/rp_pooled_tree_s42/checkpoint_latest.pt",
+    "results": {
+      "group_i_root_and_pattern_seen": {
+        "bpw": 25.1731,
+        "count": 105
+      },
+      "group_ii_root_unseen": {
+        "bpw": 31.3026,
+        "count": 8
+      },
+      "group_iii_fallback": {
+        "bpw": 36.0898,
+        "count": 751
+      }
+    }
+  }
+]

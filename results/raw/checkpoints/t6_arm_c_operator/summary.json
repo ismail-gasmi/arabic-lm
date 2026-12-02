@@ -1,0 +1,13 @@
+{
+  "arm": "t6_arm_c_operator",
+  "total_params": 2866816,
+  "non_embedding_params": 1701120,
+  "words_seen": 1359872,
+  "wall_time_sec": 2402.18,
+  "peak_ram_mb": 4232.9,
+  "words_per_sec": 566.1,
+  "initial_dev_bpc": 8.2866,
+  "final_dev_bpc": 2.6494,
+  "bpc_decreased": "YES",
+  "unseen_dev_bpw": 33.1425
+}

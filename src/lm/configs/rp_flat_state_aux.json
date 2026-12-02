@@ -1,0 +1,19 @@
+{
+  "arm": "rp_flat_state_aux",
+  "model_type": "flat",
+  "tokenizer_type": "rp",
+  "tokenizer_path": "projects/arabic-lm/data/tokenizers/rp_tokenizer_v3",
+  "d_model": 128,
+  "n_layers": 4,
+  "n_heads": 4,
+  "vocab_size": 9231,
+  "max_seq_len": 512,
+  "dropout": 0.0,
+  "learning_rate": 0.001,
+  "batch_size": 4,
+  "grad_accum_steps": 4,
+  "warmup_steps": 200,
+  "use_state": true,
+  "use_aux": true,
+  "aux_loss_weight": 0.2
+}

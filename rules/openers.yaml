@@ -1,0 +1,374 @@
+# Rules inventory: أدوات افتتاح الجمل والنسخ (Clause Openers and Nawasikh)
+# Schema version: 1.0
+# References:
+#   - Ibn Aqil, شرح ابن عقيل على ألفية ابن مالك (باب إن وأخواتها، باب كان وأخواتها، باب النواصب والجوازم)
+#   - Mustafa al-Ghalayini, جامع الدروس العربية (أبواب النواسخ، الأدوات، النواصب والجوازم)
+#   - Ibn Hisham al-Ansari, مغني اللبيب عن كتب الأعاريب (تفسير المفردات وحروف المعاني)
+#   - Abbas Hasan, النحو الوافي (الأجزاء الأول والثاني والثالث)
+
+# ==============================================================================
+# 1. إنّ وأخواتها (حروف ناسخة تنصب الاسم وترفع الخبر)
+# ==============================================================================
+
+- id: opener_inna
+  name_ar: "إِنَّ"
+  name_en: "inna (corroborative particle - clause opener)"
+  class: "inna_sister"
+  effect:
+    subject_case: "منصوب"
+    predicate_case: "مرفوع"
+    description: "تنصب المبتدأ اسماً لها وترفع الخبر خبراً لها"
+  forms: ["إن", "ان", "إِنَّ", "إِنَّـ", "إنه", "إنها", "إنهم", "إني", "إننا"]
+  canonical_position: "sentence_initial_or_after_qawl"
+  following_context: "nominal"
+  source: "Ibn Aqil §102-§108; al-Ghalayini ج2 ص260; al-Nahw al-Wafi ج1 ص604"
+  example: "إِنَّ العِلْمَ نُورٌ"
+  reviewed_by_ismail: false
+
+- id: opener_anna
+  name_ar: "أَنَّ"
+  name_en: "anna (subordinating complementizer - inna sister)"
+  class: "inna_sister"
+  effect:
+    subject_case: "منصوب"
+    predicate_case: "مرفوع"
+    description: "تنصب المبتدأ اسماً لها وترفع الخبر خبراً لها وتؤول مع معموليها بمصدر"
+  forms: ["أن", "ان", "أَنَّ", "أَنَّـ", "أنه", "أنها", "أنهم", "بأنه", "لأنه", "كأنه"]
+  canonical_position: "embedded_after_governor"
+  following_context: "nominal"
+  source: "Ibn Aqil §102-§108; Ibn Hisham, مغني اللبيب ص33; al-Nahw al-Wafi ج1 ص612"
+  example: "عَلِمْتُ أَنَّ الحَقَّ مُنْتَصِرٌ"
+  reviewed_by_ismail: false
+
+- id: opener_kaanna
+  name_ar: "كَأَنَّ"
+  name_en: "ka'anna (analogy and doubt particle)"
+  class: "inna_sister"
+  effect:
+    subject_case: "منصوب"
+    predicate_case: "مرفوع"
+    description: "تنصب المبتدأ اسماً لها وترفع الخبر خبراً لها وتفيد التشبيه أو الشك"
+  forms: ["كأن", "كَأَنَّ", "كأنه", "كأنها", "كأنهم"]
+  following_context: "nominal"
+  source: "Ibn Aqil §102; al-Ghalayini ج2 ص263"
+  example: "كَأَنَّ الجَيْشَ سَيْلٌ جَارِفٌ"
+  reviewed_by_ismail: false
+
+- id: opener_lakinna
+  name_ar: "لَكِنَّ"
+  name_en: "lakinna (adversative corroborative particle)"
+  class: "inna_sister"
+  effect:
+    subject_case: "منصوب"
+    predicate_case: "مرفوع"
+    description: "تنصب المبتدأ اسماً لها وترفع الخبر خبراً لها وتفيد الاستدراك"
+  forms: ["لكن", "لَكِنَّ", "لكنه", "لكنها", "لكنهم", "ولكنه"]
+  following_context: "nominal"
+  source: "Ibn Aqil §102; Ibn Hisham, مغني اللبيب ص277"
+  example: "المَنْزِلُ قَدِيمٌ لَكِنَّ البِنَاءَ قَوِيٌّ"
+  reviewed_by_ismail: false
+
+- id: opener_layta
+  name_ar: "لَيْتَ"
+  name_en: "layta (wishing / optative particle)"
+  class: "inna_sister"
+  effect:
+    subject_case: "منصوب"
+    predicate_case: "مرفوع"
+    description: "تنصب المبتدأ اسماً لها وترفع الخبر خبراً لها وتفيد التمني"
+  forms: ["ليت", "لَيْتَ", "ليته", "ليتها", "ليتني"]
+  following_context: "nominal"
+  source: "Ibn Aqil §102; al-Ghalayini ج2 ص264"
+  example: "لَيْتَ الشَّبَابَ يَعُودُ يَوْمًا"
+  reviewed_by_ismail: false
+
+- id: opener_laalla
+  name_ar: "لَعَلَّ"
+  name_en: "la'alla (hoping and apprehension particle)"
+  class: "inna_sister"
+  effect:
+    subject_case: "منصوب"
+    predicate_case: "مرفوع"
+    description: "تنصب المبتدأ اسماً لها وترفع الخبر خبراً لها وتفيد الرجاء أو الإشفاق"
+  forms: ["لعل", "لَعَلَّ", "لعله", "لعلها", "لعلهم"]
+  following_context: "nominal"
+  source: "Ibn Aqil §102; al-Ghalayini ج2 ص264"
+  example: "لَعَلَّ الأَمْرَ قَرِيبٌ"
+  reviewed_by_ismail: false
+
+# ==============================================================================
+# 2. كان وأخواتها (أفعال ناسخة ترفع الاسم وتنصب الخبر)
+# ==============================================================================
+
+- id: opener_kana_core
+  name_ar: "كَانَ وَأَخَوَاتُهَا الأَسَاسِيَّة"
+  name_en: "kana and core sisters (past/progressive/state copulas)"
+  class: "kana_sister"
+  effect:
+    subject_case: "مرفوع"
+    predicate_case: "منصوب"
+    description: "ترفع المبتدأ اسماً لها وتنصب الخبر خبراً لها"
+  forms: ["كان", "كانت", "يكون", "تكون", "نكون", "أصبح", "أمسى", "أضحى", "بات", "ظل", "صار", "ليس"]
+  following_context: "nominal_or_predicate"
+  source: "Ibn Aqil §78-§88; al-Ghalayini ج2 ص243; al-Nahw al-Wafi ج1 ص522"
+  example: "كَانَ المَطَرُ غَزِيرًا"
+  reviewed_by_ismail: false
+
+- id: opener_kana_istimrar
+  name_ar: "أَفْعَالُ الِاسْتِمْرَارِ وَالمُلَازَمَةِ (مَا زَالَ وَأَخَوَاتُهَا)"
+  name_en: "verbs of continuity (ma zala, ma bariha, ma anfakka, ma fati'a, ma dama)"
+  class: "kana_sister"
+  effect:
+    subject_case: "مرفوع"
+    predicate_case: "منصوب"
+    description: "أفعال ناسخة مسبوقة بنفي أو شبهه ترفع الاسم وتنصب الخبر وتفيد ملازمة الخبر للمخبر عنه"
+  forms: ["مازال", "ما زال", "لا يزال", "ما برح", "ما انفك", "ما فتئ", "ما دام"]
+  following_context: "nominal_or_predicate"
+  source: "Ibn Aqil §80; al-Ghalayini ج2 ص246; al-Nahw al-Wafi ج1 ص530"
+  example: "مَا زَالَ الحَقُّ مَنْصُورًا"
+  reviewed_by_ismail: false
+
+- id: opener_afal_muqaraba
+  name_ar: "أَفْعَالُ المُقَارَبَةِ وَالشُّرُوعِ وَالرَّجَاءِ (كَادَ وَأَخَوَاتُهَا)"
+  name_en: "verbs of proximity, inception, and hope (kada, awshaka, asaa, shara'a)"
+  class: "kada_sister"
+  effect:
+    subject_case: "مرفوع"
+    predicate_case: "منصوب (في محل نصب جملة فعلية مضارعة)"
+    description: "تعمل عمل كان بشرط أن يكون خبرها جملة فعلية فعلها مضارع"
+  forms: ["كاد", "تكاد", "يكاد", "أوشك", "عسى", "شرع", "بدأ", "طفق", "جعل"]
+  following_context: "subject_then_imperfect_verb"
+  source: "Ibn Aqil §89-§97; al-Ghalayini ج2 ص252; al-Nahw al-Wafi ج1 ص572"
+  example: "كَادَ المَطَرُ يَهْطِلُ"
+  reviewed_by_ismail: false
+
+# ==============================================================================
+# 3. أدوات النفي (Negative Tools)
+# ==============================================================================
+
+- id: opener_nafy_lam
+  name_ar: "لَمْ"
+  name_en: "lam (past negative jussive particle)"
+  class: "jazm_negative"
+  effect:
+    verb_mood: "مجزوم"
+    description: "حرف نفي وجزم وقلب يقلب زمن المضارع إلى الماضي ويجزمه"
+  forms: ["لم", "لَمْ", "فلم", "ولم"]
+  following_context: "imperfect_verb"
+  source: "Ibn Hisham, مغني اللبيب ص252; Ibn Aqil §282; al-Ghalayini ج3 ص295"
+  example: "لَمْ يُهْمِلِ الطَّالِبُ وَاجِبَهُ"
+  reviewed_by_ismail: false
+
+- id: opener_nafy_lan
+  name_ar: "لَنْ"
+  name_en: "lan (future negative subjunctive particle)"
+  class: "nasb_negative"
+  effect:
+    verb_mood: "منصوب"
+    description: "حرف نفي ونصب واستقبال ينفي المضارع في المستقبل وينصبه"
+  forms: ["لن", "لَنْ", "فلن", "ولن"]
+  following_context: "imperfect_verb"
+  source: "Ibn Hisham, مغني اللبيب ص257; Ibn Aqil §278; al-Ghalayini ج3 ص286"
+  example: "لَنْ يَفُوزَ الكَسُولُ"
+  reviewed_by_ismail: false
+
+- id: opener_nafy_la
+  name_ar: "لَا النَّافِيَةُ وَالنَّاهِيَةُ"
+  name_en: "la (negative or prohibitive particle)"
+  class: "negative_or_prohibitive"
+  effect:
+    verb_mood: "مرفوع (إذا كانت نافية مهملة) أو مجزوم (إذا كانت ناهية جازمة)"
+    nominal_effect: "تبني اسمها على الفتح في محل نصب إذا كانت نافية للجنس"
+  forms: ["لا", "لَا", "فلا", "ولا"]
+  following_context: "verb_or_nominal"
+  source: "Ibn Aqil §98, §283; al-Ghalayini ج3 ص297; al-Nahw al-Wafi ج1 ص642"
+  example: "لَا تُؤَخِّرْ عَمَلَ اليَوْمِ إِلَى الغَدِ"
+  reviewed_by_ismail: false
+
+- id: opener_nafy_ma
+  name_ar: "مَا النَّافِيَة"
+  name_en: "ma (negative particle)"
+  class: "negative"
+  effect:
+    description: "حرف نفي يدخل على الماضي والمضارع والجمل الاسمية (حجازية تعمل عمل ليس أو تميمية مهملة)"
+  forms: ["ما", "مَا", "فما", "وما"]
+  following_context: "verb_or_nominal"
+  source: "Ibn Hisham, مغني اللبيب ص283; Ibn Aqil §83; al-Ghalayini ج3 ص301"
+  example: "مَا ضَاعَ حَقٌّ وَرَاءَهُ مُطَالِبٌ"
+  reviewed_by_ismail: false
+
+# ==============================================================================
+# 4. أدوات الاستفهام (Interrogative Tools)
+# ==============================================================================
+
+- id: opener_istifham_hal
+  name_ar: "هَلْ وَالهَمْزَةُ (حَرْفَا الِاسْتِفْهَامِ)"
+  name_en: "hal and hamza (interrogative particles)"
+  class: "interrogative"
+  effect:
+    description: "حرفا استفهام لطلب التصديق (هل والهمزة) أو التصور (الهمزة وحدها) لا محل لهما من الإعراب"
+  forms: ["هل", "هَلْ", "أ", "أَ"]
+  following_context: "sentence"
+  source: "Ibn Hisham, مغني اللبيب ص18, ص336; al-Ghalayini ج3 ص320"
+  example: "هَلْ حَضَرَ الرَّئِيسُ؟"
+  reviewed_by_ismail: false
+
+- id: opener_istifham_asma
+  name_ar: "أَسْمَاءُ الِاسْتِفْهَامِ (مَنْ، مَا، كَيْفَ، أَيْنَ، مَتَى)"
+  name_en: "interrogative nouns (man, ma, kayfa, ayna, mata)"
+  class: "interrogative_noun"
+  effect:
+    description: "أسماء استفهام مبنية لها الصدارة في الجملة ولها محل إعرابي حسب ما بعدها (مبتدأ، خبر، ظرف، حال)"
+  forms: ["من", "مَنْ", "ما", "مَا", "ماذا", "لماذا", "كيف", "أين", "متى", "كم", "أي"]
+  following_context: "sentence"
+  source: "al-Nahw al-Wafi ج1 ص350; al-Ghalayini ج3 ص323"
+  example: "مَنْ فَتَحَ البَابَ؟"
+  reviewed_by_ismail: false
+
+# ==============================================================================
+# 5. أدوات الشرط (Conditional Tools)
+# ==============================================================================
+
+- id: opener_shart_jazim
+  name_ar: "أَدَوَاتُ الشَّرْطِ الجَازِمَةُ (إِنْ، مَنْ، مَا، مَهْمَا، مَتَى، أَيْنَ)"
+  name_en: "jussive conditional tools (in, man, ma, ayna, mata)"
+  class: "conditional_jazim"
+  effect:
+    verb_mood: "مجزوم"
+    description: "تجزم فعلين: فعل الشرط وجواب الشرط"
+  forms: ["إن", "إِنْ", "من", "مهما", "أينما", "حيثما", "متى", "أيان"]
+  following_context: "verb"
+  source: "Ibn Aqil §284-§288; al-Ghalayini ج3 ص304"
+  example: "إِنْ تَجْتَهِدْ تَنْجَحْ"
+  reviewed_by_ismail: false
+
+- id: opener_shart_ghayr_jazim
+  name_ar: "أَدَوَاتُ الشَّرْطِ غَيْرِ الجَازِمَةِ (إِذَا، لَوْ، لَوْلَا، كُلَّمَا)"
+  name_en: "non-jussive conditional tools (idha, law, lawla, kullama)"
+  class: "conditional_non_jazim"
+  effect:
+    description: "تربط جملة الشرط بالجواب دون جزم"
+  forms: ["إذا", "إِذَا", "لو", "لَوْ", "لولا", "لَوْلَا", "كلما", "كُلَّمَا", "لما"]
+  following_context: "sentence"
+  source: "Ibn Hisham, مغني اللبيب; al-Ghalayini ج3 ص312"
+  example: "إِذَا نَزَلَ المَطَرُ رَبَتِ الأَرْضُ"
+  reviewed_by_ismail: false
+
+# ==============================================================================
+# 6. أدوات النداء (Vocative Tools)
+# ==============================================================================
+
+- id: opener_nida
+  name_ar: "أَدَوَاتُ النِّدَاءِ (يَا، أَيَا، هَيَا، أَيْ، الهَمْزَةُ)"
+  name_en: "vocative particles (ya, aya, haya, ay, a)"
+  class: "vocative"
+  effect:
+    noun_case: "منصوب (إذا كان مضافاً أو شبيهاً بالمضاف أو نكرة غير مقصودة) أو مبني على الضم في محل نصب"
+    description: "حروف نداء تنبه المخاطب وتطلب إقباله"
+  forms: ["يا", "يَا", "أيا", "هيا", "أي", "وا"]
+  following_context: "noun"
+  source: "Ibn Aqil §248-§254; al-Ghalayini ج3 ص145"
+  example: "يَا طَالِبَ العِلْمِ اجْتَهِدْ"
+  reviewed_by_ismail: false
+
+# ==============================================================================
+# 7. التوكيد والتحقيق والاستقبال (Qad, Seen, Sawfa)
+# ==============================================================================
+
+- id: opener_qad
+  name_ar: "قَدْ (حَرْفُ التَّحْقِيقِ وَالتَّقْرِيبِ وَالتَّشْكِيكِ)"
+  name_en: "qad (verification and expectation particle)"
+  class: "verbal_particle"
+  effect:
+    description: "حرف تحقيق للماضي وتقريب إلى الحال، وحرف تقليل أو تشكيك للمضارع"
+  forms: ["قد", "قَدْ", "فقد", "وقد", "لقد"]
+  following_context: "verb"
+  source: "Ibn Hisham, مغني اللبيب ص182; al-Ghalayini ج3 ص332"
+  example: "قَدْ أَفْلَحَ المُؤْمِنُونَ"
+  reviewed_by_ismail: false
+
+- id: opener_seen_sawfa
+  name_ar: "السِّينُ وَسَوْفَ (حَرْفَا التَّنْفِيسِ وَالِاسْتِقْبَالِ)"
+  name_en: "seen and sawfa (future imperfect prefixes)"
+  class: "verbal_future_particle"
+  effect:
+    description: "يدخلان على المضارع لتخليصه للاستقبال القريب (السين) أو البعيد المتراخي (سوف)"
+  forms: ["س", "سَـ", "سوف", "سَوْفَ", "فسوف", "وسوف", "فسـ", "وسـ"]
+  following_context: "imperfect_verb"
+  source: "Ibn Hisham, مغني اللبيب ص135, ص142; al-Ghalayini ج3 ص333"
+  example: "سَوْفَ نَصِلُ إِلَى الحَلِّ قَرِيبًا"
+  reviewed_by_ismail: false
+
+# ==============================================================================
+# 8. أدوات النصب والجزم للفعل المضارع (Nasb and Jazm Tools)
+# ==============================================================================
+
+- id: opener_nasb_tools
+  name_ar: "أَدَوَاتُ نَصْبِ المُضَارِعِ (أَنْ، لَنْ، كَيْ، إِذَنْ، حَتَّى، لَامُ التَّعْلِيلِ)"
+  name_en: "subjunctive particles (an, lan, kay, idhan, hatta, li-ta'leel)"
+  class: "nasb_tool"
+  effect:
+    verb_mood: "منصوب"
+    description: "تنصب الفعل المضارع بأن الظاهرة أو المضمرة"
+  forms: ["أن", "ان", "أنْ", "لن", "كي", "لكي", "إذن", "حتى", "ل", "لِـ"]
+  following_context: "imperfect_verb"
+  source: "Ibn Aqil §278-§281; al-Ghalayini ج3 ص285"
+  example: "يَسُرُّنِي أَنْ تَنْجَحَ"
+  reviewed_by_ismail: false
+
+- id: opener_jazm_tools
+  name_ar: "أَدَوَاتُ جَزْمِ المُضَارِعِ (لَمْ، لَمَّا، لَامُ الأَمْرِ، لَا النَّاهِيَةُ)"
+  name_en: "jussive particles (lam, lamma, li-amr, la-nahya)"
+  class: "jazm_tool"
+  effect:
+    verb_mood: "مجزوم"
+    description: "تجزم فعلاً مضارعاً واحداً بالطلب أو النفي"
+  forms: ["لم", "لما", "لَمَّا", "ل", "لِـ", "لا"]
+  following_context: "imperfect_verb"
+  source: "Ibn Aqil §282-§283; al-Ghalayini ج3 ص295"
+  example: "لِتَكْتُبْ دَرْسَكَ الآنَ"
+  reviewed_by_ismail: false
+
+# ==============================================================================
+# 9. قواعد فض الاشتباه لعائلة (أنْ، أنّ، إنْ، إنّ) غير المشكولة
+# ==============================================================================
+
+- id: disambig_an_vs_anna
+  name_ar: "تَمْيِيزُ أَنْ المَصْدَرِيَّةِ عَنْ أَنَّ النَّاسِخَة"
+  name_en: "disambiguation: unvowelled an (verb follower) vs anna (noun follower)"
+  class: "disambiguation_rule"
+  decision_logic:
+    if_followed_by_verb:
+      resolved_form: "أَنْ"
+      vowelling: "سكون النون (مخففة ناصبة للمضارع)"
+      syntactic_class: "nasb_subordinator"
+      effect: "تنصب الفعل المضارع بعدها، وتؤول معه بمصدر"
+    if_followed_by_noun_or_pronoun:
+      resolved_form: "أَنَّ"
+      vowelling: "فتح الهمزة وتشديد النون"
+      syntactic_class: "inna_sister"
+      effect: "تنصب الاسم وترفع الخبر"
+  source: "Ibn Hisham, مغني اللبيب ص33-ص48; Ibn Aqil §92-§98; al-Nahw al-Wafi ج1 ص612"
+  example_verb: "أَمَرْتُهُ أَنْ يَذْهَبَ"
+  example_noun: "بَلَغَنِي أَنَّ زَيْدًا مُسَافِرٌ"
+  reviewed_by_ismail: false
+
+- id: disambig_in_vs_inna
+  name_ar: "تَمْيِيزُ إِنْ الشَّرْطِيَّةِ أَوِ النَّافِيَةِ عَنْ إِنَّ النَّاسِخَة"
+  name_en: "disambiguation: unvowelled in (conditional/neg) vs inna (nasikha)"
+  class: "disambiguation_rule"
+  decision_logic:
+    if_followed_by_verb:
+      resolved_form: "إِنْ"
+      vowelling: "كسر الهمزة وسكون النون"
+      syntactic_class: "conditional_or_negative"
+      effect: "تجزم فعلي الشرط أو تنفي الفعل"
+    if_followed_by_noun_or_pronoun:
+      resolved_form: "إِنَّ"
+      vowelling: "كسر الهمزة وتشديد النون"
+      syntactic_class: "inna_sister"
+      effect: "تنصب الاسم وترفع الخبر (في ابتداء الكلام أو بعد القول)"
+  source: "Ibn Hisham, مغني اللبيب ص62-ص75; Ibn Aqil §102; al-Nahw al-Wafi ج1 ص604"
+  example_verb: "إِنْ تُحْسِنْ تُؤْجَرْ"
+  example_noun: "إِنَّ الصَّبْرَ جَمِيلٌ"
+  reviewed_by_ismail: false

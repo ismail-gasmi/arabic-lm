@@ -1,0 +1,139 @@
+# Rules for Arabic Case Assignment (Task 12 Step P5)
+# Codifies Ismail's case assignment procedure:
+# Slot case flows into words and internal murakkabat, confirmed/overturned by written endings.
+
+- id: "case_fail"
+  name_ar: "رفع الفاعل"
+  source: "Ibn Malik, Alfiyya bab al-fail (الفاعل الذي كمرفوعي أتى); Sibawayh vol. 1 bab al-fail"
+  example: "قَامَ زَيْدٌ"
+  reviewed_by_ismail: false
+  target_case: "nom"
+  description: "The head noun phrase of an active verb subject slot is assigned nominative case (مرفوع)."
+
+- id: "case_naib_fail"
+  name_ar: "رفع نائب الفاعل"
+  source: "Ibn Malik, Alfiyya bab al-naib (ينوب مفعول به عن فاعل); Sibawayh vol. 1 bab al-naib"
+  example: "قُرِئَ الكِتَابُ"
+  reviewed_by_ismail: false
+  target_case: "nom"
+  description: "The head noun phrase of a passive verb subject slot is assigned nominative case (مرفوع)."
+
+- id: "case_mubtada"
+  name_ar: "رفع المبتدأ بالابتداء"
+  source: "Ibn Malik, Alfiyya bab al-mubtada (ورفعوا مبتدأ بالابتدا); Ibn Aqil §53"
+  example: "العِلْمُ نُورٌ"
+  reviewed_by_ismail: false
+  target_case: "nom"
+  description: "The head noun phrase of a nominal clause subject slot is assigned nominative case (مرفوع)."
+
+- id: "case_khabar"
+  name_ar: "رفع الخبر بالمبتدأ"
+  source: "Ibn Malik, Alfiyya bab al-mubtada (كذاك رفع خبر بالمبتدا); Sibawayh vol. 1 bab al-mubtada"
+  example: "العِلْمُ نَافِعٌ"
+  reviewed_by_ismail: false
+  target_case: "nom"
+  description: "The predicate noun phrase in a plain nominal sentence is assigned nominative case (مرفوع)."
+
+- id: "case_maful_bih"
+  name_ar: "نصب المفعول به بالفعل المتعدي"
+  source: "Ibn Malik, Alfiyya bab al-maful (فانصب به المفعول إن لم ينب عن فاعل); Ibn Hisham, Qatr al-Nada"
+  example: "كَتَبَ زَيْدٌ رِسَالَةً"
+  reviewed_by_ismail: false
+  target_case: "acc"
+  description: "The head noun phrase of a direct object slot is assigned accusative case (منصوب)."
+
+- id: "case_ism_inna"
+  name_ar: "نصب اسم إنّ وأخواتها"
+  source: "Ibn Malik, Alfiyya bab inna (لإنّ أنّ ليت لكنّ لعلّ * كأنّ عكس ما لكان من عمل); Sibawayh vol. 1"
+  example: "إِنَّ زَيْدًا عَالِمٌ"
+  reviewed_by_ismail: false
+  target_case: "acc"
+  description: "The subject slot governed by inna or one of its sisters is assigned accusative case (منصوب)."
+
+- id: "case_khabar_inna"
+  name_ar: "رفع خبر إنّ وأخواتها"
+  source: "Ibn Malik, Alfiyya bab inna (ورفعه الصفة أو خبرا); Ibn Aqil §85"
+  example: "إِنَّ الحَقَّ مُنْتَصِرٌ"
+  reviewed_by_ismail: false
+  target_case: "nom"
+  description: "The predicate slot governed by inna or one of its sisters is assigned nominative case (مرفوع)."
+
+- id: "case_ism_kana"
+  name_ar: "رفع اسم كان وأخواتها"
+  source: "Ibn Malik, Alfiyya bab kana (ترفع كان المبتدا اسما والخبر * تنصبه ككان سيدا عمر); Sibawayh vol. 1"
+  example: "كَانَ الجَوُّ صَاحِيًا"
+  reviewed_by_ismail: false
+  target_case: "nom"
+  description: "The subject slot governed by kana or one of its sisters is assigned nominative case (مرفوع)."
+
+- id: "case_khabar_kana"
+  name_ar: "نصب خبر كان وأخواتها"
+  source: "Ibn Malik, Alfiyya bab kana (ترفع كان المبتدا اسما والخبر * تنصبه ككان سيدا عمر); Ibn Hisham"
+  example: "كَانَ زَيْدٌ عَالِمًا"
+  reviewed_by_ismail: false
+  target_case: "acc"
+  description: "The predicate slot governed by kana or one of its sisters is assigned accusative case (منصوب)."
+
+- id: "case_majrur_harf"
+  name_ar: "جر الاسم بحرف الجر"
+  source: "Ibn Malik, Alfiyya bab huruf al-jar (هاك حروف الجر وهي من إلى...); Sibawayh vol. 1 bab huruf al-jar"
+  example: "فِي المَدْرَسَةِ"
+  reviewed_by_ismail: false
+  target_case: "gen"
+  description: "The noun governed by a preposition is assigned genitive case (مجرور)."
+
+- id: "case_mudaf_ilayh"
+  name_ar: "جر المضاف إليه بالإضافة"
+  source: "Ibn Malik, Alfiyya bab al-idafa (والثاني اجرر وهو المضاف إليه); Ibn Aqil §190"
+  example: "كِتَابُ الطَّالِبِ"
+  reviewed_by_ismail: false
+  target_case: "gen"
+  description: "The second term (annexed noun) in a construct phrase is assigned genitive case (مجرور)."
+
+- id: "case_zarf"
+  name_ar: "نصب الظرف على المفعولية فيه"
+  source: "Ibn Malik, Alfiyya bab al-zarf (الظرف وقت أو مكان ضمنا * في باطراد... فانصبه بالواقع فيه); Sibawayh vol. 1"
+  example: "سَافَرَ لَيْلًا"
+  reviewed_by_ismail: false
+  target_case: "acc"
+  description: "Adverbial noun expressing time or place is assigned accusative case (منصوب)."
+
+- id: "case_naat"
+  name_ar: "تبعية النعت للمنعوت في الإعراب"
+  source: "Ibn Malik, Alfiyya bab al-naat (يتبع في الإعراب الأسماء الأول * نعت وتوكيد وعطف وبدل); Sibawayh vol. 1"
+  example: "رَأَيْتُ الطَّالِبَ المُجْتَهِدَ"
+  reviewed_by_ismail: false
+  target_case: "copy_head"
+  description: "An adjectival modifier copies the syntactic case of its governing head noun (رفعاً ونصباً وجراً)."
+
+- id: "case_matuf"
+  name_ar: "تبعية المعطوف للمعطوف عليه في الإعراب"
+  source: "Ibn Malik, Alfiyya bab al-atf (تال بحرف متبع عاطف كواو أو فا ثم أو); Ibn Aqil §220"
+  example: "جَاءَ زَيْدٌ وَعَمْرٌو"
+  reviewed_by_ismail: false
+  target_case: "copy_conjunct"
+  description: "A coordinated conjunct copies the syntactic case of its antecedent conjunct."
+
+- id: "case_badal"
+  name_ar: "تبعية البدل للمبدل منه في الإعراب"
+  source: "Ibn Malik, Alfiyya bab al-badal (التابع المقصود بالحكم بلا واسطة هو المسمى بدلا); Ibn Aqil §230"
+  example: "هَذَا الرَّجُلُ"
+  reviewed_by_ismail: false
+  target_case: "copy_mubdal"
+  description: "An appositive demonstrative noun (بدل) copies the case of its governing demonstrative/antecedent."
+
+- id: "case_written_haraka_confirm"
+  name_ar: "تأكيد حركة الإعراب الظاهرة للموقع التركيبي"
+  source: "Sibawayh, al-Kitab bab majari awakhir al-kalim (الإعراب أثر ظاهر أو مقدر يجلبه العامل)"
+  example: "جَاءَ المُعَلِّمُ"
+  reviewed_by_ismail: false
+  target_case: "confirm"
+  description: "A written final haraka matching the structural role confirms the role and solidifies the assigned case."
+
+- id: "case_written_haraka_overturn"
+  name_ar: "قلب الموقع التركيبي بدلالة الحركة الظاهرة"
+  source: "Ibn Hisham, Mughni al-Labib bab 5 (مراعاة حركات الأواخر لرفع الالتباس وتقديم المفعول)"
+  example: "ضَرَبَ زَيْدًا عَمْرٌو"
+  reviewed_by_ismail: false
+  target_case: "overturn"
+  description: "A written final haraka contradicting the default word-order role overturns the assignment (e.g. inverted subject/object)."

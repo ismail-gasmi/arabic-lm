@@ -1,0 +1,13 @@
+{
+  "arm": "morphbpe8k_flat",
+  "total_params": 1877120,
+  "non_embedding_params": 853120,
+  "words_seen": 2000896,
+  "wall_time_sec": 1788.88,
+  "peak_ram_mb": 3145.4,
+  "words_per_sec": 1118.5,
+  "initial_dev_bpc": 5.5525,
+  "final_dev_bpc": 2.4758,
+  "bpc_decreased": "YES",
+  "unseen_dev_bpw": 39.65
+}

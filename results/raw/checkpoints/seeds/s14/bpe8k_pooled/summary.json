@@ -1,0 +1,13 @@
+{
+  "arm": "bpe8k_pooled",
+  "total_params": 2091776,
+  "non_embedding_params": 1066624,
+  "words_seen": 1579008,
+  "wall_time_sec": 2402.4,
+  "peak_ram_mb": 3371.7,
+  "words_per_sec": 657.3,
+  "initial_dev_bpc": 7.092,
+  "final_dev_bpc": 2.6126,
+  "bpc_decreased": "YES",
+  "unseen_dev_bpw": 34.2672
+}

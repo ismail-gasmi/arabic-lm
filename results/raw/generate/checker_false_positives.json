@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "task": "Task 23R Step 1: Checker False Positives",
+    "date": "2026-11-26",
+    "elapsed_seconds": 28.98
+  },
+  "padt_dev_gold": {
+    "n_items": 909,
+    "total_clean_words": 24704,
+    "total_violations": 913,
+    "violations_per_1000_words": 36.96,
+    "by_rule": {
+      "prep_verb": {
+        "count": 54,
+        "rate_per_1000_words": 2.19,
+        "share_of_violations_pct": 5.91
+      },
+      "lam_lan_non_imp": {
+        "count": 3,
+        "rate_per_1000_words": 0.12,
+        "share_of_violations_pct": 0.33
+      },
+      "naat_disagreement": {
+        "count": 454,
+        "rate_per_1000_words": 18.38,
+        "share_of_violations_pct": 49.73
+      },
+      "idafa_al_first": {
+        "count": 402,
+        "rate_per_1000_words": 16.27,
+        "share_of_violations_pct": 44.03
+      }
+    }
+  },
+  "human_continuations": {
+    "n_items": 1000,
+    "total_clean_words": 13698,
+    "total_violations": 575,
+    "violations_per_1000_words": 41.98,
+    "by_rule": {
+      "prep_verb": {
+        "count": 53,
+        "rate_per_1000_words": 3.87,
+        "share_of_violations_pct": 9.22
+      },
+      "lam_lan_non_imp": {
+        "count": 0,
+        "rate_per_1000_words": 0.0,
+        "share_of_violations_pct": 0.0
+      },
+      "naat_disagreement": {
+        "count": 288,
+        "rate_per_1000_words": 21.02,
+        "share_of_violations_pct": 50.09
+      },
+      "idafa_al_first": {
+        "count": 234,
+        "rate_per_1000_words": 17.08,
+        "share_of_violations_pct": 40.7
+      }
+    }
+  }
+}

@@ -1,0 +1,238 @@
+# Rules inventory: قاعدة ال التعريف (The Al-Gate Rule)
+# Schema version: 1.0
+# Formulation: Ismail's rule formulation (Nov 13, 2026)
+# References:
+#   - Mustafa al-Ghalayini, جامع الدروس العربية, باب الإضافة وباب النعت
+#   - Karin C. Ryding (2005), A Reference Grammar of Modern Standard Arabic, Chapters 10 (Construct/Idafa) & 12 (Adjectives/Na'at)
+
+- id: al_idafa_def
+  name_ar: "المركب الإضافي المعرف (قاعدة الإضافة)"
+  name_en: "idafa construct with definite mudaf ilayh"
+  structure: "idafa"
+  word1:
+    al: false
+    tanwin: false
+    pos: ["noun", "noun_quant", "adj"] # verbal adjectives or substantive nouns
+    ending: "no nunation, drops nun of dual/sound masculine plural"
+  word2:
+    al: true
+    is_definite: true # either has al, is noun_prop, or has attached pronoun
+    pos: ["noun", "noun_prop", "noun_quant", "adj"]
+  case_effect: "Word 2 is mudaf ilayh -> strictly majrur (مجرور بالإضافة). Word 1 case determined by its external governor."
+  signals:
+    - "Word 1 must lack the definite article (الـ) and nunation (التنوين)."
+    - "Word 2 is definite: prefixed with الـ, a proper noun (علم), or a noun with pronominal clitic suffix (enc0)."
+  source: "al-Ghalayini, جامع الدروس العربية, باب الإضافة; Ryding 2005 §10.1; Ismail's notes Nov 13"
+  example: "كِتَابُ الطَّالِبِ / فِي كِتَابِ الطَّالِبِ"
+  reviewed_by_ismail: false
+
+- id: al_naat_def
+  name_ar: "المركب النعتي المعرف (تطابق النعت والمنعوت في التعريف)"
+  name_en: "definite na'at (adjective modifying definite noun)"
+  structure: "naat"
+  word1:
+    al: true
+    is_definite: true
+    pos: ["noun", "noun_prop"]
+  word2:
+    al: true
+    pos: ["adj"]
+    agreement: ["gender", "number", "definiteness"]
+  case_effect: "Word 2 takes Word 1's case (يتبع المنعوت في الإعراب). If Word 1 is majrur, Word 2 is majrur."
+  signals:
+    - "Both words have الـ (or Word 1 is definite by proper name/pronominal suffix and Word 2 has الـ)."
+    - "Word 2 agrees with Word 1 in gender (masc/fem) and number (sg/du/pl, noting non-human plural feminine agreement)."
+  source: "al-Ghalayini, جامع الدروس العربية, باب النعت; Ryding 2005 §12.1; Ismail's notes Nov 13"
+  example: "البَيْتُ الكَبِيرُ / فِي البَيْتِ الكَبِيرِ"
+  reviewed_by_ismail: false
+
+- id: al_naat_indef
+  name_ar: "المركب النعتي المنكر (تطابق النعت والمنعوت في التنكير)"
+  name_en: "indefinite na'at (adjective modifying indefinite noun)"
+  structure: "naat"
+  word1:
+    al: false
+    tanwin: true
+    is_definite: false
+    pos: ["noun"]
+  word2:
+    al: false
+    is_definite: false
+    pos: ["adj"]
+    agreement: ["gender", "number", "definiteness"]
+  case_effect: "Word 2 takes Word 1's case (يتبع المنعوت في الإعراب). If Word 1 is majrur with tanwin kasr, Word 2 is majrur with tanwin kasr."
+  signals:
+    - "Neither word has الـ; Word 1 carries or accepts tanwin."
+    - "Word 2 is an adjective agreeing in gender and grammatical number."
+  source: "al-Ghalayini, جامع الدروس العربية, باب النعت; Ryding 2005 §12.1; Ismail's notes Nov 13"
+  example: "كِتَابٌ جَدِيدٌ / فِي كِتَابٍ جَدِيدٍ"
+  reviewed_by_ismail: false
+
+- id: al_mubtada_khabar
+  name_ar: "الجملة الاسمية (مبتدأ معرف وخبر نكرة/صفة)"
+  name_en: "equational nominal sentence (definite subject + indefinite predicate)"
+  structure: "mubtada_khabar"
+  word1:
+    al: true
+    is_definite: true
+    pos: ["noun", "noun_prop"]
+  word2:
+    al: false
+    is_definite: false
+    pos: ["adj", "noun"]
+  case_effect: "Both are independently marfoo' in a standalone sentence (مبتدأ مرفوع وخبر مرفوع). Outside jar segments: not decided here."
+  signals:
+    - "Word 1 is definite with الـ, Word 2 is indefinite without الـ."
+    - "Does not form a jar or idafa dependency; marks clause predicate boundary."
+  source: "al-Ghalayini, جامع الدروس العربية, باب المبتدأ والخبر; Ryding 2005 §4.2; Ismail's notes Nov 13"
+  example: "الكِتَابُ مُفِيدٌ"
+  reviewed_by_ismail: false
+
+- id: idafa_dual_pl_nun_drop
+  name_ar: "حذف نون المثنى وجمع المذكر السالم عند الإضافة"
+  name_en: "deletion of nunation/nun in dual and sound masculine plural in construct state"
+  structure: "idafa"
+  word1:
+    al: false
+    morph_feature: "dual or sound masculine plural ending in alif/waw/yaa without nun (حذف النون)"
+    pos: ["noun", "adj"]
+  word2:
+    is_definite: true
+    pos: ["noun", "noun_prop", "noun_quant", "adj"]
+  case_effect: "Word 1 is recognized as a construct head (مضاف); Word 2 is majrur (مضاف إليه مجرور)."
+  signals:
+    - "Dual construct nominative ends in -aa (كتابا), oblique in -ay (كتابي)."
+    - "Sound masculine plural construct nominative ends in -uu (معلمو), oblique in -ii (معلمي)."
+    - "Absence of final nun indicates unambiguous annexation (إضافة)."
+  source: "al-Ghalayini, جامع الدروس العربية, باب المثنى وباب جمع المذكر السالم وباب الإضافة; Ryding 2005 §6.2.2 & §6.3.2"
+  example: "كِتَابَا الطَّالِبِ / مُعَلِّمُو المَدْرَسَةِ / بِمُعَلِّمِي المَدْرَسَةِ"
+  reviewed_by_ismail: false
+
+- id: idafa_chain
+  name_ar: "تتابع الإضافات (سلسلة الإضافة)"
+  name_en: "idafa chains (multiple construct annexation)"
+  structure: "idafa_chain"
+  pattern: "Word 1 (construct) + Word 2 (construct/mudaf ilayh) + ... + Word N (terminal definite noun)"
+  case_effect: "Every link after the first (Word 2 through Word N) is strictly majrur (مجرور بالإضافة)."
+  signals:
+    - "Intermediate heads carry no الـ and no tanwin."
+    - "Terminal word is definite (with الـ or pronoun suffix)."
+    - "All intermediate links are simultaneously mudaf ilayh to their left and mudaf to their right."
+  source: "al-Ghalayini, جامع الدروس العربية, باب الإضافة; Ryding 2005 §10.3"
+  example: "بَابُ غُرْفَةِ مُدِيرِ المَدْرَسَةِ / مِنْ كِتَابِ أُسْتَاذِ الطَّالِبِ"
+  reviewed_by_ismail: false
+
+- id: naat_after_idafa
+  name_ar: "نعت ما بعد الإضافة (نعت المضاف أو نعت المضاف إليه)"
+  name_en: "adjectival modifier following an idafa construct"
+  structure: "naat_after_idafa"
+  pattern: "Word 1 (mudaf) + Word 2 (mudaf ilayh, majrur) + Word 3 (definite adjective with الـ)"
+  case_effect: "If Word 1 is governed by jar (hence majrur), both Word 1 and Word 2 are majrur; therefore Word 3 is unambiguously majrur regardless of whether it modifies Word 1 or Word 2."
+  signals:
+    - "Inside a jar segment (e.g. 'من كتابِ الأستاذِ الجديدِ'), Word 1 is majrur by the preposition, Word 2 is majrur by idafa."
+    - "Since all candidate governors are majrur, Word 3's case is fully decided as genitive without needing syntactic disambiguation."
+  source: "al-Ghalayini, جامع الدروس العربية, باب النعت; Ryding 2005 §12.3; Ismail's notes Nov 13"
+  example: "مِنْ كِتَابِ الطَّالِبِ الجَدِيدِ"
+  reviewed_by_ismail: false
+
+- id: idafa_indef
+  name_ar: "المركب الإضافي المنكر (إضافة نكرة إلى نكرة)"
+  name_en: "indefinite idafa construct (noun annexed to indefinite noun)"
+  structure: "idafa"
+  word1: "اسم نكرة غير منون مجرد من أل والضمير"
+  word2: "اسم نكرة غير صفة (مضاف إليه مجرور)"
+  case_effect: "Word 2 is mudaf ilayh -> strictly majrur (مجرور بالإضافة). Word 1 case determined by external governor."
+  signals:
+    - "Word 1 is a non-proper indefinite noun without tanwin or suffix."
+    - "Word 2 is a non-proper indefinite noun (not an adjective and not preceded by conjunction)."
+  source: "Ibn Aqil §204; al-Ghalayini, جامع الدروس العربية, باب الإضافة اللفظية والمعنوية; Ryding 2005 §10.2"
+  example: "رَجُلُ أَعْمَالٍ / طَالِبُ عِلْمٍ"
+  reviewed_by_ismail: false
+
+- id: badal_demonstrative
+  name_ar: "بدل اسم الإشارة (الاسم المعرف بأل بعد اسم الإشارة)"
+  name_en: "demonstrative badal (apposition of definite noun following demonstrative)"
+  structure: "badal"
+  word1: "اسم إشارة"
+  word2: "اسم معرف بأل"
+  case_effect: "Word 2 takes the same syntactic case as Word 1 (بدل مطابق يتبع المبدل منه)"
+  signals:
+    - "Word 1 matches a demonstrative pronoun (هذا، هذه، ذلك، تلك، هؤلاء، أولئك)."
+    - "Word 2 is an overt noun with definite article الـ."
+  source: "Ibn Aqil §280; al-Ghalayini, جامع الدروس العربية, باب البدل; Ryding 2005 §12.4"
+  example: "هَذَا الكِتَابُ / فِي هَذَا الكِتَابِ"
+  reviewed_by_ismail: false
+
+- id: al_gate_stop_lists
+  name_ar: "أدوات وقوائم التوقف المستثناة من الإضافة والجر"
+  name_en: "lexicalized particles and relative/demonstrative stop-lists"
+  structure: "stop_list"
+  plain_description: "قوائم التوقف المستثناة: أدوات ومركبات لغوية (كذلك، كما، لذلك...) وأسماء موصولة وأسماء إشارة ممنوعة من صدارة الإضافة أو الجر الزائف"
+  lexicalized_particles:
+    - "كذلك"
+    - "كما"
+    - "لذلك"
+    - "لذا"
+    - "بذلك"
+    - "لكن"
+    - "لأن"
+    - "بل"
+    - "كأن"
+    - "لماذا"
+    - "بما"
+    - "مما"
+    - "عما"
+    - "فيما"
+    - "وكذلك"
+    - "وكما"
+    - "ولذلك"
+    - "ولذا"
+    - "وبذلك"
+    - "ولكن"
+    - "ولأن"
+    - "فبذلك"
+    - "فكذلك"
+    - "حيثما"
+    - "كلما"
+    - "إنما"
+    - "أنما"
+    - "أيضا"
+    - "وأيضا"
+    - "إذن"
+    - "فإذا"
+    - "وإذا"
+    - "إذا"
+    - "إما"
+    - "خصوصا"
+    - "وخصوصا"
+    - "خاصة"
+    - "وخاصة"
+    - "غالبا"
+    - "وغالبا"
+    - "معا"
+  relative_pronouns:
+    - "الذي"
+    - "التي"
+    - "الذين"
+    - "اللاتي"
+    - "اللواتي"
+    - "اللائي"
+    - "اللذان"
+    - "اللتان"
+  demonstrative_pronouns:
+    - "هذا"
+    - "هذه"
+    - "هذان"
+    - "هاتان"
+    - "هؤلاء"
+    - "ذلك"
+    - "تلك"
+    - "أولئك"
+    - "ذاك"
+  case_effect: "Excluded from acting as construct heads or taking genitive complementation"
+  signals:
+    - "Word matches a particle in the lexicalized compounds or pronouns stop-list."
+    - "Prevents false idafa construct and spurious prepositional attachment."
+  source: "al-Ghalayini, جامع الدروس العربية, باب المبنيات; Ryding 2005 §10 & §12"
+  example: "كذلك / الذي / هذا"
+  reviewed_by_ismail: false

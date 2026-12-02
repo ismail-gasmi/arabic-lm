@@ -1,0 +1,8 @@
+{
+  "is_fully_done": true,
+  "epochs_completed": 17,
+  "best_val_loss": 0.8041,
+  "cum_elapsed_hours": 2.71,
+  "peak_ram_mb": 1028.25,
+  "exit_reason": "Completed 17 epochs (converged with lr=6.25e-05, slice ceiling < 3h reached)"
+}

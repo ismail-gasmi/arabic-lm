@@ -1,0 +1,89 @@
+{
+  "timestamp": "2026-11-13 16:22:51",
+  "dev_wiki_punctuation": {
+    "corpus": "dev_wiki.txt",
+    "total_words": 1411989,
+    "punct_only_count": 41198,
+    "punct_only_share_pct": 2.92,
+    "glued_punct_count": 143278,
+    "glued_punct_share_pct": 10.15,
+    "pure_lexical_count": 1227513,
+    "pure_lexical_share_pct": 86.94,
+    "glued_samples": [
+      "الصناعة.",
+      "العمومية،",
+      "والمعلومات.",
+      "والتنظيمية.",
+      "والتجديد.",
+      "للقطاع.",
+      "اليمنية،",
+      "اليمني،",
+      "«علي",
+      "الجائفي»،"
+    ]
+  },
+  "train_wiki_5M_punctuation": {
+    "corpus": "train_wiki.txt",
+    "total_words": 5000000,
+    "punct_only_count": 150169,
+    "punct_only_share_pct": 3.0,
+    "glued_punct_count": 484303,
+    "glued_punct_share_pct": 9.69,
+    "pure_lexical_count": 4365528,
+    "pure_lexical_share_pct": 87.31,
+    "glued_samples": [
+      "(بالجرينلاندية:",
+      "جرينلاند.",
+      "(بالفيتنامية:",
+      "(بالإنجليزية:",
+      "(مواليد",
+      "الجنوبية،",
+      "الأمريكية،",
+      "فيها.",
+      "الوقت،",
+      "نغوين،"
+    ]
+  },
+  "tokenizer_impact": {
+    "num_pairs_evaluated": 5000,
+    "rp_tokenizer": {
+      "fallback_rate_glued_pct": 95.8,
+      "fallback_rate_stripped_pct": 17.9,
+      "glued_fallback_count": 4790,
+      "stripped_fallback_count": 895
+    },
+    "bpe8k_tokenizer": {
+      "tokens_per_word_glued": 3.531,
+      "tokens_per_word_stripped": 2.5,
+      "inflation_from_glued_pct": 41.24
+    }
+  },
+  "unseen_dev_glued_coverage": {
+    "total_unseen_entries": 3134,
+    "exact_whitespace_occurrences_count": 1811,
+    "glued_only_count": 141,
+    "glued_only_share_pct": 4.5,
+    "sample_glued_only": [
+      "أعتزله",
+      "ألونسون",
+      "أوبلعيد",
+      "أوموغندا",
+      "إكريتوري",
+      "إمبرور",
+      "إيلنبرغ",
+      "استرابون",
+      "الأديون",
+      "الأرينية",
+      "الإرجوسفير",
+      "الإفيدرين",
+      "البخانس",
+      "البراستاناتراي",
+      "البيدابيد",
+      "التشاكوية",
+      "التقيح",
+      "الحريبين",
+      "الدبيان",
+      "الدستروفين"
+    ]
+  }
+}

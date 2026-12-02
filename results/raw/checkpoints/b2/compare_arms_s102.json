@@ -1,0 +1,25 @@
+{
+  "n_common": 2684,
+  "arms": {
+    "bpe8k_flat_v2_s102": {
+      "bpw_common": 29.9524,
+      "n_scored_by_arm": 2684
+    },
+    "rp_flat_v2_s102": {
+      "bpw_common": 26.024,
+      "n_scored_by_arm": 2684
+    },
+    "rp_flat_state_s102": {
+      "bpw_common": 25.9711,
+      "n_scored_by_arm": 2684
+    },
+    "rp_flat_aux_s102": {
+      "bpw_common": 26.0348,
+      "n_scored_by_arm": 2684
+    },
+    "rp_flat_state_aux_s102": {
+      "bpw_common": 25.9898,
+      "n_scored_by_arm": 2684
+    }
+  }
+}

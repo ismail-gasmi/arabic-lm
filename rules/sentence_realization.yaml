@@ -1,0 +1,158 @@
+# Classical Arabic Sentence Realization Rules (Task 13 Step W2)
+# Codifying constituent ordering, slot-derived case governance, and orthographic joining.
+
+- id: order_verbal_canonical
+  name: "Canonical Verbal Clause Constituent Order"
+  arabic_name: "الترتيب الأصلي للجملة الفعلية: الفعل ثم الفاعل ثم المفعول ثم الفضلات"
+  source: "Ibn Hisham, Awdah al-Masalik; Ryding §4.1; Wright Vol 2 §115"
+  description: "Verbal clauses strictly sequence verb (فعل), then agent/subject (فاعل or نائب فاعل), then direct object (مفعول به), followed by oblique prepositional and adverbial phrases (الفضلات: جار ومجرور، ظرف)."
+
+- id: order_nominal_canonical
+  name: "Canonical Nominal Clause Constituent Order"
+  arabic_name: "الترتيب الأصلي للجملة الاسمية: المبتدأ ثم الخبر ثم الفضلات"
+  source: "Ibn Malik, Alfiyya (والأصل في الأخبار أن تؤخر); Ryding §4.2; Wright Vol 2 §116"
+  description: "Nominal clauses strictly sequence topic/subject (مبتدأ), then predicate (خبر), followed by oblique phrases."
+
+- id: priority_connectors
+  name: "Fronting Priority of Clause Connectors"
+  arabic_name: "تصدر أدوات الربط والعطف في رأس الجملة"
+  source: "Ibn Jinni, Al-Khasa'is; Ryding §19.1"
+  description: "Coordinating connectors (و، ف، ثم، أو، بل، لكن) occupy the absolute clause-initial position."
+
+- id: priority_openers
+  name: "Fronting Priority of Clause Openers"
+  arabic_name: "تصدر النواسخ وأدوات الشرط والنفي والاستقبال"
+  source: "Sibawayh, Al-Kitab; Ibn Hisham, Mughni al-Labib"
+  description: "Sentence openers (نواسخ: إن وأخواتها، كان وأخواتها; أدوات النفي: لم، لن، لا، ما; أدوات الاستقبال: س، سوف; أدوات الشرط) precede governed arguments."
+
+- id: order_idafa
+  name: "Fixed Internal Order of Idafa Compounds"
+  arabic_name: "تقدم المضاف على المضاف إليه وجوباً"
+  source: "Sibawayh, Al-Kitab Vol 1 §88; Ryding §8.1"
+  description: "In genitive annexion (مركب إضافي), the governing head (مضاف) strictly precedes the dependent annex (مضاف إليه)."
+
+- id: order_naat
+  name: "Fixed Internal Order of Adjectival Compounds"
+  arabic_name: "تقدم المنعوت على النعت وجوباً"
+  source: "Al-Ghalayini, Jami' al-Durus al-Arabiyyah §3; Ryding §9.1"
+  description: "In adjectival attribution (مركب نعتي), the qualified noun (منعوت) strictly precedes the qualifying adjective (نعت)."
+
+- id: order_jar_majrur
+  name: "Fixed Internal Order of Prepositional Compounds"
+  arabic_name: "تقدم حرف الجر على مجروره وجوباً"
+  source: "Ibn Hisham, Mughni al-Labib; Ryding §15"
+  description: "In prepositional phrases (مركب جري / جار ومجرور), the preposition strictly precedes its governed noun."
+
+- id: order_atf
+  name: "Fixed Internal Order of Coordinate Compounds"
+  arabic_name: "تقدم المعطوف عليه ثم حرف العطف ثم المعطوف"
+  source: "Ibn Malik, Alfiyya; Ryding §19"
+  description: "In coordination (مركب عطفي), the antecedent (معطوف عليه) precedes the coordinator particle, which precedes the coordinate noun (معطوف)."
+
+- id: case_slot_fail
+  name: "Nominative Case Assignment to Fa'il"
+  arabic_name: "رفع الفاعل"
+  source: "Ibn Malik, Alfiyya (الفاعل الذي كمرفوعي أتى زيد منيرا وجهه نعم الفتى); Ryding §4.1"
+  description: "The agent in a verbal clause receives nominative case (nom / رفع)."
+
+- id: case_slot_naib_fail
+  name: "Nominative Case Assignment to Na'ib Fa'il"
+  arabic_name: "رفع نائب الفاعل"
+  source: "Ibn Hisham, Qatr al-Nada §12; Ryding §4.1.3"
+  description: "The passive pro-agent in a passive verbal clause receives nominative case (nom / رفع)."
+
+- id: case_slot_mubtada
+  name: "Nominative Case Assignment to Mubtada"
+  arabic_name: "رفع المبتدأ بالابتداء"
+  source: "Sibawayh, Al-Kitab; Ibn Malik, Alfiyya (مبتدأ زيد وعاذر خبر); Ryding §4.2"
+  description: "The topic of an unafflicted nominal clause receives nominative case (nom / رفع)."
+
+- id: case_slot_khabar
+  name: "Nominative Case Assignment to Khabar"
+  arabic_name: "رفع الخبر بالمبتدأ"
+  source: "Ibn Malik, Alfiyya; Ryding §4.2"
+  description: "The predicate of an unafflicted nominal clause receives nominative case (nom / رفع)."
+
+- id: case_slot_maful
+  name: "Accusative Case Assignment to Maf'ul Bih"
+  arabic_name: "نصب المفعول به"
+  source: "Ibn Hisham, Qatr al-Nada §14; Ryding §4.1.2"
+  description: "The direct object of a transitive verb receives accusative case (acc / نصب)."
+
+- id: case_slot_zarf
+  name: "Accusative Case Assignment to Zarf"
+  arabic_name: "نصب الظرف (مفعول فيه)"
+  source: "Ibn Malik, Alfiyya; Ryding §16"
+  description: "Adverbial expressions of time and place receive accusative case (acc / نصب)."
+
+- id: case_slot_hal
+  name: "Accusative Case Assignment to Hal"
+  arabic_name: "نصب الحال"
+  source: "Ibn Hisham, Qatr al-Nada §16; Ryding §17"
+  description: "Circumstantial qualifiers receive accusative case (acc / نصب)."
+
+- id: case_slot_jar
+  name: "Genitive Case Assignment to Majrur"
+  arabic_name: "جر المجرور بحرف الجر"
+  source: "Sibawayh, Al-Kitab; Ryding §15"
+  description: "Nouns governed by a preposition receive genitive case (gen / جر)."
+
+- id: case_slot_idafa
+  name: "Genitive Case Assignment to Mudaf Ilayh"
+  arabic_name: "جر المضاف إليه بالإضافة"
+  source: "Ibn Malik, Alfiyya; Ryding §8"
+  description: "The annex noun in a construct compound receives genitive case (gen / جر)."
+
+- id: case_slot_inna_mubtada
+  name: "Accusative Case Assignment to Ism Inna"
+  arabic_name: "نصب اسم إن وأخواتها"
+  source: "Ibn Malik, Alfiyya (لإن أن ليت لكن لعل كأن عكس ما لكان من عمل); Ryding §5.2"
+  description: "Under Inna and its sisters, the topic becomes Ism Inna and receives accusative case (acc / نصب)."
+
+- id: case_slot_inna_khabar
+  name: "Nominative Case Assignment to Khabar Inna"
+  arabic_name: "رفع خبر إن وأخواتها"
+  source: "Ibn Malik, Alfiyya; Ryding §5.2"
+  description: "Under Inna and its sisters, the predicate becomes Khabar Inna and retains nominative case (nom / رفع)."
+
+- id: case_slot_kana_mubtada
+  name: "Nominative Case Assignment to Ism Kana"
+  arabic_name: "رفع اسم كان وأخواتها"
+  source: "Ibn Malik, Alfiyya (ترفع كان المبتدا اسما والخبر تنصبه); Ryding §5.1"
+  description: "Under Kana and its sisters, the topic becomes Ism Kana and retains nominative case (nom / رفع)."
+
+- id: case_slot_kana_khabar
+  name: "Accusative Case Assignment to Khabar Kana"
+  arabic_name: "نصب خبر كان وأخواتها"
+  source: "Ibn Malik, Alfiyya; Ryding §5.1"
+  description: "Under Kana and its sisters, the predicate becomes Khabar Kana and receives accusative case (acc / نصب)."
+
+- id: mood_verb_indicative
+  name: "Indicative Mood on Imperfect Verbs"
+  arabic_name: "رفع الفعل المضارع لتجرده من الناصب والجازم"
+  source: "Ibn Malik, Alfiyya (وارفع بمضارع إذا يجرد من ناصب وجازم كتسعد); Ryding §4.3"
+  description: "An imperfect verb stripped of subjunctive or jussive particles takes indicative mood (ḍammah or affix nūn)."
+
+- id: mood_verb_subjunctive
+  name: "Subjunctive Mood on Imperfect Verbs"
+  arabic_name: "نصب المضارع بأن ولن وكي وحتى ولام التعليل"
+  source: "Ibn Hisham, Qatr al-Nada §6; Ryding §4.3"
+  description: "An imperfect verb governed by a subjunctive particle (أن، لن، كي، حتى، لـ) takes subjunctive mood (fatḥah or elision of nūn)."
+
+- id: mood_verb_jussive
+  name: "Jussive Mood on Imperfect Verbs"
+  arabic_name: "جزم المضارع بلم ولما ولا الناهية ولام الأمر والشرط"
+  source: "Ibn Hisham, Qatr al-Nada §7; Ryding §4.3"
+  description: "An imperfect verb governed by a jussive particle (لم، لما، لا الناهية، لام الأمر، إن الشرطية) takes jussive mood (sukūn or elision of final vowel/nūn)."
+
+- id: orthography_clitic_proclitic
+  name: "Proclitic Particle Orthographic Attachment"
+  arabic_name: "وصل الحروف الأحادية بما بعدها رسماً"
+  source: "Ibn Jinni, Sirr Sina'at al-I'rab; Ryding §4"
+  description: "Single-letter proclitics (و، ف، ب، ل، ك، س) must attach directly to the initial character of the following word in surface orthography."
+
+- id: reader_case_decision
+  name: "Syntactic Case Assignment from Reader Word Decision"
+  arabic_name: "إعمال الحكم الإعرابي للكلمة من محلل الجملة"
+  source: "Sibawayh, Al-Kitab; Ryding §4"
+  description: "When the sentence reader directly determines the word's syntactic case (e.g. majrūr, muḍāf ilayh, na'at, ma'ṭūf), the realizer honors that word decision."

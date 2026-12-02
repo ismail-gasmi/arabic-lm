@@ -1,0 +1,287 @@
+{
+  "arm": "rp_pooled_tree_s13",
+  "total_params": 2296704,
+  "non_embedding_params": 1066624,
+  "training_summary": {
+    "arm": "rp_pooled_tree_s13",
+    "total_params": 2296704,
+    "non_embedding_params": 1066624,
+    "words_seen": 5001216,
+    "wall_time_sec": 8711.54,
+    "peak_ram_mb": 4020.6,
+    "words_per_sec": 574.1,
+    "initial_dev_bpc": 8.0764,
+    "final_dev_bpc": 2.1766,
+    "bpc_decreased": "YES",
+    "unseen_dev_bpw": 32.6627
+  },
+  "synonym_intensity_alignment": {
+    "n_groups_evaluated": 41,
+    "total_pairs": 343,
+    "concordant_pairs": 222,
+    "discordant_pairs": 121,
+    "tied_pairs": 0,
+    "concordance_rate": 0.6472,
+    "mean_spearman_rho": 0.3519,
+    "group_details": [
+      {
+        "group_id": "G01",
+        "domain_en": "fear_dread",
+        "n_roots": 5,
+        "spearman_rho_intensity": -0.09999999999999999,
+        "roots": [
+          "و.ج.ل",
+          "خ.و.ف",
+          "ف.ز.ع",
+          "ذ.ع.ر",
+          "ر.ع.ب"
+        ],
+        "ranks": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "projections": [
+          0.2359,
+          0.175,
+          0.2361,
+          0.1913,
+          0.2172
+        ]
+      },
+      {
+        "group_id": "G02",
+        "domain_en": "breaking_crushing",
+        "n_roots": 4,
+        "spearman_rho_intensity": 0.39999999999999997,
+        "roots": [
+          "ك.س.ر",
+          "ه.ش.م",
+          "ح.ط.م",
+          "ق.ص.م"
+        ],
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "projections": [
+          -0.0382,
+          -0.151,
+          -0.0882,
+          0.379
+        ]
+      },
+      {
+        "group_id": "G03",
+        "domain_en": "eating_chewing",
+        "n_roots": 5,
+        "spearman_rho_intensity": 0.8999999999999998,
+        "roots": [
+          "ل.و.ك",
+          "م.ض.غ",
+          "خ.ض.م",
+          "ق.ض.م",
+          "ن.ه.ش"
+        ],
+        "ranks": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "projections": [
+          0.2454,
+          0.2026,
+          0.2804,
+          0.4463,
+          0.4515
+        ]
+      },
+      {
+        "group_id": "G04",
+        "domain_en": "fatigue_hardship",
+        "n_roots": 4,
+        "spearman_rho_intensity": 0.7999999999999999,
+        "roots": [
+          "ت.ع.ب",
+          "ن.ص.ب",
+          "ك.د.ح",
+          "ش.ق.ي"
+        ],
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "projections": [
+          0.1794,
+          -0.0345,
+          0.2367,
+          0.37
+        ]
+      },
+      {
+        "group_id": "G05",
+        "domain_en": "anger_rage",
+        "n_roots": 5,
+        "spearman_rho_intensity": 0.3,
+        "roots": [
+          "س.خ.ط",
+          "غ.ض.ب",
+          "ك.ظ.م",
+          "غ.ي.ظ",
+          "ح.ن.ق"
+        ],
+        "ranks": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "projections": [
+          0.2967,
+          0.1027,
+          0.0649,
+          0.222,
+          0.5544
+        ]
+      },
+      {
+        "group_id": "G06",
+        "domain_en": "joy_delight",
+        "n_roots": 4,
+        "spearman_rho_intensity": 0.7999999999999999,
+        "roots": [
+          "س.ر.ر",
+          "ف.ر.ح",
+          "ب.ه.ج",
+          "ج.ذ.ل"
+        ],
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "projections": [
+          0.017,
+          0.1775,
+          0.1501,
+          0.4985
+        ]
+      },
+      {
+        "group_id": "G07",
+        "domain_en": "sadness_grief",
+        "n_roots": 5,
+        "spearman_rho_intensity": 0.7,
+        "roots": [
+          "أ.س.ف",
+          "ح.ز.ن",
+          "غ.م.م",
+          "ك.أ.ب",
+          "ك.م.د"
+        ],
+        "ranks": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "projections": [
+          0.1844,
+          0.2234,
+          0.1107,
+          0.2368,
+          0.3924
+        ]
+      },
+      {
+        "group_id": "G08",
+        "domain_en": "cutting_severing",
+        "n_roots": 5,
+        "spearman_rho_intensity": 0.8999999999999998,
+        "roots": [
+          "ف.ص.ل",
+          "ق.ط.ع",
+          "ب.ت.ك",
+          "ب.ت.ر",
+          "ج.ذ.ذ"
+        ],
+        "ranks": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "projections": [
+          -0.1348,
+          -0.0738,
+          0.222,
+          0.2157,
+          0.4597
+        ]
+      },
+      {
+        "group_id": "G09",
+        "domain_en": "tearing_shredding",
+        "n_roots": 4,
+        "spearman_rho_intensity": 0.0,
+        "roots": [
+          "ش.ر.م",
+          "خ.ر.ق",
+          "ق.د.د",
+          "م.ز.ق"
+        ],
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "projections": [
+          0.3539,
+          0.0033,
+          0.4367,
+          0.0079
+        ]
+      },
+      {
+        "group_id": "G10",
+        "domain_en": "striking_hitting",
+        "n_roots": 5,
+        "spearman_rho_intensity": -0.19999999999999998,
+        "roots": [
+          "ل.م.س",
+          "ص.ف.ع",
+          "ل.ط.م",
+          "ض.ر.ب",
+          "ل.ك.م"
+        ],
+        "ranks": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "projections": [
+          -0.0309,
+          0.3748,
+          0.3323,
+          -0.1091,
+          0.2347
+        ]
+      }
+    ]
+  }
+}

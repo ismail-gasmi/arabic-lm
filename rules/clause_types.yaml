@@ -1,0 +1,83 @@
+# Rules for Sentence and Clause Type Determination (Task 12 Step P3)
+# Every rule has an authoritative classical Arabic grammar source and canonical example.
+
+- id: "type_verbal_vso"
+  name_ar: "الجملة الفعلية الأصلية (فعل + فاعل)"
+  source: "Sibawayh, al-Kitab, vol. 1, bab al-fail; Ibn Jinni, al-Luma fi al-Arabiyya, bab al-jumal; Ibn Malik, al-Alfiyya, bab al-fail"
+  example: "كَتَبَ الطَّالِبُ الدَّرْسَ"
+  reviewed_by_ismail: false
+  description: "A clause where the first substantive element following openers and connectors is a verb. The clause type is verbal (فعلية)."
+  clause_type: "فعلية"
+  has_embedded_verbal_khabar: false
+
+- id: "type_nominal_embedded_verbal"
+  name_ar: "الجملة الاسمية ذات الخبر جملة فعلية (مبتدأ + جملة فعلية)"
+  source: "Ibn Hisham, Qatr al-Nada, bab al-mubtada wal-khabar; Ibn Aqil, Sharh Ibn Aqil §55; Sibawayh, al-Kitab vol. 1 bab al-mubtada"
+  example: "مُحَمَّدٌ يَكْتُبُ الدَّرْسَ"
+  reviewed_by_ismail: false
+  description: "A clause where the first substantive element is a noun or pronoun, followed by a gender-agreeing verb heading an embedded verbal clause as the predicate (خبر). The main clause type is nominal (اسمية)."
+  clause_type: "اسمية"
+  has_embedded_verbal_khabar: true
+
+- id: "type_nominal_mufrad_khabar"
+  name_ar: "الجملة الاسمية ذات الخبر المفرد (مبتدأ + خبر مفرد)"
+  source: "Ibn Aqil, Sharh Ibn Aqil §54; al-Ghalayini, Jami al-Durus al-Arabiyya vol. 2 p. 16"
+  example: "العِلْمُ نُورٌ"
+  reviewed_by_ismail: false
+  description: "A clause where the first substantive element is a noun, followed by a predicate noun or adjective with no verb in the clause. The clause type is nominal (اسمية)."
+  clause_type: "اسمية"
+  has_embedded_verbal_khabar: false
+
+- id: "type_nominal_shibh_jumla_khabar"
+  name_ar: "الجملة الاسمية ذات الخبر شبه جملة"
+  source: "Ibn Aqil, Sharh Ibn Aqil §64; Ibn Hisham, Mughni al-Labib bab al-zarf wal-jar; al-Nahw al-Wafi vol. 1 p. 502"
+  example: "الطَّائِرُ فَوْقَ الشَّجَرَةِ"
+  reviewed_by_ismail: false
+  description: "A clause where the subject is followed by a prepositional or adverbial phrase (شبه جملة) as predicate with no verb. The clause type is nominal (اسمية)."
+  clause_type: "اسمية"
+  has_embedded_verbal_khabar: false
+
+- id: "type_fronted_shibh_jumla_nominal"
+  name_ar: "الجملة الاسمية ذات الخبر المقدم شبه جملة والمبتدأ المؤخر"
+  source: "Ibn Aqil §64; Ibn Hisham, Qatr al-Nada; al-Ghalayini vol. 2 p. 20"
+  example: "فِي الدَّارِ رَجُلٌ"
+  reviewed_by_ismail: false
+  description: "A clause opening with a prepositional or adverbial phrase followed by an indefinite noun subject, with no verb. The clause type is nominal (اسمية)."
+  clause_type: "اسمية"
+  has_embedded_verbal_khabar: false
+
+- id: "type_fronted_shibh_jumla_verbal"
+  name_ar: "الجملة الفعلية ذات المتعلق المتقدم (شبه جملة متقدمة على الفعل)"
+  source: "Ibn Hisham, Mughni al-Labib bab al-jar wal-majrur; al-Nahw al-Wafi vol. 2 p. 28"
+  example: "فِي الصَّبَاحِ سَافَرَ زَيْدٌ"
+  reviewed_by_ismail: false
+  description: "A clause opening with a prepositional or adverbial phrase followed by a verb. The clause type is verbal (فعلية) with a fronted modifier."
+  clause_type: "فعلية"
+  has_embedded_verbal_khabar: false
+
+- id: "type_kana_nominal"
+  name_ar: "الجملة الاسمية المنسوخة بكان وأخواتها"
+  source: "Sibawayh vol. 1 bab kana wa-akhawatiha; Ibn Aqil §78–§88; al-Ghalayini vol. 2 p. 243"
+  example: "كَانَ الطَّالِبُ يَجْتَهِدُ"
+  reviewed_by_ismail: false
+  description: "A clause opened by Kana or one of its sisters. Treated as an opener/operator over a nominal clause structure (اسم كان + خبر كان). The خبر can be an embedded verbal clause."
+  clause_type: "اسمية"
+  has_embedded_verbal_khabar: false
+
+- id: "type_inna_nominal"
+  name_ar: "الجملة الاسمية المنسوخة بإن وأخواتها"
+  source: "Ibn Aqil §102–§108; al-Ghalayini vol. 2 p. 260; al-Nahw al-Wafi vol. 1 p. 604"
+  example: "إِنَّ زَيْداً يُسَافِرُ غَداً"
+  reviewed_by_ismail: false
+  description: "A clause opened by Inna or one of its sisters. Governs an اسم منصوب and خبر مرفوع; the خبر can be an embedded verbal clause."
+  clause_type: "اسمية"
+  has_embedded_verbal_khabar: false
+
+- id: "type_svo_gender_number_agreement"
+  name_ar: "مطابقة الفعل للمبتدأ في التذكير والتأنيث والعدد"
+  source: "Ibn Hisham, Qatr al-Nada bab al-fail; Ibn Aqil §130–§135; Sibawayh vol. 1"
+  example: "المُعَلِّمُونَ يَبْذُلُونَ جُهْدَهُمْ"
+  reviewed_by_ismail: false
+  description: "In nominal sentences with an embedded verbal predicate, the verb matches the preceding subject in gender and number."
+  clause_type: "اسمية"
+  has_embedded_verbal_khabar: true

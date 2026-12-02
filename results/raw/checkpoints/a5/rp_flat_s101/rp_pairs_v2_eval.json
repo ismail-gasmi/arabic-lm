@@ -1,0 +1,12 @@
+[
+  {
+    "arm": "rp_flat",
+    "checkpoint": "/home/smello/ezmo/projects/arabic-lm/results/checkpoints/a5/rp_flat_s101/checkpoint_latest.pt",
+    "total_items": 1000,
+    "acc_a_same_root": 90.1,
+    "acc_b_same_pattern": 84.3,
+    "acc_c_fake_root": 100.0,
+    "acc_overall": 87.2,
+    "status": "not checked by Ismail yet"
+  }
+]

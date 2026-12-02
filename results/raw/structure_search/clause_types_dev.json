@@ -1,0 +1,147 @@
+{
+  "metadata": {
+    "task": "12-P3",
+    "dataset": "UD_Arabic-PADT_dev",
+    "num_sentences": 909,
+    "date": "2026-11-16"
+  },
+  "verb_detection": {
+    "setting_G": {
+      "clause_level": {
+        "tp": 2054,
+        "fp": 0,
+        "fn": 187,
+        "tn": 435,
+        "precision": 100.0,
+        "recall": 91.66,
+        "f1": 95.65,
+        "f1_ci_95": [
+          90.46,
+          92.71
+        ],
+        "accuracy": 93.01
+      }
+    },
+    "setting_C": {
+      "clause_level": {
+        "tp": 1985,
+        "fp": 53,
+        "fn": 256,
+        "tn": 382,
+        "precision": 97.4,
+        "recall": 88.58,
+        "f1": 92.78,
+        "f1_ci_95": [
+          87.26,
+          89.82
+        ],
+        "accuracy": 88.45
+      }
+    }
+  },
+  "sentence_types": {
+    "setting_G": {
+      "gold_counts": {
+        "vso": 573,
+        "svo": 52,
+        "kana_copula": 56,
+        "non_verb": 228
+      },
+      "vso_accuracy": 92.84,
+      "vso_ci_95": [
+        90.75,
+        94.76
+      ],
+      "svo_accuracy_scored_separately": 71.15,
+      "svo_ci_95": [
+        57.69,
+        82.69
+      ],
+      "kana_copula_accuracy": 100.0,
+      "kana_copula_ci_95": [
+        100.0,
+        100.0
+      ],
+      "non_verb_accuracy": 96.49,
+      "non_verb_ci_95": [
+        93.86,
+        98.68
+      ],
+      "overall_classical_accuracy": 92.96,
+      "overall_classical_ci_95": [
+        91.31,
+        94.72
+      ],
+      "overall_ud_root_accuracy": 92.85,
+      "overall_ud_root_ci_95": [
+        91.09,
+        94.5
+      ]
+    },
+    "setting_C": {
+      "gold_counts": {
+        "vso": 573,
+        "svo": 52,
+        "kana_copula": 56,
+        "non_verb": 228
+      },
+      "vso_accuracy": 90.58,
+      "vso_ci_95": [
+        87.96,
+        92.84
+      ],
+      "svo_accuracy_scored_separately": 80.77,
+      "svo_ci_95": [
+        69.23,
+        90.38
+      ],
+      "kana_copula_accuracy": 100.0,
+      "kana_copula_ci_95": [
+        100.0,
+        100.0
+      ],
+      "non_verb_accuracy": 88.16,
+      "non_verb_ci_95": [
+        83.77,
+        92.54
+      ],
+      "overall_classical_accuracy": 89.99,
+      "overall_classical_ci_95": [
+        88.01,
+        91.97
+      ],
+      "overall_ud_root_accuracy": 89.22,
+      "overall_ud_root_ci_95": [
+        87.02,
+        91.2
+      ]
+    }
+  },
+  "embedded_verbal_clauses": {
+    "setting_G": {
+      "total_clauses": 2676,
+      "embedded_verbal_clauses": 314,
+      "embedded_verbal_share_pct": 11.73,
+      "pure_verbal_clauses": 1740,
+      "verbless_nominal_clauses": 461,
+      "kana_nominal_clauses": 67,
+      "inna_nominal_clauses": 94
+    },
+    "setting_C": {
+      "total_clauses": 2676,
+      "embedded_verbal_clauses": 327,
+      "embedded_verbal_share_pct": 12.22,
+      "pure_verbal_clauses": 1711,
+      "verbless_nominal_clauses": 445,
+      "kana_nominal_clauses": 74,
+      "inna_nominal_clauses": 119
+    }
+  },
+  "resources": {
+    "elapsed_seconds": 1.06,
+    "sentences_per_second": 1709.1,
+    "peak_ram_mb": 703.43,
+    "ram_budget_mb": 3584.0,
+    "under_budget": true
+  }
+}

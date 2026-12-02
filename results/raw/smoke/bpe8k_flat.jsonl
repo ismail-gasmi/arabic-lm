@@ -1,0 +1,6 @@
+{"step": 1, "words_seen": 2048, "train_loss": 8.9994, "dev_bpc": 3.7727, "unseen_bpw": 43.7346, "words_per_sec": 51.9, "peak_ram_mb": 1750.1, "elapsed_sec": 39.5}
+{"step": 200, "words_seen": 409600, "train_loss": 7.3892, "dev_bpc": 3.1026, "unseen_bpw": 36.7133, "words_per_sec": 1500.4, "peak_ram_mb": 2294.9, "elapsed_sec": 273.0}
+{"step": 400, "words_seen": 819200, "train_loss": 6.4347, "dev_bpc": 2.747, "unseen_bpw": 39.0016, "words_per_sec": 1650.8, "peak_ram_mb": 2294.9, "elapsed_sec": 496.2}
+{"step": 600, "words_seen": 1228800, "train_loss": 5.9712, "dev_bpc": 2.5748, "unseen_bpw": 39.7517, "words_per_sec": 1707.9, "peak_ram_mb": 2294.9, "elapsed_sec": 719.5}
+{"step": 800, "words_seen": 1638400, "train_loss": 5.7232, "dev_bpc": 2.4936, "unseen_bpw": 41.4946, "words_per_sec": 1735.2, "peak_ram_mb": 2442.9, "elapsed_sec": 944.2}
+{"step": 977, "words_seen": 2000896, "train_loss": 5.6212, "dev_bpc": 2.4774, "unseen_bpw": 42.2545, "words_per_sec": 1738.0, "peak_ram_mb": 2442.9, "elapsed_sec": 1151.2}

@@ -1,0 +1,56 @@
+[
+  {
+    "arm": "bpe8k_flat",
+    "checkpoint": "projects/arabic-lm/results/checkpoints/smoke5m/bpe8k_flat/checkpoint_latest.pt",
+    "results": {
+      "group_i_root_and_pattern_seen": {
+        "bpw": 37.0187,
+        "count": 42
+      },
+      "group_ii_root_unseen": {
+        "bpw": 0.0,
+        "count": 0
+      },
+      "group_iii_fallback": {
+        "bpw": 39.8978,
+        "count": 183
+      }
+    }
+  },
+  {
+    "arm": "rp_pooled",
+    "checkpoint": "projects/arabic-lm/results/checkpoints/smoke5m/rp_pooled/checkpoint_latest.pt",
+    "results": {
+      "group_i_root_and_pattern_seen": {
+        "bpw": 28.1557,
+        "count": 42
+      },
+      "group_ii_root_unseen": {
+        "bpw": 0.0,
+        "count": 0
+      },
+      "group_iii_fallback": {
+        "bpw": 31.5665,
+        "count": 183
+      }
+    }
+  },
+  {
+    "arm": "bpe8k_pooled",
+    "checkpoint": "projects/arabic-lm/results/checkpoints/smoke5m/bpe8k_pooled/checkpoint_latest.pt",
+    "results": {
+      "group_i_root_and_pattern_seen": {
+        "bpw": 28.0657,
+        "count": 42
+      },
+      "group_ii_root_unseen": {
+        "bpw": 0.0,
+        "count": 0
+      },
+      "group_iii_fallback": {
+        "bpw": 32.8192,
+        "count": 183
+      }
+    }
+  }
+]

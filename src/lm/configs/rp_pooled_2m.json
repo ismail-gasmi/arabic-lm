@@ -1,0 +1,17 @@
+{
+  "arm": "rp_pooled_2m",
+  "model_type": "pooled",
+  "tokenizer_type": "rp",
+  "tokenizer_path": "projects/arabic-lm/data/tokenizers/rp_tokenizer",
+  "d_model": 176,
+  "n_layers": 4,
+  "n_heads": 4,
+  "vocab_size": 9072,
+  "max_tokens_per_word": 8,
+  "n_local_layers": 1,
+  "dropout": 0.0,
+  "learning_rate": 0.001,
+  "batch_size": 16,
+  "warmup_steps": 200,
+  "seed": 13
+}

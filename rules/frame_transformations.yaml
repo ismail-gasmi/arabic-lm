@@ -1,0 +1,75 @@
+# Classical Arabic Frame Transformation Rules (Task 13 Step W3)
+# Codifying structural clausal rewrites: verbal/nominal alternation, passivization,
+# nawasikh governance, modal negation, number agreement, and interrogative derivation.
+
+- id: transform_verbal_to_nominal
+  name: "Verbal to Nominal Clause Transformation (Taqdim al-Fa'il)"
+  arabic_name: "تحويل الجملة الفعلية إلى اسمية (تقديم الفاعل على فعله)"
+  source: "Sibawayh, Al-Kitab Vol 1 §11; Ibn Malik, Alfiyya (والأصل في الأخبار أن تؤخر); Ryding §4.2"
+  description: "When the agent (فاعل) is fronted before its governing verb, the clause becomes nominal (اسمية): the fronted noun becomes a topic (مبتدأ مرفوع), and the following verb clause forms the predicate (خبر جملة فعلية). Crucially, the verb must now agree with the subject in number and gender."
+
+- id: transform_nominal_to_verbal
+  name: "Nominal to Verbal Clause Transformation (Taqdim al-Fi'l)"
+  arabic_name: "تحويل الجملة الاسمية إلى فعلية (تقديم الفعل على مبتدئه)"
+  source: "Ibn Hisham, Awdah al-Masalik; Ryding §4.1; Wright Vol 2 §115"
+  description: "When the verb is placed before the subject noun, the clause becomes verbal (فعلية): the noun becomes an agent (فاعل مرفوع), and classical rules require the preceding verb to strictly remain singular (مفرد) regardless of subject duality or plurality."
+
+- id: transform_active_to_passive
+  name: "Passivization (Bina' lil-Majhul)"
+  arabic_name: "بناء الفعل للمجهول وإنابة المفعول به عن الفاعل"
+  source: "Sibawayh, Al-Kitab; Ibn Malik, Alfiyya (ينوب مفعول به عن فاعل فيما له كنيل خير نائل); Ryding §4.1.3"
+  description: "The agent (فاعل) is omitted; the direct object (مفعول به) is promoted to pro-agent (نائب فاعل) receiving nominative case (Nom); the verb stem shifts from active to passive vocalization (فُعِلَ in perfect, يُفْعَلُ in imperfect)."
+
+- id: transform_add_inna_sister
+  name: "Inna Affliction on Nominal Clauses"
+  arabic_name: "دخول إنّ وأخواتها على الجملة الاسمية"
+  source: "Ibn Malik, Alfiyya (لإن أن ليت لكن لعل كأن عكس ما لكان من عمل); Ryding §5.2"
+  description: "Prepending Inna or its sisters (أن، كأن، لكن، ليت، لعل) converts the topic (مبتدأ) into Ism Inna with accusative case (Acc), while the predicate (خبر) retains nominative case (Nom)."
+
+- id: transform_add_kana_sister
+  name: "Kana Affliction on Nominal Clauses"
+  arabic_name: "دخول كان وأخواتها على الجملة الاسمية"
+  source: "Ibn Malik, Alfiyya (ترفع كان المبتدا اسما والخبر تنصبه); Ryding §5.1"
+  description: "Prepending Kana or its sisters (أصبح، أضحى، أمسى، بات، ظل، صار، ليس) retains nominative case (Nom) on the topic (Ism Kana), while converting the predicate (خبر) into Khabar Kana with accusative case (Acc)."
+
+- id: transform_negation_lam
+  name: "Past Negation with Lam and Jussive"
+  arabic_name: "نفي الماضي بلم وجزم المضارع"
+  source: "Sibawayh, Al-Kitab; Ibn Hisham, Mughni al-Labib; Ryding §18.2"
+  description: "The jussive particle 'لم' is prepended to the imperfect verb, converting its temporal reference to the past and its morphological mood to jussive (مجزوم بالسكون أو حذف النون/العلة)."
+
+- id: transform_negation_lan
+  name: "Future Negation with Lan and Subjunctive"
+  arabic_name: "نفي المستقبل بلن ونصب المضارع"
+  source: "Sibawayh, Al-Kitab; Ibn Hisham, Qatr al-Nada §6; Ryding §18.3"
+  description: "The subjunctive particle 'لن' is prepended to the imperfect verb, asserting emphatic future negation and setting its morphological mood to subjunctive (منصوب بالفتحة أو حذف النون)."
+
+- id: transform_negation_ma
+  name: "Past Negation with Ma"
+  arabic_name: "نفي الفعل الماضي بما النافية"
+  source: "Ibn Malik, Alfiyya; Ryding §18.1"
+  description: "The negative particle 'ما' is prepended directly to the perfect verb without altering its indeclinable (mabni) state."
+
+- id: transform_negation_la
+  name: "General Present Negation with La"
+  arabic_name: "نفي المضارع بلا النافية غير العاملة"
+  source: "Ibn Hisham, Mughni al-Labib; Ryding §18.4"
+  description: "The negative particle 'لا' is prepended to the imperfect indicative verb without altering its indicative mood."
+
+- id: transform_number_inflection
+  name: "Subject Number Inflection and Agreement Propagation"
+  arabic_name: "تحويل العدد (إفراد، تثنية، جمع) ومطابقة المسند"
+  source: "Ibn Malik, Alfiyya (وجرد الفعل إذا ما أسندا لاثنين أو جمع كفاز الشهدا); Ryding §4.1, §4.2"
+  description: "Inflecting the subject between singular, dual, and plural. In verbal clauses, the verb strictly remains singular. In nominal clauses, the verbal or adjectival predicate must agree with the topic in number and gender."
+
+- id: transform_question_yes_no
+  name: "Yes/No Question Generation (Istifham bi-Hal / bi-al-Hamza)"
+  arabic_name: "توليد السؤال بنعم/لا باستخدام هل أو الهمزة"
+  source: "Sibawayh, Al-Kitab; Ryding §13.1"
+  description: "Prepending the interrogative particle 'هل' or 'أ' to the beginning of the clause without altering internal case governance."
+
+- id: transform_question_wh
+  name: "WH-Question Generation (Istifham bi-Asma' al-Istifham)"
+  arabic_name: "توليد أسئلة الاستخبار بأسماء الاستفهام وتصديرها"
+  source: "Ibn Hisham, Mughni al-Labib; Ryding §13.2"
+  description: "Target slot is replaced with its corresponding interrogative pronoun (من for agent/topic human; ماذا for direct object; أين for location; متى for time; لماذا for cause; كيف for manner), fronted to clause-initial position."

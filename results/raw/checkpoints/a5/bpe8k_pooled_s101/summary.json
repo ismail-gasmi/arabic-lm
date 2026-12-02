@@ -1,0 +1,15 @@
+{
+  "arm": "bpe8k_pooled_s101",
+  "total_params": 2091776,
+  "non_embedding_params": 1066624,
+  "words_seen": 5001216,
+  "wall_time_sec": 7578.66,
+  "peak_ram_mb": 2253.6,
+  "words_per_sec": 659.9,
+  "initial_dev_bpc": 7.0757,
+  "final_dev_bpc": 2.2667,
+  "bpc_decreased": "YES",
+  "unseen_dev_bpw": 32.8079,
+  "unseen_dev_bpw_method": "in_context_v2 (audit fix; see AUDIT.md)",
+  "seed": 101
+}

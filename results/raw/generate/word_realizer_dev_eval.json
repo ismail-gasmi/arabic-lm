@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "task": "Task 13 Step W1 (Word Realizer)",
+    "git_commit": "cb7eb09a3a6f9ebf657e36b767cf5d543d2284b1",
+    "eval_split": "PADT dev (UD_Arabic-PADT/ar_padt-ud-dev.conllu)",
+    "total_sentences": 909,
+    "total_tokens_evaluated": 30237,
+    "total_case_bearing_tokens": 20888,
+    "elapsed_seconds": 11.3
+  },
+  "method_shares": {
+    "camel_generator_count": 2175,
+    "camel_generator_share_pct": 7.19,
+    "rule_based_count": 28062,
+    "rule_based_share_pct": 92.81
+  },
+  "accuracy_metrics": {
+    "unvowelled_exact_match": {
+      "count": 27430,
+      "total": 30237,
+      "point_est_pct": 90.72,
+      "ci_95": [
+        90.31,
+        91.14
+      ]
+    },
+    "vowelled_normalized_exact_match": {
+      "count": 23963,
+      "total": 30237,
+      "point_est_pct": 79.25,
+      "ci_95": [
+        78.67,
+        79.79
+      ]
+    },
+    "vowelled_strict_exact_match": {
+      "count": 21694,
+      "total": 30237,
+      "point_est_pct": 71.75
+    },
+    "case_ending_alone_accuracy": {
+      "count": 17746,
+      "total": 20888,
+      "point_est_pct": 84.96,
+      "ci_95": [
+        84.44,
+        85.49
+      ]
+    }
+  },
+  "top_30_common_errors": [
+    {
+      "error_pattern": "[VOWEL] هُ -> هِ",
+      "count": 120,
+      "share_pct": 0.397
+    },
+    {
+      "error_pattern": "[CASE] case:[ُ] vs [ِ] on ه (PRON, Gen)",
+      "count": 120,
+      "share_pct": 0.397
+    },
+    {
+      "error_pattern": "[CASE] case:[] vs [ْ] on هم (PRON, Gen)",
+      "count": 104,
+      "share_pct": 0.344
+    },
+    {
+      "error_pattern": "[VOWEL] قَالَ -> قالَ",
+      "count": 74,
+      "share_pct": 0.245
+    },
+    {
+      "error_pattern": "[VOWEL] كَانَ -> كانَ",
+      "count": 62,
+      "share_pct": 0.205
+    },
+    {
+      "error_pattern": "[VOWEL] هِم -> هِمْ",
+      "count": 55,
+      "share_pct": 0.182
+    },
+    {
+      "error_pattern": "[VOWEL] هُم -> هِمْ",
+      "count": 49,
+      "share_pct": 0.162
+    },
+    {
+      "error_pattern": "[VOWEL] كَانَت -> كانَت",
+      "count": 39,
+      "share_pct": 0.129
+    },
+    {
+      "error_pattern": "[VOWEL] أَيِّ -> أَي",
+      "count": 30,
+      "share_pct": 0.099
+    },
+    {
+      "error_pattern": "[VOWEL] ذٰلِكَ -> ذٰلِك",
+      "count": 30,
+      "share_pct": 0.099
+    },
+    {
+      "error_pattern": "[VOWEL] اَلحَالِيِّ -> اَلحَالِي",
+      "count": 29,
+      "share_pct": 0.096
+    },
+    {
+      "error_pattern": "[VOWEL] اَلمِصرِيَّةِ -> اَلمِصرِيَةِ",
+      "count": 29,
+      "share_pct": 0.096
+    },
+    {
+      "error_pattern": "[CASE] case:[ِ] vs [] on الحالي (ADJ, Gen)",
+      "count": 29,
+      "share_pct": 0.096
+    },
+    {
+      "error_pattern": "[VOWEL] هُنَاكَ -> هُنَاك",
+      "count": 26,
+      "share_pct": 0.086
+    },
+    {
+      "error_pattern": "[CASE] case:[َ] vs [] on هناك (ADV, None)",
+      "count": 26,
+      "share_pct": 0.086
+    },
+    {
+      "error_pattern": "[VOWEL] هِيَ -> هُوَ",
+      "count": 25,
+      "share_pct": 0.083
+    },
+    {
+      "error_pattern": "[UNVOWEL] هي -> هو (gold: هي)",
+      "count": 25,
+      "share_pct": 0.083
+    },
+    {
+      "error_pattern": "[VOWEL] اَلدُّوَلِ -> اَلدَّولَةِينَ",
+      "count": 24,
+      "share_pct": 0.079
+    },
+    {
+      "error_pattern": "[VOWEL] اَلأُمَمِ -> اَلأُمَّةِينَ",
+      "count": 24,
+      "share_pct": 0.079
+    },
+    {
+      "error_pattern": "[CASE] case:[ِ] vs [َ] on الدول (NOUN, Gen)",
+      "count": 24,
+      "share_pct": 0.079
+    },
+    {
+      "error_pattern": "[UNVOWEL] الدول -> الدولةين (gold: الدول)",
+      "count": 24,
+      "share_pct": 0.079
+    },
+    {
+      "error_pattern": "[VOWEL] عَامًا -> عاماً",
+      "count": 23,
+      "share_pct": 0.076
+    },
+    {
+      "error_pattern": "[VOWEL] اَلوِلَايَاتِ -> اَلوِلَايَةِينَ",
+      "count": 23,
+      "share_pct": 0.076
+    },
+    {
+      "error_pattern": "[VOWEL] يُولِيُو -> يُولِيُوٍ",
+      "count": 23,
+      "share_pct": 0.076
+    },
+    {
+      "error_pattern": "[CASE] case:[] vs [ٍ] on يوليو (NOUN, Gen)",
+      "count": 23,
+      "share_pct": 0.076
+    },
+    {
+      "error_pattern": "[UNVOWEL] الولايات -> الولايةين (gold: الولايات)",
+      "count": 23,
+      "share_pct": 0.076
+    },
+    {
+      "error_pattern": "[UNVOWEL] الوزراء -> الوزيرين (gold: الوزراء)",
+      "count": 23,
+      "share_pct": 0.076
+    },
+    {
+      "error_pattern": "[VOWEL] اَلوُزَرَاءِ -> اَلوَزِيرِينَ",
+      "count": 22,
+      "share_pct": 0.073
+    },
+    {
+      "error_pattern": "[VOWEL] اَلفِلَسطِينِيَّةِ -> اَلفِلَسطِينِيَةِ",
+      "count": 22,
+      "share_pct": 0.073
+    },
+    {
+      "error_pattern": "[CASE] case:[ِ] vs [َ] on الوزراء (NOUN, Gen)",
+      "count": 22,
+      "share_pct": 0.073
+    }
+  ]
+}

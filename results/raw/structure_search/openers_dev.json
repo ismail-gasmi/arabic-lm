@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "task": "12-P2",
+    "title": "Task 12 P2 Clause Openers and Nawasikh Evaluation",
+    "date": "2026-11-16",
+    "dev_sentences": 909,
+    "peak_ram_mb": 707.77,
+    "rules_count": 24
+  },
+  "an_in_family_disambiguation": {
+    "total_occurrences": 583,
+    "correct_predictions": 514,
+    "accuracy": 0.8816,
+    "labels": [
+      "أَنَّ",
+      "أَن",
+      "إِنَّ",
+      "إِن"
+    ],
+    "confusion_matrix": {
+      "أَنَّ": {
+        "أَنَّ": 312,
+        "أَن": 2,
+        "إِنَّ": 37,
+        "إِن": 0
+      },
+      "أَن": {
+        "أَنَّ": 12,
+        "أَن": 113,
+        "إِنَّ": 0,
+        "إِن": 0
+      },
+      "إِنَّ": {
+        "أَنَّ": 16,
+        "أَن": 0,
+        "إِنَّ": 88,
+        "إِن": 0
+      },
+      "إِن": {
+        "أَنَّ": 0,
+        "أَن": 1,
+        "إِنَّ": 1,
+        "إِن": 1
+      }
+    }
+  },
+  "setting_G": {
+    "tp": 588,
+    "fp": 339,
+    "fn": 304,
+    "precision": 0.6343,
+    "precision_ci95": [
+      0.6034,
+      0.6656
+    ],
+    "recall": 0.6592,
+    "recall_ci95": [
+      0.6292,
+      0.6879
+    ],
+    "f1": 0.6465,
+    "f1_ci95": [
+      0.6215,
+      0.6706
+    ],
+    "tool_accuracy_when_detected": 0.9184,
+    "total_gold_openers": 892
+  },
+  "setting_C": {
+    "tp": 561,
+    "fp": 342,
+    "fn": 331,
+    "precision": 0.6213,
+    "precision_ci95": [
+      0.591,
+      0.6538
+    ],
+    "recall": 0.6289,
+    "recall_ci95": [
+      0.5954,
+      0.6587
+    ],
+    "f1": 0.6251,
+    "f1_ci95": [
+      0.5994,
+      0.6484
+    ],
+    "tool_accuracy_when_detected": 0.8752,
+    "total_gold_openers": 892
+  }
+}

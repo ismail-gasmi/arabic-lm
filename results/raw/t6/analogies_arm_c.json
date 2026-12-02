@@ -1,0 +1,73 @@
+{
+  "total_quads": 469,
+  "distinct_words": 129,
+  "top1_acc": 80.17,
+  "top5_acc": 88.27,
+  "mrr": 0.8394,
+  "mean_cos": 0.7687,
+  "by_relation": {
+    "verb_to_place": {
+      "count": 45,
+      "top1_acc": 84.44,
+      "top5_acc": 97.78,
+      "mrr": 0.9106,
+      "mean_cos": 0.8342
+    },
+    "verb_to_act_part": {
+      "count": 190,
+      "top1_acc": 77.37,
+      "top5_acc": 84.74,
+      "mrr": 0.8044,
+      "mean_cos": 0.7456
+    },
+    "verb_to_pass_part": {
+      "count": 66,
+      "top1_acc": 72.73,
+      "top5_acc": 80.3,
+      "mrr": 0.7663,
+      "mean_cos": 0.7357
+    },
+    "verb_to_masdar_ii": {
+      "count": 28,
+      "top1_acc": 96.43,
+      "top5_acc": 100.0,
+      "mrr": 0.9821,
+      "mean_cos": 0.8123
+    },
+    "adj_to_comparative": {
+      "count": 28,
+      "top1_acc": 71.43,
+      "top5_acc": 89.29,
+      "mrr": 0.7948,
+      "mean_cos": 0.7059
+    },
+    "verb_to_masdar_iv": {
+      "count": 28,
+      "top1_acc": 85.71,
+      "top5_acc": 100.0,
+      "mrr": 0.9107,
+      "mean_cos": 0.7892
+    },
+    "verb_to_form10": {
+      "count": 28,
+      "top1_acc": 82.14,
+      "top5_acc": 85.71,
+      "mrr": 0.8527,
+      "mean_cos": 0.7812
+    },
+    "act_to_pass_part": {
+      "count": 28,
+      "top1_acc": 78.57,
+      "top5_acc": 82.14,
+      "mrr": 0.8085,
+      "mean_cos": 0.8084
+    },
+    "verb_to_faeel": {
+      "count": 28,
+      "top1_acc": 96.43,
+      "top5_acc": 100.0,
+      "mrr": 0.9821,
+      "mean_cos": 0.8452
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "dev_wiki_200k": {
+    "total_words": 200000,
+    "num_windows": 5991,
+    "mean_words_per_window": 33.38,
+    "min_words": 3,
+    "max_words": 128,
+    "elapsed_sec": 0.15
+  },
+  "train_wiki_5M": {
+    "total_words": 5000000,
+    "num_windows": 190915,
+    "mean_words_per_window": 26.19,
+    "min_words": 1,
+    "max_words": 128,
+    "elapsed_sec": 3.89
+  }
+}

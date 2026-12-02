@@ -1,0 +1,316 @@
+{
+  "corpus_path": "/home/smello/ezmo/projects/arabic-lm/data/clean/tashkeela_clean.txt",
+  "total_tokens_evaluated": 1000000,
+  "unique_words_count": 110912,
+  "analyzed_tokens": 980961,
+  "analyzed_pct": 98.1,
+  "unmatched_tokens": 19039,
+  "unmatched_pct": 1.9,
+  "distinct_roots_found": 3702,
+  "distinct_patterns_found": 108609,
+  "root_coverage": {
+    "90.0%": 710,
+    "99.0%": 1999,
+    "99.9%": 3045
+  },
+  "pattern_coverage": {
+    "90.0%": 11323,
+    "99.0%": 58731,
+    "99.9%": 95487
+  },
+  "top_50_roots": [
+    {
+      "rank": 1,
+      "root": "NTWS",
+      "token_count": 47138.0
+    },
+    {
+      "rank": 2,
+      "root": "م.ن",
+      "token_count": 31011.5
+    },
+    {
+      "rank": 3,
+      "root": "ع.ل.#",
+      "token_count": 21106.2
+    },
+    {
+      "rank": 4,
+      "root": "ه",
+      "token_count": 20252.5
+    },
+    {
+      "rank": 5,
+      "root": "ق.#.ل",
+      "token_count": 19616.5
+    },
+    {
+      "rank": 6,
+      "root": "ف.#",
+      "token_count": 19606.7
+    },
+    {
+      "rank": 7,
+      "root": "#.ل.ه",
+      "token_count": 17253.9
+    },
+    {
+      "rank": 8,
+      "root": "#.#.ن",
+      "token_count": 15778.3
+    },
+    {
+      "rank": 9,
+      "root": "ل.#",
+      "token_count": 13630.3
+    },
+    {
+      "rank": 10,
+      "root": "#.ن.ن",
+      "token_count": 12192.5
+    },
+    {
+      "rank": 11,
+      "root": "#.#.ل",
+      "token_count": 11015.3
+    },
+    {
+      "rank": 12,
+      "root": "ك.#.ن",
+      "token_count": 10979.5
+    },
+    {
+      "rank": 13,
+      "root": "#.ل.#",
+      "token_count": 9929.9
+    },
+    {
+      "rank": 14,
+      "root": "م.#",
+      "token_count": 9849.7
+    },
+    {
+      "rank": 15,
+      "root": "س.ل.م",
+      "token_count": 8609.5
+    },
+    {
+      "rank": 16,
+      "root": "ل",
+      "token_count": 7042.3
+    },
+    {
+      "rank": 17,
+      "root": "#.ن",
+      "token_count": 6802.1
+    },
+    {
+      "rank": 18,
+      "root": "ع.ل.م",
+      "token_count": 6537.0
+    },
+    {
+      "rank": 19,
+      "root": "#.ل",
+      "token_count": 6275.2
+    },
+    {
+      "rank": 20,
+      "root": "#.ذ.#",
+      "token_count": 5311.0
+    },
+    {
+      "rank": 21,
+      "root": "ص.ل.#",
+      "token_count": 5184.5
+    },
+    {
+      "rank": 22,
+      "root": "ب.#.ن",
+      "token_count": 4643.7
+    },
+    {
+      "rank": 23,
+      "root": "ب",
+      "token_count": 4614.0
+    },
+    {
+      "rank": 24,
+      "root": "ج.م.ع",
+      "token_count": 4374.0
+    },
+    {
+      "rank": 25,
+      "root": "ع.ن.#",
+      "token_count": 4310.3
+    },
+    {
+      "rank": 26,
+      "root": "ر.#.#",
+      "token_count": 4278.4
+    },
+    {
+      "rank": 27,
+      "root": "ق.#.م",
+      "token_count": 4214.3
+    },
+    {
+      "rank": 28,
+      "root": "س.#.ل",
+      "token_count": 4151.8
+    },
+    {
+      "rank": 29,
+      "root": "#.#.م",
+      "token_count": 4087.1
+    },
+    {
+      "rank": 30,
+      "root": "ع.م.ل",
+      "token_count": 4066.0
+    },
+    {
+      "rank": 31,
+      "root": "ن.ف.س",
+      "token_count": 3960.0
+    },
+    {
+      "rank": 32,
+      "root": "#.#.#",
+      "token_count": 3938.3
+    },
+    {
+      "rank": 33,
+      "root": "#.م.ن",
+      "token_count": 3849.7
+    },
+    {
+      "rank": 34,
+      "root": "ح.ق.ق",
+      "token_count": 3742.8
+    },
+    {
+      "rank": 35,
+      "root": "ع.ن",
+      "token_count": 3641.8
+    },
+    {
+      "rank": 36,
+      "root": "ع.ل.ل",
+      "token_count": 3578.0
+    },
+    {
+      "rank": 37,
+      "root": "#.ن.س",
+      "token_count": 3543.8
+    },
+    {
+      "rank": 38,
+      "root": "ك.ل.ل",
+      "token_count": 3506.9
+    },
+    {
+      "rank": 39,
+      "root": "غ.#.ر",
+      "token_count": 3482.7
+    },
+    {
+      "rank": 40,
+      "root": "ر.س.ل",
+      "token_count": 3466.0
+    },
+    {
+      "rank": 41,
+      "root": "ذ.#",
+      "token_count": 3462.2
+    },
+    {
+      "rank": 42,
+      "root": "ش.#.#",
+      "token_count": 3448.9
+    },
+    {
+      "rank": 43,
+      "root": "#.ك.ل",
+      "token_count": 3382.7
+    },
+    {
+      "rank": 44,
+      "root": "ذ.ل.ل",
+      "token_count": 3343.3
+    },
+    {
+      "rank": 45,
+      "root": "مع",
+      "token_count": 3192.0
+    },
+    {
+      "rank": 46,
+      "root": "ق.د.د",
+      "token_count": 3086.5
+    },
+    {
+      "rank": 47,
+      "root": "ق.د",
+      "token_count": 3031.5
+    },
+    {
+      "rank": 48,
+      "root": "ع.ن.ن",
+      "token_count": 2919.3
+    },
+    {
+      "rank": 49,
+      "root": "ر.ب.ب",
+      "token_count": 2826.4
+    },
+    {
+      "rank": 50,
+      "root": "#.خ.ر",
+      "token_count": 2813.7
+    }
+  ],
+  "top_10_unmatched_words": [
+    {
+      "word": "كورنثوس",
+      "count": 310
+    },
+    {
+      "word": "هاهنا",
+      "count": 182
+    },
+    {
+      "word": "تاسوس",
+      "count": 153
+    },
+    {
+      "word": "كيولاشوجلو",
+      "count": 152
+    },
+    {
+      "word": "محمدا",
+      "count": 102
+    },
+    {
+      "word": "أفسس",
+      "count": 85
+    },
+    {
+      "word": "أستير",
+      "count": 84
+    },
+    {
+      "word": "تيموثاوس",
+      "count": 84
+    },
+    {
+      "word": "غلاطية",
+      "count": 66
+    },
+    {
+      "word": "أليشع",
+      "count": 55
+    }
+  ],
+  "wall_time_seconds": 77.57
+}

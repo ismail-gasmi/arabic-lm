@@ -1,0 +1,196 @@
+{
+  "timestamp": "2026-11-17 18:17:46",
+  "freeze_commit": "67a99d6f6ff4180a3356fd492f8ccdd0c0032b7a",
+  "dataset": "UD_Arabic-PADT_train_heldout4",
+  "slice": "[-3000:-2000]",
+  "num_sentences": 1000,
+  "total_tokens": 37715,
+  "first_sent_id": "ummah.20040705.0012:p2u1",
+  "last_sent_id": "ummah.20040809.0031:p20u1",
+  "elapsed_sec": 20.16,
+  "peak_ram_mb": 1223.45,
+  "setting_g": {
+    "baseline": {
+      "total_case_bearing": 20510,
+      "total_decided": 16949,
+      "total_correct": 15005,
+      "coverage_pct": 82.64,
+      "coverage_ci95": [
+        81.95,
+        83.31
+      ],
+      "accuracy_pct": 88.53,
+      "accuracy_ci95": [
+        87.89,
+        89.18
+      ],
+      "nom_acc": 56.81,
+      "acc_acc": 71.82,
+      "gen_acc": 97.92
+    },
+    "fix1a_drop_fail": {
+      "total_case_bearing": 20510,
+      "total_decided": 15282,
+      "total_correct": 14079,
+      "coverage_pct": 74.51,
+      "coverage_ci95": [
+        73.77,
+        75.25
+      ],
+      "accuracy_pct": 92.13,
+      "accuracy_ci95": [
+        91.56,
+        92.63
+      ],
+      "nom_acc": 58.33,
+      "acc_acc": 71.82,
+      "gen_acc": 97.92
+    },
+    "fix2_naat_gating": {
+      "total_case_bearing": 20510,
+      "total_decided": 16211,
+      "total_correct": 14517,
+      "coverage_pct": 79.04,
+      "coverage_ci95": [
+        78.34,
+        79.75
+      ],
+      "accuracy_pct": 89.55,
+      "accuracy_ci95": [
+        88.98,
+        90.12
+      ],
+      "nom_acc": 55.18,
+      "acc_acc": 72.04,
+      "gen_acc": 97.92
+    },
+    "combined_repaired": {
+      "total_case_bearing": 20510,
+      "total_decided": 14544,
+      "total_correct": 13591,
+      "coverage_pct": 70.91,
+      "coverage_ci95": [
+        70.11,
+        71.74
+      ],
+      "accuracy_pct": 93.45,
+      "accuracy_ci95": [
+        92.95,
+        93.92
+      ],
+      "nom_acc": 54.45,
+      "acc_acc": 72.04,
+      "gen_acc": 97.92
+    },
+    "tier_85pct": {
+      "total_case_bearing": 20510,
+      "total_decided": 9264,
+      "total_correct": 9094,
+      "coverage_pct": 45.17,
+      "coverage_ci95": [
+        44.37,
+        45.85
+      ],
+      "accuracy_pct": 98.16,
+      "accuracy_ci95": [
+        97.9,
+        98.43
+      ],
+      "nom_acc": 0.0,
+      "acc_acc": 0.0,
+      "gen_acc": 98.16
+    }
+  },
+  "setting_c": {
+    "baseline": {
+      "total_case_bearing": 20510,
+      "total_decided": 15602,
+      "total_correct": 13097,
+      "coverage_pct": 76.07,
+      "coverage_ci95": [
+        75.39,
+        76.71
+      ],
+      "accuracy_pct": 83.94,
+      "accuracy_ci95": [
+        83.23,
+        84.59
+      ],
+      "nom_acc": 51.04,
+      "acc_acc": 60.66,
+      "gen_acc": 93.92
+    },
+    "fix1a_drop_fail": {
+      "total_case_bearing": 20510,
+      "total_decided": 14236,
+      "total_correct": 12406,
+      "coverage_pct": 69.41,
+      "coverage_ci95": [
+        68.67,
+        70.08
+      ],
+      "accuracy_pct": 87.15,
+      "accuracy_ci95": [
+        86.47,
+        87.77
+      ],
+      "nom_acc": 51.63,
+      "acc_acc": 60.66,
+      "gen_acc": 93.92
+    },
+    "fix2_naat_gating": {
+      "total_case_bearing": 20510,
+      "total_decided": 15030,
+      "total_correct": 12766,
+      "coverage_pct": 73.28,
+      "coverage_ci95": [
+        72.61,
+        73.94
+      ],
+      "accuracy_pct": 84.94,
+      "accuracy_ci95": [
+        84.29,
+        85.56
+      ],
+      "nom_acc": 49.61,
+      "acc_acc": 61.54,
+      "gen_acc": 93.92
+    },
+    "combined_repaired": {
+      "total_case_bearing": 20510,
+      "total_decided": 13664,
+      "total_correct": 12075,
+      "coverage_pct": 66.62,
+      "coverage_ci95": [
+        65.89,
+        67.34
+      ],
+      "accuracy_pct": 88.37,
+      "accuracy_ci95": [
+        87.72,
+        88.96
+      ],
+      "nom_acc": 47.71,
+      "acc_acc": 61.54,
+      "gen_acc": 93.92
+    },
+    "tier_85pct": {
+      "total_case_bearing": 20510,
+      "total_decided": 9028,
+      "total_correct": 8521,
+      "coverage_pct": 44.02,
+      "coverage_ci95": [
+        43.36,
+        44.58
+      ],
+      "accuracy_pct": 94.38,
+      "accuracy_ci95": [
+        93.87,
+        94.93
+      ],
+      "nom_acc": 0.0,
+      "acc_acc": 0.0,
+      "gen_acc": 94.38
+    }
+  }
+}
