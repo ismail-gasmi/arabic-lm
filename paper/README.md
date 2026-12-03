@@ -1,8 +1,8 @@
 # Paper
 
-`main.tex` + `references.bib` + `figures/`, written for the NeurIPS 2023 style file (`neurips_2023.sty`,
+`main.tex` + `references.bib` + `fig2_scaling_dev_bpc.png`, written for the NeurIPS 2026 style file (`neurips_2026.sty`,
 unmodified). `main.pdf` is the compiled paper.
 
-To rebuild: put `neurips_2023.sty` (from https://neurips.cc/Conferences/2023/PaperInformation/StyleFiles)
-next to `main.tex`, then run `pdflatex main && bibtex main && pdflatex main && pdflatex main`, or compile it
+To rebuild with the `neurips_2026.sty` in this folder (the official NeurIPS style file), run
+`pdflatex main && bibtex main && pdflatex main && pdflatex main`, or compile it
 on Overleaf.

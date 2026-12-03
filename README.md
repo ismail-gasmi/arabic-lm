@@ -135,7 +135,7 @@ run from a checkout at that path.
 ## Repository layout
 ```
 README.md        this file
-paper/           the 4-page report: main.tex, references.bib, figures/, and the compiled main.pdf
+paper/           the 4-page report: main.tex, references.bib, the figure, the style file, and the compiled main.pdf
 results/         final tables (.md, .csv) and figures; results/raw/ holds the saved run outputs they come from
 slides/          the presentation (PDF)
 src/             all code; src/README.md says which file produces which table
