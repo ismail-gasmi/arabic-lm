@@ -38,7 +38,7 @@ def write_table(name, title, note, header, rows):
     md += ["| " + " | ".join(str(c) for c in r) + " |" for r in rows]
     (OUT / f"{name}.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     with open(OUT / f"{name}.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(header)
         w.writerows(rows)
     print("wrote", name)
