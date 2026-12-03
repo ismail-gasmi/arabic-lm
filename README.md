@@ -1,7 +1,7 @@
 # Roots, Not Pieces: Arabic Language Modeling Built on Root + Pattern Structure
 
 **Mohamed Ismail Gasmi** · COMP 560: Artificial Intelligence · Final project
-Slides: [`slides/How_Arabic_Builds_Meaning.pdf`](slides/How_Arabic_Builds_Meaning.pdf) · All tables and figures: [`results/`](results/README.md)
+**Paper:** [`paper/main.pdf`](paper/main.pdf) (LaTeX source in [`paper/`](paper/)) · **Slides:** [`slides/How_Arabic_Builds_Meaning.pdf`](slides/How_Arabic_Builds_Meaning.pdf) · **All tables and figures:** [`results/`](results/README.md)
 
 ## Abstract
 Standard language-model tokenizers (BPE) cut Arabic words into frequent character chunks, which usually
@@ -83,7 +83,7 @@ summed, and a one-layer local decoder spells the next word).
 - *Unseen words*: bits per word, in context, on dev words that never occur in the training text (for tables
   02-03, only those whose root and pattern are known: 2,684 occurrences). The same occurrences are scored for
   every model.
-- *Root × pattern minimal pairs*: 1,000 dev sentences; the model must prefer the real word over the same root
+- *Root × pattern minimal pairs*: 746 dev sentences, two comparisons each (1,492); the model must prefer the real word over the same root
   in a wrong pattern, or the same pattern with a wrong root.
 - *Grammar minimal pairs*: 1,800 treebank sentences with one rule broken (definite-article agreement, gender
   agreement, a verb after a preposition).
@@ -135,6 +135,7 @@ run from a checkout at that path.
 ## Repository layout
 ```
 README.md        this file
+paper/           the 4-page report: main.tex, references.bib, figures/, and the compiled main.pdf
 results/         final tables (.md, .csv) and figures; results/raw/ holds the saved run outputs they come from
 slides/          the presentation (PDF)
 src/             all code; src/README.md says which file produces which table
@@ -153,6 +154,12 @@ AI assistants contributed as co-authors of the engineering:
   ([`docs/AUDIT.md`](docs/AUDIT.md)).
 - **Nova**, a Gemini-based coding agent (Google): ran the experiments and wrote the first versions of most
   of the code in `src/`.
+
+**Code, data and models by others** (details and licenses in [`data/LICENSES.md`](data/LICENSES.md)):
+- [CAMeL Tools](https://github.com/CAMeL-Lab/camel_tools) (Obeid et al., 2020): morphological analysis behind the root + pattern tokenizer.
+- [PyTorch](https://pytorch.org) and Hugging Face [`tokenizers`](https://github.com/huggingface/tokenizers) (BPE training).
+- Arabic Wikipedia via [`amitness/wikipedia_ar`](https://huggingface.co/datasets/amitness/wikipedia_ar) (CC BY-SA); the Tashkeela corpus (GPLv2); the Fadel et al. (2019) diacritization benchmark; UD Arabic-PADT (CC BY-NC-SA 3.0); Quranic Arabic Corpus roots.
+- AraGPT2-base (Antoun et al., 2021), used only as a reference point in table 09.
 
 Every number in this README was checked against the saved result files. All experiments ran on an old
 laptop (Intel i5-5300U, 8 GB RAM, no GPU).

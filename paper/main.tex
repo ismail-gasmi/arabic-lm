@@ -1,0 +1,226 @@
+\documentclass{article}
+
+% NeurIPS 2023 style file (neurips_2023.sty), unmodified. The [preprint] option prints the author names.
+\usepackage[preprint]{neurips_2023}
+\makeatletter
+\renewcommand{\@noticestring}{COMP 560 (Artificial Intelligence) final project, Fall 2026.}
+\makeatother
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{graphicx}
+
+\title{Roots, Not Pieces: Root-and-Pattern Tokenization\\for Small Arabic Language Models}
+
+\author{%
+  Mohamed Ismail Gasmi\\
+  PID: 000000000\\  % TODO: replace with your PID
+  University of North Carolina at Chapel Hill\\
+  Code and data: \url{https://github.com/ismail-gasmi/arabic-lm}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Subword tokenizers such as byte-pair encoding (BPE) split Arabic words into frequent character chunks,
+which usually breaks the consonantal \emph{root} that carries a word's core meaning. We ask whether a small
+Arabic language model learns better when each word is instead tokenized the way Arabic grammar describes it:
+a root (\textit{k-t-b}, ``writing'') placed into a \emph{pattern} (\textit{C\=aCiC}, ``one who does it'',
+giving \textit{k\=atib}, ``writer''), plus attached clitics. We build a root-and-pattern tokenizer on top of the
+CAMeL Tools morphological analyzer and compare it with an 8k BPE tokenizer in ${\sim}$2M-parameter decoder
+models trained from scratch on identical 5M- and 10M-word samples of Arabic Wikipedia, with three seeds per
+setting. Root-and-pattern tokenization wins on every measure: 4\% lower dev bits per character
+(2.018 vs.\ 2.106), 13\% fewer bits on words never seen in training, and about 4 points higher accuracy on
+morphological and grammatical minimal pairs. The gap narrows only slightly at 10M words. We also test how
+far hand-written grammar rules go without learning: they assign the genitive case to 42\% of words at 97\%
+accuracy, but for full diacritization and for finding subjects and objects, small trained models clearly
+beat the rules.
+\end{abstract}
+
+\section{Introduction}
+Arabic morphology is largely non-concatenative \citep{mccarthy1981prosodic}: most content words combine a
+root of three consonants with a vowel-and-affix pattern (\textit{wazn}). The root \textit{k-t-b} yields
+\textit{kataba} ``he wrote'', \textit{k\=atib} ``writer'', \textit{maktab} ``office'' and \textit{makt\=ub}
+``written''; the pattern \textit{C\=aCiC} turns any root into ``the one who does it''. Words also carry
+clitics: \textit{wa-} ``and'', \textit{al-} ``the'', and pronoun suffixes. BPE \citep{sennrich2016neural}
+ignores this structure: in our dev data, an 8k BPE vocabulary keeps all root letters inside a single token
+for only 18\% of words. A model must then relearn, from co-occurrence alone, that hundreds of surface strings
+share one root.
+
+Our question is whether giving a small model the root and pattern \emph{as tokens} helps, and in particular
+whether it helps on words it has never seen, where a learned root and pattern can transfer. Small models and
+small data are where an inductive bias should matter most, and they fit our compute budget (one laptop CPU).
+Our contributions are: (1)~a root-and-pattern (RP) tokenizer with 99\% root integrity; (2)~a controlled,
+multi-seed comparison against BPE with equal training words and a pre-registered decision rule; and (3)~a
+test of explicit grammar rules against small trained models on case assignment, diacritization and
+grammatical roles.
+
+\section{Related work}
+\textbf{Tokenization and morphology.} BPE is the default subword method \citep{sennrich2016neural}, but
+unigram tokenization aligns better with morphology and can improve downstream results
+\citep{bostrom2020byte}. MorphBPE \citep{asgari2025morphbpe} constrains BPE merges to stay inside morpheme
+boundaries, including for Arabic. These methods still segment a word \emph{linearly}; our tokenizer instead
+separates the interleaved root and pattern, which no linear segmentation can do.
+\textbf{Arabic NLP.} CAMeL Tools \citep{obeid2020camel} provides in-context morphological analysis, which our
+tokenizer builds on. Pretrained Arabic models such as AraBERT \citep{antoun2020arabert} and AraGPT2
+\citep{antoun2021aragpt2} use standard subword vocabularies. For diacritization we use the benchmark of
+\citet{fadel2019arabic}, built from the Tashkeela corpus \citep{zerrouki2017tashkeela}.
+\textbf{Evaluation.} We compare models with different tokenizers in bits per character, which is
+tokenizer-independent \citep{mielke2019kind}, and use minimal pairs in the style of BLiMP
+\citep{warstadt2020blimp}.
+
+\section{Approach}
+\textbf{Tokenizer.} For every word, CAMeL Tools picks the most likely in-context analysis. The word becomes a
+short token sequence of proclitics, root, pattern and enclitics, e.g.\ \textit{wa-l-maktaba}
+``and the library'' $\rightarrow$ \texttt{[PRO:wa] [PRO:al] [R:k.t.b] [P:maCCaCa]}. The vocabulary
+(9,231 tokens) holds 3,800 roots, 2,881 patterns, clitics, 500 frequent particles kept whole, and 2,000
+fallback BPE pieces for the 8.8\% of words the analyzer cannot handle (mostly names and loanwords).
+Decoding is lossless (100\% round trip on dev). The RP tokenizer produces 2.35 tokens per word, vs.\ 2.01
+for the BPE-8k baseline.
+
+\textbf{Models.} Both tokenizers feed the same decoder-only transformer: 4 layers, width 128, 4 heads,
+RoPE \citep{su2021roformer}, SwiGLU \citep{shazeer2020glu}, tied embeddings, ${\sim}$2M parameters, trained
+for one epoch with AdamW \citep{loshchilov2019adamw} (learning rate $10^{-3}$, cosine decay). We also test a
+\emph{pooled} variant that reads one position per word (its tokens are summed) and spells the next word with
+a one-layer local decoder, in the style of MEGABYTE \citep{yu2023megabyte}.
+
+\textbf{Grammar rules and trained components.} Separately, we wrote a rule-based sentence reader from
+classical grammar: prepositions, construct phrases (\textit{i\d{d}\=afa}) and the definite-article rule
+assign genitive case, and clause and slot rules attempt nominative and accusative case. We compare these
+rules with small trained models: a character-level BiLSTM diacritizer and a BiLSTM role tagger.
+
+\section{Experiments}
+\textbf{Data.} Arabic Wikipedia, cleaned and split \emph{by document} 90/5/5, with duplicate lines removed
+across splits. Every model in a comparison trains on exactly the same first 5M (or 10M) words. Grammar
+evaluations use the UD Arabic-PADT treebank \citep{hajic2004padt,nivre2020universal}.
+
+\textbf{Metrics.} \emph{Dev bits/char}: total negative log-likelihood of the dev set over its character count.
+\emph{Unseen words}: in-context bits per word on the 2,684 dev occurrences of words absent from training
+whose root and pattern are known, scoring the same occurrences for every model. \emph{Root$\times$pattern
+pairs}: 746 dev sentences, each tested twice (1,492 comparisons): the model must prefer the real word over
+the same root in a wrong pattern, or the same pattern with a wrong root. \emph{Structure pairs}: 1,800 PADT
+sentences with one agreement rule broken (definiteness, gender, preposition followed by a verb).
+\textbf{Decision rule} (fixed before each run): a difference counts only if it exceeds twice the larger
+seed standard deviation and has the same sign on all three seeds.
+
+\begin{table}[t]
+\caption{Language models, mean $\pm$ sd over seeds 101--103. Lower is better for bits; higher for pairs.
+All models in a block saw the same training words. ``Grammar state'': the rule reader's state as extra
+input; ``grammar labels'': its labels as an auxiliary training target.}
+\label{tab:lm}
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llcccc}
+\toprule
+Words & Model & Bits/char & Unseen bits/word & R$\times$P pairs \% & Struct.\ pairs \% \\
+\midrule
+5M  & BPE-8k                   & 2.106 $\pm$ .003 & 29.93 $\pm$ .06 & 83.15 $\pm$ .48 & 88.02 $\pm$ .36 \\
+5M  & Root+pattern (RP)        & \textbf{2.018} $\pm$ .003 & \textbf{25.96} $\pm$ .06 & \textbf{87.22} $\pm$ .67 & \textbf{92.00} $\pm$ .55 \\
+5M  & RP + grammar state & 2.016 $\pm$ .003 & 25.95 $\pm$ .03 & 87.60 $\pm$ .75 & 92.72 $\pm$ .39 \\
+5M  & RP + grammar labels & 2.023 $\pm$ .002 & 25.98 $\pm$ .05 & 87.62 $\pm$ .19 & 93.00 $\pm$ .67 \\
+5M  & RP + both                & 2.013 $\pm$ .002 & 25.96 $\pm$ .03 & 87.78 $\pm$ .25 & 93.28 $\pm$ .51 \\
+\midrule
+10M & BPE-8k                   & 2.003 $\pm$ .005 & 29.24 $\pm$ .12 & 85.59 $\pm$ .80 & 91.04 $\pm$ .23 \\
+10M & Root+pattern (RP)        & \textbf{1.926} $\pm$ .004 & \textbf{25.36} $\pm$ .09 & \textbf{89.08} $\pm$ .71 & \textbf{93.70} $\pm$ .37 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.5\linewidth]{figures/fig2_scaling_dev_bpc.png}
+\caption{Dev bits per character at 5M and 10M training words (3 seeds each). RP stays ahead as data doubles;
+the gap shrinks from 0.088 to 0.077 bits/char.}
+\label{fig:scaling}
+\end{figure}
+
+\textbf{Root-and-pattern vs.\ BPE.} Table~\ref{tab:lm} shows RP ahead of BPE on all four metrics at both data
+sizes, by many times the seed spread, so every difference passes the decision rule. The largest relative
+gain is on unseen words ($-13\%$ bits), where a known root and pattern let the model generalize. Doubling
+the data narrows the gap only slightly (Figure~\ref{fig:scaling}). In an earlier run before our data
+pipeline was fixed (punctuation glued to words, training windows crossing sentence boundaries), flat RP and
+flat BPE tied on bits/char (2.188 vs.\ 2.193) while RP already led on unseen words and minimal pairs; the
+fixes improved both tokenizers, and RP more.
+
+\textbf{Reading one position per word.} Pooling each word's tokens into one position costs BPE 0.075
+bits/char (2.268 vs.\ 2.193) but costs RP nothing (2.189 vs.\ 2.188). A root and pattern summarize a word
+well; an arbitrary list of BPE pieces does not.
+
+\textbf{Grammar as model input.} Adding the rule reader's grammatical state as input, or its labels as an
+auxiliary target, changes bits/char and unseen-word scores by less than the seed noise. Only structure pairs
+rise, by up to 1.3 points (Table~\ref{tab:lm}): the tokenizer already carries most of the useful structure.
+
+\begin{table}[t]
+\caption{Hand-written grammar rules vs.\ small trained models. ``Plain text'' means word features come from
+CAMeL Tools, not gold annotation. DER: diacritic error rate on the Fadel et al.\ validation set, including the
+final case ending. Role accuracy on PADT dev, one seed.}
+\label{tab:rules}
+\centering
+\small
+\begin{tabular}{p{3.4cm}p{4.2cm}p{5.0cm}}
+\toprule
+Task & System & Result \\
+\midrule
+Genitive case (PADT test) & Rules, gold features & 42.8\% coverage, 99.2\% accuracy \\
+                          & Rules, plain text    & 41.6\% coverage, 96.6\% accuracy \\
+All three cases (1,000 held-out sent.) & Rules, plain text & 66.6\% coverage, 88.4\% accuracy (nom.\ 47.7, acc.\ 61.5, gen.\ 93.9) \\
+\midrule
+Diacritization (DER $\downarrow$) & CAMeL analyzer & 40.64\% \\
+  & Trained char BiLSTM (3 seeds) & \textbf{4.11 $\pm$ 0.07\%} \\
+  & BiLSTM, case endings overwritten by rules & 5.59\% \\
+\midrule
+Grammatical role per word & Rule reader & 44.8\% \\
+  & Trained BiLSTM tagger & \textbf{88.2\%} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Rules vs.\ learning.} Table~\ref{tab:rules} shows where rules work. Genitive case triggered by a
+preposition or a construct phrase is nearly deterministic, and the rules decide 42\% of case-bearing words
+at 96.6\% accuracy from plain text. Nominative and accusative depend on clause structure, and rule accuracy
+falls to 48\% and 62\%. A small trained diacritizer reaches 4.11\% DER, and overwriting its case endings with
+our high-precision rules made it worse (5.59\%). A trained tagger doubles the rule reader's role accuracy.
+We also trained a small word analyzer (word $\rightarrow$ root, pattern) on CAMeL's output: it reaches 89.7\%
+root accuracy on unseen word types and 76.6\% on the gold Quranic Arabic Corpus roots \citep{dukes2010qac},
+close to CAMeL's own 77.9\%.
+
+\textbf{Negative results.} Several ideas we tested found no support: meaning carried by single letters
+(a weak signal for one letter, not robust), ``trees'' of roots sharing two letters (no branch survived a
+false-discovery-rate correction), and building root embeddings from their letters (+0.10 bits/char,
+worse). Question answering over stored sentence structures retrieved the right sentence 89.7\% of the time,
+losing to plain word overlap (96.9\%) on our synthetic questions.
+
+\section{Limitations}
+Our models are tiny (${\sim}$2M parameters), trained on at most 10M words of one corpus on a CPU; we do not
+know whether the RP advantage survives at the scale of AraGPT2 (135M parameters, 1.44 bits/char on our
+dev text). The tokenizer depends on CAMeL Tools, whose analysis must run before the model and is wrong for
+some words. The tagger and word-analyzer results use a single seed, and the diacritization numbers are on
+the benchmark's validation split, not its test split. A mid-project audit found evaluation bugs (a biased
+unseen-word scorer, ignored random seeds, flawed minimal pairs); all numbers here were produced after those
+fixes, and earlier claims were re-run or withdrawn.
+
+\section{Conclusion}
+For small Arabic language models, tokenizing words into root and pattern is a simple, robust improvement
+over BPE: better compression, much better handling of unseen words, and better grammatical judgments, at
+equal data. Explicit grammar rules are precise but narrow; where the grammar depends on context, small
+trained models win.
+
+\paragraph{Acknowledgments.} AI coding assistants contributed to this project: Claude Code (Anthropic) for
+experiment planning, code review and the audit, and Nova, a Gemini-based coding agent (Google), which ran the
+experiments and wrote first versions of most of the code. Every reported number was checked against saved
+result files.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}
