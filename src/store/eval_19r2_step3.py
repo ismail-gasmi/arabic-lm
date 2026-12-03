@@ -1,5 +1,5 @@
 """
-Task 19R2 Step 3: Evaluation of Store with Rules R1-R10 on all PADT dev.
+Evaluation of Store with Rules R1-R10 on all PADT dev.
 
 Evaluates on ALL of PADT dev (909 sentences, 763 paragraphs):
 1. Event recall for every gold verb.
@@ -11,7 +11,6 @@ Evaluates on ALL of PADT dev (909 sentences, 763 paragraphs):
    - (B) Store v1 (Before) in Setting G and Setting C
    - (C) Store v2 with R1-R10 (After) in Setting G and Setting C
 4. Gate Check: Store precision >= Reader raw slot accuracy (the store loses nothing).
-5. Generates `reports/2026-11-24_19R2-3.md`.
 """
 
 from __future__ import annotations

@@ -1,6 +1,5 @@
 """
 Print Side-by-Side 5M Mean vs 10M Seed 101 vs 10M Seed 102 Table.
-Task 15 Step V4.
 """
 
 from __future__ import annotations

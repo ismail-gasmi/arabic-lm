@@ -1,5 +1,5 @@
 """
-Task 23R Step 2: Writing v2 Re-Run with Fixed Measures (Planner, 2026-11-25).
+Writing v2, re-run with fixed measures (length control, held-out rules).
 
 Implements:
 1. Length Control:

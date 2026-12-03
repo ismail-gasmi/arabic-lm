@@ -12,7 +12,6 @@ Evaluation Check and Expert Review Sheet Generator (Task 20 Step L3).
    - Percentage of easy cases (exactly one agreeing candidate)
    - Percentage of hard cases (multiple agreeing candidates)
    - Rule vs Classifier agreement rate on the hard cases
-5. Generates report `reports/2026-11-24_20-L3.md`.
 """
 
 from __future__ import annotations

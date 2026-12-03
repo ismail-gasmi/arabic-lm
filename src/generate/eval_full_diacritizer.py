@@ -1,5 +1,5 @@
 """
-Task 16 Step U2: Full Arabic Diacritizer Evaluation Suite (Fadel val).
+Full Arabic Diacritizer Evaluation Suite (Fadel val).
 
 Evaluates end-to-end full diacritization on the Fadel et al. (2019) Tashkeela validation set
 (2,500 sentences, 102,336 words) across three experimental conditions:
@@ -16,7 +16,6 @@ Computes standard Tashkeela metrics:
 
 Outputs:
   - projects/arabic-lm/results/generate/full_diacritizer_val_eval.json
-  - reports/2026-11-22_16-U2.md
 """
 
 from __future__ import annotations

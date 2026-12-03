@@ -1,5 +1,5 @@
 """
-Task 12R Step R5: One Look at Heldout4 (PADT train[-3000:-2000]).
+One Look at Heldout4 (PADT train[-3000:-2000]).
 
 Pre-registration Protocol:
 1. Frozen codebase commit hash read dynamically via git rev-parse HEAD.

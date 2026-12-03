@@ -1,5 +1,5 @@
 """
-Task 14 Step Q3: Case Endings on Tashkeela (Fadel val Benchmark).
+Case Endings on Tashkeela (Fadel val Benchmark).
 
 Evaluates the Q2 Hybrid Case Classifier on the Fadel et al. (2019) Tashkeela validation set:
   - Input: Fadel val set (2,500 sentences) with ALL harakat stripped (pure unvowelled text).
@@ -12,7 +12,6 @@ Evaluates the Q2 Hybrid Case Classifier on the Fadel et al. (2019) Tashkeela val
   - Compares directly against Task 12-P5 results (results/structure_search/cases_fadel_val.json).
   - Outputs:
       - results/structure_search/hybrid_cases_fadel_val.json
-      - reports/2026-11-20_14-Q3.md
 """
 
 from __future__ import annotations

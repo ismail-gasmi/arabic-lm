@@ -1,5 +1,5 @@
 """
-Task 10-E7: Compile the Layer Table and wrap-up findings.
+Compile the Layer Table and wrap-up findings.
 Generates projects/arabic-lm/results/structure_search/e7_layer_table.json dynamically
 from individual experiment result files (E1-E6, S3).
 """
@@ -297,7 +297,6 @@ def main():
             "task": "10-E7",
             "title": "Wrap-up: The 4-Layer Arabic Decision and Efficiency Hierarchy",
             "date": "2026-11-13",
-            "planner_task": "plans/tasks/10_arabic_structure_search.md",
         },
         "layer_table": layer_table,
         "recommendations_task_11": recommendations_task_11,

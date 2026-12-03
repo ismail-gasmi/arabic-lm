@@ -137,19 +137,25 @@ run from a checkout at that path.
 README.md        this file
 results/         final tables (.md, .csv) and figures; results/raw/ holds the saved run outputs they come from
 slides/          the presentation (PDF)
-src/             tokenizers, language models (src/lm), grammar rule engine (src/structure), evaluations
+src/             all code; src/README.md says which file produces which table
 rules/           the grammar rules as YAML files, each with a cited source
 tests/           unit tests (pytest)
 data/            licenses and small gold test sets (corpora not included)
-docs/            AUDIT.md (code audit), PLAN.md (full plan and history), ROADMAP.md
+docs/            AUDIT.md: the mid-project code audit and its fixes
 scripts/         make_results.py and run scripts
 ```
 
-## How the project was run
-Experiments ran on an old laptop (Intel i5-5300U, 8 GB RAM, no GPU). Planning, code review and the audit were
-done with AI coding assistants (Claude Code as planner and reviewer; a Gemini-based agent ran the jobs and
-wrote first-draft reports), with every reported number checked against saved result files.
-`docs/PLAN.md` records the full process.
+## Credits
+**Mohamed Ismail Gasmi**: research idea, the grammar procedure, rule and data review, and the presentation.
+
+AI assistants contributed as co-authors of the engineering:
+- **Claude Code** (Anthropic): experiment planning, code review, and the mid-project audit
+  ([`docs/AUDIT.md`](docs/AUDIT.md)).
+- **Nova**, a Gemini-based coding agent (Google): ran the experiments and wrote the first versions of most
+  of the code in `src/`.
+
+Every number in this README was checked against the saved result files. All experiments ran on an old
+laptop (Intel i5-5300U, 8 GB RAM, no GPU).
 
 ## References
 - Obeid et al. (2020). CAMeL Tools: An open source Python toolkit for Arabic NLP. LREC.

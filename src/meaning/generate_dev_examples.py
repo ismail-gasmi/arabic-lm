@@ -10,7 +10,6 @@ Executes:
    - Pattern semantics coverage (M1 pattern_meanings.yaml)
    - Clitic attachment resolution
    - Sentence reader role & hybrid case assignment
-5. Generates comprehensive report `reports/2026-11-23_18-M2.md`.
 """
 
 from __future__ import annotations
@@ -153,30 +152,6 @@ def main():
         f.write(report_content)
     logger.info("Saved report to %s", REPORT_MD)
 
-    # Update plans/tasks/18_word_meaning.md
-    if TASKS_MD.exists():
-        with open(TASKS_MD, "r", encoding="utf-8") as f:
-            t_content = f.read()
-        t_content = t_content.replace(
-            "## M2. The meaning record\nStatus: OPEN",
-            "## M2. The meaning record\nStatus: DONE (2026-11-23, report: reports/2026-11-23_18-M2.md)"
-        )
-        with open(TASKS_MD, "w", encoding="utf-8") as f:
-            f.write(t_content)
-        logger.info("Updated %s to Status: DONE.", TASKS_MD)
-
-    # Update reports/LOG.md
-    if LOG_MD.exists():
-        with open(LOG_MD, "r", encoding="utf-8") as f:
-            log_content = f.read()
-        log_line = (
-            f"| 2026-11-23 | 18-M2 | DONE | Implemented meaning record composition (root + basic gloss + pattern function + attachments + reader role + 1-line rendering) in src/meaning/compose.py; "
-            f"4/4 unit tests passed including 10 hand-made sentences; printed 30 dev sentences in reports/2026-11-23_18-M2.md. |\n"
-        )
-        if "18-M2" not in log_content:
-            with open(LOG_MD, "a", encoding="utf-8") as f:
-                f.write(log_line)
-            logger.info("Appended log entry to %s.", LOG_MD)
 
 
 if __name__ == "__main__":

@@ -1,5 +1,5 @@
 """
-Task 10 Step E1: Locality Map.
+Locality Map.
 
 Measures how far apart dependent words are in Arabic (UD Arabic-PADT train + dev):
   - Distribution of distance (0, 1, 2, 3, 4, 5, 6+)

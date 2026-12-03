@@ -1,5 +1,5 @@
 """
-Task 22 Step A2: Training Script for Small Word Analyzer.
+Training Script for Small Word Analyzer.
 Character-level BiLSTM with multi-task heads for:
 - Radicals r1, r2, r3 (Root)
 - Stem Pattern Classification

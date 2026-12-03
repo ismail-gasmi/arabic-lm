@@ -1,5 +1,5 @@
 """
-Task 24 Step T3: Comprehensive Evaluation of Trained Role Tagger on PADT Dev.
+Comprehensive Evaluation of Trained Role Tagger on PADT Dev.
 
 Evaluates 4 systems under Setting C (plain text, CAMeL MLE):
   (a) Rule reader alone (CaseAssigner + SlotFiller)

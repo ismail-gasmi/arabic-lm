@@ -1,14 +1,13 @@
-# Independent audit: Arabic LM (`projects/arabic-lm/`)
+# Independent audit: Arabic LM (``)
 
-*Auditor: Claude Code (arabic planner session), Nov 12, 2026. Branch `claude/audit`, based on
-`main` at `789d7ca`. Scope: the code in `projects/arabic-lm/`, the task files in `plans/tasks/`
-and the reports in `reports/`. I checked claims against the **code and the committed result
-files**, not against the reports.*
+*Mid-project code audit, Nov 12, 2026. Scope: the code, the experiment notes and the run reports at
+that point. Claims were checked against the **code and the committed result files**, not against the
+reports. Every number in the main README was produced after the fixes described here.*
 
 **What I could and couldn't check.** The corpora, tokenizers and model checkpoints (`*.pt`) are
-git-ignored and live only on EZMO, so I couldn't recompute any model number. Ismail asked me
-not to download anything or re-run on the laptop. So step 4 of the audit (a small re-run) was
-**not done**. Instead, the fixes on this branch make the re-run Nova does on EZMO a fair one.
+git-ignored and live only on the experiment machine, so I couldn't recompute any model number. No downloads or
+re-runs on the laptop were allowed. So step 4 of the audit (a small re-run) was
+**not done**. Instead, the fixes below make the later re-runs on the experiment machine fair ones.
 What I *did* re-run: the sound-intensity statistics (pure Python; the input is committed), and
 the new unit tests below.
 
@@ -50,7 +49,7 @@ language models
   src/lm/train.py      1 epoch over the first N words of train_wiki; every 200 steps: dev
                        bits/char + unseen-word bits/word → results/smoke*/<arm>.jsonl and
                        results/checkpoints/<arm>/summary.json
-  src/lm/configs/*.json one file per arm; scripts/overnight_03.sh, src/run_t3_scaling.sh run them
+  src/lm/configs/*.json one file per arm; runner scripts (run_*.py) run them
 
 evaluations of models
   src/lm/eval_lm.py          dev bits/char; (old) unseen bits/word
@@ -213,7 +212,7 @@ real seeds.
 | Dev bits/char: first token of each flat window is never scored, but its characters are counted | `lm/data.py` | Small bias *for* flat (~1 of ~280 tokens) |
 | Pooled words > 8 tokens are truncated in training and dev BPC, and never counted | `lm/data.py` (`truncated_words` is never logged) | Unknown-size bias *for* pooled |
 | RP tokenizer uses CAMeL's lexicon at encode time | `tok_rp.py` | Fine by design, but the comparison is "model + morphological analyzer" vs "model alone". Say so |
-| RAM above the 3.5 GB limit | rp_pooled 4.2-5.0 GB peak (`summary.json`) | Rule broken. EZMO may swap, which slows those arms |
+| RAM above the 3.5 GB limit | rp_pooled 4.2-5.0 GB peak (`summary.json`) | Rule broken. the experiment machine may swap, which slows those arms |
 | Log files are appended to, not replaced | e.g. first line of `rp_pooled_tree_s13.jsonl` is from an earlier run (unseen_bpw 0.0) | Plots can mix runs |
 | "Unit tests" that assert the hoped-for result | `tests/test_t4_results.py`, `test_h1_results.py`, `test_h2_h3_results.py`, `test_t2_results.py`, `test_robustness_results.py`, `test_letter_class_eval.py` | They read committed JSON and assert e.g. "dev BPC should improve upon baseline", "rho > 0.30". They test no code and would fail if the experiment came out the other way. Delete them or turn them into schema checks |
 | Reported numbers not in any file | 04-T5: "32.86 BPW vs 37.98 BPW" | Can't be traced; probably copied wrongly |
@@ -258,24 +257,24 @@ real seeds.
 
 ## 5. The 3 most important fixes
 
-1. **Re-score unseen words fairly, then re-run the comparison with real seeds.** *Done on this
-   branch:* `src/lm/unseen_scoring.py`, wired into `train.py` and `eval_unseen_types.py`.
-   - Nova should re-score the existing checkpoints on EZMO with `eval_unseen_types.py`, which now
+1. **Re-score unseen words fairly, then re-run the comparison with real seeds.** *Done in the
+   audit:* `src/lm/unseen_scoring.py`, wired into `train.py` and `eval_unseen_types.py`.
+   - Re-score the existing checkpoints with `eval_unseen_types.py`, which now
      writes per-occurrence bits and `bpw_common` (the mean over occurrences every arm scored), for
      bpe8k_flat, bpe8k_pooled and rp_pooled at 5M words.
    - Then train 3 seeds each.
    - Report rp_pooled vs bpe8k_pooled as *the* root + pattern result, and flat vs pooled separately.
-2. **Fix seeds and redo every "_s42" run.** *Done on this branch:* `src/lm/run_config.py`; the seed
+2. **Fix seeds and redo every "_s42" run.** *Done in the audit:* `src/lm/run_config.py`; the seed
    is now logged. Retract "zero seed variance". Re-run `rp_pooled_tree_s42` (and comp/free s42),
    and only then compare the tree arm with the baseline.
-3. **Rebuild the minimal-pair set, and get independent labels before any meaning claim.** *Not done
-   here; for a task.*
+3. **Rebuild the minimal-pair set, and get independent labels before any meaning claim.** *Left as
+   follow-up work.*
    - In `build_rp_pairs.py`, require the candidate pattern to have a slot for every radical, and
      re-analyze each distractor to confirm its root.
    - Drop items whose target is the sentence's first word.
    - Report type (c) separately, not in the overall average.
-   - Have Ismail check the 50-item sheet.
-   - For sound intensity: Ismail (or a published source) ranks the 41 groups **without seeing the
+   - Hand-check the 50-item sheet.
+   - For sound intensity: a native speaker (or a published source) ranks the 41 groups **without seeing the
      weights**. Until then, don't call H-intensity "confirmed".
 
 Also: delete or rewrite the result-asserting "tests" (§3.6); log truncated words and words seen;
@@ -283,7 +282,7 @@ keep pooled runs under 3.5 GB (smaller batch) or record that they ran over.
 
 ---
 
-## 6. Changes on branch `claude/audit` (no results files touched)
+## 6. Code changes made by the audit (no results files touched)
 
 | File | Change |
 |---|---|
@@ -297,4 +296,4 @@ keep pooled runs under 3.5 GB (smaller batch) or record that they ran over.
 
 **Test status.** The 13 torch-free tests pass on the laptop (run with a small runner, since pytest
 isn't installed there). **The 4 torch tests and the existing suite have not been run** (no torch
-on the laptop). Nova should run `pytest projects/arabic-lm/tests -q` on EZMO first and paste the output.
+on the laptop). The full suite was to be run on the experiment machine before any re-run.

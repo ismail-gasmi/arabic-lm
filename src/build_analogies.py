@@ -1,6 +1,5 @@
 """Morphological Analogy Benchmark Generator for Arabic.
 
-Task 04 - T6:
 Constructs a gold benchmark of analogy quadruplets (A : B :: C : D) across
 core Arabic non-concatenative derivational shifts:
 1. Verb to Active Participle (كتب:كاتب :: درس:دارس)

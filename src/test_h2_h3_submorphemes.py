@@ -1,6 +1,5 @@
 """Statistical tests for Hypotheses H2 (Permutation Families) and H3 (Two-Letter Nuclei).
 
-Task 05-T3:
 - H2: Evaluate semantic cohesion of anagrammatic root permutations (same 3 consonants, scrambled order)
   vs random pairs, vs OCP-matched pairs, vs in-place 2-of-3 letter pairs.
 - H3: Evaluate prefix nuclei (C1-C2) vs suffix nuclei (C2-C3) vs discontinuous shells (C1-C3).

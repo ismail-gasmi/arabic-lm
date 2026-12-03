@@ -1,6 +1,5 @@
 """Calculate the share of distinct vowelled stem patterns associated with weak roots.
 
-Task 03 - T1 Step 4:
 In Tashkeela census (1M words), what share of distinct vowelled stem patterns
 come from roots containing a weak radical (#, و, ي)?
 """

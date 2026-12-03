@@ -1,6 +1,6 @@
 """Extract unseen dev words (words in dev splits with freq >= 2 never seen in train).
 
-Task 03 - T3 / T4 requirement:
+requirement:
 Same recipe as T1 of Task 02, applied to dev instead of test.
 Saves results to projects/arabic-lm/results/unseen_words_dev.json.
 """

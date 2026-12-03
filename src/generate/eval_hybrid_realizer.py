@@ -1,5 +1,5 @@
 """
-Task 15 Step V2: Put the Hybrid Reader into the Writer and the Diacritizer.
+Put the Hybrid Reader into the Writer and the Diacritizer.
 
 Re-runs:
   1. Round Trip B on PADT dev (909 sentences):
@@ -17,7 +17,6 @@ Re-runs:
 
 Outputs:
   - projects/arabic-lm/results/generate/hybrid_realizer_dev_eval.json
-  - reports/2026-11-22_15-V2.md
 """
 
 from __future__ import annotations

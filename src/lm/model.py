@@ -1,6 +1,5 @@
 """GPT-style Decoder with RMSNorm, RoPE, SwiGLU MLP, and Tied Embeddings.
 
-Task 03 - T3:
 Clean, dependency-light PyTorch implementation.
 Supports:
 - Pre-norm architecture

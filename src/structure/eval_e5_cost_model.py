@@ -1,5 +1,5 @@
 """
-Task 10 Step E5: Cost Model — What Does Each Way of Cutting the Text Cost?
+Cost Model — What Does Each Way of Cutting the Text Cost?
 
 Evaluates 7 structural setups on UD Arabic-PADT dev (909 sentences) and on the
 first 200,000 words of dev_wiki (CAMeL features):

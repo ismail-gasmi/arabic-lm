@@ -8,7 +8,6 @@ Implements Task 15 V4:
   4. Evaluate rp_flat_v2_10m_s102 via eval_b2_suite.py.
   5. Invariant check: words_seen must be identical (10,000,000) in both summary.json files.
   6. Generate side-by-side comparison table (5M 3-seed mean, 10M s101, 10M s102, 10M 2-seed mean).
-  7. Updates reports/2026-11-22_15-V4.md and reports/LOG.md, then pushes to git.
 """
 
 from __future__ import annotations
@@ -289,29 +288,7 @@ def update_report_final(bpe_res: Dict[str, Any], rp_res: Dict[str, Any]) -> None
         f.write(new_content)
     logger.info("Updated %s with final comparison table.", REPORT_MD)
 
-    # Mark V4 DONE in plans/tasks/15_overnight_queue.md
-    if TASKS_MD.exists():
-        with open(TASKS_MD, "r", encoding="utf-8") as f:
-            tasks_content = f.read()
-        tasks_content = tasks_content.replace(
-            "## V4. 10M words, seed 102 (the long overnight job; start last)\nStatus: OPEN",
-            "## V4. 10M words, seed 102 (the long overnight job; start last)\nStatus: DONE (2026-11-22, report: reports/2026-11-22_15-V4.md)"
-        )
-        with open(TASKS_MD, "w", encoding="utf-8") as f:
-            f.write(tasks_content)
 
-    # Update reports/LOG.md
-    if LOG_MD.exists():
-        with open(LOG_MD, "r", encoding="utf-8") as f:
-            log_content = f.read()
-        log_line = (
-            f"| 2026-11-22 | 15-V4 | DONE | 10M words data-scaling seed 102 completed: BPE (dev BPC {bpe_ev.get('dev_bpc', 0.0):.4f}) "
-            f"vs RP (dev BPC {rp_ev.get('dev_bpc', 0.0):.4f}, gap {rp_ev.get('dev_bpc', 0.0) - bpe_ev.get('dev_bpc', 0.0):+.4f} bpc); "
-            f"both saw exactly {bpe_words:,} words; side-by-side table with seed 101 and 5M reference pushed; report reports/2026-11-22_15-V4.md. |\n"
-        )
-        if "15-V4" not in log_content:
-            with open(LOG_MD, "a", encoding="utf-8") as f:
-                f.write(log_line)
 
     git_checkpoint(
         f"Task 15 Step V4: Final results and table for 10M Seed 102",

@@ -7,7 +7,6 @@ Runs the 5 arms across 3 seeds (15 runs total) per Task 11 specifications:
 - Dev words: Exactly 200,000 words
 - Evaluates: Dev BPC, In-context Unseen BPW Group (i), Minimal Pairs v2 (a+b),
   Structure Pairs (g1, g2, g3, overall), Words/sec, ms/1000 words inference.
-- Commits and pushes progress after each arm and seed.
 """
 
 import argparse
@@ -472,22 +471,10 @@ def aggregate_and_finalize(report_path: Path) -> None:
                 f.write(t_content)
             logger.info("Updated Task 11 Step B2 status to DONE.")
 
-    # Append to reports/LOG.md
-    log_file = REPO_ROOT / "reports" / "LOG.md"
-    if log_file.exists():
-        today_str = datetime.date.today().isoformat()
-        log_line = f"| {today_str} | 11-B2 | DONE | Completed 5 arms x 3 seeds suite (15 runs): pre-registered metrics, decision rules, and structure comparisons. |\n"
-        with open(log_file, "r", encoding="utf-8") as f:
-            log_content = f.read()
-        if "11-B2" not in log_content:
-            with open(log_file, "a", encoding="utf-8") as f:
-                f.write(log_line)
-            logger.info("Appended 11-B2 completion line to %s", log_file)
-
     # Git commit and push final results
     git_commit_and_push(
         "Task 11 B2: Complete 5 arms x 3 seeds evaluation and decision rule analysis",
-        [report_path, task_file, log_file],
+        [report_path, task_file],
     )
 
 

@@ -6,7 +6,6 @@ Executes:
   2. Multi-slice training loop (slices < 3 hours with --resume) up to 8 hours budget.
   3. Peak RAM verification via /usr/bin/time -v (< 3,500 MB ceiling).
   4. Final evaluation on Fadel val.txt (DER & WER with/without case).
-  5. Update reports/2026-11-23_17-D1.md, plans/tasks/17_overnight_queue.md, and reports/LOG.md.
 """
 
 from __future__ import annotations
@@ -120,29 +119,7 @@ def update_report_final(val_metrics: Dict[str, Any], summary: Dict[str, Any], pe
         f.write(content)
     logger.info("Updated %s with empirical evaluation results.", REPORT_MD)
 
-    # Update plans/tasks/17_overnight_queue.md
-    if TASKS_MD.exists():
-        with open(TASKS_MD, "r", encoding="utf-8") as f:
-            t_content = f.read()
-        t_content = t_content.replace(
-            "## D1. Train a small character-level diacritizer (the long overnight job)\nStatus: OPEN",
-            "## D1. Train a small character-level diacritizer (the long overnight job)\nStatus: DONE (2026-11-23, report: reports/2026-11-23_17-D1.md)"
-        )
-        with open(TASKS_MD, "w", encoding="utf-8") as f:
-            f.write(t_content)
 
-    # Update reports/LOG.md
-    if LOG_MD.exists():
-        with open(LOG_MD, "r", encoding="utf-8") as f:
-            log_content = f.read()
-        log_line = (
-            f"| 2026-11-23 | 17-D1 | DONE | Trained character-level BiLSTM diacritizer (seed 101, {summary.get('epochs_completed', 0)} epochs, {summary.get('cum_elapsed_hours', 0.0):.2f}h) "
-            f"on Fadel train (50k lines); on Fadel val DER with case dropped to {der.get('with_case_exc_no_diac', 0.0):.2f}% (vs CAMeL 40.64%) "
-            f"and DER without case dropped to {der.get('without_case_exc_no_diac', 0.0):.2f}% (vs CAMeL 27.90%); peak RAM {peak_ram_mb:.1f} MB (< 3.5 GB ceiling); report reports/2026-11-23_17-D1.md. |\n"
-        )
-        if "17-D1" not in log_content:
-            with open(LOG_MD, "a", encoding="utf-8") as f:
-                f.write(log_line)
 
     git_checkpoint(
         f"Task 17 Step D1: Trained character diacritizer s101 (DER with case {der.get('with_case_exc_no_diac', 0.0):.2f}%)",

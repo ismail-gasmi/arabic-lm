@@ -1,6 +1,5 @@
 """Statistical tests for Letter-Class Permutation Families (H2) and Nuclei/Trees (H3/T1).
 
-Task 07-T2:
 Re-tests H2 and H3 with letters replaced by:
   1. Place of Articulation (Makharij, 7 classes)
   2. Rasm Dot Skeleton (9 archetypes + isolated)

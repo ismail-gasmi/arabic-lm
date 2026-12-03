@@ -1,5 +1,5 @@
 """
-Task 22 Step A1: Silver Label Extraction & Word-Type Dataset Splitting.
+Silver Label Extraction & Word-Type Dataset Splitting.
 
 1. Disambiguates v2 training text (train_wiki_5m_v2.txt) with CAMeL MLE in context.
 2. Extracts for each token:
@@ -10,7 +10,6 @@ Task 22 Step A1: Silver Label Extraction & Word-Type Dataset Splitting.
 3. Aggregates silver labels by unique word type (majority voting across occurrences).
 4. Splits word types: 90% train, 5% dev, 5% test (seed 13).
 5. Parses Quranic Arabic Corpus (QAC) gold roots as independent benchmark.
-6. Saves processed datasets and outputs metrics report reports/2026-11-24_22-A1.md.
 """
 
 from __future__ import annotations

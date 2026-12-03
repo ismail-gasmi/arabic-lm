@@ -1,15 +1,12 @@
 """
-Task 20R: Review & Rigorous Evaluation of Pronoun Linker (NOVA_RULES §7).
 
 Checks:
-1. Note added to reports/2026-11-24_20-L2.md regarding synthetic calibration of 10 hand-made cases.
 2. Re-run 20-L3 automatic proxies on rebuilt 19R2 stores (PADT dev + Wiki) and report hard/easy split & agreement shifts.
 3. Build automatic synthetic noun-to-pronoun replacement test on PADT dev:
    - Identify adjacent sentence pairs (s_i, s_{i+1}) with shared noun mentions.
    - Replace the second mention with grammatically agreeing pronoun.
    - Evaluate PronounLinker (Rule, Clf, Hybrid) on recovering the antecedent noun in s_i.
    - Report accuracy on easy vs hard, rules vs classifier.
-4. Generates reports/2026-11-24_20R.md.
 """
 
 from __future__ import annotations

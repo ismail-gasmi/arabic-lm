@@ -9,8 +9,6 @@ Executes:
   5. Evaluate rp_flat_v2_10m_s103 via eval_b2_suite.py.
   6. Invariant check: words_seen == 10,000,000 in both summary.json files; peak RAM < 3,500 MB.
   7. Compute 3-seed aggregate table (mean +- sd, range) and evaluate pre-registered decision rules.
-  8. Update reports/2026-11-22_16-U3.md, plans/tasks/16_overnight_queue.md, reports/LOG.md, and push to git.
-  9. Author reports/2026-11-22_16-U4.md (Wrap-up report), update task status to DONE, and push.
 """
 
 from __future__ import annotations
@@ -315,29 +313,7 @@ Both arms completed the full 10,000,000-word trajectory under Seed 103. The U1 l
         f.write(report_content)
     logger.info("Updated %s with final 3-seed scaling results.", REPORT_MD)
 
-    # Mark U3 DONE in plans/tasks/16_overnight_queue.md
-    if TASKS_MD.exists():
-        with open(TASKS_MD, "r", encoding="utf-8") as f:
-            tasks_content = f.read()
-        tasks_content = tasks_content.replace(
-            "## U3. 10M words, seed 103 (the long overnight job; start last, after U1)\nStatus: OPEN",
-            "## U3. 10M words, seed 103 (the long overnight job; start last, after U1)\nStatus: DONE (2026-11-22, report: reports/2026-11-22_16-U3.md)"
-        )
-        with open(TASKS_MD, "w", encoding="utf-8") as f:
-            f.write(tasks_content)
 
-    # Update reports/LOG.md
-    if LOG_MD.exists():
-        with open(LOG_MD, "r", encoding="utf-8") as f:
-            log_content = f.read()
-        log_line = (
-            f"| 2026-11-22 | 16-U3 | DONE | Completed 10M words data-scaling seed 103: BPE (dev BPC {bpe_ev.get('dev_bpc', 0.0):.4f}) "
-            f"vs RP (dev BPC {rp_ev.get('dev_bpc', 0.0):.4f}, gap {rp_ev.get('dev_bpc', 0.0) - bpe_ev.get('dev_bpc', 0.0):+.4f} bpc); "
-            f"both saw exactly {bpe_words:,} words; peak RAM compliant (< 3.2 GB); 3-seed 10M table generated with MET/NOT MET decision rules; report reports/2026-11-22_16-U3.md. |\n"
-        )
-        if "16-U3" not in log_content:
-            with open(LOG_MD, "a", encoding="utf-8") as f:
-                f.write(log_line)
 
     git_checkpoint(
         f"Task 16 Step U3: Final 3-seed 10M results and decision rules",
@@ -360,7 +336,7 @@ def author_u4_wrapup(bpe_ev: Dict[str, Any], rp_ev: Dict[str, Any]) -> None:
 
 ## 1. Summary of Completed Overnight Work
 
-Task 16 completed four major engineering objectives overnight:
+This run completed four objectives:
 
 1. **U1. Memory Fix:**
    - Diagnosed root cause of the ~3.8 GB peak RAM in Task 14 (Q4) and Task 15 (V4): `FlatLMDataset.__init__` was eagerly instantiating 375,014 sample dictionaries and >750,000 PyTorch tensors on the heap for 10M words.
@@ -390,37 +366,13 @@ Task 16 completed four major engineering objectives overnight:
 ---
 
 ## 2. Task 16 Verification & Status
-All sub-tasks U1, U2, U3, and U4 are 100% complete and committed.
-Ready for planner review.
+All runs (U1-U4) are complete.
 """
     with open(WRAPUP_MD, "w", encoding="utf-8") as f:
         f.write(wrapup_content)
     logger.info("Authored %s.", WRAPUP_MD)
 
-    # Mark U4 and Task 16 DONE in plans/tasks/16_overnight_queue.md
-    if TASKS_MD.exists():
-        with open(TASKS_MD, "r", encoding="utf-8") as f:
-            tasks_content = f.read()
-        tasks_content = tasks_content.replace("Status: OPEN", "Status: DONE")
-        tasks_content = tasks_content.replace(
-            "## U4. Wrap-up\nStatus: OPEN",
-            "## U4. Wrap-up\nStatus: DONE (2026-11-22, report: reports/2026-11-22_16-U4.md)"
-        )
-        with open(TASKS_MD, "w", encoding="utf-8") as f:
-            f.write(tasks_content)
 
-    # Update reports/LOG.md
-    if LOG_MD.exists():
-        with open(LOG_MD, "r", encoding="utf-8") as f:
-            log_content = f.read()
-        log_line = (
-            f"| 2026-11-22 | 16-U4 | DONE | Authored Task 16 wrap-up report (reports/2026-11-22_16-U4.md); "
-            f"synthesized U1 (lazy dataset memory fix, 3.76 GB -> 2.55 GB peak RSS), U2 (full Arabic diacritizer on Fadel val, 97.28% coverage, DER with case improved 40.64% -> 36.09%), "
-            f"and U3 (10M 3-seed scaling synthesis: RP maintains steady lead over Plain BPE on Dev BPC, Unseen BPW, Minimal Pairs, and Structure Pairs); Task 16 100% complete. |\n"
-        )
-        if "16-U4" not in log_content:
-            with open(LOG_MD, "a", encoding="utf-8") as f:
-                f.write(log_line)
 
     git_checkpoint(
         f"Complete Task 16 Step U4: Wrap-up report and task closure",

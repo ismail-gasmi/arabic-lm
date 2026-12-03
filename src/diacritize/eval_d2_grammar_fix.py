@@ -1,5 +1,5 @@
 """
-Task 17 Step D2: Does Grammar Structure Fix the Neural Diacritizer's Case Endings?
+Does Grammar Structure Fix the Neural Diacritizer's Case Endings?
 
 Evaluates on Fadel val (2,500 sentences, 102,479 words) across four conditions:
   1. D1 model alone.
@@ -379,7 +379,7 @@ def evaluate_d2_grammar_fix(args: argparse.Namespace) -> Dict[str, Any]:
 
 
 def update_report_d2(res: Dict[str, Any]) -> None:
-    """Updates reports/2026-11-23_17-D2.md, plans/tasks/17_overnight_queue.md, and LOG.md."""
+    """Writes the D2 report."""
     rows = res["rows"]
     r1 = rows["row_1_model_alone"]
     r2 = rows["row_2_hybrid_conf_0.9"]
@@ -463,30 +463,6 @@ On the subset of **{acc['disagreement_count']:,} words** ({acc['disagreement_pct
         f.write(content)
     logger.info("Authored %s with Step D2 results.", REPORT_MD)
 
-    # Mark D2 DONE in plans/tasks/17_overnight_queue.md
-    if TASKS_MD.exists():
-        with open(TASKS_MD, "r", encoding="utf-8") as f:
-            t_content = f.read()
-        t_content = t_content.replace(
-            "## D2. Does the grammar fix the model's case endings?\nStatus: OPEN",
-            "## D2. Does the grammar fix the model's case endings?\nStatus: DONE (2026-11-23, report: reports/2026-11-23_17-D2.md)"
-        )
-        with open(TASKS_MD, "w", encoding="utf-8") as f:
-            f.write(t_content)
-
-    # Update LOG.md
-    if LOG_MD.exists():
-        with open(LOG_MD, "r", encoding="utf-8") as f:
-            l_content = f.read()
-        log_line = (
-            f"| 2026-11-23 | 17-D2 | DONE | Evaluated grammar case ending fixes on top of trained D1 neural diacritizer across 4 rows on Fadel val; "
-            f"Row 1 (model alone DER {r1['der']['with_case_exc_no_diac']:.2f}%) vs Row 2 (conf>=0.9: {r2['der']['with_case_exc_no_diac']:.2f}%) "
-            f"vs Row 3 (conf>=0.7: {r3['der']['with_case_exc_no_diac']:.2f}%) vs Row 4 (rules >=85%: {r4['der']['with_case_exc_no_diac']:.2f}%); "
-            f"disagreement breakdown: model {acc['model_acc_in_disagreement_pct']:.2f}% vs reader {acc['reader_acc_in_disagreement_pct']:.2f}%; report reports/2026-11-23_17-D2.md. |\n"
-        )
-        if "17-D2" not in l_content:
-            with open(LOG_MD, "a", encoding="utf-8") as f:
-                f.write(log_line)
 
 
 def main():

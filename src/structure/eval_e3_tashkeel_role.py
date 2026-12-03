@@ -1,5 +1,5 @@
 """
-Task 10 Step E3: Tashkīl ↔ Role Information Analysis.
+Tashkīl ↔ Role Information Analysis.
 
 Computes:
   1. Information theory in bits on PADT gold (train + dev: 254,120 words):

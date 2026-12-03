@@ -1,5 +1,5 @@
 """
-Task 23R Step 1: Checker False Positives on PADT Dev and Human Continuations.
+Checker False Positives on PADT Dev and Human Continuations.
 Measures hard-violation flags per 1,000 words across the four rule types:
   1. prep_verb: Preposition + finite verb
   2. lam_lan_non_imp: لم / لن + non-imperfect verb

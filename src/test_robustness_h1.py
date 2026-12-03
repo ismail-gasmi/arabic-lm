@@ -1,4 +1,4 @@
-"""Task 06-T1: Robustness Stress-Testing of Arabic Letter Meaning Signals (خ and ق).
+"""Robustness Stress-Testing of Arabic Letter Meaning Signals (خ and ق).
 
 Stress tests:
 1. Leave-one-family-out (LOFO): Drop top 10 most frequent roots and derivatives.

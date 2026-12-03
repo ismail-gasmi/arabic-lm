@@ -1,5 +1,5 @@
 """
-Task 10 Step E6: Is a وزن a transformation? (Offset vs Matrix, Held-Out Roots)
+Is a وزن a transformation? (Offset vs Matrix, Held-Out Roots)
 
 Tests Ismail's morphological hypothesis:
   Does every pattern (فاعل، مفعول، استفعل…) transform a root's vector

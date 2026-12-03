@@ -1,5 +1,5 @@
 """
-Task 19R2 Step 1: Baseline Measurement Before Changes.
+Baseline Measurement Before Changes.
 
 Evaluates on ALL of PADT dev (909 sentences, 763 paragraphs):
 1. Event recall for every gold verb (UD `VERB` + `cop` / `AUX`).
@@ -11,7 +11,6 @@ Evaluates on ALL of PADT dev (909 sentences, 763 paragraphs):
    - (B) Store v1 records (current baseline) in Setting G and Setting C
 4. Missing events census (counts categorized by cause).
 5. Detailed tracing of 30 failure cases across reader -> frame -> store.
-6. Generates `reports/2026-11-24_19R2-1.md`.
 """
 
 from __future__ import annotations
@@ -414,7 +413,7 @@ def run_baseline_evaluation():
 
 ## 1. Executive Summary: The Loss Between Reader and Store
 
-Step 1 quantitatively confirms the diagnosis in `plans/tasks/19R2_store_roles_fix.md`:
+Step 1 confirms the diagnosis quantitatively:
 1. **Severe Degradation from Reader to Store:**
    - Reader's raw slot filling achieves **{rc_d['head']['p']:.1f}% doer precision** and **{rc_r['head']['p']:.1f}% receiver precision** under CAMeL features.
    - However, when converted into Store v1 records, doer precision collapses to **{sc_d['head']['p']:.1f}%** and receiver precision collapses to **{sc_r['head']['p']:.1f}%**.

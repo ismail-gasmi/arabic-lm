@@ -7,7 +7,6 @@ Training and Evaluation of Arabic Pronoun Linker (Task 20 Step L2).
 3. Evaluates feature weights and verifies alignment with linguistic heuristics
    (e.g. positive weight on agreement, doer role, topic role; negative on distance).
 4. Evaluates Rule, Classifier, and Hybrid linkers on 10 hand-made gold paragraphs.
-5. Saves model artifact `models/pronoun_clf.pkl` and report `reports/2026-11-24_20-L2.md`.
 """
 
 from __future__ import annotations

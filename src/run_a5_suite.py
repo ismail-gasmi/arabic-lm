@@ -8,8 +8,6 @@ Runs the 4 arms across seeds 101, 102, 103 for exactly 5,001,216 words each:
 
 After each run completes:
 - Evaluates minimal pairs v2 on the final checkpoint.
-- Updates reports/2026-11-12_08-A5.md with metrics.
-- Commits and pushes progress to git.
 """
 
 import json

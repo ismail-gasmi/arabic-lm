@@ -1,5 +1,5 @@
 """
-Task 24 Step T2: Training Pipeline for Trained Role and Case Tagger.
+Training Pipeline for Trained Role and Case Tagger.
 
 Features:
 - Dual-head training: CrossEntropy on 12 syntactic roles + 4 syntactic cases.

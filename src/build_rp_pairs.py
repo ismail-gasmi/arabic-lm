@@ -1,6 +1,5 @@
 """Build Root x Pattern Minimal-Pair Evaluation Test (for H5).
 
-Task 03 - T8:
 - From dev_wiki, pick 1,000 sentences, each with one target word whose root and stem pattern
   are both in the RP v2 vocabulary (no two targets with the same root + pattern).
 - For each target, makes 3 distractors keeping the target's clitics:

@@ -12,7 +12,6 @@ Executes:
 3. Computes agreement rate per category and extracts 10 agreement + 10 disagreement examples each.
 4. Generates `data/gold/meaning_check_ismail.tsv`: 100 randomly sampled dev words
    with complete meaning records for Ismail's manual review.
-5. Produces report `reports/2026-11-23_18-M3.md`.
 """
 
 from __future__ import annotations
@@ -289,31 +288,6 @@ def main():
         f.write(report_text)
     logger.info("Report written to %s.", REPORT_MD)
 
-    # Update plans/tasks/18_word_meaning.md
-    if TASKS_MD.exists():
-        with open(TASKS_MD, "r", encoding="utf-8") as f:
-            t_content = f.read()
-        t_content = t_content.replace(
-            "## M3. Does the composed meaning match the dictionary?\nStatus: OPEN",
-            "## M3. Does the composed meaning match the dictionary?\nStatus: DONE (2026-11-23, report: reports/2026-11-23_18-M3.md)"
-        )
-        t_content = t_content.replace("Status: OPEN", "Status: DONE")
-        with open(TASKS_MD, "w", encoding="utf-8") as f:
-            f.write(t_content)
-        logger.info("Marked Task 18 as DONE in %s.", TASKS_MD)
-
-    # Update reports/LOG.md
-    if LOG_MD.exists():
-        with open(LOG_MD, "r", encoding="utf-8") as f:
-            log_content = f.read()
-        log_line = (
-            f"| 2026-11-23 | 18-M3 | DONE | Evaluated composed word meaning against CAMeL dictionary glosses on PADT dev treebank ({total_eval_tokens:,} evaluated tokens, {overall_rate:.2f}% keyword agreement); "
-            f"generated 10 agreement & 10 disagreement examples per class; created data/gold/meaning_check_ismail.tsv (100 random words); report reports/2026-11-23_18-M3.md. Task 18 COMPLETE. |\n"
-        )
-        if "18-M3" not in log_content:
-            with open(LOG_MD, "a", encoding="utf-8") as f:
-                f.write(log_line)
-            logger.info("Appended log entry to %s.", LOG_MD)
 
 
 if __name__ == "__main__":

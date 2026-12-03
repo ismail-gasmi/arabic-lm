@@ -1,5 +1,5 @@
 """
-Task 14 Step Q2: Hybrid Case Classifier for Nominative and Accusative.
+Hybrid Case Classifier for Nominative and Accusative.
 
 Implements Task 14 Q2:
   1. Error table on dev:

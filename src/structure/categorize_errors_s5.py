@@ -6,7 +6,6 @@ Combines:
   - 20 errors from S4 (Fadel et al. Tashkeela val)
 Outputs:
   - projects/arabic-lm/data/gold/structure_errors_ismail.tsv (50 errors formatted for Ismail)
-  - reports category summary counts for reports/2026-11-13_09-S5.md
 """
 
 import csv

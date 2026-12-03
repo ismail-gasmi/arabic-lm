@@ -565,7 +565,7 @@ We evaluated our standalone character-level Small Word Analyzer (BiLSTM, 2.93M p
 
 ## 3. Pre-Registered Subsets Evaluation
 
-Per planner pre-registration (2026-11-25):
+Pre-registered before evaluation (2026-11-25):
 
 | Pre-Registered Test Subset | Subset Size ($N$) | Root Exact Match | Stem Pattern Acc | Clitic Seq Acc | Finding & Structural Interpretation |
 |---|---|---|---|---|---|
@@ -604,7 +604,7 @@ Measured on HP EliteBook dual-core i5 CPU (2 threads):
 1. **Generalization Beyond Stems:** On the 5,808 test words with completely unseen stems, the model achieves **{unseen_stem_metrics['root_exact_acc']:.2f}% root exact match** and **{unseen_stem_metrics['pattern_acc']:.2f}% pattern accuracy**, proving the BiLSTM has learned compositional Arabic morphological rules rather than surface memorization.
 2. **Quranic Gold Zero-Shot Robustness:** On Classical Quranic words unseen in modern Wikipedia text, our model reaches **{qac_eval['non_overlap']['model_acc']:.2f}% root accuracy** (compared to CAMeL's {qac_eval['non_overlap']['camel_acc']:.2f}%), demonstrating high resilience to historical and stylistic shifts.
 3. **Throughput Win:** At **{throughput['model_batched_wps']:.1f} words/second**, our PyTorch model processes batches substantially faster than CAMeL's Python-wrapped database lookups, while running with 0 external dependencies under 1,040 MB RAM.
-4. **Integration Decision:** Per task instructions, replacing CAMeL inside the sentence reader is reserved as a later decision for the planner. Task 22 is now **fully complete**.
+4. **Integration:** replacing CAMeL inside the sentence reader is left as a later decision.
 """
 
     report_file = Path(args.report_path)

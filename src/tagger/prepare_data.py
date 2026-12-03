@@ -1,5 +1,5 @@
 """
-Task 24 Step T1: Data Preparation for Trained Role and Case Tagger.
+Data Preparation for Trained Role and Case Tagger.
 
 Extracts word-level features and gold labels from UD Arabic-PADT:
   - Train: ar_padt-ud-train.conllu slice [:-4000] (exactly 2,075 sentences)

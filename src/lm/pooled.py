@@ -1,6 +1,5 @@
 """Word-Pooled Language Model (MEGABYTE-style Hierarchical Decoder).
 
-Task 03 - T3 and Task 04 - T6:
 Word-pooled model with structured pattern representations:
 - Arm A: pattern = one free embedding (pattern_mode = "free").
 - Arm B: pattern = sum of learned FEATURE vectors (form, role, shift) + small residual (pattern_mode = "features").

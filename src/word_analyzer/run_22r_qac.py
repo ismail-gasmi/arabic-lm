@@ -1,5 +1,5 @@
 """
-Task 22R Step 1: Paired QAC Evaluation and Statistical Comparison.
+Paired QAC Evaluation and Statistical Comparison.
 Saves qac_predictions.tsv and updates eval_test.json with paired McNemar test and agreement metrics.
 """
 

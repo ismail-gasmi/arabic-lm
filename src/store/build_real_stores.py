@@ -14,7 +14,6 @@ Executes:
    - Links per 100 words
    - Share of clauses stored
    - Peak RAM footprint (< 3,500 MB ceiling)
-7. Generates report `reports/2026-11-23_19-S2.md`.
 """
 
 from __future__ import annotations
@@ -286,32 +285,6 @@ def main():
         f.write(report_text)
     logger.info("Report written to %s.", REPORT_MD)
 
-    # Update plans/tasks/19_store_v1.md
-    if TASKS_MD.exists():
-        with open(TASKS_MD, "r", encoding="utf-8") as f:
-            t_content = f.read()
-        t_content = t_content.replace(
-            "## S2. Build stores for real paragraphs\nStatus: OPEN",
-            "## S2. Build stores for real paragraphs\nStatus: DONE (2026-11-23, report: reports/2026-11-23_19-S2.md)"
-        )
-        with open(TASKS_MD, "w", encoding="utf-8") as f:
-            f.write(t_content)
-        logger.info("Updated %s to Status: DONE.", TASKS_MD)
-
-    # Update reports/LOG.md
-    if LOG_MD.exists():
-        with open(LOG_MD, "r", encoding="utf-8") as f:
-            log_content = f.read()
-        log_line = (
-            f"| 2026-11-23 | 19-S2 | DONE | Built real paragraph stores for PADT dev (763 paragraphs) and dev_wiki (5,773 articles, 200k words); "
-            f"verified partition invariant 100.0% (zero words dropped); density per 100 words: events {padt_events_per_100:.1f} (PADT) / {wiki_events_per_100:.1f} (Wiki), "
-            f"descriptions {padt_desc_per_100:.1f} / {wiki_desc_per_100:.1f}, entities {padt_ent_per_100:.1f} / {wiki_ent_per_100:.1f}, links {padt_links_per_100:.1f} / {wiki_links_per_100:.1f}; "
-            f"peak RAM {peak_ram:.1f} MB (< 3.5 GB ceiling); report reports/2026-11-23_19-S2.md. |\n"
-        )
-        if "19-S2" not in log_content:
-            with open(LOG_MD, "a", encoding="utf-8") as f:
-                f.write(log_line)
-            logger.info("Appended log entry to %s.", LOG_MD)
 
 
 if __name__ == "__main__":

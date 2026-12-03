@@ -1,5 +1,5 @@
 """
-Task 24 Step T2: Trained Role and Case Tagger Model Architecture.
+Trained Role and Case Tagger Model Architecture.
 
 Architecture:
 - Word-level input:

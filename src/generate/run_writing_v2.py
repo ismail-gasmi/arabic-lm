@@ -1,5 +1,5 @@
 """
-Task 23 Step W1: Writing v2 - Language Model Proposes, Sentence Reader Checks.
+Writing v2 - Language Model Proposes, Sentence Reader Checks.
 
 Protocol:
 - 1,000 dev prompts (first 10 words of dev sentences from data/splits/dev_wiki_200k_v2.txt).
@@ -16,7 +16,6 @@ Protocol:
 - Pre-registered decision rule: mean over 3 seeds, diff > 2 x larger sd, same sign on all seeds.
 - Extract 20 examples where reader's pick differs from model's pick.
 - Results saved to results/generate/writing_v2_results.json.
-- Report: reports/2026-11-25_23-W1.md.
 """
 
 from __future__ import annotations

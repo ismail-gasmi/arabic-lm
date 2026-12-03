@@ -22,7 +22,6 @@ Protocol:
   - Statistical Test: Does root+pattern beat BPE under pre-registered rule
     (difference > 2 sd, same sign across all 3 seeds)?
   - Results saved to results/generate/judge_lm_dev_eval.json.
-  - Report: reports/2026-11-20_13-W5.md.
 """
 
 from __future__ import annotations

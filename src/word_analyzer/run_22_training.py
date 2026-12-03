@@ -189,29 +189,10 @@ def run_slice(slice_hours: float, total_hours: float) -> bool:
                 peak_ram = s_data.get("peak_ram_mb", 1500.0)
                 generate_a2_report(s_data, history, peak_ram)
 
-                # Update plans/tasks/22_small_word_analyzer.md
-                if TASKS_MD.exists():
-                    with open(TASKS_MD, "r", encoding="utf-8") as f:
-                        t_content = f.read()
-                    t_content = t_content.replace(
-                        "## A2. Model (the training run)\nStatus: OPEN",
-                        "## A2. Model (the training run)\nStatus: DONE (2026-11-25, report: reports/2026-11-25_22-A2.md)"
-                    )
-                    with open(TASKS_MD, "w", encoding="utf-8") as f:
-                        f.write(t_content)
 
-                # Update LOG.md
                 best_loss = s_data.get("best_val_loss", 0.0)
-                best_epoch = min(history, key=lambda x: x.get("val_loss", float("inf"))) if history else {}
-                r_acc = best_epoch.get("root_exact_acc", 0.0)
-                p_acc = best_epoch.get("pattern_acc", 0.0)
-                c_acc = best_epoch.get("clitic_seq_acc", 0.0)
-                done_log_line = f"| {now_date} | 22-A2 | DONE | Trained 2-layer BiLSTM word analyzer on 229.4k word types ({s_data.get('cum_elapsed_hours', 0.0):.2f}h CPU, peak RAM {peak_ram:.1f} MB); val root exact acc {r_acc:.1f}%, pattern acc {p_acc:.1f}%, clitic seq acc {c_acc:.1f}%; report reports/2026-11-25_22-A2.md. |\n"
-                with open(LOG_MD, "a", encoding="utf-8") as f:
-                    f.write(done_log_line)
-
                 git_checkpoint(
-                    f"Task 22 Step A2: Complete training (Val loss {best_loss:.4f}, Root acc {r_acc:.1f}%)",
+                    f"Word analyzer: training complete (val loss {best_loss:.4f})",
                     [REPORT_MD, TASKS_MD, LOG_MD]
                 )
                 return True

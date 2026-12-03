@@ -7,7 +7,6 @@ Implements Task 14 Q4:
   3. Train rp_flat_v2_10m_s101 to exactly 10,000,000 words in < 3h slices with --resume (~6.2 hours).
   4. Evaluate rp_flat_v2_10m_s101 via eval_b2_suite.py.
   5. Invariant check: words_seen must be identical (10,000,000) in both summary.json files.
-  6. Updates reports/2026-11-20_14-Q4.md with 5M vs 10M comparison table.
   7. Peak RAM strictly monitored and kept below 3,500 MB.
 """
 

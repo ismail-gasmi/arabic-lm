@@ -6,7 +6,6 @@ Executes:
   2. Measures CPU time and RAM (< 3,500 MB ceiling via /usr/bin/time -v).
   3. Evaluates full Fadel val benchmark for each seed.
   4. Computes mean +- sd across Seeds 101, 102, 103.
-  5. Updates reports/2026-11-24_17R.md, plans/tasks/17R_review.md, and reports/LOG.md.
 """
 
 from __future__ import annotations
@@ -194,19 +193,6 @@ def update_17r_report_with_seeds(results: Dict[int, Dict[str, Any]]) -> None:
                 f.write(new_content)
             logger.info("Updated %s with multi-seed mean +- sd.", REPORT_MD)
 
-    # Update plans/tasks/17R_review.md
-    if TASKS_MD.exists():
-        with open(TASKS_MD, "r", encoding="utf-8") as f:
-            t_content = f.read()
-        t_content = t_content.replace("Status: OPEN", "Status: DONE (2026-11-24, report: reports/2026-11-24_17R.md)")
-        with open(TASKS_MD, "w", encoding="utf-8") as f:
-            f.write(t_content)
-
-    # Update reports/LOG.md
-    now_date = datetime.date.today().isoformat()
-    log_line = f"| {now_date} | 17R | DONE | Completed multi-seed evaluation (Seeds 101-103) for character diacritizer; Mean DER {mean_der_with:.2f} ± {sd_der_with:.2f}%; report reports/2026-11-24_17R.md. |\n"
-    with open(LOG_MD, "a", encoding="utf-8") as f:
-        f.write(log_line)
 
     git_checkpoint(
         f"Task 17R: Complete multi-seed evaluation (Mean DER {mean_der_with:.2f} +- {sd_der_with:.2f}%)",

@@ -1,6 +1,5 @@
 """
 Generate and format the comprehensive 3-seed 10M Scaling Table with Decision Rules.
-Task 16 Step U3.
 """
 
 from __future__ import annotations

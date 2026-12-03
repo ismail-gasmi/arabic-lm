@@ -1,6 +1,5 @@
 """Morphological Feature Table Generator for Arabic Stem Patterns.
 
-Task 04 - T6:
 Maps each stem pattern in RootPatternTokenizer vocabulary to:
 - Form (Form I-X, Quadriliteral, Nominal/Other)
 - Primary Semantic Role (Agent, Patient, Place/Time, Instrument, Verbal Noun,

@@ -230,7 +230,7 @@ def load_checkpoint(
 def train(args):
     stop_file = Path("/home/smello/ezmo/STOP_B2")
     if stop_file.exists():
-        logging.warning("STOP_B2 flag detected! Halting new train runs immediately as requested by planner.")
+        logging.warning("STOP_B2 flag detected! Halting new train runs immediately.")
         sys.exit(0)
 
     device = torch.device(args.device)

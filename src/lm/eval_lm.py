@@ -1,6 +1,5 @@
 """Evaluation routines for Language Models: Bits Per Character (BPC) and Unseen Words BPW.
 
-Task 03 - T3 / T4:
 - bits per character = total -log2 p over a set of windows / total unvowelled characters in those windows' text (spaces between words counted).
   Character count comes from the surface text, never from tokens.
 - bits per word on words in results/unseen_words_dev.json.

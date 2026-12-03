@@ -1,6 +1,5 @@
 """Full stem-pattern, root, and clitic census over Arabic corpora.
 
-Task 03 - T2:
 Runs morphological census (with T1's vowel filter on Tashkeela) over the whole
 train_wiki.txt (26,241,904 words) plus an equal number of words from train_tashkeela.txt.
 

@@ -10,7 +10,6 @@ Computes counts per 100 words for:
   - Separate pronouns (هو، هي، هم، هن، هما، أنت، أنا، نحن...)
   - Hidden subjects in verbs (ضمير مستتر: [هو]، [هي]، [هم]...)
   - Total pronouns per 100 words
-Generates report `reports/2026-11-24_20-L1.md`.
 """
 
 from __future__ import annotations

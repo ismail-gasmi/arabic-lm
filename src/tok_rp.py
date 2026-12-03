@@ -1,6 +1,5 @@
 """Explicit Root + Stem Pattern Tokenizer (v2) for Arabic LM.
 
-Task 03 - T2:
 Rebuilt RootPatternTokenizer v2:
 - Roots: every root seen >= 5 times in the 52M-word census ([R:root])
 - Patterns: every unvowelled stem pattern seen >= 5 times ([P:pattern])

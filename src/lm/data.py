@@ -1,6 +1,5 @@
 """Dataset and Data Loading for Arabic LM: Flat and Word-Pooled Arms.
 
-Task 03 - T3:
 - Cuts text into windows of 128 words (the exact same windows for every arm).
 - Flat arms see the concatenated tokens of those 128 words.
 - Pooled arms see 128 word positions, with up to 8 tokens per word + EOW.

@@ -1,5 +1,5 @@
 """
-Task 19R2 Step 4: Rebuild Stores, Re-render Review Sheet & Re-run 20-L3 Proxies.
+Rebuild Stores, Re-render Review Sheet & Re-run 20-L3 Proxies.
 
 1. Rebuilds all PADT dev stores (763 paragraphs, 30,239 words).
 2. Rebuilds dev_wiki 200k stores (5,773 articles/paragraphs).
@@ -7,7 +7,6 @@ Task 19R2 Step 4: Rebuild Stores, Re-render Review Sheet & Re-run 20-L3 Proxies.
 4. Regenerates `data/gold/store_review_ismail.tsv` (40 paragraphs) with new phrase renderings:
    e.g. "رئيس الوزراء (رئيس + إضافة: الوزراء)".
 5. Re-runs Task 20-L3 automatic pronoun linking proxies on the updated stores.
-6. Generates `reports/2026-11-24_19R2-4.md`.
 """
 
 from __future__ import annotations

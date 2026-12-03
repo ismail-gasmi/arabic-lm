@@ -1,5 +1,5 @@
 """
-Task 12 Step P7: One Look at Heldout3 and Wrap-Up.
+One Look at Heldout3 and Wrap-Up.
 
 Evaluates Ismail's complete Arabic Sentence Reader procedure (Steps P1 through P5)
 on the unseen heldout3 split (PADT train slice [-2000:-1000], 1,000 sentences).

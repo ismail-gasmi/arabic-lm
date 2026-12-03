@@ -1,6 +1,5 @@
 """Test LM seed reproducibility and checkpoint resumption for Flat and Pooled models.
 
-Task 08 - A1:
 1. Twice with seed 1 -> identical final loss.
 2. Seed 1 vs seed 2 -> different final loss.
 3. Interrupted at step 15 and resumed -> identical to uninterrupted seed-1 run to >= 6 decimals.
