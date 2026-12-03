@@ -1,7 +1,9 @@
 # Roots, Not Pieces: Arabic Language Modeling Built on Root + Pattern Structure
 
 **Mohamed Ismail Gasmi** · COMP 560: Artificial Intelligence · Final project
-**Paper:** [`paper/main.pdf`](paper/main.pdf) (LaTeX source in [`paper/`](paper/)) · **Slides:** [`slides/How_Arabic_Builds_Meaning.pdf`](slides/How_Arabic_Builds_Meaning.pdf) · **All tables and figures:** [`results/`](results/README.md)
+**Latex Paper:** [`paper/main.pdf`](paper/main.pdf) ) · 
+**Slides:** [`slides/How_Arabic_Builds_Meaning.pdf`](slides/How_Arabic_Builds_Meaning.pdf) · 
+**All tables and figures:** [`results/`](results/README.md)
 
 ## Abstract
 Standard language-model tokenizers (BPE) cut Arabic words into frequent character chunks, which usually
